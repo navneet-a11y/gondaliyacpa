@@ -2363,5 +2363,55 @@
     "desc": "Some charges are a percentage of tax owing and come to $0.00 on a nil year. Others are flat or daily. Answer five questions to see which apply."
    }
   ]
+ },
+ "nil_vertical_f1_batch11": {
+  "note": "Family 1 batch 11, Appendix A verticals #27, #29, #40, #43 and #54 (Navneet, 2026-11-30). IDs 2992, 2996, 3000, 3004 and 3008, all live, cnf_family f1 (term id 14) inherited from template page 2682, nil_vertical at 40 published and the nil_vertical sitemap at 40 entries. #27 drywall and #29 machine shop are the two trades deferred out of batch 10; the other three were drawn from further down Appendix A on purpose, because five same-sector pages written in one sitting are what drives the similarity ceiling. Spreading the batch across construction, fabrication, distribution, finance and franchising cut the rewrite passes from batch 10's six to three. Each entry's title and description are also the post's SEO title, meta description and excerpt; breadcrumb_title and slug are set per page, because a duplicate of 2682 inherits all three of those plus the excerpt.",
+  "items": [
+   {
+    "id": 2992,
+    "slug": "nil-t2-filing-for-drywall-corporations",
+    "appendix_a_number": 27,
+    "kw": "nil t2 for drywall corporation",
+    "title": "Drywall Corporation Nil T2 | Years With No Board Hung",
+    "desc": "A drywall corporation files a T2 for every year it stays registered. Where a holdback released late belongs, and what a year with no work costs.",
+    "breadcrumb_title": "Drywall Corporations"
+   },
+   {
+    "id": 2996,
+    "slug": "nil-t2-filing-for-machine-shop-corporations",
+    "appendix_a_number": 29,
+    "kw": "nil t2 for machine shop corporation",
+    "title": "Machine Shop Corporation Nil T2 | Years With No Cutting",
+    "desc": "A machine shop corporation owes a T2 for every year on the registry. Why a skid of scrap sold ends the nil year, and what a quiet year is priced at.",
+    "breadcrumb_title": "Machine Shop Corporations"
+   },
+   {
+    "id": 3000,
+    "slug": "nil-t2-filing-for-wholesale-corporations",
+    "appendix_a_number": 43,
+    "kw": "nil t2 for wholesale corporation",
+    "title": "Wholesale Corporation Nil T2 | Years With No Sales",
+    "desc": "Every year a wholesale corporation stays registered needs its own T2. Why a supplier rebate arriving late ends the nil year, and the cost per year.",
+    "breadcrumb_title": "Wholesale Corporations"
+   },
+   {
+    "id": 3004,
+    "slug": "nil-t2-filing-for-mortgage-brokerage-corporations",
+    "appendix_a_number": 54,
+    "kw": "nil t2 for mortgage brokerage corporation",
+    "title": "Mortgage Brokerage Nil T2 | Years With No Deals Placed",
+    "desc": "A brokerage corporation owes a return for each year it keeps its licence. Why a trailer commission ends the nil year, and what a quiet year costs.",
+    "breadcrumb_title": "Mortgage Brokerage Corporations"
+   },
+   {
+    "id": 3008,
+    "slug": "nil-t2-filing-for-franchise-corporations",
+    "appendix_a_number": 40,
+    "kw": "nil t2 for franchise corporation",
+    "title": "Franchise Corporation Nil T2 | Years After the Outlet Closed",
+    "desc": "A franchisee corporation owes a T2 for every year it outlives the outlet. Why royalties paid after the outlet closed stop the year being nil, and what each year costs.",
+    "breadcrumb_title": "Franchise Corporations"
+   }
+  ]
  }
 }
