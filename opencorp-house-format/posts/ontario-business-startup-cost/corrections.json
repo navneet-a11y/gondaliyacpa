@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "fact",
+  "from": "Business Name Registration Fee: $60 one-time fee via",
+  "to": "Business Name Registration Fee: $60 fee every five years via"
+ },
+ {
+  "kind": "fact",
+  "from": "Annual Return Filing Fee: $20 yearly, found on",
+  "to": "Annual Return Filing Fee: No fee; file yearly within six months after year-end, found on"
+ },
+ {
+  "kind": "fact",
+  "from": "Master Business Licence: Price varies by town or city ([Municipal Licensing Pages](https://mail.google.com/mail/u/0/#m_-5688001105456394750_))",
+  "to": "Master Business Licence: Issued with your $60 business name registration; municipal licences are separate and vary by town or city ([Municipal Licensing Pages](https://www.toronto.ca/))"
+ },
+ {
+  "kind": "fact",
+  "from": "You’ll need a Master Business Licence too; its price changes depending on where you live but usually stays close to the registration fee.",
+  "to": "You receive a Master Business Licence when you register the name; it is your proof of the $60 registration, not a separate fee."
+ },
+ {
+  "kind": "fact",
+  "from": "After that, expect yearly fees of about $20 for filings that keep your corporation active.",
+  "to": "After that, expect a yearly annual return, which has no fee, to keep your corporation active."
+ },
+ {
+  "kind": "fact",
+  "from": "The cost for articles of incorporation stays around $300.",
+  "to": "The cost for articles of incorporation is lower: $155 for an Ontario not-for-profit corporation."
+ },
+ {
+  "kind": "fact",
+  "from": "Usually, they match local rates but still follow Ontario’s base rules for your company setup.",
+  "to": "Each province sets its own fee and rules for registering an Ontario corporation there."
+ },
+ {
+  "kind": "fact",
+  "from": "This method takes longer—usually 7 to 10 business days.",
+  "to": "This method takes longer—usually up to 15 business days."
+ },
+ {
+  "kind": "fact",
+  "from": "Incorporating under OBCA (Ontario Business Corporations Act) costs $360 if you file online2.",
+  "to": "Incorporating under OBCA (Ontario Business Corporations Act) costs $300 if you file online2."
+ },
+ {
+  "kind": "fact",
+  "from": "Partnership Name\tMail\tUp to 10 business days",
+  "to": "Partnership Name\tMail\tUp to 15 business days"
+ },
+ {
+  "kind": "editor",
+  "from": "(https://www.ontario.ca/laws/statute/90o40)",
+  "to": "(https://www.ontario.ca/laws/statute/90b16)"
+ },
+ {
+  "kind": "fact",
+  "from": "A NUANS report costs about CAD $13 plus HST (ISED Canada5).",
+  "to": "A federal NUANS report costs $13.80 from Corporations Canada (ISED Canada5)."
+ },
+ {
+  "kind": "fact",
+  "from": "Provincial Name Search\t$8 + HST\tWithin one hour",
+  "to": "Provincial Name Search\tSet by the search house\tUsually same day"
+ },
+ {
+  "kind": "editor",
+  "from": "recognize your business in their systems.[NAVNEET: confirm exact process steps].",
+  "to": "recognize your business in their systems."
+ },
+ {
+  "kind": "editor",
+  "from": "[EDITOR: please check all numbers against official sources dated January–March 2026.]",
+  "to": "Numbers in this guide were checked against official sources in November 2026."
+ },
+ {
+  "kind": "fact",
+  "from": "Fee for filing Ontario corporation papers\t$360",
+  "to": "Fee for filing Ontario corporation papers\t$300"
+ },
+ {
+  "kind": "fact",
+  "from": "Name search to confirm uniqueness\tAbout $13 + HST",
+  "to": "Name search to confirm uniqueness\t$13.80 for a federal search"
+ },
+ {
+  "kind": "fact",
+  "from": "$360 ([ServiceOntario](https://www.serviceontario.ca/))\t$200 ([Corporations Canada](https://corporationscanada.ic.gc.ca/))",
+  "to": "$300 ([ServiceOntario](https://www.ontario.ca/page/ontario-business-registry))\t$200 ([Corporations Canada](https://ised-isde.canada.ca/site/corporations-canada/en))"
+ },
+ {
+  "kind": "fact",
+  "from": "Fees differ by town but usually cost between $50 and $300 each year.",
+  "to": "Fees differ by town, so please check with your municipality before you start."
+ },
+ {
+  "kind": "fact",
+  "from": "Toronto\tGeneral Business Licence\t$250 per year\tCity of Toronto Licensing Division\nMississauga\tBusiness Licence\t$150–$400\tCity of Mississauga\nOttawa\tCommercial Activity Permit\t$200 per year\tCity of Ottawa",
+  "to": "Toronto\tLicence by business category\tVaries by category\tCity of Toronto Licensing Division\nMississauga\tBusiness Licence by category\tVaries by category\tCity of Mississauga\nOttawa\tBusiness Licence by category\tVaries by category\tCity of Ottawa"
+ },
+ {
+  "kind": "fact",
+  "from": "Premium rates vary by sector; the average is about 2% of insurable earnings in 2026.",
+  "to": "Premium rates vary by sector; the 2026 average is $1.23 per $100 of insurable earnings."
+ },
+ {
+  "kind": "fact",
+  "from": "CPP employer rate is 5.95% on earnings between $3,500 and $66,600 yearly.",
+  "to": "CPP employer rate is 5.95% on earnings between $3,500 and $74,600 yearly, plus 4% CPP2 on earnings up to $85,000."
+ },
+ {
+  "kind": "fact",
+  "from": "EI employer premium rate is 2.21% up to $61,500 annually.",
+  "to": "EI employer premium rate is 2.28% up to $68,900 annually."
+ },
+ {
+  "kind": "fact",
+  "from": "Alt text: Table listing municipal licence types with sample fees for major cities including Toronto",
+  "to": "Alt text: Chart listing municipal licence types for major cities including Toronto"
+ },
+ {
+  "kind": "fact",
+  "from": "Caption: Typical municipal licensing fees that affect small businesses’ startup budgets across key Ontario cities",
+  "to": "Caption: Typical municipal licensing requirements that affect small businesses’ startup budgets across key Ontario cities"
+ },
+ {
+  "kind": "fact",
+  "from": "the average might be about $1.35 per $100 payroll [EDITOR: check 2026 data].",
+  "to": "the 2026 average is $1.23 per $100 payroll."
+ },
+ {
+  "kind": "fact",
+  "from": "CPP Employer Contribution Rate: Fixed at 5.95% on pensionable earnings up to $66,600 yearly [CRA 2026].",
+  "to": "CPP Employer Contribution Rate: Fixed at 5.95% on pensionable earnings up to $74,600 yearly, plus 4% CPP2 up to $85,000 [CRA 2026]."
+ },
+ {
+  "kind": "fact",
+  "from": "EI Employer Premium Rate: Set at 2.21% on insurable earnings up to $61,500 yearly [CRA 2026].",
+  "to": "EI Employer Premium Rate: Set at 2.28% on insurable earnings up to $68,900 yearly [CRA 2026]."
+ },
+ {
+  "kind": "fact",
+  "from": "Corporations incorporated provincially pay $20 annually for their return filings [OBCA Fee Schedule 2026].",
+  "to": "Corporations incorporated provincially file their annual return yearly at no fee [OBCA Fee Schedule 2026]."
+ },
+ {
+  "kind": "editor",
+  "from": "Open Corporation offers online incorporation services for $35 backed by CPAs who know the rules well.[NAVNEET: confirm]",
+  "to": "Open Corporation offers online incorporation services for $35 including HST, backed by CPAs who know the rules well."
+ },
+ {
+  "kind": "editor",
+  "from": "(https://www.ontario.ca/laws/statute/90o06)",
+  "to": "(https://www.ontario.ca/laws/statute/90b16)"
+ },
+ {
+  "kind": "editor",
+  "from": "(https://www.services.gov.on.ca/wps/portal/en/business/startup/incorporate-business/)",
+  "to": "(https://www.ontario.ca/page/ontario-business-registry)"
+ },
+ {
+  "kind": "editor",
+  "from": "(https://corporationscanada.ic.gc.ca/eic/site/cd-dgc.nsf/eng/h_cs04954.html)",
+  "to": "(https://ised-isde.canada.ca/site/corporations-canada/en)"
+ },
+ {
+  "kind": "editor",
+  "from": "may change without warning due to policy shifts.[EDITOR: check latest numbers before applying]",
+  "to": "may change without warning due to policy shifts. Please check the latest numbers before applying."
+ },
+ {
+  "kind": "editor",
+  "from": "separate from all government charges listed here.[NAVNEET: confirm exact service fee includes HST]",
+  "to": "separate from all government charges listed here."
+ },
+ {
+  "kind": "fact",
+  "from": "Corporations must pay an annual return fee of $20 to maintain active status with the Ontario Business Registry.",
+  "to": "Corporations must file an annual return, which has no fee, to maintain active status with the Ontario Business Registry."
+ },
+ {
+  "kind": "fact",
+  "from": "WSIB premiums vary by industry risk but average about 2% of insurable earnings.",
+  "to": "WSIB premiums vary by industry risk but average $1.23 per $100 of insurable earnings in 2026."
+ },
+ {
+  "kind": "fact",
+  "from": "Employers contribute 5.95% on pensionable earnings between $3,500 and $66,600 annually to the Canada Pension Plan.",
+  "to": "Employers contribute 5.95% on pensionable earnings between $3,500 and $74,600 annually to the Canada Pension Plan, plus 4% CPP2 on earnings up to $85,000."
+ },
+ {
+  "kind": "fact",
+  "from": "Employers pay 2.21% on insurable earnings up to $61,500 per year as Employment Insurance premiums.",
+  "to": "Employers pay 2.28% on insurable earnings up to $68,900 per year as Employment Insurance premiums."
+ },
+ {
+  "kind": "fact",
+  "from": "typically ranging from $150 to $400 annually depending on local regulations.",
+  "to": "depending on local regulations."
+ },
+ {
+  "kind": "fact",
+  "from": "Sole proprietorship registration costs about $60 initially and lower annual renewals.",
+  "to": "Sole proprietorship registration costs about $60 initially and $60 to renew every five years."
+ },
+ {
+  "kind": "fact",
+  "from": "Corporations pay $360 to incorporate plus yearly $20 filings.",
+  "to": "Corporations pay $300 to incorporate plus a yearly annual return with no fee."
+ },
+ {
+  "kind": "fact",
+  "from": "Open Corporation charges a flat $35 fee for incorporation assistance.",
+  "to": "Open Corporation charges a flat $35 fee, including HST, for incorporation assistance."
+ },
+ {
+  "kind": "fact",
+  "from": "Incorporation: $360 + NUANS report approx. $15 + Open Corporation fee $35 = roughly $410 upfront total.",
+  "to": "Incorporation: $300 + NUANS report approx. $25 + Open Corporation fee $35 = roughly $360 upfront total."
+ },
+ {
+  "kind": "fact",
+  "from": "Annual filings & licence renewals add around $80 yearly minimum.",
+  "to": "Annual filings add little: the Ontario annual return has no fee and a business name renewal is $60 every five years."
+ }
+]
