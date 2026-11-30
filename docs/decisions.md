@@ -13908,3 +13908,129 @@ IDENTICAL, hero to closing script tag, with no entity substitution.
   batches 1 to 8 still carry template 2682's excerpt, F1 still says
   "plus HST" on national pages, and the FAQ duplicate check is still a scratch
   script rather than a committed gate.
+
+---
+
+## 2026-11-30 — Family 6 pilot built and HELD: one listicle of 38
+
+Navneet: *"can you create one first use existing design?"* — after I had flagged
+Family 6 as the biggest buildable gap (0 of 38) but blocked on a wording ruling.
+One page is built, gated and held. Nothing published.
+
+| Thing | Value |
+|---|---|
+| URL | `/best/nil-t2-filing-services-in-canada/` |
+| Slug | `nil-t2-filing-services-in-canada` |
+| Why first | Plan line 1271: the family's head keyword, `how to choose a nil t2 filing service canada`, 90 a month, Commercial intent, this exact URL |
+| Files | `build/f6/build_f6.py`, `gate.py`, `decoys.py`, `listicle.css`, `f6-manifest.json` |
+| Size | 19,483 bytes, 7 entries, 8 FAQ items, 14 outbound |
+| State | **Built, gated, 22 of 22 decoys caught, NOT published** |
+
+### The URL: Appendix A is wrong and the post type settles it
+
+Appendix A lists 38 root-level F6 slugs (`/best-way-to-file-a-nil-t2-online-in-
+canada/`, `/cheapest-way-to-...`). Four other places say `/best/<listicle>/`:
+lines 1144, 1167, 1214 and 1271.
+
+**Line 313 settles it, and not by weight of mentions.** The `nil_listicle` post
+type is registered with rewrite slug `best`, so `/best/<slug>/` is the only URL
+the CPT can produce. Appendix A's root slugs are unreachable without
+re-registering the type, and 38 new root slugs would also run at the Family 4
+catch-all rewrite and its reserved-slug list (line 325). Logged as a deviation
+from Appendix A, which CLAUDE.md otherwise treats as authoritative for URLs.
+
+### Hard rule 4: the narrow reading, then not relying on it
+
+Plan line 35 reads *"Never say we are the cheapest or the best."* That is a
+**first-person claim ban, not a word ban**, and it has to be, because Appendix A's
+own slugs carry "best" or "cheapest" 38 times and line 1167 writes the title
+*"Best Ways to Catch Up Unfiled Corporate Tax Returns"*. The compressed rule in
+CLAUDE.md reads as a word ban, and line 2045 bans the bare word "cheapest" — but
+line 2045 is the Family 13 blog drafting prompt, not an F6 rule.
+
+This page takes the narrow reading and then does not lean on it:
+
+- the URL carries `best` only because the CPT rewrite forces it;
+- the title, H1 and all five H2s carry the real keyword with **no superlative at
+  all** ("How to Choose a Nil T2 Filing Service in Canada");
+- no entry is marked as a pick, and the table is ordered by the order the prices
+  were recorded, **not by price**, because sorting by price is itself a ranking;
+- no sentence compares this service favourably to any named provider.
+
+**That pattern is Sharad Gondaliya's to accept or reject under Rule 217 before
+any of the other 37 is built.** It is the thing to put to him, not the page.
+
+### Why it is held rather than published
+
+Line 1214 is a hard publish gate: *"No listicle publishes without published
+prices and published features for every entry and no negative claim."* The
+prices are the plan's own, lines 1568 and 1569, *"Prices checked September 20,
+2026"* — the same set the twenty Family 7 pages carry. Line 2217 wants them
+re-captured monthly and today is November 30, so **the set is ten weeks old.**
+
+The page states the capture date it has and is otherwise complete. It publishes
+when Navneet re-captures the six published prices. Same posture as the Toronto
+city hub, built and held for the corporation count line 1211 demands.
+
+### The feature column, and why five cells say the source is silent
+
+A published price is a figure, not a description. For five of the six providers
+the published price does not state what it covers, and the cell says exactly
+that — *"Not stated in the published price"* — which is a fact about the source
+rather than about the provider. This is the treatment the live
+`/compare/corpnilfilingfor300-vs-bluepeak/` page already uses, and the gate
+refuses the alternative: a decoy rewriting one cell to *"Does not include a CPA
+review"* is caught as a negative claim.
+
+No competitor is linked. Line 1528 requires an external competitor link to be
+nofollow; the Family 7 brand pages carry none at all, which is the stronger
+position, so this page names the providers and links to none of them.
+
+### The design is Family 7's, byte for byte
+
+`build/f6/listicle.css` is the Family 7 stylesheet extracted from
+`build/f7/diy-vs-cpa-nil-t2.html` (sha256 `ce0140e9e613`, 6,366 bytes). F7 is the
+sibling family and already has comparison tables, a dated price stamp and
+highlight rows, so the listicle reuses the `si-*` system rather than introducing
+a third one beside `si-*` and Family 2's `ei-*`. The body uses only `si-`
+classes that stylesheet defines.
+
+One wording divergence from the live F7 pages: those say *"$300.00 plus HST per
+tax year"*, predating the 2026-11-12 ruling. F6 is a national family, so this
+page uses **"$300.00 plus applicable sales tax per tax year"** and the gate fails
+a national page that names HST. The twenty F7 pages still need that sweep, which
+remains open.
+
+### My own gate had two false positives, and they are worth recording
+
+`gate.py` failed the page three times on its first run. Only one was real.
+
+1. **Real.** The page's own disclaimer read *"no row says this service is cheaper
+   or better than another"* and tripped the `better than` test. The gate cannot
+   tell a disclaimer from a claim, which is the right trade: the page now says
+   *"no row is marked as preferable to another"*.
+2. **False.** A bare `#1` test matched the stylesheet's navy `#1a2340` and the
+   hero separator `&#183;`. The ranking tests now run on visible prose with the
+   stylesheet, scripts, tags and entities stripped.
+3. **False.** An `itemlist` substring test matched `itemListElement`, which is
+   BreadcrumbList's own required property. It now tests `"@type": "ItemList"`.
+
+Checked whether the sibling gates share either bug: `f7/gate.py`,
+`f2/gate_batch.py` and the F1 gates carry no ranking or ItemList test at all, so
+nothing else needs the fix. It also means no other gate would catch a ranking,
+which is fine, because only F6 ranks anything.
+
+`decoys.py` is new and exists because a gate that has never rejected anything is
+not known to work. 22 mutations, each of which must fail the gate: **22 caught,
+0 missed**, and the unmutated page still passes. All ten internal links return
+200, including the `penalty-on-zero-balance-owing-checker` published earlier the
+same day.
+
+### What this does not settle
+
+- The other 37 pages. 19 of Appendix A's slugs begin `/cheapest-way-to-`, and a
+  page answering *what is the cheapest published route* is a harder case under
+  Rule 217 than this one, which answers *how to choose*. Worth deciding with
+  Sharad Gondaliya as one question rather than 19.
+- Whether the 38 count survives at all, given Appendix A's slugs cannot be built
+  as written.
