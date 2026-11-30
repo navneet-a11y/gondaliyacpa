@@ -13809,3 +13809,102 @@ back in the cache purge for all five, confirming the f1 term.
 
 Rule 10 is still breached on these pages as on every other, and still
 unresolved — see the 2026-11-25 entry. Nothing about it was changed here.
+
+---
+
+## 2026-11-30 — Family 2 batch 19, Appendix A tools #117 to #121
+
+Navneet asked for the next five calculators. Five built, gated, DOM-tested,
+published, carded and verified live in one run. Full record:
+[`build/f2/PUBLISH-f2s.md`](../build/f2/PUBLISH-f2s.md).
+
+| # | slug | Appendix A line | ID | hub group |
+|---|---|---|---|---|
+| 117 | `gst-hst-nil-filing-penalty-calculator` | 2964 | 2964 | CRA Accounts, Payroll and GST/HST |
+| 118 | `t1135-foreign-property-checker` | 2924 | 2965 | Provincial, Non-Resident and Director Exposure |
+| 119 | `shareholder-benefit-checker` | 3002 | 2966 | Shareholders and Share Capital |
+| 120 | `notice-of-change-requirement-checker` | 2952 | 2967 | Annual Returns and the Registry |
+| 121 | `penalty-on-zero-balance-owing-checker` | 2798 | 2968 | Penalties, Interest and Relief |
+
+`nil_calculator` reads 121 published, 0 draft, 0 trashed; the `cnf_family`
+term `f2` counts 121; `/tools/` links 121 of 121 and its count shortcode
+renders 121.
+
+### Which five, and why not the other four considered
+
+The five were picked by grepping all 116 live tool pages rather than from
+memory, so that each adds something no published tool does. Four candidates
+were dropped deliberately:
+
+- **annual-return-late-fee-calculator** and
+  **small-supplier-threshold-calculator** — already spent; the ground is
+  covered by the Ontario and federal annual return tools and by the GST/HST
+  registration requirement checker.
+- **t1134-filing-requirement-checker** — dropped to avoid putting two foreign
+  reporting tools in one batch and one hub group, which is the mistake batch 17
+  made with penalties.
+- **part-xiii-withholding-calculator** — dropped because the rate depends on a
+  treaty table, and a tool whose facts move is a tool that goes stale on the
+  page. The same reasoning kept out anything resting on government fee
+  schedules or the prescribed interest rate, which is set quarterly.
+
+#117 is not a second copy of #112. Subsection 162(7) of the Income Tax Act and
+section 280.1 of the Excise Tax Act are different provisions with different
+shapes: 162(7) is flat and daily, 280.1 is a percentage of the amount owing.
+
+### A deviation in #121's result copy, logged
+
+#121 sorts every charge across both Acts by what it multiplies. Section 7.4
+forbids "no penalty" standing alone, and this page's whole subject is which
+charges survive a $0.00 balance. It therefore carries the full Section 7.4
+qualification block (`QUALJS`) in every result branch, and the page says in
+prose that four of the seven rows are unaffected by the balance before it says
+the other three come to $0.00. No branch states a nil outcome without the
+qualification on the same screen. This is the plan's rule applied, not an
+exception to it, but it is logged because the page is the one most likely to be
+read as a "no penalty" claim.
+
+### What the gates caught
+
+Both failures were rule 6(g), the 20-link outbound cap, and both came from
+anchors inside the JavaScript result screens: #119 at 22 and #121 at 29. The
+cap counts every `href` occurrence in the file, so a link rendered only after
+a visitor answers counts the same as one in the body. Those anchors came out of
+both modules, and #121 also lost four named body links; the tools are named in
+prose instead. Final counts 18, 18, 19, 18, 19.
+
+The DOM suite's three failures were test defects, not page defects, and all
+three were the same one: passing `null` for a radio to mark it unanswered
+returns the string `"null"` from the stub, which the page reads as an answer.
+The key is omitted instead and the harness now carries a comment saying why.
+
+### Two method notes worth keeping
+
+**A 33 KB page body cannot be got into a tool call with `cat`.** Bash returns a
+persisted-output stub at that size. `Read` with `allow_large: true` does return
+it. `wp_replace_in_post` in regex mode is not an alternative: its field cap is
+20 KB and these fields are 33 KB and up.
+
+**Batch 18's live byte probe had a bug and it is fixed.** Ending the live span
+at `rindex('</script>')` runs past the module into the theme's scripts, so the
+first page reported a difference at the first byte past the local span while
+the module was byte-perfect. The probe now ends the live span on the last 40
+characters of the local one. With that correction all five pages verified
+IDENTICAL, hero to closing script tag, with no entity substitution.
+
+### Open items this batch touched or left
+
+- **Page 1187 drift is smaller but still there.** Live `post_content` was
+  42,492 bytes before these edits against a 41,699-byte local build, so roughly
+  0.8 KB on the live page is not produced by `build_tools_hub.py`. The cards
+  went in with five anchored `wp_replace_in_post` calls rather than a
+  republish, for the reason batch 18 recorded: a republish would discard that
+  0.8 KB sight unseen. Link sets match, which is what plan line 1224 requires.
+  Still logged as open rather than resolved by overwriting.
+- **Rule 10 is still breached site-wide** (`index, follow`), as it has been
+  since the 2026-11-25 entry. Nothing about it was changed here and it still
+  needs Navneet's and Sharad Gondaliya's decision.
+- Everything else on the open list is untouched: the 25 Family 1 pages from
+  batches 1 to 8 still carry template 2682's excerpt, F1 still says
+  "plus HST" on national pages, and the FAQ duplicate check is still a scratch
+  script rather than a committed gate.

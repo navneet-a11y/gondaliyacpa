@@ -333,6 +333,9 @@ GROUPS = [
    'Shareholder Loan Repayment Deadline Calculator',
    'One year after the year end the loan was advanced in. Missing it taxes '
    'the shareholder, not the corporation.'),
+  ('shareholder-benefit-checker', 'Shareholder Benefit Checker',
+   'Subsection 15(1) puts the value in the shareholder income and gives '
+   'the corporation no deduction. A loan is tested under 15(2) instead.'),
  ]),
 
  ('Unfiled Years and Catching Up', [
@@ -415,6 +418,10 @@ GROUPS = [
    'T4 Late Filing Penalty Calculator',
    'Five bands set by slip count, each with its own daily rate, floor and '
    'ceiling under subsection 162(7.01).'),
+  ('gst-hst-nil-filing-penalty-calculator',
+   'GST/HST Nil Filing Penalty Calculator',
+   'Section 280.1 is A plus B times C, and every term is a percentage of '
+   'the amount owing. C stops at twelve complete months.'),
  ]),
 
  ('Annual Returns and the Registry', [
@@ -462,6 +469,10 @@ GROUPS = [
    'Ontario Initial Return Deadline Calculator',
    'Sixty days after incorporation, filed once. Not the annual return that '
    'comes back every year on the fiscal year end.'),
+  ('notice-of-change-requirement-checker',
+   'Notice of Change Requirement Checker',
+   'Fifteen days to notify a change of registered office or of directors. '
+   'A name change is articles of amendment, not a notice.'),
  ]),
 
  ('Winding Up and Dissolution', [
@@ -503,6 +514,10 @@ GROUPS = [
    'Non-Resident Corporation Filing Checker',
    'A corporation incorporated in Canada files a T2 whoever owns it. '
    'Non-resident ownership changes what a late return costs.'),
+  ('t1135-foreign-property-checker',
+   'T1135 Foreign Property Checker',
+   'Specified foreign property over $100,000.00 in cost at any point in '
+   'the year, which is a cost test rather than an income one.'),
  ]),
  ('Signing, Transmission and What the Fee Covers', [
   ('t183corp-retention-expiry-calculator', 'T183CORP Retention Calculator',
@@ -547,6 +562,10 @@ GROUPS = [
    'Failure to Comply Penalty Calculator',
    'The greater of $100.00 and $25.00 a day to a hundred days. The one '
    'provision in the set that does not ask how much tax is owing.'),
+  ('penalty-on-zero-balance-owing-checker',
+   'Penalty on a Zero Balance Owing Checker',
+   'Every charge across both Acts, sorted by what it multiplies, which is '
+   'the only thing that decides whether $0.00 owing stops it.'),
  ]),
 ]
 

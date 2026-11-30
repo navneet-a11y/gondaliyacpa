@@ -1,0 +1,434 @@
+<!-- wp:html -->
+<style>
+.ei-wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.ei-btn-blue{background:rgba(32,135,201,1);color:#fff !important;padding:13px 26px;border-radius:6px;font-weight:700;font-size:0.95em;text-transform:uppercase;text-decoration:none !important;display:inline-block;line-height:1.4;text-align:center;min-width:120px}
+.ei-section{padding:26px 20px}
+.ei-section-alt{background:#f7f9fc;padding:26px 20px}
+.ei-art .ei-h2{font-weight:800;color:#1a2340;margin:0 0 10px;font-size:1.45em;line-height:1.3}
+.ei-art > *:last-child{margin-bottom:0}
+.ei-art p{color:#4a5568;line-height:1.8}
+.ei-art a{color:rgba(32,135,201,1)}
+.ei-art ul{color:#4a5568;line-height:1.8}
+.ei-info{background:#f0f7fd;border-left:4px solid rgba(32,135,201,1);border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-info p{margin:0;color:#1a2340;line-height:1.7}
+.ei-warn{background:#fffbf0;border-left:4px solid #f6ad1a;border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-warn p{margin:0;color:#7c5800;line-height:1.7}
+.ei-danger{background:#fff5f5;border-left:4px solid #e53e3e;border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-danger p{margin:0;color:#742a2a;line-height:1.7}
+.ei-hero{background:linear-gradient(135deg,#0f1624 0%,#1a2340 55%,#1e3a6e 100%);padding:40px 20px}
+.ei-hero-inner{max-width:860px;margin:0 auto;text-align:center}
+.ei-hero-eyebrow{display:inline-block;background:rgba(32,135,201,0.15);border:1px solid rgba(32,135,201,0.4);border-radius:50px;padding:5px 16px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:rgba(32,135,201,1);margin-bottom:16px;font-size:.8em}
+.ei-hero h1{color:#fff;font-weight:800;line-height:1.2;margin:0 0 14px;font-size:2.1em}
+.ei-hero h1 span{color:#f6ad1a}
+.ei-hero-sub{color:rgba(255,255,255,0.78);max-width:720px;margin:0 auto 10px;line-height:1.75}
+.ei-hero-by{color:rgba(255,255,255,0.6);max-width:720px;margin:0 auto 22px;line-height:1.6;font-size:.86em}
+.ei-hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.ei-tbl{width:100%;border-collapse:collapse;margin:18px 0;border:1px solid #d1d5db}
+.ei-tbl th{background:#1a2340;color:#fff;font-weight:700;padding:12px 14px;text-align:left;border:1px solid #374151}
+.ei-tbl td{padding:10px 14px;border:1px solid #d1d5db;color:#2d3748;line-height:1.5}
+.ei-tbl tr:nth-child(even){background:#f7f9fc}
+.ei-tbl tr:hover{background:#edf2f7}
+.ei-updated{color:#718096;font-size:.9em;margin:0 0 18px}
+.ei-toc{background:linear-gradient(180deg,#ffffff,#f7f9fc);border:1px solid #e2e8f0;border-radius:12px;padding:18px 22px;margin:0 0 10px;box-shadow:0 1px 2px rgba(26,35,64,.05)}
+.ei-toc h2{font-size:.76em;font-weight:800;color:#8795ab;margin:0 0 10px;text-transform:uppercase;letter-spacing:1.3px}
+.ei-toc ol{margin:0;padding:0;list-style:none;counter-reset:toc;columns:2;column-gap:30px}
+.ei-toc li{break-inside:avoid;counter-increment:toc;margin:0}
+.ei-toc a{display:flex;gap:10px;align-items:baseline;padding:6px 9px;border-radius:6px;color:#1a2340;text-decoration:none;line-height:1.45}
+.ei-toc a::before{content:counter(toc);color:rgba(32,135,201,1);font-weight:800;font-size:.82em;min-width:15px;flex-shrink:0}
+.ei-toc a:hover{background:#eaf3fb;color:rgba(32,135,201,1);text-decoration:none}
+.ei-cta-inline{background:#1a2340;border-radius:10px;padding:24px 28px;margin:28px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.ei-cta-inline h3{color:#fff;margin:0 0 4px;font-weight:700}
+.ei-cta-inline p{color:rgba(255,255,255,0.65);margin:0}
+.ei-cta-inline a,.ei-cta-inline a:visited,.ei-cta-inline a:hover,.ei-cta-bottom a,.ei-cta-bottom a:visited,.ei-cta-bottom a:hover,.ei-hero-btns a,.ei-hero-btns a:visited,.ei-hero-btns a:hover{color:#fff !important;text-decoration:none !important}
+.ei-faq{max-width:900px;margin:16px auto 0}
+.ei-faq details{border:1px solid #e2e8f0;border-radius:8px;margin-bottom:9px;background:#fff}
+.ei-faq summary{padding:14px 18px;font-weight:600;color:#1a2340;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;line-height:1.5}
+.ei-faq summary::-webkit-details-marker{display:none}
+.ei-faq summary::after{content:'+';color:rgba(32,135,201,1);font-weight:400;font-size:1.4em;line-height:1;flex-shrink:0;transition:transform .15s ease}
+.ei-faq details[open] summary{color:rgba(32,135,201,1)}
+.ei-faq details[open] summary::after{transform:rotate(45deg)}
+.ei-faq .ei-faq-a{padding:0 18px 15px}
+.ei-faq .ei-faq-a p{margin:0;color:#4a5568;line-height:1.75}
+.ei-art h3{font-weight:700;color:#1a2340;margin:26px 0 8px;font-size:1.15em}
+.ei-qlist{max-width:900px;margin:12px auto 0;padding:0;list-style:none}
+.ei-qlist li{border:1px solid #e2e8f0;border-radius:8px;margin-bottom:10px;background:#fff}
+.ei-qlist a{display:block;padding:16px 20px;font-weight:600;color:#1a2340 !important;text-decoration:none !important}
+.ei-qlist a:hover{background:#f7f9fc;color:rgba(32,135,201,1) !important}
+.ei-cta-bottom{background:linear-gradient(135deg,#0f1624,#1a2340);padding:40px 20px;text-align:center}
+.ei-cta-bottom h2{color:#fff;font-weight:800;margin:0 0 10px;font-size:1.5em}
+.ei-cta-bottom p{color:rgba(255,255,255,0.72);max-width:600px;margin:0 auto 22px;line-height:1.75}
+.entry-header{display:none!important}
+.ast-article-single,.ast-article-single .entry-content{margin-top:0;padding-top:0}
+@media(max-width:900px){.ei-cta-inline{flex-direction:column;text-align:center}.ei-hero h1{font-size:1.6em}.ei-art .ei-h2{font-size:1.3em}.ei-toc ol{columns:1}}
+
+/* Narrower than the guides' 1100px, at Navneet's request. 1000px is the
+   measure the Family 4 service pages already use, so this is a house value
+   rather than a new one. The hero band stays full-bleed: it is .ei-hero that
+   spans, and .ei-hero-inner caps its text at 860px, so neither is touched.
+
+   A service page has exactly one band that spans the viewport, the hero. The
+   guides alternate white and grey .ei-section bands, which span whatever the
+   window is and make the body read full width even with the text capped at
+   1000px. Dropping the grey leaves one continuous column, which is what a
+   service page looks like. The hero still spans. */
+.ei-wrap{max-width:1000px}
+.ei-section-alt{background:none}
+/* The FAQ and Read Next lists come from the guides capped at 900px and
+   centred with auto margins. In the guides' 1100px column that reads as a
+   deliberate inset; in this 1000px one it just leaves them narrower than,
+   and off-axis from, their own H2 and the body copy above. Run them the
+   full measure of the column instead. */
+.ei-faq,.ei-qlist{max-width:none;margin-left:0;margin-right:0}
+/* 1000px, the same measure as .cnf-w on the Family 4 service pages, which
+   Navneet confirmed read correctly.
+
+   !important, which is not decoration here. Measured against a service
+   page screenshot at the same window, the tool body was rendering around
+   1250px: wider than the 1100px base AND wider than the 1000px override,
+   so neither .ei-wrap rule was binding. Two successive specificity levels
+   (0,1,0 then 0,2,0) changed nothing on the front end. Whatever sets the
+   width wins on specificity or carries !important itself, so this does
+   too. The margins are forced with it so the column still centres if the
+   same rule also set a margin.
+
+   The hero is not in the selector and does not move. */
+.ei-wrap.ei-art,.ei-cta-bottom .ei-wrap{max-width:1000px!important;margin-left:auto!important;margin-right:auto!important}
+/* Dark navy calculator panel, after the gondaliyacpa.ca sample Navneet sent.
+
+   The panel is the only thing on the page that asks for input, and as a white
+   card on a white body it read as more body copy. Navy separates the thing you
+   do from the thing you read, which is the whole point of the sample's design.
+
+   Every selector below carries one class more than the base rule it replaces,
+   because the base rules sit earlier in this same stylesheet and some of them
+   (.ei-yn label) are already two-class. The result box is deliberately left
+   light: on navy it reads as the answer card, and its green and red variants
+   still carry the eligible / not eligible meaning. */
+.ei-art .ei-tool{background:#1a2340;border:0;border-radius:14px;
+  padding:28px 30px;box-shadow:0 10px 30px rgba(15,22,36,.18)}
+.ei-art .ei-tool legend{color:#f6ad1a;font-size:1.15em;padding:0 0 14px}
+.ei-art .ei-f label{color:rgba(255,255,255,.82)}
+.ei-art .ei-f input[type=date]{background:rgba(255,255,255,.09);
+  border:1.5px solid rgba(255,255,255,.28);color:#fff;font-weight:700;
+  color-scheme:dark;padding:11px 13px}
+.ei-art .ei-f input[type=date]:focus{border-color:rgba(32,135,201,1);
+  background:rgba(32,135,201,.2);outline:none}
+/* No filter here. color-scheme:dark above already makes Chrome draw the
+   picker glyph light; inverting it on top turned it black again, which is
+   what Navneet's screenshot showed. Opacity only. */
+.ei-art .ei-f input[type=date]::-webkit-calendar-picker-indicator{
+  opacity:.9;cursor:pointer}
+.ei-art .ei-yn{border:1.5px solid rgba(255,255,255,.28)}
+.ei-art .ei-yn label{background:transparent;color:rgba(255,255,255,.75)}
+/* #1a7ab5, not the #2087c9 the base rule uses. White on #2087c9 is 3.91:1,
+   under the 4.5 that bold text at this size needs, and it was already that
+   way on the white card. #1a7ab5 is 4.67:1 and is not a new colour, it is
+   the hover shade .ei-btn-blue already uses. */
+.ei-art .ei-yn input:checked+span{background:#1a7ab5;color:#fff}
+.ei-art .ei-yn label:focus-within span{outline:2px solid #fff;outline-offset:-2px}
+.ei-art .ei-tool .ei-err{color:#ffb4ab}
+.ei-art .ei-tool .ei-out{box-shadow:0 2px 10px rgba(15,22,36,.22)}
+
+/* Hero tags, summary stats and the two-column compare, all after the
+   gondaliyacpa.ca sample. */
+.ei-hero-tags{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;
+  margin:0 0 16px}
+.ei-hero-tag{background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.18);border-radius:50px;padding:5px 14px;
+  color:rgba(255,255,255,.78);font-size:.85em;line-height:1.5}
+/* Stat cards sit inside .ei-out, which stays light, so these are white cards
+   on a pale result box rather than on the navy panel. */
+.ei-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+  margin:0 0 14px}
+.ei-stat{background:#fff;border:1px solid #e2e8f0;border-radius:10px;
+  padding:13px 15px}
+.ei-stat-l{display:block;color:#718096;font-size:.8em;margin:0 0 5px;
+  line-height:1.4}
+.ei-stat-v{display:block;font-weight:800;color:#1a2340;font-size:1.12em;
+  line-height:1.3}
+.ei-cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.ei-cmp-col{border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;
+  background:#fff}
+.ei-cmp-col.a{border-top:3px solid rgba(32,135,201,1)}
+.ei-cmp-col.b{border-top:3px solid #f6ad1a}
+.ei-cmp-hdr{padding:14px 18px;font-weight:800;color:#1a2340}
+.ei-cmp-col.a .ei-cmp-hdr{background:rgba(32,135,201,.07)}
+.ei-cmp-col.b .ei-cmp-hdr{background:rgba(246,173,26,.07)}
+.ei-cmp-row{padding:11px 18px;border-top:1px solid #f0f0f0}
+.ei-cmp-l{display:block;color:#718096;font-size:.84em;margin:0 0 2px}
+.ei-cmp-v{display:block;color:#1a2340;line-height:1.55}
+@media(max-width:700px){.ei-stats{grid-template-columns:1fr}
+  .ei-cmp{grid-template-columns:1fr}}
+.ei-tool{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(26,35,64,.05)}
+.ei-tool legend{font-weight:800;color:#1a2340;font-size:1.05em;padding:0 0 6px}
+.ei-tool fieldset{border:0;margin:0;padding:0}
+.ei-f{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.ei-f label{font-weight:600;color:#1a2340;flex:1 1 320px;line-height:1.5}
+.ei-f input[type=date]{font:inherit;padding:9px 11px;border:1px solid #cbd5e0;border-radius:7px;color:#1a2340;background:#fff}
+.ei-yn{display:inline-flex;border:1px solid #cbd5e0;border-radius:7px;overflow:hidden;flex:0 0 auto}
+.ei-yn label{flex:0 0 auto;margin:0;padding:8px 16px;cursor:pointer;font-weight:700;color:#4a5568;background:#fff;line-height:1.2}
+.ei-yn input{position:absolute;opacity:0;width:0;height:0}
+.ei-yn input:checked+span{background:rgba(32,135,201,1);color:#fff}
+.ei-yn span{display:block;padding:8px 16px;margin:-8px -16px}
+.ei-yn label:focus-within span{outline:2px solid #1a2340;outline-offset:-2px}
+.ei-out{margin:16px 0 0;padding:16px 18px;border-radius:9px;border-left:5px solid #cbd5e0;background:#f7f9fc}
+.ei-out.ok{border-left-color:#2f855a;background:#f0fff4}
+.ei-out.no{border-left-color:#c53030;background:#fff5f5}
+.ei-out h3{margin:0 0 6px;font-size:1.1em;color:#1a2340}
+.ei-out p{margin:0 0 8px;color:#4a5568;line-height:1.7}
+.ei-out ul{margin:6px 0 8px 20px;color:#4a5568;line-height:1.7}
+.ei-out .ei-note{font-size:.88em;color:#718096;margin:10px 0 0}
+.ei-big{font-size:1.5em;font-weight:800;color:rgba(32,135,201,1);display:block;margin:2px 0 6px}
+.ei-tool .ei-err{color:#c53030;font-weight:600;margin:6px 0 0}
+</style>
+<div class="ei-hero"><div class="ei-hero-inner"><span class="ei-hero-eyebrow">The registry</span><h1>Notice of Change <span>Requirement Checker</span></h1><p class="ei-hero-sub">The registry filings that are not the annual return and not the T2, and the one of them that decides where a demand to file lands.</p><div class="ei-hero-tags"><span class="ei-hero-tag">Fifteen days from the change</span><span class="ei-hero-tag">Office and directors</span><span class="ei-hero-tag">A name change is an amendment</span><span class="ei-hero-tag">Not the annual return</span></div><p class="ei-hero-by">Written and reviewed by Sharad Gondaliya, CPA (Ontario), CPA Ontario Membership 61040184.</p><div class="ei-hero-btns"><a class="ei-btn-blue" href="https://corpnilfilingfor300.ca/form/">Start Nil T2 Filing NOW</a></div></div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<p class="ei-updated">Last reviewed: November 30, 2026</p>
+<div class="ei-tool">
+<fieldset><legend>What changed</legend>
+<div class="ei-f"><label id="loffice">Has the registered office address changed?</label><span class="ei-yn" role="radiogroup" aria-labelledby="loffice"><label><input type="radio" name="office" value="y"><span>Yes</span></label><label><input type="radio" name="office" value="n"><span>No</span></label></span></div>
+<div class="ei-f"><label id="ldirs">Has a director been appointed or resigned, or has a director address changed?</label><span class="ei-yn" role="radiogroup" aria-labelledby="ldirs"><label><input type="radio" name="dirs" value="y"><span>Yes</span></label><label><input type="radio" name="dirs" value="n"><span>No</span></label></span></div>
+<div class="ei-f"><label id="lname">Has the corporate name changed?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lname"><label><input type="radio" name="name" value="y"><span>Yes</span></label><label><input type="radio" name="name" value="n"><span>No</span></label></span></div>
+<div class="ei-f"><label for="since">Days since the change took effect</label><input type="number" id="since" min="0" max="3650" step="1" placeholder="0" inputmode="numeric"></div>
+</fieldset>
+<div class="ei-out" id="out" role="status" aria-live="polite"><p>Answer the three questions and enter the day count above.</p></div>
+</div>
+<div class="ei-info"><p>Gondaliya CPA Professional Corporation is a registered EFILE electronic filer. Returns are prepared and transmitted in Canada. Credentials are never shared and never used offshore.</p></div>
+</div></div>
+<div class="ei-section-alt" id="which-notice"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Two Changes, One Window, and One That Is Not a Notice</h2>
+<p>A corporation tells its incorporating registry about two kinds of change within fifteen days of the change taking effect. The first is the registered office address. The second is the directors, which covers an appointment, a resignation and a change in a director home address.</p>
+<p>A change of corporate name belongs in neither category. It is done by articles of amendment, and the new name takes effect when the registry issues its certificate rather than on a date the corporation chooses. Putting it with the notices is a common mistake and it costs time, because the amendment has to be issued before anything else can carry the new name.</p>
+<table class="ei-tbl"><thead><tr><th scope="col">What changed</th><th scope="col">What is filed</th><th scope="col">Window</th><th scope="col">Where</th></tr></thead><tbody>
+<tr><td>The registered office address</td><td>A change of registered office address</td><td>15 days</td><td>The incorporating registry</td></tr>
+<tr><td>A director appointed or resigned</td><td>A change regarding directors</td><td>15 days</td><td>The incorporating registry</td></tr>
+<tr><td>A director home address</td><td>A change regarding directors</td><td>15 days</td><td>The incorporating registry</td></tr>
+<tr><td>The corporate name</td><td>Articles of amendment, which is not a notice of change</td><td>No fixed window</td><td>The incorporating registry</td></tr>
+<tr><td>The address the Agency holds</td><td>An update to the business number record</td><td>No fixed window</td><td>The Canada Revenue Agency</td></tr>
+</tbody></table>
+<p>The last row is there because it is the one people assume is covered by the others. The registry and the Canada Revenue Agency keep separate records, and a notice filed with one does not reach the other.</p>
+</div></div>
+<div class="ei-section" id="not-the-annual-return"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">None of This Is the Annual Return, and None of It Is the T2</h2>
+<p>Three separate obligations get confused with each other, and a corporation that trades nothing owes all three. The notices above go to the registry when something changes. The annual return goes to the registry on a yearly cycle whether anything changed or not. The corporate income tax return goes to the Canada Revenue Agency for each tax year.</p>
+<p>The <a href="https://corpnilfilingfor300.ca/tools/annual-return-vs-tax-return-checker/">annual return vs tax return checker</a> separates the second from the third. The <a href="https://corpnilfilingfor300.ca/tools/ontario-annual-return-due-date-calculator/">Ontario annual return due date calculator</a> and the <a href="https://corpnilfilingfor300.ca/tools/federal-annual-return-anniversary-calculator/">federal annual return anniversary calculator</a> give the date for each registry, and the <a href="https://corpnilfilingfor300.ca/guides/provincial-and-federal-annual-returns/">guide to provincial and federal annual returns</a> sets out how the two cycles differ. Where the corporation is registered outside its home jurisdiction as well, the <a href="https://corpnilfilingfor300.ca/tools/extra-provincial-registration-checker/">extra-provincial registration checker</a> covers that record.</p>
+<p>Provinces set their own notice periods, and the fifteen days above is the federal and Ontario one. A corporation incorporated elsewhere checks its own statute, and the figure is a window rather than a fee, so being late means filing late rather than being barred from filing.</p>
+</div></div>
+<div class="ei-section-alt" id="on-a-nil-year"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Why a Stale Registry Address Is a Tax Problem</h2>
+<p>The reason this page sits on a nil filing site is narrow and practical. A demand to file is sent to the address on the record. So is a notice of assessment. A registered office that moved three years ago and was never updated is the usual way a demand goes unanswered, and an unanswered demand is how an assessment gets raised without a return behind it.</p>
+<p>The <a href="https://corpnilfilingfor300.ca/tools/cra-demand-to-file-deadline-calculator/">CRA demand to file deadline calculator</a> carries the response window, the <a href="https://corpnilfilingfor300.ca/tools/arbitrary-assessment-response-checker/">arbitrary assessment response checker</a> carries what to do once an assessment has been raised that way, and the <a href="https://corpnilfilingfor300.ca/guides/cra-demand-to-file-response/">guide to responding to a CRA demand to file</a> sets out the sequence. Directors have their own exposure for certain unremitted amounts, which the <a href="https://corpnilfilingfor300.ca/tools/director-liability-exposure-checker/">director liability exposure checker</a> covers, so a resignation that was never notified is worth straightening out.</p>
+<p><a href="https://corpnilfilingfor300.ca/pricing/nil-t2-filing-cost/">Nil T2 filing at $300.00 plus applicable sales tax per tax year</a> covers the federal corporate income tax return for one tax year, and each unfiled year is its own return at that fee. Registry notices and annual returns are separate filings and sit outside the fee.</p>
+<p>The registry address is where a demand to file is sent, which is the practical reason a fifteen-day notice matters to a corporation that trades nothing.</p>
+</div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Frequently Asked Questions</h2>
+<div class="ei-faq">
+<details><summary>How long is there to file a notice of change?</summary><div class="ei-faq-a"><p>Fifteen days from the day the change took effect, for a change of registered office address and for a change in the directors.</p></div></details>
+<details><summary>Does a change of director address count?</summary><div class="ei-faq-a"><p>Yes. A change in a director home address is notified the same way as an appointment or a resignation.</p></div></details>
+<details><summary>Is a corporate name change a notice of change?</summary><div class="ei-faq-a"><p>No. A name change is made by articles of amendment, and the new name takes effect when the registry issues its certificate.</p></div></details>
+<details><summary>Is the notice the same thing as the annual return?</summary><div class="ei-faq-a"><p>No. A notice is filed when something changes. The annual return is filed on a yearly cycle whether anything changed or not.</p></div></details>
+<details><summary>Does filing a notice with the registry update the CRA record?</summary><div class="ei-faq-a"><p>No. The registry and the Canada Revenue Agency keep separate records, and the business number record is updated separately.</p></div></details>
+<details><summary>What happens if the fifteen days have passed?</summary><div class="ei-faq-a"><p>The notice is still filed, and filed late rather than not at all. The window is a deadline for filing rather than a bar on it.</p></div></details>
+<details><summary>Does a dormant corporation still file notices?</summary><div class="ei-faq-a"><p>Yes. The obligation follows the change rather than the trading, so a corporation that does nothing but move its office still notifies it.</p></div></details>
+<details><summary>Why does the registered office address matter for tax?</summary><div class="ei-faq-a"><p>A demand to file and a notice of assessment are sent to the address on the record, so a stale address is how both go unanswered.</p></div></details>
+<details><summary>Do all provinces use fifteen days?</summary><div class="ei-faq-a"><p>Fifteen days is the federal and Ontario window. Other provinces set their own, so a corporation checks the statute it was incorporated under.</p></div></details>
+<details><summary>Is a notice of change part of the nil T2 fee?</summary><div class="ei-faq-a"><p>No. The fee covers the federal corporate income tax return for one tax year. Registry filings sit outside it.</p></div></details>
+</div>
+</div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Read Next</h2>
+<ul class="ei-qlist">
+<li><a href="https://corpnilfilingfor300.ca/tools/annual-return-vs-tax-return-checker/">Annual return vs tax return checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/ontario-annual-return-due-date-calculator/">Ontario annual return due date calculator</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/federal-annual-return-anniversary-calculator/">Federal annual return anniversary calculator</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/extra-provincial-registration-checker/">Extra-provincial registration checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/cra-demand-to-file-deadline-calculator/">CRA demand to file deadline calculator</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/director-liability-exposure-checker/">Director liability exposure checker</a></li>
+</ul>
+</div></div>
+<div class="ei-cta-bottom"><div class="ei-wrap"><h2>Nil T2 Filing, $300.00 plus applicable sales tax per tax year</h2><p>Type your corporation name, pick your unfiled years, pay, and sign Form T183CORP on a secure screen. Your CRA confirmation is emailed within 3 business days.</p><a class="ei-btn-blue" href="https://corpnilfilingfor300.ca/form/">Start Nil T2 Filing NOW</a></div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://corpnilfilingfor300.ca/tools/notice-of-change-requirement-checker/#webpage", "url": "https://corpnilfilingfor300.ca/tools/notice-of-change-requirement-checker/", "name": "Notice of Change Requirement Checker | 15 Days", "description": "The registry filings that are not the annual return and not the T2, and the one of them that decides where a demand to file lands.", "inLanguage": "en-CA", "dateModified": "2026-11-30", "author": {"@type": "Person", "name": "Sharad Gondaliya", "honorificSuffix": "CPA", "url": "https://corpnilfilingfor300.ca/sharad-gondaliya-cpa/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nil T2 filing in Canada", "item": "https://corpnilfilingfor300.ca/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://corpnilfilingfor300.ca/tools/"}, {"@type": "ListItem", "position": 3, "name": "Notice of Change Requirement Checker", "item": "https://corpnilfilingfor300.ca/tools/notice-of-change-requirement-checker/"}]}]}</script>
+<script>
+(function(){
+var PRICE_JS="$300.00 plus applicable sales tax per tax year";
+var DISC_JS="This tool gives general information and is not a filed return.";
+var NOTNILJS="A holding corporation with investment income, a rental corporation and a corporation that paid or received a dividend are not nil. Those are handled by Gondaliya CPA Professional Corporation at gondaliyacpa.ca at $350.00 plus applicable sales tax per year.";var QUALJS="A true nil return carries no percentage late-filing penalty, because that penalty is a percentage of tax owing and the corporation owes $0.00. The unfiled year still stays open forever, invites a demand to file and an arbitrary assessment, blocks a clearance certificate and dissolution, and costs a non-resident-owned corporation $25.00 per day up to $2,500.00.";
+
+var MON=['January','February','March','April','May','June','July','August',
+         'September','October','November','December'];
+var DAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function u(y,m,d){return new Date(Date.UTC(y,m,d));}
+function lastDay(y,m){return new Date(Date.UTC(y,m+1,0)).getUTCDate();}
+function fmt(dt){return MON[dt.getUTCMonth()]+' '+dt.getUTCDate()+', '+dt.getUTCFullYear();}
+function nthMon(y,m,n){var d=u(y,m,1);return u(y,m,1+((1-d.getUTCDay()+7)%7)+7*(n-1));}
+function monOnOrBefore(y,m,day){var d=u(y,m,day);return u(y,m,day-((d.getUTCDay()+6)%7));}
+function easter(y){
+  var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,
+      f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,
+      i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,
+      m=Math.floor((a+11*h+22*l)/451),
+      mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;
+  return u(y,mo-1,da);
+}
+function holidays(y){
+  var e=easter(y),gf=new Date(e.getTime()-2*86400000);
+  return [u(y,0,1),nthMon(y,1,3),gf,monOnOrBefore(y,4,24),u(y,6,1),
+          nthMon(y,8,1),nthMon(y,9,2),u(y,11,25),u(y,11,26)];
+}
+var HCACHE={};
+function isHoliday(dt){
+  var y=dt.getUTCFullYear();
+  if(!HCACHE[y]){HCACHE[y]={};holidays(y).forEach(function(h){HCACHE[y][h.getTime()]=1;});}
+  return !!HCACHE[y][dt.getTime()];
+}
+function isBusiness(dt){
+  var w=dt.getUTCDay();
+  return w!==0&&w!==6&&!isHoliday(dt);
+}
+function nextBusiness(dt){
+  var d=new Date(dt.getTime());
+  while(!isBusiness(d)){d=new Date(d.getTime()+86400000);}
+  return d;
+}
+function businessBetween(from,to){
+  var n=0,d=new Date(from.getTime()+86400000),lim=to.getTime();
+  while(!(d.getTime() > lim)){if(isBusiness(d)){n++;}d=new Date(d.getTime()+86400000);}
+  return n;
+}
+function today(){var n=new Date();return u(n.getFullYear(),n.getMonth(),n.getDate());}
+function dueDate(ye){
+  var y=ye.getUTCFullYear(),m=ye.getUTCMonth(),d=ye.getUTCDate();
+  var endOfMonth=(d===lastDay(y,m));
+  var tm=m+6,ty=y+Math.floor(tm/12);tm=((tm%12)+12)%12;
+  if(endOfMonth){return u(ty,tm+1,0);}
+  return u(ty,tm,Math.min(d,lastDay(ty,tm)));
+}
+function addYear(dt,k){
+  var y=dt.getUTCFullYear(),m=dt.getUTCMonth(),d=dt.getUTCDate();
+  if(d===lastDay(y,m)){return u(y+k,m+1,0);}
+  return u(y+k,m,Math.min(d,lastDay(y+k,m)));
+}
+function addMonths(dt,n){
+  var y=dt.getUTCFullYear(),m=dt.getUTCMonth(),d=dt.getUTCDate();
+  var endOfMonth=(d===lastDay(y,m));
+  var tm=m+n,ty=y+Math.floor(tm/12);tm=((tm%12)+12)%12;
+  if(endOfMonth){return u(ty,tm+1,0);}
+  return u(ty,tm,Math.min(d,lastDay(ty,tm)));
+}
+function parse(id){var v=document.getElementById(id).value;
+  if(!v){return null;}var p=v.split('-');var d=u(+p[0],+p[1]-1,+p[2]);
+  return isNaN(d.getTime())?undefined:d;}
+function spanDays(a,b){
+  return Math.round((b.getTime()-a.getTime())/86400000)+1;
+}
+function filingDate(ye){return nextBusiness(dueDate(ye));}
+function dayAfter(dt){return new Date(dt.getTime()+86400000);}
+function dayBefore(dt){return new Date(dt.getTime()-86400000);}
+function plural(n,w){return n+' '+w+(n===1?'':'s');}
+function pick(n){var e=document.querySelector('input[name="'+n+'"]:checked');
+  return e?e.value:null;}
+function money(c){var s=(c/100).toFixed(2),p=s.split('.');
+  return '$'+p[0].replace(/\B(?=(\d{3})+(?!\d))/g,',')+'.'+p[1];}
+
+var WINDOW=15;
+var out=document.getElementById('out');
+function filings(mark){
+  var ROWS=[['The registered office address',
+             'A change of registered office address','15 days',
+             'The incorporating registry','office'],
+            ['A director appointed or resigned',
+             'A change regarding directors','15 days',
+             'The incorporating registry','dir'],
+            ['A director home address',
+             'A change regarding directors','15 days',
+             'The incorporating registry','dir'],
+            ['The corporate name',
+             'Articles of amendment, which is not a notice of change',
+             'No fixed window','The incorporating registry','name'],
+            ['The address the Agency holds',
+             'An update to the business number record','No fixed window',
+             'The Canada Revenue Agency','cra']];
+  var h='<table class="ei-tbl"><thead><tr>'
+   +'<th scope="col">What changed</th><th scope="col">What is filed</th>'
+   +'<th scope="col">Window</th><th scope="col">Where</th>'
+   +'<th scope="col">Your answer</th></tr></thead><tbody>';
+  for(var i=0;i!==ROWS.length;i++){
+    h+='<tr><td>'+ROWS[i][0]+'</td><td>'+ROWS[i][1]+'</td><td>'+ROWS[i][2]
+     +'</td><td>'+ROWS[i][3]+'</td><td>'
+     +(mark.indexOf(ROWS[i][4])===-1?'':'Yes')+'</td></tr>';
+  }
+  h+='</tbody></table>';
+  return h;
+}
+function show(){
+  var off=pick('office'),dir=pick('dirs'),nm=pick('name'),
+      rawD=document.getElementById('since').value.trim(),wait=0,i;
+  var ans=[off,dir,nm];
+  for(i=0;i!==ans.length;i++){if(ans[i]===null){wait++;}}
+  if(rawD===''){wait++;}
+  if(wait > 0){
+    out.innerHTML='<p>'+wait+' of the four answers '
+     +(wait===1?'is':'are')+' still to come.</p>';return;
+  }
+  var days=parseInt(rawD,10);
+  if(isNaN(days)||0 > days){
+    out.innerHTML='<p>Enter the number of days as a whole number.</p>';
+    return;
+  }
+  var hits=[],notices=0,h;
+  if(off==='y'){hits.push('office');notices++;}
+  if(dir==='y'){hits.push('dir');notices++;}
+  if(nm==='y'){hits.push('name');}
+  if(hits.length===0){
+    h='<h3>Nothing here calls for a notice</h3>';
+    h+='<p>On these answers the registry record still matches the '
+     +'corporation, so no notice is outstanding. The annual return is a '
+     +'separate filing on its own cycle and is still due whether or not '
+     +'anything changed.</p>';
+    h+=filings([]);
+  }else{
+    var late=(days > WINDOW);
+    h='<h3>'+(notices===0?'Articles of amendment, not a notice of change'
+      :plural(notices,'notice')+' to file'
+       +(late?', and the fifteen days have gone':''))+'</h3>';
+    if(notices > 0){
+      h+='<p>A change of registered office address and a change in the '
+       +'directors are each notified to the incorporating registry within '
+       +'fifteen days of the change taking effect. At '+plural(days,'day')
+       +', '+(late?'that window has passed. The notice is still filed, and '
+         +'filed late rather than not at all'
+         :'there '+(WINDOW-days===1?'is':'are')+' '
+          +plural(WINDOW-days,'day')+' left in the window')+'.</p>';
+    }
+    if(nm==='y'){
+      h+='<p>A change of corporate name is not a notice of change. It is '
+       +'done by articles of amendment, and the new name takes effect when '
+       +'the registry issues the certificate rather than on a date the '
+       +'corporation picks. Everything that carries the old name, the '
+       +'business number record included, is updated after that.</p>';
+    }
+    h+=filings(hits);
+    h+='<p>None of these filings is the corporate income tax return and '
+     +'none of them is the annual return. They are registry filings, and a '
+     +'corporation that trades nothing still makes them.</p>';
+  }
+  h+='<p>The practical reason this matters on a quiet corporation: a demand '
+   +'to file is sent to the address on the record. A registered office that '
+   +'has not been updated is how a demand goes unanswered, and an '
+   +'unanswered demand is what leads to an assessment raised without a '
+   +'return. '+QUALJS+'</p>';
+  h+='<p>Nil T2 filing itself is '+PRICE_JS+' and each unfiled year is its '
+   +'own return at that fee. '+NOTNILJS+'</p>';
+  h+='<p>'+DISC_JS+'</p>';
+  out.innerHTML=h;
+}
+
+Array.prototype.forEach.call(
+  document.querySelectorAll('input[name="office"],input[name="dirs"],input[name="name"],#since'),
+  function(el){el.addEventListener('change',show);el.addEventListener('input',show);});
+show();
+
+})();
+</script>
+<!-- /wp:html -->
