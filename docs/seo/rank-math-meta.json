@@ -2268,5 +2268,55 @@
     "desc": "A travel agency corporation files for every tax year it exists. Why client money in trust is not revenue, and what the return costs."
    }
   ]
+ },
+ "nil_vertical_f1_batch10": {
+  "note": "Family 1 batch 10, Appendix A verticals #25, #26, #28, #30 and #31 (Navneet, 2026-11-30). IDs 2944 to 2948, all live, cnf_family f1 (term id 14) inherited from template page 2682, nil_vertical at 35 published. Out of Appendix A order again, and for the same 6(k) reason as batch 9: #25 to #29 are five construction and fabrication trades in a row. The batch was split 2 finishing trades + 1 fabrication + 2 print, which still needed six rewrite passes to clear the ceiling. #27 drywall and #29 machine shop are deferred to batch 11. Each entry's title and description are also the post's SEO title, meta description and excerpt; breadcrumb_title is set per page as well, because the duplicate inherits template 2682's.",
+  "items": [
+   {
+    "id": 2944,
+    "slug": "nil-t2-filing-for-flooring-corporations",
+    "appendix_a_number": 25,
+    "kw": "nil t2 for flooring corporation",
+    "title": "Flooring Corporation Nil T2 | Years With No Installs",
+    "desc": "Every year a flooring corporation exists carries a T2. Why a supplier credit on returned material ends the nil year, and what it costs.",
+    "breadcrumb_title": "Flooring Corporations"
+   },
+   {
+    "id": 2945,
+    "slug": "nil-t2-filing-for-painting-corporations",
+    "appendix_a_number": 26,
+    "kw": "nil t2 for painting corporation",
+    "title": "Painting Corporation Nil T2 | Years With Nothing Quoted",
+    "desc": "Every tax year a painting corporation exists needs a T2. Why a deposit drawn down on a quoted job ends the nil year, and what it costs.",
+    "breadcrumb_title": "Painting Corporations"
+   },
+   {
+    "id": 2946,
+    "slug": "nil-t2-filing-for-welding-corporations",
+    "appendix_a_number": 28,
+    "kw": "nil t2 for welding corporation",
+    "title": "Welding Corporation Nil T2 | Years With No Hours",
+    "desc": "A welding corporation files a T2 for every year it exists. Why an hour of shop or rig time ends the nil year, and the cost per year.",
+    "breadcrumb_title": "Welding Corporations"
+   },
+   {
+    "id": 2947,
+    "slug": "nil-t2-filing-for-printing-corporations",
+    "appendix_a_number": 30,
+    "kw": "nil t2 for printing corporation",
+    "title": "Printing Corporation Nil T2 | Years With No Runs",
+    "desc": "A printing corporation files for every tax year it exists. Why a reprint filled from stock ends the nil year, and what the return costs.",
+    "breadcrumb_title": "Printing Corporations"
+   },
+   {
+    "id": 2948,
+    "slug": "nil-t2-filing-for-signage-corporations",
+    "appendix_a_number": 31,
+    "kw": "nil t2 for signage corporation",
+    "title": "Signage Corporation Nil T2 | Years With No Signs",
+    "desc": "A signage corporation files a T2 for every year it exists. Why a sign leased on monthly rent ends the nil year, and the cost per year.",
+    "breadcrumb_title": "Signage Corporations"
+   }
+  ]
  }
 }

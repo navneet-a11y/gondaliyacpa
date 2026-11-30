@@ -6437,4 +6437,1084 @@ VERTICALS = {
   ],
  },
 
+ 'flooring-corporations': {
+  'name': 'Flooring Corporations',
+  'short': 'flooring corporation',
+  'plural': 'flooring corporations',
+  'kw': 'nil t2 for flooring corporation',
+  'title': 'Flooring Corporation Nil T2 | Years With No Installs',
+  'desc': 'Every year a flooring corporation exists carries a T2. Why a supplier credit on returned material ends the nil year, and what it costs.',
+  'h1': 'Nil T2 Filing for Flooring Corporations',
+  'lede': 'Material is what decides these years. Boxes bought and never laid stay an asset; boxes taken back for a credit are a sale. A year with neither is $300.00 plus HST per tax year.',
+  'intro_h': 'Flat-Fee Nil T2 Filing for Flooring Corporations',
+  'intro': (
+    'A flooring corporation can go a year without lifting a trowel and still have a figure to report, because the supplier account keeps moving after the work stops. Unopened boxes returned for a credit, a volume rebate settled late, a pallet passed to another installer: each one is money coming back to the company. A year with none of it is $300.00 plus HST per tax year.',
+    'What put the tools down makes no difference to the test. Whether the crew was let go, the work moved into a newer company, the subfloor work was taken on as an employee, or the licence was kept while the housing market was waited out, the year is read against floors laid and invoiced, material returned or sold on, supplier credits and rebates received, and whether a van or a sander left. Balance sheet, income statement, notes checklist and shareholder schedule are drawn up, and the finished return is sent electronically. Any year with money in it moves to the ordinary fee.',
+  ),
+  'notnil_h': 'What an Unfiled Year Costs a Flooring Corporation',
+  'notnil_boxes': [
+    (
+      'A Quiet Year Still Reaches Its End',
+      'Laying nothing settles the figures the return carries, and the company goes on reaching year ends until it is dissolved.',
+    ),
+    (
+      'Supplier Accounts Keep Moving',
+      'A credit note or a rebate can land long after the last floor went down, and it lands in whatever year the supplier dated it.',
+    ),
+    (
+      'Stock Has to Be Counted Somewhere',
+      'Pallets in a lock-up are an asset, and nobody counts them years later without the earlier returns to read.',
+    ),
+    (
+      'Builders Look at the Filings',
+      'Getting back onto a builder’s list of installers, or renewing trade cover, is where the corporate record gets pulled.',
+    ),
+  ],
+  'notnil_text': (
+    'What keeps a flooring company registered is usually a supplier account worth having and the expectation of going again when building picks up. Both are sound reasons to hold it, and a held company keeps reaching year ends.',
+    'A year with no floor laid and no credit received is $300.00 plus HST per tax year. Several open years go in oldest first, which is the only order in which the material count ties up.',
+  ),
+  'sched_h': 'Which T2 Schedules a Flooring Corporation Files',
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Required',
+      'Pallets of material, the van, the sanders and saws, and any balance owing to a shareholder are all shown here.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Required',
+      'Nothing in and nothing out, which is a year with no floor laid.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Required',
+      'The checklist that states who drew the balance sheet and income statement, and on what footing.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Required',
+      'A line for anybody at a tenth of the shares or more. A sole installer makes one.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First return only',
+      'Filed once, with the company’s opening return.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'While tools are owned',
+      'A van, a floor sander and a mitre saw are depreciable property for as long as the company holds them.',
+    ),
+  ],
+  'sched_note': 'Source: what the Canada Revenue Agency requires of a T2, measured against a flooring corporation with no floor laid in the year. Reviewed 30 November 2026.',
+  'sched_boxes': [
+    (
+      'A Credit Note Is Revenue Coming Back',
+      'Unopened boxes taken back by a supplier reduce what was spent, and the credit belongs to the year the supplier issued it.',
+    ),
+    (
+      'Unlaid Boxes Are an Asset',
+      'Material bought and never installed sits on Schedule 100 until it goes down on a floor or is written off.',
+    ),
+    (
+      'A Rebate Settled Late Lands Late',
+      'A volume rebate agreed years ago is income in the year it is actually paid, not the year the volume was bought.',
+    ),
+  ],
+  'chk_yes': [
+    'No subfloor, no underlay and no finished floor was invoiced by it',
+    'No material was returned to a supplier for a credit',
+    'No rebate, allowance or discount was paid to it',
+    'No van, sander or saw of its was sold',
+    'No deposit or account of its earned interest in the year',
+  ],
+  'chk_no': [
+    'A supplier issued a credit note in the company’s favour',
+    'A floor went down, or a repair was billed to anyone',
+    'Boxes or a pallet went to another installer for money',
+    'A volume rebate or a manufacturer allowance was settled',
+    'The van, a sander or the saws changed hands',
+  ],
+  'chk_both': [
+    'A year that reaches its end reaches a return',
+    'One signed T183CORP stands behind each return',
+    'Schedule 50 reports a tenth of the shares or more',
+    'Trade cover and any registration renew on their own clock',
+    'Clearance is issued before a dissolution, never after',
+  ],
+  'why_h': 'Why Flooring Corporations Use This Service',
+  'why': [
+    (
+      'Written for the Year With No Floors',
+      'A year on somebody else’s payroll, a year with the van parked, a year with the company held while building was waited out.',
+    ),
+    (
+      'Supplier Credits Are Read First',
+      'A credit note is what most often turns one of these years into an earning one, so the supplier account is read before a price is given.',
+    ),
+    (
+      'The Figure Does Not Move',
+      'Every year with no floor laid is $300.00 plus HST per tax year.',
+    ),
+    (
+      'Working Years Are Quoted Properly',
+      'Lay a floor or take a credit and the year moves to the full service at the higher fee.',
+    ),
+  ],
+  'strip': [
+    (
+      'Tools Down, Year End Unchanged',
+      'A quiet trade does not hold back a year end.',
+    ),
+    (
+      'Earliest Year Leads the Run',
+      'Stock figures only agree in that order.',
+    ),
+    (
+      'Nothing Goes in the Post',
+      'No paper changes hands at any point.',
+    ),
+  ],
+  'svc_h': 'What a Flooring Corporation Usually Needs Next',
+  'proc_h': 'How a Flooring Corporation Files a Nil Year',
+  'proc_lede': 'Four steps, the first of which is a read of the supplier account.',
+  'proc_note': 'Credit notes and rebate statements are what take the time:',
+  'steps': [
+    (
+      'Read the Supplier Account',
+      'Credits, rebates and allowances are pulled off the statements, because each one is money back to the company in its own year.',
+    ),
+    (
+      'Count the Material and the Tools',
+      'Boxes still in the lock-up stay an asset. A pallet sold on, or a tool gone, belongs to its year and prices as a full return.',
+    ),
+    (
+      'Assemble the Year',
+      'The T2 goes in with the two GIFI schedules, the notes checklist and the shareholder schedule. Schedule 24 appears on an opening return, Schedule 8 while the van is held.',
+    ),
+    (
+      'Authorise Each Year, Then Send',
+      'Every open year gets its own authorisation. The CRA confirmation follows by email inside 3 business days.',
+    ),
+  ],
+  'price_h': 'Nil T2 Filing Cost for a Flooring Corporation',
+  'price_eyebrow': 'One Fee Per Tax Year',
+  'price_text': 'With no floor laid and no credit taken, the year is $300.00 plus HST per tax year. For that, the T183CORP package is prepared with secure e-signing, a CPA reviews the return, a registered EFILE electronic filer transmits it, a corrected transmission follows if the Agency rejects the first, and the CRA emails its confirmation inside 3 business days. The T2 itself goes in with the GIFI schedules where required, Schedule 50, and Schedule 24 on a first return. Lay a floor, take a credit or sell the van, and gondaliyacpa.ca takes that year at $350.00 plus HST per year.',
+  'geo_h': 'Flooring Corporation Filing Across Canada',
+  'cta_h': 'File the Years No Floor Went Down',
+  'faq': [
+    (
+      'Not one floor all year. Is a return still due?',
+      'A return is due for each year the company is on the registry. An empty year decides what goes in it and nothing more.',
+    ),
+    (
+      'A supplier credited us for boxes we took back. Does that end the nil year?',
+      'It does. A credit note is money back to the corporation in the year it was issued, which makes that year a job for gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+    (
+      'I installed for a builder on their payroll. Does my company report that?',
+      'No. A wage belongs to the person who earned it, so the corporate year can be left with nothing in it at all.',
+    ),
+    (
+      'Does material sitting unused in the lock-up count as income?',
+      'Not until they move. Unlaid material is an asset, carried at each year end and brought forward into the next.',
+    ),
+    (
+      'A rebate from three years ago was finally paid. Which year?',
+      'The year the money arrived. A rebate is income when it is received rather than when the volume was bought.',
+    ),
+    (
+      'We passed a pallet to another installer. Nil or not?',
+      'Where the money came to the company, the year is not nil. A pallet is stock, and stock sold is turnover.',
+    ),
+    (
+      'The van and the sander were sold. Where does that go?',
+      'On the return for the year they went. Proceeds are set against whatever undepreciated cost was still on the books.',
+    ),
+    (
+      'We wrote off a pallet damaged by damp. Does that change the year?',
+      'Not into an earning one. The asset comes off the books and nothing comes in against it.',
+    ),
+    (
+      'Nine years have gone by unfiled. Can that be sorted out?',
+      'All nine, one at a time. The price does not move with the number of them: $300.00 plus HST per tax year, sent oldest to newest.',
+    ),
+    (
+      'What stands between us and striking the company off?',
+      'Nothing is struck off while a year is missing. The returns go in, the stock and tools are dealt with, and a final T2 follows the dissolution within six months.',
+    ),
+  ],
+ },
+
+ 'painting-corporations': {
+  'name': 'Painting Corporations',
+  'short': 'painting corporation',
+  'plural': 'painting corporations',
+  'kw': 'nil t2 for painting corporation',
+  'title': 'Painting Corporation Nil T2 | Years With Nothing Quoted',
+  'desc': 'Every tax year a painting corporation exists needs a T2. Why a deposit drawn down on a quoted job ends the nil year, and what it costs.',
+  'h1': 'Nil T2 Filing for Painting Corporations',
+  'lede': 'A deposit is the usual complication. Money taken before a job starts is held, not earned, and it becomes revenue as the work is done. A year with no work done is $300.00 plus HST per tax year.',
+  'intro_h': 'Flat-Fee Nil T2 Filing for Painting Corporations',
+  'intro': (
+    'A painting corporation often holds money before it has done anything for it. A quoted job takes a deposit at signing, and that deposit stays the customer’s until coats go on; as the work is done it turns into revenue a stage at a time. So a company that painted nothing new in a year can still carry a figure if an old job was finished off in it. A year with nothing painted is $300.00 plus HST per tax year.',
+    'Why the brushes went down makes no difference. A move onto a larger contractor’s payroll, a year out, customers passed to another painter, or the company kept while the work was done personally: the year is read against jobs painted and invoiced, deposits drawn down by work being done, material sold on, and whether a sprayer or a van left. The two GIFI schedules go in with the notes checklist and the shareholder schedule, and the whole return is transmitted electronically. A year with work in it is handled at the ordinary fee.',
+  ),
+  'notnil_h': 'Where an Unfiled Year Leaves a Painting Corporation',
+  'notnil_boxes': [
+    (
+      'No Coats On, Year End Regardless',
+      'Painting nothing decides what the return says. The year end arrives on its own schedule either way.',
+    ),
+    (
+      'Deposits Have to Be Tracked Over Years',
+      'Money held against work not yet done is a liability, and untangling it later without the earlier returns is a long job.',
+    ),
+    (
+      'There Is Little to Remind Anyone',
+      'No premises and often no lease means nothing arrives in the post to mark the close of a year.',
+    ),
+    (
+      'Contractors Check Who They Hire',
+      'Being taken onto a general contractor’s list, or renewing liability cover, is where the filings get looked at.',
+    ),
+  ],
+  'notnil_text': (
+    'These companies are usually kept because painting is seasonal and spring brings the work back, or because a customer still has a deposit sitting with the company. Both are ordinary, and each year of either ends in a return.',
+    'A year with nothing painted and no deposit drawn down is $300.00 plus HST per tax year. Open years are prepared together and sent from the earliest, so the deposit balance carries correctly from each year into the next.',
+  ),
+  'sched_h': 'The Schedules a Painting Corporation Files With Its T2',
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Required',
+      'Deposits held against unstarted work appear as an amount owed, with the van, the sprayer, share capital and any shareholder balance.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Required',
+      'Revenue nil, costs nil, which is a year in which no coat went on.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Required',
+      'The checklist that travels with the two GIFI schedules and names who drew them.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Required',
+      'Every holding at a tenth or more. One painter owning the company makes one line.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First return only',
+      'Only on the first return the company ever files.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'While a van or sprayer is owned',
+      'A van, an airless sprayer and the staging are depreciable property while the company owns them.',
+    ),
+  ],
+  'sched_note': 'Source: the schedules the Canada Revenue Agency expects with a T2, set against a painting corporation that put on no coat in the year. Reviewed 30 November 2026.',
+  'sched_boxes': [
+    (
+      'A Deposit Is Earned as the Work Is Done',
+      'Money taken at signing is an amount owed; it turns into revenue stage by stage as coats go on, so the year the painting happened is the year that reports it.',
+    ),
+    (
+      'Unused Paint Is Stock',
+      'Tins bought and never opened are an asset on Schedule 100 until they are used on a job or written off.',
+    ),
+    (
+      'A Forfeited Deposit Is Income',
+      'A customer who abandons a job leaves the money behind, and from that point it is the company’s own and belongs in that year’s figures.',
+    ),
+  ],
+  'chk_yes': [
+    'No job was painted, touched up or invoiced by the corporation',
+    'No deposit was drawn down by work being carried out',
+    'No paint, staging or sundries were sold on by it',
+    'No van, sprayer or ladder of its was sold',
+    'No interest was credited to money sitting in its name',
+  ],
+  'chk_no': [
+    'Work was carried out against a deposit taken in any year',
+    'A job was painted, or a touch-up was billed to somebody',
+    'A deposit was forfeited and kept by the corporation',
+    'Paint or staging went to another painter for money',
+    'The van, the sprayer or the ladders were sold',
+  ],
+  'chk_both': [
+    'Every year end the company reaches brings a return with it',
+    'Each return waits on a T183CORP signed by an officer',
+    'Schedule 50 names anyone at a tenth of the shares or more',
+    'Liability cover and any trade registration renew separately',
+    'A clearance certificate has to come before dissolution',
+  ],
+  'why_h': 'Why Painting Corporations Use This Service',
+  'why': [
+    (
+      'Built for the Year With No Work In It',
+      'A year on a contractor’s payroll, a year with the van off the road, a year with the company kept and nothing quoted.',
+    ),
+    (
+      'Deposits Are Settled Before a Price',
+      'Work done against an old deposit is the usual reason one of these years is not nil, so the job list is read first.',
+    ),
+    (
+      'One Figure, However Many Years',
+      'Each year with no coat on costs the same $300.00 plus HST per tax year.',
+    ),
+    (
+      'Years With Work Go to the Full Service',
+      'Paint a job or draw down a deposit and the year is prepared as an ordinary return at the higher fee.',
+    ),
+  ],
+  'strip': [
+    (
+      'Brushes Down, Year Still Ends',
+      'A season missed does not hold the year open.',
+    ),
+    (
+      'Oldest of the Run First',
+      'Deposit balances only reconcile in sequence.',
+    ),
+    (
+      'Signed on a Screen',
+      'A year at a time, nothing printed.',
+    ),
+  ],
+  'svc_h': 'What a Painting Corporation Often Needs Alongside',
+  'proc_h': 'How a Painting Corporation Files Its Quiet Years',
+  'proc_lede': 'Four steps, starting with what was actually painted rather than what was paid.',
+  'proc_note': 'A job list usually answers the first step:',
+  'steps': [
+    (
+      'Count the Work Actually Done',
+      'Coats put on, touch-ups billed and stages signed off are what matter, including stages worked off against money a customer handed over long before.',
+    ),
+    (
+      'Work Out What Is Still Owed',
+      'Money taken for work not yet done is carried as a liability. Where a customer walked away and the company kept what was paid, the keeping is what earns it.',
+    ),
+    (
+      'Assemble the Return',
+      'Two GIFI schedules, the notes checklist and the shareholder schedule, with Schedule 24 on an opening return and Schedule 8 while the van is held.',
+    ),
+    (
+      'Sign Year by Year and Transmit',
+      'A signature for each year, then the transmission. Word back from the Agency takes 3 business days.',
+    ),
+  ],
+  'price_h': 'What a Painting Corporation Pays Per Year',
+  'price_eyebrow': 'One Price Each Tax Year',
+  'price_text': 'Nothing painted and no deposit drawn down puts the year at $300.00 plus HST per tax year. The CRA confirmation is emailed within 3 business days of a transmission made by a registered EFILE electronic filer, and a corrected transmission goes if the Agency turns the first one back. Before any of that, a CPA reviews the return, the T183CORP package is signed securely online, and the T2 is drawn with Schedule 50, Schedule 24 on a first return and the GIFI schedules where required. Do the work, or keep a forfeited deposit, and that year goes to gondaliyacpa.ca at $350.00 plus HST per year.',
+  'geo_h': 'Painting Corporation Filing Across Canada',
+  'cta_h': 'File the Seasons With Nothing Quoted',
+  'faq': [
+    (
+      'Nothing was painted for a whole year. Is a return owed?',
+      'One is owed for every year the company remains on the registry. An idle year alters the figures in it and nothing else.',
+    ),
+    (
+      'We finished a job a customer paid for two years ago. Which year reports it?',
+      'The year the painting was done, because revenue follows the work and not the payment. gondaliyacpa.ca prices that year at $350.00 plus HST per year.',
+    ),
+    (
+      'A customer still has a deposit with us, untouched. Is that income?',
+      'No. Until a brush touches the wall the money is still the customer’s, and it is shown as owed rather than earned.',
+    ),
+    (
+      'A customer cancelled and we kept the deposit. What happens?',
+      'That amount stops being theirs and starts being the company’s, so the year of the cancellation has revenue in it.',
+    ),
+    (
+      'The cheques come to me personally these days. Does the company report them?',
+      'No. A cheque made out to you is income of yours, and it never reaches the corporate return at all.',
+    ),
+    (
+      'There are tins and staging in the garage. Do they matter?',
+      'On the balance sheet only. Paint and staging are an asset until they are used up or written off.',
+    ),
+    (
+      'A contractor paid us for a job we invoiced years back. Nil or not?',
+      'Not nil. Whether the figure sits in the invoice year or the payment year, one of the two carries it, and the return has to say which.',
+    ),
+    (
+      'A deposit went back to the customer in full. Does that put a figure in the year?',
+      'No revenue arises from handing money back. The liability goes down, the cash goes down, and the year can still report nil.',
+    ),
+    (
+      'Three seasons went unfiled. What is involved?',
+      'Three separate returns at $300.00 plus HST per tax year. Nothing about the fee changes because they are being caught up together.',
+    ),
+    (
+      'How do we go about winding the company down?',
+      'Deposits have to be returned or settled before anything else. Then the missing returns, then the dissolution, with a final T2 inside six months of it.',
+    ),
+  ],
+ },
+
+ 'welding-corporations': {
+  'name': 'Welding Corporations',
+  'short': 'welding corporation',
+  'plural': 'welding corporations',
+  'kw': 'nil t2 for welding corporation',
+  'title': 'Welding Corporation Nil T2 | Years With No Hours',
+  'desc': 'A welding corporation files a T2 for every year it exists. Why an hour of shop or rig time ends the nil year, and the cost per year.',
+  'h1': 'Nil T2 Filing for Welding Corporations',
+  'lede': 'An hour is enough to end one of these years. Shop time or rig time billed to anybody is revenue, however small the ticket. A year with no hours billed is $300.00 plus HST per tax year.',
+  'intro_h': 'Flat-Fee Nil T2 Filing for Welding Corporations',
+  'intro': (
+    'A welding corporation is usually paid by the hour, which makes the test unusually sharp. One afternoon of rig time on somebody’s site, one repair put through the shop, one ticket written for an hour of fitting, and the year has revenue in it. A year in which the company billed no hours at all is $300.00 plus HST per tax year.',
+    'The reason the hood went on the shelf does not matter to the test. A ticketed welder taken on staff at a fabricator, a rig sold and the work stopped, a shop closed while the certification was kept current, or jobs now written up personally: each year is read against hours billed, fabricated work sold, rig or equipment hire charged out, and whether a machine or a truck left the company. The return carries its balance sheet, its income statement, the notes checklist and the shareholder schedule, and it is transmitted electronically. Any year with hours against it is quoted as a full return.',
+  ),
+  'notnil_h': 'What a Missed Year Costs a Welding Corporation',
+  'notnil_boxes': [
+    (
+      'An Idle Shop Still Reaches a Year End',
+      'Billing no hours sets what the figures say. The company reaches year ends until it is dissolved, idle or not.',
+    ),
+    (
+      'One Ticket Is Enough to Change the Year',
+      'There is no small amount here. An hour billed to anybody is revenue of the company in the year the ticket was written.',
+    ),
+    (
+      'Certifications Are Checked Against Standing',
+      'A procedure qualification renewed, or a fabricator taking the company on, is where somebody reads the corporate record.',
+    ),
+    (
+      'Machines Are Worth Real Money',
+      'A rig, a welder and a press are substantial assets, and what happens to them has to be reported in the year it happens.',
+    ),
+  ],
+  'notnil_text': (
+    'These companies are usually held because the certification took work to get and the tickets are worth keeping current, or because the equipment is too good to let go cheaply. Both are fair, and a held company goes on reaching year ends.',
+    'A year with no hours billed is $300.00 plus HST per tax year. A run of open years is worked as one job from the earliest, so the equipment figures agree from year to year.',
+  ),
+  'sched_h': 'Which T2 Schedules a Welding Corporation Files',
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Required',
+      'The rig, the welders, the press and any stock of steel, with share capital and anything owing to a shareholder.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Required',
+      'Hours at nil and costs at nil, which is an idle shop in two lines.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Required',
+      'A checklist stating who put the two GIFI schedules together and on what footing.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Required',
+      'Each holder of a tenth or more of any class, often one ticketed welder.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First return only',
+      'On the opening return and never again after it.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'While the rig is owned',
+      'A rig, a welding machine, a press and a truck are depreciable property for as long as the company holds them.',
+    ),
+  ],
+  'sched_note': 'Source: Canada Revenue Agency material on the schedules a T2 carries, taken against a welding corporation with no hours on it. Reviewed 30 November 2026.',
+  'sched_boxes': [
+    (
+      'An Hour Billed Is Revenue',
+      'There is no threshold under which a billed hour stops counting. One afternoon of rig time puts revenue in that year.',
+    ),
+    (
+      'Steel in the Rack Is Stock',
+      'Plate and sections bought and never cut are an asset on Schedule 100 until they go into a job or are scrapped.',
+    ),
+    (
+      'Hiring the Rig Out Is Earning',
+      'Where the rig goes to another outfit and the company charges for it, that charge is revenue even though nobody from the company welded.',
+    ),
+  ],
+  'chk_yes': [
+    'No hour of shop or site work was billed by the corporation',
+    'No fabricated or repaired item was sold by it',
+    'No rig, machine or equipment of its was hired out for a fee',
+    'No machine or truck of its was sold or traded',
+    'No interest was credited to anything in its name',
+  ],
+  'chk_no': [
+    'An hour of shop or rig time was billed to anybody',
+    'A fabricated or repaired item was sold by the corporation',
+    'The rig or a machine was hired out for a charge',
+    'Steel or offcuts were sold on for money',
+    'A machine, a press or the truck changed hands',
+  ],
+  'chk_both': [
+    'An idle year is still a year with a return behind it',
+    'A T183CORP is signed for each year before it is sent',
+    'Schedule 50 holds a line for each tenth of the shares',
+    'Procedure qualifications and tickets renew on their own cycle',
+    'No clearance certificate, no dissolution',
+  ],
+  'why_h': 'Why Welding Corporations Use This Service',
+  'why': [
+    (
+      'For the Year With No Hours On It',
+      'A year on a fabricator’s payroll, a year with the rig parked, a year with the tickets kept current and the shop shut.',
+    ),
+    (
+      'The Hour Count Comes First',
+      'A single billed hour is what most often ends one of these years, so the tickets are counted before a price is quoted.',
+    ),
+    (
+      'One Rate for Each Idle Year',
+      'An idle year is charged at $300.00 plus HST per tax year and no more than that.',
+    ),
+    (
+      'Billed Years Are Priced as Such',
+      'Bill an hour or hire the rig out and the year becomes an ordinary corporate return at the higher fee.',
+    ),
+  ],
+  'strip': [
+    (
+      'Hood Off, Year End On',
+      'An empty shop does not pause a year end.',
+    ),
+    (
+      'Earliest Open Year First',
+      'Machine values only carry in sequence.',
+    ),
+    (
+      'Authorised in a Browser',
+      'One signature per year, none posted.',
+    ),
+  ],
+  'svc_h': 'What Else a Welding Corporation Tends to Need',
+  'proc_h': 'How a Welding Corporation Files an Idle Year',
+  'proc_lede': 'Four steps, and the hour count is the first of them.',
+  'proc_note': 'Tickets and hire charges are where it gets awkward:',
+  'steps': [
+    (
+      'Count the Hours Billed',
+      'Shop hours, site hours and any charge for the rig are counted first, because one of them is enough to take the year out of this fee.',
+    ),
+    (
+      'Settle the Machines and the Steel',
+      'Plate in the rack stays an asset. A machine or truck sold, traded or written off belongs to its year, and that year is priced as a full return.',
+    ),
+    (
+      'Build the Return',
+      'The T2 with the two GIFI schedules and the notes checklist, the shareholder schedule, Schedule 24 on a first filing, and Schedule 8 while the rig is held.',
+    ),
+    (
+      'Authorise and Transmit Each Year',
+      'One authorisation signed per open year. The Agency answers inside 3 business days.',
+    ),
+  ],
+  'price_h': 'The Cost of a Welding Corporation Nil T2',
+  'price_eyebrow': 'A Flat Fee Per Year',
+  'price_text': 'No hour billed and no hire charged leaves the year at $300.00 plus HST per tax year. Schedule 50 goes in with Schedule 24 on a first return and the GIFI schedules where required, around a T2 a CPA has reviewed before it moves. The T183CORP package is signed securely online, a registered EFILE electronic filer transmits, one corrected transmission covers a rejection by the Agency, and the confirmation from the CRA is emailed within 3 business days. Bill an hour, hire out the rig or part with a machine, and that year belongs at gondaliyacpa.ca, at $350.00 plus HST per year.',
+  'geo_h': 'Welding Corporation Filing Across Canada',
+  'cta_h': 'File the Years the Shop Stood Idle',
+  'faq': [
+    (
+      'The shop was shut all year. Does the company still file?',
+      'Yes, for as long as it stays on the registry. A shut shop changes what the return contains, not that one is due.',
+    ),
+    (
+      'I billed one afternoon of rig time. Does that end the nil year?',
+      'It does. There is no amount small enough to ignore, and that year is quoted by gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+    (
+      'I welded on staff at a fabricator all year. Does my company report that?',
+      'No. Pay from an employer belongs to the welder, and it never touches the corporate return.',
+    ),
+    (
+      'There is plate and section steel in the rack. Is that income?',
+      'No. Steel bought and never cut is an asset, held on the books until it goes into a job.',
+    ),
+    (
+      'We let another outfit use the rig for a week and charged them. Nil or not?',
+      'Not nil. A hire charge is revenue to the company even though none of its people welded.',
+    ),
+    (
+      'The press was sold partway through the year. Which return?',
+      'The year of the sale reports it. What the press fetched is compared with the cost still carried for it.',
+    ),
+    (
+      'The procedure qualification is current and went unused. Does that matter?',
+      'No. A qualification held earns nothing, and renewing it is a separate matter from the corporate year.',
+    ),
+    (
+      'A pile of offcuts went for scrap. Does that matter?',
+      'If the company was paid, yes. Offcuts weighed in are a sale, and the money lands in that year.',
+    ),
+    (
+      'Six years have gone unfiled. Can they be caught up?',
+      'They can. Six years means six returns and six signatures, and the figure per year is the same $300.00 plus HST per tax year.',
+    ),
+    (
+      'What order does closing the company follow?',
+      'The returns come first and the clearance certificate last. Between them the machines are reported out in whichever years they went, and the dissolution is followed by a final T2 inside six months.',
+    ),
+  ],
+ },
+
+ 'printing-corporations': {
+  'name': 'Printing Corporations',
+  'short': 'printing corporation',
+  'plural': 'printing corporations',
+  'kw': 'nil t2 for printing corporation',
+  'title': 'Printing Corporation Nil T2 | Years With No Runs',
+  'desc': 'A printing corporation files for every tax year it exists. Why a reprint filled from stock ends the nil year, and what the return costs.',
+  'h1': 'Nil T2 Filing for Printing Corporations',
+  'lede': 'A reprint is the thing that catches these years out. Stock sitting in the warehouse can be drawn on without a press ever running. A year with nothing shipped is $300.00 plus HST per tax year.',
+  'intro_h': 'Flat-Fee Nil T2 Filing for Printing Corporations',
+  'intro': (
+    'A printing corporation can leave its presses switched off for a year and still ship. Boxes of an earlier run sit in the warehouse, a long-standing customer asks for another thousand, and they go out without anybody plating a job. That shipment is revenue. A year in which nothing was printed and nothing was shipped is $300.00 plus HST per tax year.',
+    'The circumstances vary and the test does not. A press sold and the work put out to a trade printer, a shop closed while the customer list was kept, a year spent working for a larger printer, or the company held while a lease ran out: each year is read against work printed or shipped, stock drawn down, artwork or plates charged for, and whether a press or a cutter left the company. Income statement, balance sheet, notes checklist and shareholder schedule are all built, and the finished return is filed electronically. A year with a shipment against it is quoted at the ordinary rate.',
+  ),
+  'notnil_h': 'What an Unfiled Year Does to a Printing Corporation',
+  'notnil_boxes': [
+    (
+      'A Dark Pressroom Still Has a Year End',
+      'Printing nothing settles the figures the return carries. The year end itself arrives on the calendar.',
+    ),
+    (
+      'Finished Stock Is Easy to Forget',
+      'Boxes of an earlier run are an asset, and a shipment out of them is revenue, which is a hard thing to reconstruct years later.',
+    ),
+    (
+      'Trade Customers Read the Record',
+      'A purchase order from a public body or a large account is where somebody checks that the company’s filings are current.',
+    ),
+    (
+      'Presses Hold Their Value',
+      'A press, a cutter and a folder are substantial assets, and their sale or write-off has to land in the right year.',
+    ),
+  ],
+  'notnil_text': (
+    'A printing company is often kept because the customer list is worth something and the trade work can be farmed out, or because a press is still worth selling properly. Both are reasonable, and the registry does not care which.',
+    'A year with nothing printed and nothing shipped is $300.00 plus HST per tax year. Open years are prepared together and sent oldest first, which is what makes the warehouse figure agree between them.',
+  ),
+  'sched_h': 'The T2 Schedules a Printing Corporation Files',
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Required',
+      'Finished stock and paper in the warehouse, the presses and cutters, share capital and any shareholder balance all appear here.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Required',
+      'Sales at nil and costs at nil, which is a year with the presses dark.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Required',
+      'Records how the two GIFI schedules were put together, and by whom.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Required',
+      'Every holding at a tenth or more of any class.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'Opening return only',
+      'Once, on the company’s first return.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'While presses are owned',
+      'A press, a guillotine, a folder and a delivery van are depreciable property while the company owns them.',
+    ),
+  ],
+  'sched_note': 'Source: the Canada Revenue Agency on the schedules that travel with a T2, applied to a printing corporation that ran no job during the year. Reviewed on 30 November 2026.',
+  'sched_boxes': [
+    (
+      'A Shipment From Stock Is a Sale',
+      'Boxes of an earlier run going out to a customer is revenue in the year they shipped, whether or not a press ran.',
+    ),
+    (
+      'Paper and Finished Work Are Assets',
+      'Stock bought or printed and not yet sold sits on Schedule 100 until it ships or is written off.',
+    ),
+    (
+      'Artwork and Plates Can Be Charged For',
+      'A setup, a proof or a plate billed separately is revenue in its own right, even where the run itself never happened.',
+    ),
+  ],
+  'chk_yes': [
+    'No job was printed, finished or shipped by the corporation',
+    'No finished stock was drawn down and sent to a customer',
+    'No artwork, proof or plate was charged for by it',
+    'It sold no press, no cutter and no van',
+    'No balance held in its name was credited with interest',
+  ],
+  'chk_no': [
+    'Boxes of an earlier run were shipped to a customer',
+    'A job was printed, finished or billed to anybody',
+    'Artwork, a proof, a plate or a setup was invoiced',
+    'Paper or finished stock was sold to another printer',
+    'A press, a guillotine or the van was sold or scrapped',
+  ],
+  'chk_both': [
+    'A dark year is a year with a return standing behind it',
+    'One T183CORP per year, signed before transmission',
+    'Schedule 50 shows every tenth of the shares and above',
+    'Any licence or lease on the premises runs on its own terms',
+    'A clearance certificate is the last thing before a dissolution',
+  ],
+  'why_h': 'Why Printing Corporations Come Here',
+  'why': [
+    (
+      'For the Year the Presses Were Dark',
+      'A year working for a larger printer, a year with the shop shut and the list kept, a year waiting out a lease.',
+    ),
+    (
+      'Stock Movements Are Checked First',
+      'A shipment out of finished stock is the usual reason one of these years is not nil, so the warehouse is read before a price.',
+    ),
+    (
+      'A Single Rate Per Dark Year',
+      'Each year with nothing shipped is $300.00 plus HST per tax year.',
+    ),
+    (
+      'Shipping Years Go Elsewhere',
+      'Ship a box or bill a plate and that year is prepared as a full return at the higher fee.',
+    ),
+  ],
+  'strip': [
+    (
+      'Presses Off, Year End On',
+      'A dark pressroom does not stop a year closing.',
+    ),
+    (
+      'From the Oldest Open Year',
+      'Stock only reconciles taken in order.',
+    ),
+    (
+      'No Paperwork to Post',
+      'Each year is signed in a browser.',
+    ),
+  ],
+  'svc_h': 'What a Printing Corporation Usually Wants Next',
+  'proc_h': 'How a Printing Corporation Files a Dark Year',
+  'proc_lede': 'Four steps from the filing form, and the warehouse is read at the first.',
+  'proc_note': 'Shipping records settle the first step:',
+  'steps': [
+    (
+      'Check What Shipped as Well as What Printed',
+      'Boxes going out of finished stock count as much as a press running, so the shipping records are read before anything else.',
+    ),
+    (
+      'Value the Stock and the Presses',
+      'Paper and finished work stay assets until they ship. A press sold, traded or scrapped belongs to its year, and that year is a full return.',
+    ),
+    (
+      'Draw Up the Return',
+      'Two GIFI schedules and the notes checklist sit behind the T2, with the shareholder schedule, Schedule 24 on an opening return and Schedule 8 while a press is held.',
+    ),
+    (
+      'Sign Each Year and Send It',
+      'A year, a signature, a transmission. The Agency confirms by email in 3 business days.',
+    ),
+  ],
+  'price_h': 'What a Printing Corporation Pays for a Dark Year',
+  'price_eyebrow': 'One Rate, Each Tax Year',
+  'price_text': 'A year with nothing printed and nothing shipped costs $300.00 plus HST per tax year. A registered EFILE electronic filer makes the transmission, with one more if the Agency bounces the first, and the CRA confirmation follows by email within 3 business days. What is transmitted is the T2 with the GIFI schedules where required, Schedule 50 and Schedule 24 on a first return, reviewed by a CPA and authorised through the T183CORP package with secure e-signing. Ship from stock, bill a plate or sell a press, and the year moves to gondaliyacpa.ca, at $350.00 plus HST per year.',
+  'geo_h': 'Filing a Printing Corporation Anywhere in Canada',
+  'cta_h': 'File the Years Nothing Came Off the Press',
+  'faq': [
+    (
+      'The presses did not run once. Is a return still owed?',
+      'It is owed for every year the company stays registered. A dark year changes the contents of the return and not the duty to file it.',
+    ),
+    (
+      'We shipped boxes from an old run. Does that end the nil year?',
+      'It does. Goods going out are a sale in the year they shipped, and such a year is handled at gondaliyacpa.ca for $350.00 plus HST per year.',
+    ),
+    (
+      'I ran a press for another printer on wages. Does my company report that?',
+      'No. Wages belong to the pressman, and they do not appear on the corporate return at all.',
+    ),
+    (
+      'There is paper and finished stock in the warehouse. Is it income?',
+      'Not while it sits there. Stock is an asset, counted at each year end and brought forward.',
+    ),
+    (
+      'We billed a customer for artwork and the job never ran. Nil or not?',
+      'Not nil. A setup or a plate billed on its own is revenue in the year it was invoiced.',
+    ),
+    (
+      'The guillotine and a press were sold. Where do they go?',
+      'Each goes into the year it left, with the money received weighed against the written-down figure.',
+    ),
+    (
+      'Our trade work goes out to another printer now. Who reports it?',
+      'Whoever invoices the customer. Where the company still bills, the year has revenue in it even though its own presses stood still.',
+    ),
+    (
+      'A skid of spoiled stock was written off. Does that change the year?',
+      'Not into an earning year. The asset comes off the balance sheet and no money comes in.',
+    ),
+    (
+      'Five years are outstanding. How is that handled?',
+      'Five returns, filed earliest first so the stock carries properly. Each one is $300.00 plus HST per tax year.',
+    ),
+    (
+      'What has to be done to close the company?',
+      'Returns, then stock and presses reported out, then the dissolution itself, with a final T2 due six months after it. No clearance is issued until all of that is in.',
+    ),
+  ],
+ },
+
+ 'signage-corporations': {
+  'name': 'Signage Corporations',
+  'short': 'signage corporation',
+  'plural': 'signage corporations',
+  'kw': 'nil t2 for signage corporation',
+  'title': 'Signage Corporation Nil T2 | Years With No Signs',
+  'desc': 'A signage corporation files a T2 for every year it exists. Why a sign leased on monthly rent ends the nil year, and the cost per year.',
+  'h1': 'Nil T2 Filing for Signage Corporations',
+  'lede': 'A leased sign is the one to watch. A face still up on a client’s building can pay the company every month without anybody fabricating anything. A year with no rent and no work is $300.00 plus HST per tax year.',
+  'intro_h': 'Flat-Fee Nil T2 Filing for Signage Corporations',
+  'intro': (
+    'A signage corporation can fabricate nothing for a year and still be paid every month, because signs are often leased rather than sold. A pylon or a channel-letter set left up under an old agreement earns rent while it stands there, and that rent is the company’s revenue whether or not a single new sign was made. A year with no rent and no work is $300.00 plus HST per tax year.',
+    'The reason the shop went quiet changes nothing. A fabricator taking the installer on staff, a sign shop closed while the permits and the client list were kept, work moved into a newer company, or jobs now billed personally: the year is read against signs made, installed or serviced and invoiced, rent received on leased signs, permit and engineering work charged on, and whether a bucket truck or a router left. The shareholder schedule, the notes checklist and both GIFI schedules are drawn, and the return is filed electronically. A year with rent or work against it is quoted as an ordinary return.',
+  ),
+  'notnil_h': 'Where a Missed Year Leaves a Signage Corporation',
+  'notnil_boxes': [
+    (
+      'A Shut Shop Reaches Year Ends Anyway',
+      'Fabricating nothing fixes what the figures say, and the company keeps meeting year ends until it is dissolved.',
+    ),
+    (
+      'Leased Signs Pay Without Anyone Working',
+      'A face still up under an old agreement can pay rent every month of a year in which the shop did nothing at all.',
+    ),
+    (
+      'Permits and Landlords Check the Record',
+      'A sign permit application, or a landlord approving an installation, is where somebody looks at whether the filings are current.',
+    ),
+    (
+      'A Bucket Truck Is a Real Asset',
+      'A bucket truck, a router and a bender are worth money, and what becomes of them has to land in the right year.',
+    ),
+  ],
+  'notnil_text': (
+    'Sign companies are often kept registered because the municipal permit history sits with the company and the leased signs are still standing. Both are good reasons to hold it, and neither of them stops a year end.',
+    'A year with no rent received and no sign made is $300.00 plus HST per tax year. Open years go in from the earliest so the equipment and the rent receivable agree between them.',
+  ),
+  'sched_h': 'Schedules a Signage Corporation Has to File',
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Required',
+      'Leased signs the company still owns, the bucket truck and the router, aluminium and acrylic stock, share capital and any shareholder balance.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Required',
+      'Rent and fabrication both at nil against costs at nil.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Required',
+      'A checklist naming whoever prepared the financial figures and the basis they used.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Required',
+      'Anybody at a tenth of the shares or more, usually whoever keeps the permit history.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First return only',
+      'Filed with the opening return and not repeated.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'While signs and plant are owned',
+      'A bucket truck, a CNC router and a leased sign the company still owns are all depreciable property while it holds them.',
+    ),
+  ],
+  'sched_note': 'Source: Canada Revenue Agency guidance on the make-up of a T2, read against a signage corporation that fabricated nothing in the year. Reviewed 30 November 2026.',
+  'sched_boxes': [
+    (
+      'Rent on a Leased Sign Is Revenue',
+      'A sign still up and still invoiced monthly earns the company money in that year, and the year is not nil no matter how quiet the shop was.',
+    ),
+    (
+      'A Sign on Lease Stays the Company’s Asset',
+      'Where a sign is leased rather than sold, it remains on Schedule 100 and keeps running down through capital cost allowance.',
+    ),
+    (
+      'Permit Work Can Be Billed Alone',
+      'A permit application or a drawing charged to a client is revenue in itself, even where no sign was ever built.',
+    ),
+  ],
+  'chk_yes': [
+    'No sign was made, installed or serviced by the corporation',
+    'No rent was received on a sign it leases to anybody',
+    'No permit, drawing or engineering work was charged on by it',
+    'No bucket truck, router or bender of its was sold',
+    'No interest reached any account the corporation holds',
+  ],
+  'chk_no': [
+    'Rent arrived on a sign the company leases out',
+    'A sign was made, installed, repaired or relamped for a fee',
+    'A permit application or a drawing was billed to a client',
+    'Aluminium, acrylic or a finished face went to another shop',
+    'The bucket truck, the router or the bender was sold',
+  ],
+  'chk_both': [
+    'A quiet year is a year that still ends in a return',
+    'Every return goes out behind a signed T183CORP',
+    'Schedule 50 carries a line per tenth of the shares held',
+    'Sign permits and municipal approvals run on their own clock',
+    'A clearance certificate precedes any dissolution',
+  ],
+  'why_h': 'Why Signage Corporations Choose This',
+  'why': [
+    (
+      'For the Year Nothing Was Fabricated',
+      'A year on a fabricator’s payroll, a year with the shop shut and the permit history kept, a year with the truck standing.',
+    ),
+    (
+      'Lease Income Is Looked For First',
+      'Rent on a sign still standing is the usual reason one of these years is not nil, so the lease list is read before a price is quoted.',
+    ),
+    (
+      'One Amount for a Quiet Year',
+      'A year with no rent and no fabrication is $300.00 plus HST per tax year.',
+    ),
+    (
+      'Earning Years Are Handled Properly',
+      'Take rent or make a sign and the year is prepared as an ordinary corporate return at the higher fee.',
+    ),
+  ],
+  'strip': [
+    (
+      'Shop Dark, Year End Unmoved',
+      'A closed shop does not postpone a year end.',
+    ),
+    (
+      'Starting at the Oldest Year',
+      'Equipment and rent only tie up in order.',
+    ),
+    (
+      'Signed Without Printing',
+      'A browser is the whole of the paperwork.',
+    ),
+  ],
+  'svc_h': 'What a Signage Corporation Commonly Needs Too',
+  'proc_h': 'How a Signage Corporation Files a Quiet Year',
+  'proc_lede': 'Four steps, beginning with a look down the lease list.',
+  'proc_note': 'Lease agreements and permit invoices need care:',
+  'steps': [
+    (
+      'Read the Lease List First',
+      'Any sign still standing under an agreement is checked for rent, because rent received in a year takes that year out of this fee.',
+    ),
+    (
+      'Account for the Plant and the Stock',
+      'Aluminium and acrylic stay assets. A truck, a router or a leased sign sold or written off belongs to its year, which is priced as a full return.',
+    ),
+    (
+      'Draw the Return Up',
+      'Two GIFI schedules with the notes checklist and the shareholder schedule, Schedule 24 on a first filing, and Schedule 8 while plant and leased signs are held.',
+    ),
+    (
+      'Authorise Each Year and File',
+      'Each year authorised separately, then sent. Confirmation reaches you in 3 business days.',
+    ),
+  ],
+  'price_h': 'The Price of a Signage Corporation Nil Return',
+  'price_eyebrow': 'The Same Fee Every Year',
+  'price_text': 'No rent received and no sign made settles the year at $300.00 plus HST per tax year. A CPA reads the figures first. After that come the T183CORP package with secure e-signing, transmission by a registered EFILE electronic filer, a corrected transmission if the Agency rejects the first, and the CRA confirmation by email within 3 business days. The return itself is the T2, Schedule 50, Schedule 24 on a first return and the GIFI schedules where required. Take rent, bill a permit or sell the truck, and that year belongs at gondaliyacpa.ca, at $350.00 plus HST per year.',
+  'geo_h': 'Signage Corporations Filed Coast to Coast',
+  'cta_h': 'File the Years No Sign Was Made',
+  'faq': [
+    (
+      'The shop made nothing all year. Is a return still due?',
+      'One is due for as long as the company is on the registry. A quiet shop changes the figures and leaves the filing where it was.',
+    ),
+    (
+      'We still collect rent on signs we put up years ago. Is the year nil?',
+      'It is not. A leased sign earns the company rent, and rent received in a year puts revenue in it, so that year goes to gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+    (
+      'I install for a bigger sign company on wages now. Does my company file?',
+      'It files until it is dissolved, and an installer’s wages stay off its return entirely.',
+    ),
+    (
+      'There is aluminium and acrylic sitting in the shop. Is that income?',
+      'No. Until it is cut and installed it is stock, and stock is not revenue at any point.',
+    ),
+    (
+      'We charged a client for a permit application and built nothing. Nil or not?',
+      'Not nil. Permit or drawing work billed on its own is revenue in the year of the invoice.',
+    ),
+    (
+      'A sign we lease out is still on the books. Where does it show?',
+      'On Schedule 100 as the company’s own asset, running down through Schedule 8 for as long as it is held.',
+    ),
+    (
+      'The bucket truck was sold mid-year. Which return reports it?',
+      'That year’s return. The sale price is matched to whatever cost had not yet been claimed on it.',
+    ),
+    (
+      'A client bought out the sign they had been leasing. What then?',
+      'That is a sale in the year of the buyout, and the sign comes off the company’s books as a disposition.',
+    ),
+    (
+      'Four years have gone unfiled. What does that take?',
+      'Four years, four returns, four authorisations. The fee is $300.00 plus HST per tax year whichever year it is.',
+    ),
+    (
+      'What is the sequence for closing the company?',
+      'The leased signs have to be sold or taken out first, then the open returns, then the dissolution, with a final T2 inside six months and clearance after it.',
+    ),
+  ],
+ },
+
 }

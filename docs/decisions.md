@@ -13706,3 +13706,106 @@ trace of template 2682's wording anywhere in the page.
 
 `?cnf_family=f1` came back in the cache purge for all five, which confirms the
 f1 term on each.
+
+---
+
+## 2026-11-30 — Family 1 batch 10: Appendix A verticals #25, #26, #28, #30, #31
+
+Five vertical pages built and published on the live domain. IDs 2944–2948,
+`cnf_family` f1 inherited from template page 2682, `nil_vertical` now at
+**35 published**.
+
+| Appendix A # | Slug | ID | What disqualifies the year |
+|---|---|---|---|
+| 25 | `nil-t2-filing-for-flooring-corporations` | 2944 | a supplier credit on returned material |
+| 26 | `nil-t2-filing-for-painting-corporations` | 2945 | a deposit drawn down as work is done |
+| 28 | `nil-t2-filing-for-welding-corporations` | 2946 | one hour of shop or rig time billed |
+| 30 | `nil-t2-filing-for-printing-corporations` | 2947 | a reprint shipped from finished stock |
+| 31 | `nil-t2-filing-for-signage-corporations` | 2948 | rent on a sign still leased out |
+
+### Deviation: Appendix A order, for the second batch running
+
+Appendix A runs #25 flooring, #26 painting, #27 drywall, #28 welding, #29
+machine shop — five construction and fabrication trades in a row. Batch 9
+recorded that five same-cluster pages fight the Section 6(k) gate hard; this
+batch confirms it from the other direction.
+
+The batch was split across three clusters — two interior finishing trades, one
+fabrication trade, two print and production — and **still needed six rewrite
+passes**, against four for batch 9's two-cluster split. The first build came in
+at **0.651 with twelve failing pairs**.
+
+**#27 drywall and #29 machine shop are deferred to batch 11**, where they can
+sit alongside the food and service cluster at #35 onward. Nothing is dropped.
+
+### What moved the score, in order of how much it was worth
+
+Pass by pass: 0.651 → 0.625 → 0.619 → 0.608 → 0.604 → **0.599, PASS at a 0.60
+ceiling**, with `audit_visible` clear at 117 strings on all five.
+
+1. **The price-deliverables sentence.** Batch 9's reorder lever, applied five
+   fresh ways. This alone took the batch from 0.651 to 0.625 and cut the
+   failing pairs from twelve to eight. Every deliverable still appears on every
+   page; only the order and the connective prose differ.
+2. **The intro's closing two sentences.** Every page had been ending its
+   second intro paragraph with "Schedules 100, 125, 141 and 50 are prepared and
+   the return is transmitted electronically. A year with … is priced as a full
+   return." Naming the schedules in prose instead ("balance sheet, income
+   statement, notes checklist and shareholder schedule") removed a 12-token run
+   shared across the whole batch and batch 9 as well.
+3. **The section headings, which had not been treated as copy before.** The
+   eyebrow above the price block, and the `price_h`, `proc_h`, `svc_h`,
+   `notnil_h` and `sched_h` headings, were identical in shape on all 35 pages.
+   Varying them on these five was worth about 0.011 — a reminder that the
+   furniture counted as unchangeable in batch 9's floor estimate is not all
+   genuinely fixed.
+4. **The schedule-table cells.** "First return only" against "Opening return
+   only", and the notes-checklist cell, settled the last failing pair.
+
+### The FAQ duplicate check, now run as a matter of course
+
+Batch 9 found two content defects that neither committed gate looks for. The
+throwaway script from that batch was run again here, in both directions, and
+caught one thing worth fixing: **four of the five pages were answering the
+disposition question in nearly the same sentence** ("as a disposition against
+what was left of its cost"). All four were rewritten. Nine lesser slot echoes
+were rewritten with them.
+
+It remains **not** a committed gate. The two pre-existing exact-duplicate
+questions recorded in batch 9 are still there, still untouched.
+
+### A second inherited-meta leak, same family as the excerpt
+
+Batch 9 found that a page duplicated from template 2682 inherits its
+**excerpt**. This batch found the same thing for Rank Math's
+**`rank_math_breadcrumb_title`**: all five pages shipped with "Numbered Holding
+Corporations" as the second crumb, and Rank Math writes it into the
+BreadcrumbList JSON-LD, so it was live and wrong in structured data.
+
+Caught by re-fetching each page after publishing and grepping the rendered HTML
+for the source template's wording — the same probe that found the excerpt leak.
+Fixed on all five, re-fetched, and confirmed: breadcrumb 2 now reads the
+vertical's own name and the string "numbered holding" appears nowhere.
+
+Spot checks on plumbing, roofing, landscaping and taxi came back clean, so this
+is not a corpus-wide problem. **The publish procedure now has three per-page
+fields that must be set explicitly because the duplicate inherits them: slug,
+excerpt and breadcrumb title.** That is recorded here rather than left to be
+rediscovered next batch.
+
+**Still open from batch 9, unchanged:** the 25 F1 pages from batches 1–8 carry
+template 2682's excerpt.
+
+### Verification
+
+Each page fetched from the live domain after publishing and checked on the
+rendered HTML: two JSON-LD blocks and no third; no FAQPage, HowTo or
+aggregateRating; 80 accordion-item markers; eight occurrences of `$300.00 plus
+HST per tax year` and two of `$350.00 plus HST per year`; `registered EFILE
+electronic filer` present twice and no other CRA wording; no bare `T183`; CO-17
+and AT1 each named once; no `&#038;&#038;` entity damage; no trace of template
+2682's wording anywhere, excerpt and breadcrumb included. `?cnf_family=f1` came
+back in the cache purge for all five, confirming the f1 term.
+
+Rule 10 is still breached on these pages as on every other, and still
+unresolved — see the 2026-11-25 entry. Nothing about it was changed here.
