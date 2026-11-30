@@ -103,12 +103,27 @@ elif len(_used) > 1: bad('rule 9 both the old and the corrected price wording')
 # nothing built here is.
 if _used == ['$300.00 plus HST per tax year']:
     bad('the 2026-11-12 ruling: a national page names HST')
-# Line 1568 and 1569. The same set the twenty F7 pages carry.
+# The six providers plan line 1568 prices. Naming any one of them puts the
+# page in the "complete dated table" branch below.
+COMPETITORS = ('BluePeak', 'TurboTax', 'T2inc', 'TaxDeep', 'H&amp;R Block',
+               'H&R Block', 'CloudTax')
+NAMED = [w for w in COMPETITORS if w in c]
+
+# Figures any F6 page may carry.
 MONEY = {
  '300.00': 'our published fee, hard rule 9',
  '350.00': 'the gondaliyacpa.ca overflow fee, hard rule 8',
  '0.00': 'what a nil return reports, plan line 2073',
  '12.00': 'the Corporations Canada annual return fee, plan section 6(b)',
+ '2,500.00': 'the subsection 162(7) ceiling, hard rule 3 qualification block',
+ '25.00': 'the non-resident daily charge, hard rule 3 qualification block',
+}
+# The competitor published prices, every one from plan line 1568, "Prices
+# checked September 20, 2026", except the CloudTax tiers captured 2026-11-06.
+# Allowed ONLY on a page that names the providers: on a page that names none,
+# a bare competitor figure is a price comparison with the attribution stripped
+# off, which is worse than the table it came from.
+COMPETITOR_MONEY = {
  '100.00': 'BluePeak published price, plan line 1568',
  '175.00': 'TurboTax published price, plan line 1568',
  '199.00': 'T2inc published price, plan line 1568; also the CloudTax nil tier, '
@@ -116,63 +131,114 @@ MONEY = {
  '200.00': 'TaxDeep published price, plan line 1568',
  '299.00': 'T2inc second published price, plan line 1568',
  '449.00': 'H&R Block published price, plan line 1568',
- '2,500.00': 'the subsection 162(7) ceiling, hard rule 3 qualification block',
- '25.00': 'the non-resident daily charge, hard rule 3 qualification block',
 }
+_allowed = dict(MONEY)
+if NAMED:
+    _allowed.update(COMPETITOR_MONEY)
 for m in re.finditer(r'\$(\d{1,3}(?:,\d{3})*\.\d\d)', c):
-    if m.group(1) not in MONEY:
-        bad('unexpected money figure $%s' % m.group(1))
+    if m.group(1) not in _allowed:
+        if m.group(1) in COMPETITOR_MONEY:
+            bad('a competitor published price $%s on a page that names no '
+                'provider: a price comparison with the attribution stripped '
+                'off' % m.group(1))
+        else:
+            bad('unexpected money figure $%s' % m.group(1))
 # ---- 7.5 byline and stamp ------------------------------------------------
 if 'CPA Ontario Membership 61040184' not in c: bad('7.5 rule 3 byline missing')
 if 'Last reviewed:' not in c: bad('7.5 rule 1 review date missing')
-# ---- line 1569, the dated price line above the first entry ---------------
-m = re.search(r'class="si-stamp">Prices checked [A-Z][a-z]+ \d{1,2}, \d{4}', c)
-if not m:
-    bad('line 1569 dated price-checked line missing')
-else:
-    t = c.find('<table class="si-tbl"')
-    if t == -1 or m.start() > t:
-        bad('line 1569 the price line is not above the first entry')
-# ---- line 1214, the entry table -----------------------------------------
+# ---- lines 1569 and 1214, in two branches ---------------------------------
+# Navneet's 2026-11-30 decision, enforced structurally rather than trusted.
+#
+#   Branch A, the page names competitors -> it must carry the COMPLETE dated
+#   table: all six providers of plan line 1568 plus our own row, every cell
+#   filled, every row dated, a dated price-checked stamp above it, and no
+#   negative claim.
+#
+#   Branch B, the page names none -> it must carry no competitor price (the
+#   money block above) and no price-checked stamp, because a stamp with no
+#   competitor prices under it implies prices that are not there.
+#
+# The dangerous version is the partial table: some competitors and not others.
+# It fails branch A for being incomplete and branch B for naming anybody. That
+# is the whole reason this is written as two branches instead of one.
+PLAN_SIX = ('BluePeak', 'TurboTax', 'T2inc', 'TaxDeep', 'CloudTax')
+stamp = re.search(r'class="si-stamp">Prices checked [A-Z][a-z]+ \d{1,2}, \d{4}', c)
 tbl = re.search(r'<table class="si-tbl".*?</table>', c, re.S)
-if not tbl:
-    bad('line 1214 no entry table')
+
+if NAMED:
+    missing = [w for w in PLAN_SIX if w not in c]
+    if 'H&amp;R Block' not in c and 'H&R Block' not in c:
+        missing.append('H&R Block')
+    if missing:
+        bad('line 1214 the page names %d of the six providers and leaves out '
+            '%s. A published-price table must be complete or absent: a partial '
+            'one makes a comparison by selection.'
+            % (len(NAMED), ', '.join(missing)))
+    if not stamp:
+        bad('line 1569 dated price-checked line missing')
+    elif not tbl or stamp.start() > c.find('<table class="si-tbl"'):
+        bad('line 1569 the price line is not above the first entry')
+    if not tbl:
+        bad('line 1214 no entry table')
+    else:
+        t = tbl.group(0)
+        heads = re.findall(r'<th[^>]*>(.*?)</th>', t, re.S)
+        rows = re.findall(r'<tr[^>]*>((?:\s*<td.*?</td>)+)\s*</tr>', t, re.S)
+        if len(rows) < 7:
+            bad('line 1214 %d entries; the complete set is 7 (six providers '
+                'plus our own)' % len(rows))
+        priced = dated = 0
+        for r in rows:
+            cells = re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)
+            if len(cells) != len(heads):
+                bad('line 1214 an entry has %d cells against %d headers'
+                    % (len(cells), len(heads)))
+                continue
+            for cell in cells:
+                if not re.sub(r'<[^>]+>|&[a-z]+;|\s', '', cell):
+                    bad('line 1214 an empty cell in the entry table')
+            if re.search(r'\$\d', cells[1]) or 'applicable sales tax' in cells[1]:
+                priced += 1
+            if re.search(r'[A-Z][a-z]+ \d{1,2}, \d{4}', cells[-1]):
+                dated += 1
+        if priced != len(rows):
+            bad('line 1214 %d of %d entries carry a published price'
+                % (priced, len(rows)))
+        if dated != len(rows):
+            bad('line 1214 %d of %d entries carry the date it was recorded'
+                % (dated, len(rows)))
 else:
-    t = tbl.group(0)
-    heads = re.findall(r'<th[^>]*>(.*?)</th>', t, re.S)
-    if len(heads) != 4:
-        bad('line 1214 the entry table has %d header cells, expected 4 '
-            '(service, published price, published feature, recorded on)'
-            % len(heads))
-    rows = re.findall(r'<tr[^>]*>((?:\s*<td.*?</td>)+)\s*</tr>', t, re.S)
-    if len(rows) < 3:
-        bad('line 1214 only %d entries; a listicle needs at least 3' % len(rows))
-    prices, dates = 0, 0
-    for r in rows:
-        cells = re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)
-        if len(cells) != len(heads):
-            bad('line 1214 an entry has %d cells against %d headers'
-                % (len(cells), len(heads)))
-            continue
-        for cell in cells:
-            if not re.sub(r'<[^>]+>|&[a-z]+;|\s', '', cell):
-                bad('line 1214 an empty cell in the entry table')
-        if re.search(r'\$\d', cells[1]) or 'plus applicable sales tax' in cells[1]:
-            prices += 1
-        if re.search(r'[A-Z][a-z]+ \d{1,2}, \d{4}', cells[3]):
-            dates += 1
-    if prices != len(rows):
-        bad('line 1214 %d of %d entries carry a published price'
-            % (prices, len(rows)))
-    if dates != len(rows):
-        bad('line 1214 %d of %d entries carry the date it was recorded'
-            % (dates, len(rows)))
-    # No negative claim about a named provider. The only thing the feature
-    # column may say when the source is silent is that the source is silent.
+    if stamp:
+        bad('a dated price-checked stamp on a page that carries no competitor '
+            'price implies prices that are not on the page')
+    if not tbl:
+        bad('line 1214 no list table at all; a listicle lists something')
+    else:
+        t = tbl.group(0)
+        heads = re.findall(r'<th[^>]*>(.*?)</th>', t, re.S)
+        rows = re.findall(r'<tr[^>]*>((?:\s*<td.*?</td>)+)\s*</tr>', t, re.S)
+        if len(rows) < 3:
+            bad('line 1214 only %d entries; a listicle needs at least 3'
+                % len(rows))
+        for r in rows:
+            cells = re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)
+            if len(cells) != len(heads):
+                bad('line 1214 an entry has %d cells against %d headers'
+                    % (len(cells), len(heads)))
+                continue
+            for cell in cells:
+                if not re.sub(r'<[^>]+>|&[a-z]+;|\s', '', cell):
+                    bad('line 1214 an empty cell in the list table')
+
+# No negative claim. Scoped to the branch that names providers: a negative
+# claim needs a subject, and on a page naming nobody this was failing a neutral
+# route category ("a tax preparer who is not a CPA") for the phrase "not a cpa".
+if tbl and NAMED:
     for w in ('does not include', 'fails to', 'hidden fee', 'no cpa',
               'not a cpa', 'unqualified', 'cheap and'):
-        if w in t.lower():
-            bad('line 1214 negative claim in the entry table: "%s"' % w)
+        if w in tbl.group(0).lower():
+            bad('line 1214 negative claim in the list table: "%s"' % w)
+
 # ---- line 1528, links ----------------------------------------------------
 if 'nil-t2-filing-cost' not in c: bad('line 1528 no link up to the cost page')
 if 'href="https://corpnilfilingfor300.ca/"' not in c:

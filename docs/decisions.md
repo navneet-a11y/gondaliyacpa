@@ -14077,3 +14077,114 @@ not a breach: the page shows $300.00, $39.00 HST and $339.00 total labelled
 "total per tax year, including HST", and the 2026 entry at line 238 of this file
 records the decision that the fee is $300.00 **plus** HST so the customer pays
 $339.00. Checked before saying anything. Nothing was changed on that page.
+
+### 2026-11-30, third entry — the F6 price table removed IN FULL, not in part
+
+Navneet asked whether the entries priced below ours should come off the table:
+BluePeak $100.00, TurboTax $175.00, T2inc $199.00 and $299.00, TaxDeep $200.00
+and CloudTax $199.00, leaving H&R Block at $449.00.
+
+**I pushed back on the selective version and he chose to drop the whole table.**
+That is the right outcome and the reasoning is worth keeping.
+
+### Why removing only the cheaper rows was the wrong edit
+
+The table's own caption said it carried published prices. Deleting every entry
+under $300.00 would have left one competitor, the only one more expensive than
+us, on a page that still read as a market comparison. Nothing on it would have
+been false, which is what makes it worse rather than better: it is a claim by
+selection, and a claim by selection is harder to defend than one in words
+because there is no sentence to point at. CPA Ontario Rule 217 is what the plan
+points at for exactly this, at lines 1214, 1215 and 2218, with Sharad Gondaliya
+in the review seat.
+
+It also would not have achieved the commercial goal. **Five of the six live
+Family 7 `/compare/` brand pages carry a competitor price below ours** — BluePeak
+$100.00, TurboTax $175.00, T2inc $199.00, TaxDeep $200.00, CloudTax $199.00;
+only H&R Block at $449.00 is above. Pulling five rows off one listicle while
+five pages keep publishing the same figures is motion without effect. That was
+put to Navneet as an option and he chose to leave the `/compare/` pages alone
+for now, so **the six brand pages are unchanged and still carry those figures.**
+
+### What the page is now
+
+It compares **routes, not providers**, which is squarely within the family —
+line 1214 calls F6 "best and **route** listicles" — and is what the keyword
+asks: *how to choose*, not *who is cheapest*. Four rows: file it yourself with
+certified software, a tax preparer or bookkeeper, an accounting firm on an
+ongoing engagement, and a fixed-fee nil return service, which is this one. The
+columns are route, what you do, who transmits the return, and **what the price
+is for** rather than what it is.
+
+That last column carries the page's actual argument, which is better than the
+old table's: a software licence, an hourly rate, a monthly plan and a
+per-return fee are four different units, and the figures do not become
+comparable until they are reduced to one — the price per tax year. Only our own
+row states a figure, because it is ours to state.
+
+The head-to-head published prices remain on the six `/compare/` pages, where
+each is one against one and inherently complete for its subject, and the
+`/compare/diy-vs-cpa-nil-t2/` page this listicle links carries links to all six.
+Nothing is hidden; the listicle has simply stopped being a price league table.
+
+Live and verified: the rendered module is **13,300 bytes on both sides,
+IDENTICAL**, and the live page carries no competitor name, no competitor price
+and no price-checked stamp. The only money figures in the module are $12.00 (the
+Corporations Canada annual return fee), $300.00 and $350.00.
+
+### The gate now enforces the decision structurally, in two branches
+
+This is the part worth reusing. `build/f6/gate.py` no longer has one
+price-table rule; it has two branches, and **the dangerous version fails both**:
+
+- **Branch A, the page names any of the six providers** -> it must carry the
+  complete dated table: all six plus our own row, every cell filled, every row
+  dated, a dated price-checked stamp above it, and no negative claim.
+- **Branch B, the page names none** -> it must carry no competitor price and no
+  price-checked stamp. A bare competitor figure with no provider attached is a
+  price comparison with the attribution stripped off, which is worse than the
+  table it came from, and a stamp with no prices under it implies prices that
+  are not on the page.
+
+A partial table fails A for being incomplete and B for naming somebody. Two
+decoys cover it directly and both are caught:
+
+    THE PARTIAL TABLE: one competitor named, the cheaper ones left out
+      -> line 1214 the page names 1 of the six providers and leaves out
+         BluePeak, TurboTax, T2inc, TaxDeep, CloudTax. A published-price table
+         must be complete or absent: a partial one makes a comparison by
+         selection.
+    branch B: a competitor price with the attribution stripped off
+      -> a competitor published price $100.00 on a page that names no provider
+
+`decoys.py` is at **22 mutations, 22 caught, 0 missed**, unmutated page passing.
+Two older decoys had to be repointed because the rewrite removed the text they
+mutated, which is the expected cost of a rewrite and not a gate weakness.
+
+The Family 7 gate was deliberately **not** given the same branches. An F7 brand
+page is one competitor against us, so it is complete for its subject by
+construction and there is no subset to select from. The risk the branches guard
+is specific to a listicle that carries several providers at once.
+
+### One copy change the gate forced, correctly
+
+The route row read *"A tax preparer who is not a CPA"* and tripped the
+negative-claim test on "not a cpa". The phrase states the distinction by what
+the route lacks, so it is now *"A tax preparer or bookkeeper"*, with the real
+caveat carried factually in the same row: *"The preparer, if they are a
+registered EFILE electronic filer."* The negative-claim test was also scoped to
+branch A, since a negative claim needs a subject and on a page naming nobody it
+was failing a neutral route category.
+
+### Still open, unchanged by this
+
+- The six `/compare/` brand pages carry five competitor prices below ours.
+  Navneet's call, deliberately deferred.
+- The no-superlative title pattern still has not been through Sharad
+  Gondaliya's Rule 217 review, and it is now the live pattern for the other 37.
+- `/pricing/` still does not link this page, so it has one inbound link of the
+  three line 1528 wants. `/pricing/` is Elementor-built, so the body is in
+  `_elementor_data` and a `post_content` edit does not reach it.
+- The September 20 price re-capture is **no longer owed by this page**, which
+  carries no competitor price at all. It is still owed by the six `/compare/`
+  pages, where line 2217 wants it monthly.
