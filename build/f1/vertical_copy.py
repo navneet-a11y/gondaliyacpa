@@ -871,7 +871,7 @@ VERTICALS = {
     'T183CORP, filed oldest first so the capital cost balance carries forward '
     'correctly.'),
    ('I drove for a carrier as an employee instead. Does the corporation care?',
-    'No. Personal employment income is yours, not the corporation\u2019s. The '
+    'No. Personal employment income is yours, not the corporation’s. The '
     'corporation files its own nil return for the years it did nothing.'),
    ('The truck is financed and I still make payments. Is the year nil?',
     'The loan balance sits on the balance sheet, which is reported. Principal '
@@ -2390,7 +2390,7 @@ VERTICALS = {
     'certificate of authorization is held, the operatory may be packed up or '
     'standing idle, and the fiscal year end keeps arriving with a return '
     'behind it. Those years are $300.00 plus HST per tax year.',
-    'Whether you took a year out, moved to associating at someone else\u2019s '
+    'Whether you took a year out, moved to associating at someone else’s '
     'clinic, closed on retirement, or sold the practice and kept the '
     'corporation, the year is tested against treatment billed through it, '
     'instalments still arriving on long treatment plans, plan and insurer '
@@ -2478,7 +2478,7 @@ VERTICALS = {
   ],
   'chk_both': [
     'A return for each year end that falls while the corporation exists',
-    'A signing officer\u2019s authorisation attached to each one',
+    'A signing officer’s authorisation attached to each one',
     'Shareholder details wherever a tenth of the shares is held',
     'Regulator registration, renewed quite separately from any of this',
     'Clearance, which is what finally lets the corporation close',
@@ -2623,7 +2623,7 @@ VERTICALS = {
      'What the return reports changes. That one is owed does not.'),
     ('A Demand Brings a Deadline With It',
      'Until one is issued the filing has no date attached. Afterwards it '
-     'does, and the date is the Agency\u2019s to pick.'),
+     'does, and the date is the Agency’s to pick.'),
     ('Bidding Again Needs a Clean Record',
      'Property managers and municipalities ask for the corporate standing '
      'before awarding work, and a filing gap shows up there.'),
@@ -2660,7 +2660,7 @@ VERTICALS = {
      'Mowers, blowers, a trailer and a truck remain depreciable property '
      'until they are sold or taken out, used or not.'),
   ],
-  'sched_note': 'Source: the Canada Revenue Agency\u2019s schedule '
+  'sched_note': 'Source: the Canada Revenue Agency’s schedule '
                 'requirements for a T2 return, applied here to a landscaping '
                 'corporation that raised no invoice during the year. '
                 'Reviewed 20 November 2026.',
@@ -4216,7 +4216,7 @@ VERTICALS = {
      'corporate year holding nothing.'),
     ('Put the Return Together',
      'Figures on Schedules 100, 125 and 141, ownership on Schedule 50, '
-     'Schedule 24 if this is the corporation\u2019s first filing, and '
+     'Schedule 24 if this is the corporation’s first filing, and '
      'Schedule 8 for as long as the gear belongs to it.'),
     ('Authorise Each Year, Then Send',
      'A T183CORP per year, transmitted as a set, with the Agency '
@@ -7517,4 +7517,1082 @@ VERTICALS = {
   ],
  },
 
+
+ 'drywall-corporations': {
+  'name': 'Drywall Corporations',
+  'short': 'drywall corporation',
+  'plural': 'drywall corporations',
+  'kw': 'nil t2 for drywall corporation',
+  'title': 'Drywall Corporation Nil T2 | Years With No Board Hung',
+  'desc': 'A drywall corporation files a T2 for every year it stays registered. Where a holdback released late belongs, and what a year with no work costs.',
+  'h1': 'Nil T2 Filing for Drywall Corporations',
+  'lede': 'The holdback ledger decides this one. Money released long after the boarding was finished usually belongs to the year the work was done, not the year the cheque cleared. A year with nothing hung and nothing taped is $300.00 plus HST per tax year.',
+  'intro_h': 'What a Drywall Corporation Pays to File a Quiet Year',
+  'intro': (
+    u'Boarding and taping are billed in progress, and a slice of every contract is held back by whoever is above the company in the chain until the job reaches substantial performance. That slice can be released a year or two after the last sheet went up, which is why a drywall corporation often sees money arrive in a year it did no work. A year with nothing hung, taped or sanded is $300.00 plus HST per tax year.',
+    u'Where the money belongs is settled by when it was earned rather than by when it landed. A holdback on finished work was earned in the year the boarding was done, so it sits on the balance sheet as a receivable and does not turn a later quiet year into an active one. What does put revenue in the quiet year is a lien settled for more than the recorded amount, interest credited on the holdback, a patching or repair call taken for a fee, or sheets and compound sold on to another crew. The shareholder schedule, the notes checklist and both GIFI schedules are drawn and the return goes out electronically.',
+  ),
+  'notnil_h': 'What an Unfiled Year Does to a Drywall Corporation',
+  'notnil_boxes': [
+    (
+      u'A Crew Stood Down Still Meets Year Ends',
+      u'Hanging nothing changes the figures on the return. It does not move the year end, and those keep arriving until the company is dissolved.',
+    ),
+    (
+      u'Holdbacks Arrive Out of Sequence',
+      u'A release two years after substantial performance looks like income in a quiet year and usually is not. Getting it into the right year is the work.',
+    ),
+    (
+      u'Generals Check Standing Before They Award',
+      u'A general contractor prequalifying subtrades, or a surety looking at a bond, is where an unfiled year is noticed.',
+    ),
+    (
+      u'Stilts and Screw Guns Are Assets',
+      u'A bench, a panel lift, a taping set and a van have value, and whatever becomes of them has to land in the correct year.',
+    ),
+  ],
+  'notnil_text': (
+    u'Drywall companies are often kept on the registry because the prequalification history and the WSIB clearance sit with the company rather than with the person. Both are fair reasons to keep it, and neither of them pauses a year end.',
+    u'Where no boarding, taping or patching was billed, the year costs $300.00 plus HST per tax year. Catching up starts at the earliest year so the holdback receivable and the plant tie from each year into the one after it.',
+  ),
+  'sched_h': 'The Schedules Behind a Drywall Corporation Return',
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Required',
+      u'Holdback still receivable on finished jobs, board and compound in the yard, the panel lift and the van, plus the issued shares and whatever the shareholder account shows.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Required',
+      u'Contract revenue and labour both at nil where nothing was hung in the year.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Required',
+      u'Who put the financial figures together, and on what footing, recorded on the checklist.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Required',
+      u'One line per holder of 10 per cent or more, which on a subtrade is normally whoever the prequalification follows.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First return only',
+      u'Goes in with the opening return and is not repeated after that.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      u'While plant is still owned',
+      u'A panel lift, a taping bench, scaffold and the van are depreciable property for as long as the company holds them.',
+    ),
+  ],
+  'sched_note': u'Source: Canada Revenue Agency guidance on what a T2 return has to carry, taken against a drywall corporation that hung nothing in the year. Reviewed 30 November 2026.',
+  'sched_boxes': [
+    (
+      u'A Released Holdback Is Rarely the New Year’s Revenue',
+      u'It was earned when the boarding was finished, so it belongs to that year. In the year it is paid out it reduces a receivable instead.',
+    ),
+    (
+      u'Board and Compound Are Stock, Not Income',
+      u'Sheets stacked in the yard and buckets of compound on the shelf are inventory. They become revenue only when they are installed and invoiced, or sold on.',
+    ),
+    (
+      u'A Lien Settled Above the Recorded Figure Is',
+      u'Where a claim settles for more than the books carried, the difference is income in the year of the settlement and the year stops being nil.',
+    ),
+  ],
+  'chk_yes': [
+    u'No board was hung, taped or sanded by the corporation',
+    u'No patching or repair call was billed by it',
+    u'No sheets, compound or beads were sold on to another crew',
+    u'No panel lift, scaffold or van of its was disposed of',
+    u'No interest was credited on a holdback or any account it holds',
+  ],
+  'chk_no': [
+    u'A patch, a repair or a small boarding job was invoiced',
+    u'A lien or a claim settled above the figure on the books',
+    u'Interest arrived on a holdback or a trust balance',
+    u'Stock went out the gate to another subtrade for money',
+    u'The van, the lift or the scaffold was sold',
+  ],
+  'chk_both': [
+    u'A year with no work in it still finishes with a return',
+    u'Nothing is transmitted before a T183CORP is signed',
+    u'Schedule 50 lists each holder at a tenth or more',
+    u'WSIB clearance and prequalification run on their own clocks',
+    u'Dissolution waits on a clearance certificate',
+  ],
+  'why_h': 'What Brings Drywall Corporations Here',
+  'why': [
+    (
+      u'The Year the Boards Stayed Stacked',
+      u'A season on another outfit’s payroll, a year with the company held for its prequalification, a year waiting on a holdback.',
+    ),
+    (
+      u'The Holdback Ledger Is Read First',
+      u'Which year a release belongs to is the question that decides the price, so it is answered before any figure is quoted.',
+    ),
+    (
+      u'One Figure for a Year With No Work',
+      u'Nothing hung, nothing taped and nothing patched comes to $300.00 plus HST per tax year.',
+    ),
+    (
+      u'Working Years Go Through Properly',
+      u'Invoice a patch or settle a lien above the books and that year is drawn as a full corporate return at the higher fee.',
+    ),
+  ],
+  'strip': [
+    (
+      u'Crew Off, Year End On',
+      u'A stood-down crew does not defer a year end.',
+    ),
+    (
+      u'Oldest Year Opens the Run',
+      u'Receivables only reconcile in sequence.',
+    ),
+    (
+      u'Signed in a Browser',
+      u'No printer and no courier anywhere in it.',
+    ),
+  ],
+  'svc_h': 'What a Drywall Corporation Usually Needs Alongside',
+  'proc_h': 'Filing a Quiet Year for a Drywall Corporation',
+  'proc_lede': u'Four steps, and the holdback ledger is read before anything is priced.',
+  'proc_note': u'Holdback releases and lien settlements need care:',
+  'steps': [
+    (
+      u'Place Every Holdback in Its Year',
+      u'Each release is traced back to the job it came off and the year that job was finished, because that is the year it belongs to.',
+    ),
+    (
+      u'Count the Stock and the Plant',
+      u'Board and compound stay on the balance sheet. A lift, scaffold or van sold or written off belongs to its own year, which is priced as a full return.',
+    ),
+    (
+      u'Assemble the Return',
+      u'Schedules 100 and 125 for the figures, the notes checklist, the shareholder schedule, Schedule 8 while the plant is held, and Schedule 24 if this is the opening return.',
+    ),
+    (
+      u'Authorise Each Year, Then Transmit',
+      u'One authorisation per year, then the returns go. Confirmation from the Agency arrives inside 3 business days.',
+    ),
+  ],
+  'price_h': 'What a Drywall Corporation Nil Return Costs',
+  'price_eyebrow': 'A Single Figure, Year After Year',
+  'price_text': u'A year with nothing hung and nothing invoiced settles at $300.00 plus HST per tax year. What that buys, in the order it happens: a CPA reads the figures and places any holdback in its proper year; the return is drawn as the T2 with Schedule 50, the GIFI schedules where they are required and Schedule 24 on a first filing; the T183CORP package comes to you for secure e-signing; a registered EFILE electronic filer transmits it; a second transmission follows at no charge if the Agency turns the first one back; and the CRA confirmation reaches you by email within 3 business days. Bill a patch, settle a lien above the books or take interest on a holdback, and that year is handled at gondaliyacpa.ca at $350.00 plus HST per year.',
+  'geo_h': 'Drywall Corporations Filed Across Canada',
+  'cta_h': 'File the Years No Board Was Hung',
+  'faq': [
+    (
+      u'Nothing was hung all year. Does the company still file?',
+      u'Yes. What decides it is the registration rather than the work, so an idle crew alters the figures and nothing more.',
+    ),
+    (
+      u'A holdback from two years ago was released this year. Is this year active?',
+      u'Usually not. The money was earned when the boarding was finished, so it belongs to that earlier year and the release only clears a receivable.',
+    ),
+    (
+      u'What if the holdback came in with interest on top?',
+      u'The interest is income in the year it is credited, however small, and that year is quoted at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+    (
+      u'I hang board on wages for a bigger sub now. Does my company file?',
+      u'It files until it is dissolved. Your own wages are personal income and have no place on the company’s return.',
+    ),
+    (
+      u'There is board and compound sitting in the yard. Is that income?',
+      u'No. Stock is stock until it is installed and billed, or sold to somebody else. Holding it reports nothing.',
+    ),
+    (
+      u'We took one patching call for a few hundred dollars. Nil or not?',
+      u'Not nil. A patch invoiced is revenue in that year whatever the amount, so that year is prepared as an ordinary return.',
+    ),
+    (
+      u'A lien claim settled for more than we had on the books. What happens?',
+      u'The difference is income in the year it settled, and that year leaves this fee.',
+    ),
+    (
+      u'The panel lift and the van went last spring. Which return shows it?',
+      u'The return for the year they left. What they fetched is compared with the cost still unclaimed on them, and the difference falls into that year.',
+    ),
+    (
+      u'Five years have gone by unfiled. What is involved?',
+      u'One return per year, five of them, worked from the oldest forward so each year’s holdback position opens the next. Every still year is $300.00 plus HST per tax year.',
+    ),
+    (
+      u'What order do things go in if we are closing the company?',
+      u'Holdbacks are collected or written off and the plant dealt with, then every open return goes in. Dissolution is last, and the closing return falls due six months after the final year end with a clearance certificate behind it.',
+    ),
+  ],
+ },
+
+ 'machine-shop-corporations': {
+  'name': 'Machine Shop Corporations',
+  'short': 'machine shop corporation',
+  'plural': 'machine shop corporations',
+  'kw': 'nil t2 for machine shop corporation',
+  'title': 'Machine Shop Corporation Nil T2 | Years With No Cutting',
+  'desc': 'A machine shop corporation owes a T2 for every year on the registry. Why a skid of scrap sold ends the nil year, and what a quiet year is priced at.',
+  'h1': 'Nil T2 Filing for Machine Shop Corporations',
+  'lede': u'Scrap is what usually catches a shop out. A skid of offcuts and swarf weighed in at the metal dealer is revenue in a year when not one part was cut. A year with no cutting and no scrap sold is $300.00 plus HST per tax year.',
+  'intro_h': 'Nil T2 Returns for Shops That Cut Nothing',
+  'intro': (
+    u'A shop can go a full year without taking a job and still put money through the books. Offcuts, swarf and failed parts accumulate whether or not anybody is cutting, and a skid weighed in at a metal dealer pays the company for them. Renting a mill or a lathe out by the hour to a neighbouring shop does the same thing. A year with nothing cut and nothing weighed in is $300.00 plus HST per tax year.',
+    u'The year is read against what moved rather than against whether the lights were on. Parts machined and invoiced, scrap or offcuts sold, machine time hired out, tooling or a fixture sold on, and a lathe, mill or machining centre disposed of are the things that end a quiet year. Material bought and still racked is not one of them, and neither is part-finished work sitting on the floor. Both GIFI schedules are drawn with the notes checklist and the shareholder schedule, and the return is transmitted electronically.',
+  ),
+  'notnil_h': 'Where a Missed Year Leaves a Machine Shop Corporation',
+  'notnil_boxes': [
+    (
+      u'A Cold Shop Still Reaches Its Year End',
+      u'Cutting nothing settles what the figures show. The year end arrives on its own schedule and keeps arriving until dissolution.',
+    ),
+    (
+      u'Scrap Pays Without Anyone Working',
+      u'Swarf and offcuts have a price per pound. Weighing a skid in is a sale, and it lands in whatever year the dealer paid for it.',
+    ),
+    (
+      u'Customer Approvals Get Audited',
+      u'A shop holding an approval with an aerospace or automotive customer is a shop whose paperwork gets looked at, filings included.',
+    ),
+    (
+      u'A Machining Centre Is Serious Money',
+      u'A CNC centre, a surface grinder and a tool and cutter grinder carry real value, and their disposal has to fall in the right year.',
+    ),
+  ],
+  'notnil_text': (
+    u'Machine shops are often kept registered because the customer approvals and the quality registration are held in the company name and are slow to rebuild. That is a sound reason to keep it, and it does not hold off a year end.',
+    u'A year with nothing machined and no scrap weighed in is $300.00 plus HST per tax year. Unfiled years are prepared from the earliest so that the material on hand and the plant reconcile from one year to the next.',
+  ),
+  'sched_h': 'Schedules Behind a Machine Shop Corporation Return',
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Required',
+      u'Bar stock and plate on the racks, part-finished work on the floor, the lathes and machining centres, tooling and fixtures, with the issued shares and any balance owed to or by the owner.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Required',
+      u'Machining revenue and scrap proceeds both at nil, against material and labour at nil.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Required',
+      u'A short declaration of who assembled the figures and how they were arrived at.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Required',
+      u'Each shareholder at 10 per cent or above, in a shop generally the toolmaker who opened it.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First return only',
+      u'Accompanies the first return and is not filed again afterwards.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      u'For as long as the plant is held',
+      u'A machining centre, a manual lathe, a grinder and a compressor are all depreciable property while the company owns them.',
+    ),
+  ],
+  'sched_note': u'Source: what the Canada Revenue Agency requires a T2 to include, set against a machine shop that cut nothing all year. Reviewed 30 November 2026.',
+  'sched_boxes': [
+    (
+      u'Scrap Weighed In Is a Sale',
+      u'Offcuts and swarf sold to a dealer are proceeds in the year the dealer paid, and that year stops being a nil one however cold the shop was.',
+    ),
+    (
+      u'Part-Finished Work Is Not Revenue Yet',
+      u'A job half machined and sitting on the floor at the year end is work in process on the balance sheet. It becomes revenue when it ships and is invoiced.',
+    ),
+    (
+      u'Hiring Out Machine Time Counts',
+      u'Letting another shop run its own work on your mill for an hourly rate is revenue, whether or not your own people touched the part.',
+    ),
+  ],
+  'chk_yes': [
+    u'No part was machined or invoiced by the corporation',
+    u'No scrap, swarf or offcuts were weighed in or sold',
+    u'No machine time was hired out to anybody',
+    u'No lathe, mill, grinder, tooling or fixture of its was sold',
+    u'Not a dollar of interest was credited to any account in its name',
+  ],
+  'chk_no': [
+    u'A part was cut, finished or inspected for a fee',
+    u'A skid of scrap or offcuts was sold to a dealer',
+    u'A mill, a lathe or machine time was hired out by the hour',
+    u'Bar stock or plate was sold on to another shop',
+    u'A machining centre, grinder or set of tooling was disposed of',
+  ],
+  'chk_both': [
+    u'A cold year still ends in a filed return',
+    u'A signed T183CORP comes before any transmission',
+    u'Schedule 50 carries each holder at a tenth or more',
+    u'Quality registrations and customer approvals renew separately',
+    u'No dissolution proceeds without a clearance certificate',
+  ],
+  'why_h': 'Why Machine Shop Corporations Come Here',
+  'why': [
+    (
+      u'The Year the Spindles Never Turned',
+      u'A year contracting into somebody else’s shop, a year holding the company for its approvals, a year with the machines under covers.',
+    ),
+    (
+      u'Scrap and Machine Time Are Checked First',
+      u'Those two are the usual reason one of these years is not nil, so both are looked for before a figure is given.',
+    ),
+    (
+      u'One Amount for a Cold Year',
+      u'Nothing cut and no scrap sold comes to $300.00 plus HST per tax year.',
+    ),
+    (
+      u'Trading Years Are Done in Full',
+      u'Machine a part, weigh in a skid or hire out a mill and that year is prepared as an ordinary return at the higher fee.',
+    ),
+  ],
+  'strip': [
+    (
+      u'Spindles Idle, Year End Arriving',
+      u'Covered machines do not delay a year end.',
+    ),
+    (
+      u'From the Oldest Year Forward',
+      u'Stock and plant only tie together in order.',
+    ),
+    (
+      u'Authorised On Screen',
+      u'Nothing to print and nothing to post.',
+    ),
+  ],
+  'svc_h': 'What a Machine Shop Corporation Often Needs Too',
+  'proc_h': 'How a Machine Shop Corporation Files a Cold Year',
+  'proc_lede': u'Four steps, and the scrap dealer’s receipts are checked at the start.',
+  'proc_note': u'Scrap tickets and machine hire need attention:',
+  'steps': [
+    (
+      u'Check the Scrap Tickets',
+      u'Dealer receipts for the year are read first, because a single skid weighed in puts revenue in the year and takes it out of this fee.',
+    ),
+    (
+      u'Value the Stock and the Plant',
+      u'Bar, plate and part-finished work stay on the balance sheet. A machine or a set of tooling sold belongs to its own year, priced as a full return.',
+    ),
+    (
+      u'Put the Return Together',
+      u'Schedule 8 for the machines, the two GIFI schedules for the figures, the notes checklist, the shareholder schedule, and Schedule 24 on an opening return.',
+    ),
+    (
+      u'Sign Off Year by Year and Send',
+      u'Each year is authorised on its own and then transmitted. The Agency confirms inside 3 business days.',
+    ),
+  ],
+  'price_h': 'The Price of a Machine Shop Corporation Nil Return',
+  'price_eyebrow': 'The Same Amount Each Year',
+  'price_text': u'Nothing machined and no scrap weighed in puts the year at $300.00 plus HST per tax year. The CRA confirmation reaches you by email within 3 business days; before that, a registered EFILE electronic filer transmits the return; before that, the T183CORP package comes to you for secure e-signing; before that, the return is built as the T2 with the GIFI schedules where required, Schedule 50 and Schedule 24 on a first filing; and before any of it, a CPA reads the figures and the scrap tickets. A rejected first transmission is corrected and sent again at no extra charge. Cut a part, weigh in a skid or hire out machine time, and that year goes to gondaliyacpa.ca at $350.00 plus HST per year.',
+  'geo_h': 'Machine Shop Corporations Filed in Every Province',
+  'cta_h': 'File the Years Nothing Was Cut',
+  'faq': [
+    (
+      u'The shop was shut all year. Is a return still required?',
+      u'Yes, while the company remains registered. Idle machines settle what the figures say and leave the obligation to file exactly where it was.',
+    ),
+    (
+      u'We weighed in a skid of swarf for a few hundred dollars. Still nil?',
+      u'No. Scrap sold is proceeds in that year whatever it came to, so the year is drawn up as an ordinary corporate return instead.',
+    ),
+    (
+      u'There is bar stock on the racks we never touched. Is that income?',
+      u'No. Material sits on the balance sheet as stock and reports nothing until it is machined and invoiced, or sold on.',
+    ),
+    (
+      u'A job was half finished at the year end. How is it reported?',
+      u'As work in process on the balance sheet. It becomes revenue in the year the part ships and the invoice goes out.',
+    ),
+    (
+      u'I run a mill for another shop on wages now. Does my company file?',
+      u'Yes, right up to dissolution. What you earn on somebody else’s payroll belongs on your personal return rather than the company’s.',
+    ),
+    (
+      u'We let a neighbour run parts on our lathe for an hourly rate. Nil?',
+      u'Not nil. Hiring out machine time is revenue even though your own people never touched the work.',
+    ),
+    (
+      u'The machining centre was sold in March. Which return carries it?',
+      u'Whichever year the sale fell in. What the machine fetched is weighed against the cost remaining unclaimed on it.',
+    ),
+    (
+      u'Tooling and fixtures went with the machine. Does that matter?',
+      u'They are part of the same disposal and are reported in the same year, which is priced as a full return.',
+    ),
+    (
+      u'Six years are outstanding. How does that work?',
+      u'Six years means six returns, prepared in date order because the stock and the plant figures have to carry through. A cold year is $300.00 plus HST per tax year.',
+    ),
+    (
+      u'What has to happen before we can wind the company up?',
+      u'The machines and the material are disposed of, then every outstanding return is filed. Only after that is the company dissolved, and the closing return is due six months from the last year end.',
+    ),
+  ],
+ },
+ 'wholesale-corporations': {
+  'name': 'Wholesale Corporations',
+  'short': 'wholesale corporation',
+  'plural': 'wholesale corporations',
+  'kw': 'nil t2 for wholesale corporation',
+  'title': 'Wholesale Corporation Nil T2 | Years With No Sales',
+  'desc': 'Every year a wholesale corporation stays registered needs its own T2. Why a supplier rebate arriving late ends the nil year, and the cost per year.',
+  'h1': 'Nil T2 Filing for Wholesale Corporations',
+  'lede': u'Supplier money is the thing to look for. A volume allowance or a rebate agreed on purchases already made can turn up long after the last case went out the door. Where that happens the year stops being a nil one. A year with no sales and no supplier settlement is $300.00 plus HST per tax year.',
+  'intro_h': 'Nil T2 Filing When a Distributor Stops Shipping',
+  'intro': (
+    u'A distributor that stops selling does not stop being owed things. Volume allowances, co-operative advertising money and rebates are settled on purchases already made, and a supplier can pay them a year or more after the warehouse went quiet. Those amounts belong to whichever year earned them, which is why a distributor’s empty year so often proves to be an active one after all. A year with no sales and nothing from a supplier is $300.00 plus HST per tax year.',
+    u'Everything else about the year is read the same way. Cases shipped and invoiced, stock cleared out to another distributor, a rebate or allowance settled, duty recovered on a customs adjustment, and racking or a forklift sold are the entries that end a quiet year. Stock sitting in the warehouse is not, and neither is stock written down because it will not sell. The return carries both GIFI schedules, the notes checklist and the shareholder schedule, and it is filed electronically.',
+  ),
+  'notnil_h': 'What an Unfiled Year Costs a Wholesale Corporation',
+  'notnil_boxes': [
+    (
+      u'An Empty Warehouse Still Hits Year Ends',
+      u'Shipping nothing decides the figures and nothing else. Year ends keep coming round until the company is wound up.',
+    ),
+    (
+      u'Supplier Money Lands Late',
+      u'A rebate on purchases made two years ago can be settled this year, and working out which year earned it is the whole job.',
+    ),
+    (
+      u'Suppliers and Lenders Look at the Record',
+      u'A distribution agreement being renewed, or a line of credit being reviewed, is where an unfiled year surfaces.',
+    ),
+    (
+      u'Racking and Forklifts Are Assets',
+      u'Pallet racking, a forklift and a pallet wrapper carry value, and their disposal has to be reported in the right year.',
+    ),
+  ],
+  'notnil_text': (
+    u'Wholesalers are often kept registered because the distribution rights and the supplier account numbers belong to the company and are hard to get back once released. Keeping it is reasonable, and it does not postpone a year end.',
+    u'Where nothing shipped, no stock was cleared and no supplier settled anything, the year costs $300.00 plus HST per tax year. Catching up runs from the earliest year forward, so the closing stock of one year opens the next.',
+  ),
+  'sched_h': 'Schedules a Wholesale Corporation Files',
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Required',
+      u'Stock still in the warehouse, rebates and allowances receivable, racking and the forklift, alongside the issued shares and the shareholder account.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Required',
+      u'Sales and rebate income both at nil, against cost of goods and warehouse costs at nil.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Required',
+      u'The preparer is identified here, along with the footing the figures rest on.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Required',
+      u'Holders of 10 per cent or more, normally whoever the distribution rights sit with.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First return only',
+      u'Filed once, with the opening return.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      u'While the equipment is owned',
+      u'Pallet racking, a forklift, a wrapper and warehouse shelving are depreciable property for as long as they are held.',
+    ),
+  ],
+  'sched_note': u'Source: the Agency’s published requirements for the make-up of a T2, applied to a distributor with no sales in the year. Reviewed 30 November 2026.',
+  'sched_boxes': [
+    (
+      u'A Rebate Settled Is Income',
+      u'A volume allowance or co-operative advertising credit agreed with a supplier is revenue in the year it is earned, and that year is not nil.',
+    ),
+    (
+      u'Unsold Stock Reports Nothing',
+      u'Cases on the shelf are inventory on the balance sheet. They produce no revenue until they are shipped and invoiced, or sold to another distributor.',
+    ),
+    (
+      u'Writing Stock Down Is Not a Sale',
+      u'Reducing the carrying value of stock that will not move changes the balance sheet. It is not revenue and it does not make the year active.',
+    ),
+  ],
+  'chk_yes': [
+    u'No goods were shipped or invoiced by the corporation',
+    u'No rebate, allowance or supplier credit was settled',
+    u'No stock was cleared out to another distributor',
+    u'No racking, forklift or shelving of its was sold',
+    u'No bank or supplier account of its earned interest in the year',
+  ],
+  'chk_no': [
+    u'A case, a pallet or a container was sold and invoiced',
+    u'A volume allowance or rebate was agreed or received',
+    u'Old stock was cleared to another distributor for money',
+    u'Duty or tax was recovered on a customs adjustment',
+    u'The forklift, the racking or the wrapper was sold',
+  ],
+  'chk_both': [
+    u'A year with no sales still ends in a return',
+    u'Every transmission follows a signed T183CORP',
+    u'Schedule 50 shows each holder at a tenth or more',
+    u'Import accounts and distribution rights renew on their own terms',
+    u'A clearance certificate comes before dissolution',
+  ],
+  'why_h': 'Why Wholesale Corporations Choose This',
+  'why': [
+    (
+      u'The Year Nothing Shipped',
+      u'A year with the distribution rights held and the warehouse sublet, a year selling through a different company, a year waiting on a supplier.',
+    ),
+    (
+      u'Supplier Settlements Are Traced First',
+      u'A late rebate is the common reason one of these years is not nil, so the supplier statements are read before a price is quoted.',
+    ),
+    (
+      u'A Flat Figure for a Year With No Sales',
+      u'Nothing shipped and nothing settled with a supplier is $300.00 plus HST per tax year.',
+    ),
+    (
+      u'Selling Years Are Prepared in Full',
+      u'Where a case shipped, stock moved or a rebate landed, the year is written up in full at the higher fee.',
+    ),
+  ],
+  'strip': [
+    (
+      u'Shelves Full, Year End Due',
+      u'Unsold stock does not hold back a year end.',
+    ),
+    (
+      u'Earliest Year First',
+      u'Stock figures only agree in sequence.',
+    ),
+    (
+      u'E-Signed and Gone',
+      u'The whole authorisation happens in a browser.',
+    ),
+  ],
+  'svc_h': 'What a Wholesale Corporation Commonly Needs Alongside',
+  'proc_h': 'How a Wholesale Corporation Files a Year With No Sales',
+  'proc_lede': u'Four steps, and the supplier statements are read before anything else.',
+  'proc_note': u'Rebates, allowances and customs adjustments need care:',
+  'steps': [
+    (
+      u'Read the Supplier Statements',
+      u'Allowances and rebates are traced to the purchases that earned them, because that is the year they belong in and it decides the price.',
+    ),
+    (
+      u'Count the Stock and the Equipment',
+      u'Unsold cases stay on the balance sheet and a write-down is not a sale. Racking or a forklift disposed of belongs to its year, priced as a full return.',
+    ),
+    (
+      u'Build the Return',
+      u'The balance sheet schedule with the income statement schedule, the notes checklist, Schedule 50, Schedule 8 for the racking and the forklift, and Schedule 24 where the return is a first one.',
+    ),
+    (
+      u'Authorise and Transmit Each Year',
+      u'A separate authorisation for every year, then transmission. Confirmation comes back within 3 business days.',
+    ),
+  ],
+  'price_h': 'What a Wholesale Corporation Nil Return Costs',
+  'price_eyebrow': 'One Figure, Every Year',
+  'price_text': u'No sales and nothing settled with a supplier puts the year at $300.00 plus HST per tax year. Included: a CPA reading the figures and the supplier statements; the T2 itself with Schedule 50, the GIFI schedules where required and Schedule 24 on a first return; the T183CORP package for secure e-signing; transmission by a registered EFILE electronic filer; one corrected transmission where the Agency rejects the first; and the CRA confirmation by email within 3 business days. Ship goods, clear stock or settle a rebate and that year is prepared at gondaliyacpa.ca, at $350.00 plus HST per year.',
+  'geo_h': 'Wholesale Corporations Filed Coast to Coast',
+  'cta_h': 'File the Years Nothing Shipped',
+  'faq': [
+    (
+      u'The warehouse sat empty all year. Does the company file?',
+      u'Yes. The obligation runs with the registration, not with the trading, so an empty warehouse changes the figures and nothing else.',
+    ),
+    (
+      u'A supplier paid us a rebate on purchases from two years ago. Is this year nil?',
+      u'Not if the rebate was earned this year. Which year earned it is the question, and where it is this year the year is prepared at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+    (
+      u'There is stock on the shelves we could not sell. Is that income?',
+      u'No. Unsold stock is inventory on the balance sheet and reports no revenue at all.',
+    ),
+    (
+      u'We wrote the stock down because it is obsolete. Does that end the nil year?',
+      u'A write-down changes the balance sheet rather than putting revenue in the year, so on its own it does not.',
+    ),
+    (
+      u'Old stock went to another distributor for whatever they would pay. Nil?',
+      u'Not nil. That is a sale in the year it happened, however far below cost the price was.',
+    ),
+    (
+      u'We recovered duty on a customs adjustment. Where does that land?',
+      u'In the year the adjustment was settled, and it takes that year out of this fee.',
+    ),
+    (
+      u'I sell the same lines through a new company now. Does the old one file?',
+      u'Until it is dissolved, yes, and the new company’s sales appear only on the new company’s return.',
+    ),
+    (
+      u'The forklift and the racking were sold with the lease. Which year?',
+      u'The year they were sold. The proceeds are matched against the cost not yet claimed on them.',
+    ),
+    (
+      u'Three years are unfiled. What does catching up involve?',
+      u'Three returns, each authorised on its own, beginning with the earliest so the closing stock of one becomes the opening stock of the next. A year with no sales is $300.00 plus HST per tax year.',
+    ),
+    (
+      u'What is the order for closing the company down?',
+      u'Stock and equipment first, supplier accounts settled next, then the outstanding returns. The dissolution follows, and the Agency wants a clearance certificate before it will release the company.',
+    ),
+  ],
+ },
+
+ 'mortgage-brokerage-corporations': {
+  'name': 'Mortgage Brokerage Corporations',
+  'short': 'mortgage brokerage corporation',
+  'plural': 'mortgage brokerage corporations',
+  'kw': 'nil t2 for mortgage brokerage corporation',
+  'title': 'Mortgage Brokerage Nil T2 | Years With No Deals Placed',
+  'desc': 'A brokerage corporation owes a return for each year it keeps its licence. Why a trailer commission ends the nil year, and what a quiet year costs.',
+  'h1': 'Nil T2 Filing for Mortgage Brokerage Corporations',
+  'lede': u'Trailer money is the trap. A renewal commission on a mortgage placed three years ago can arrive in a year with no deals at all, and it is revenue when it does. A year with no commission of any kind is $300.00 plus HST per tax year.',
+  'intro_h': 'Nil T2 Returns for Brokerages Between Deals',
+  'intro': (
+    u'A brokerage can place nothing for a year and still be paid. Many lender agreements carry a trailing or renewal commission, so a file closed years ago keeps paying the corporation that placed it for as long as the borrower stays. That payment is revenue in the year it is earned, and it is the single most common reason a broker’s quiet year turns out not to be a nil one. A year with no commission at all is $300.00 plus HST per tax year.',
+    u'What the year is read against is money earned rather than deals written. A commission on a new placement, a trailer or renewal payment, a referral fee passed on from another brokerage, a volume bonus settled by a lender, and interest credited on a trust or operating balance all end a quiet year. A licence held but unused does not, and neither does an errors-and-omissions premium paid out. The shareholder schedule, the notes checklist and both GIFI schedules are prepared and the return goes in electronically.',
+  ),
+  'notnil_h': 'Where a Missed Year Leaves a Mortgage Brokerage Corporation',
+  'notnil_boxes': [
+    (
+      u'No Deals Does Not Mean No Year End',
+      u'Placing nothing settles the figures on the return. The year end arrives regardless and keeps arriving until the company is dissolved.',
+    ),
+    (
+      u'Trailers Arrive Years Later',
+      u'A renewal commission on an old file can land in a year with no activity in it, and that payment is what decides whether the year is nil.',
+    ),
+    (
+      u'The Regulator and the Lenders Audit',
+      u'A brokerage licence renewal, or a lender reviewing its agreement, is where an unfiled year is likely to be raised.',
+    ),
+    (
+      u'A Book of Business Has Value',
+      u'A client list or a book sold or transferred to another brokerage is a disposal, and it belongs in the year it happened.',
+    ),
+  ],
+  'notnil_text': (
+    u'Brokerage corporations are often kept registered because the lender agreements and the licence history sit with the company, and rebuilding either takes time. That is a fair reason to keep it and it does not defer a year end.',
+    u'A year with no commission, no trailer and no referral fee is $300.00 plus HST per tax year. Unfiled years are done oldest first so that commissions receivable agree from each year into the next.',
+  ),
+  'sched_h': 'Schedules a Mortgage Brokerage Corporation Has to File',
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Required',
+      u'Commissions and trailers still receivable, the client book if it is carried, office equipment, the issued shares and any loan standing between company and broker.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Required',
+      u'Commission and trailer income both at nil, against brokerage and office costs at nil.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Required',
+      u'States the person behind the figures and the footing they were drawn on.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Required',
+      u'Each holder of a tenth of the shares or more, usually the broker the licence follows.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First return only',
+      u'Goes in with the opening return and is not repeated.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      u'While the assets are held',
+      u'Office furniture, computers and a purchased client book are depreciable property for as long as the company holds them.',
+    ),
+  ],
+  'sched_note': u'Source: Canada Revenue Agency requirements for what accompanies a T2, read against a brokerage that placed nothing in the year. Reviewed 30 November 2026.',
+  'sched_boxes': [
+    (
+      u'A Trailer Payment Is Commission Income',
+      u'A renewal or trailing commission is earned by the corporation that placed the file, and the year it is earned in is not a nil year.',
+    ),
+    (
+      u'Holding a Licence Reports Nothing',
+      u'A brokerage licence kept current without a single deal written puts no revenue in the year. The licence fee is a cost, not income.',
+    ),
+    (
+      u'Trust Money Is Not the Company’s Income',
+      u'Funds held on behalf of others are not revenue. Interest credited to the corporation on any balance it holds is, however small.',
+    ),
+  ],
+  'chk_yes': [
+    u'No mortgage was placed or arranged by the corporation',
+    u'No trailer or renewal commission reached it',
+    u'No referral fee came in from another brokerage',
+    u'No client book, list or file was sold or transferred',
+    u'No interest arrived on any balance standing in its name',
+  ],
+  'chk_no': [
+    u'A commission was earned on a placement of any size',
+    u'A trailer or renewal payment arrived from a lender',
+    u'A referral fee was received from another brokerage',
+    u'A volume bonus or lender incentive was settled',
+    u'The client book or a block of files was sold on',
+  ],
+  'chk_both': [
+    u'A year with no deals still ends in a filed return',
+    u'No return is transmitted without a signed T183CORP',
+    u'Schedule 50 lists every holder at a tenth or more',
+    u'The brokerage licence and the E and O cover renew separately',
+    u'Dissolution follows a clearance certificate, not the other way round',
+  ],
+  'why_h': 'Why Mortgage Brokerage Corporations Come Here',
+  'why': [
+    (
+      u'The Year No File Was Placed',
+      u'A year broking under another brokerage, a year with the licence parked, a year living on a salary somewhere else.',
+    ),
+    (
+      u'Trailers Are the First Thing Checked',
+      u'A renewal commission is the usual reason one of these years is not nil, so lender statements are read before any figure is quoted.',
+    ),
+    (
+      u'A Set Amount for a Year With No Commission',
+      u'No placement, no trailer and no referral fee is $300.00 plus HST per tax year.',
+    ),
+    (
+      u'Earning Years Get the Full Treatment',
+      u'Take a commission of any kind and that year is drawn as an ordinary corporate return at the higher fee.',
+    ),
+  ],
+  'strip': [
+    (
+      u'Licence Parked, Year End Live',
+      u'A dormant licence does not pause a year end.',
+    ),
+    (
+      u'Oldest Year Leads',
+      u'Receivables reconcile only in sequence.',
+    ),
+    (
+      u'Signed Without Paper',
+      u'Authorisation happens entirely on screen.',
+    ),
+  ],
+  'svc_h': 'What a Mortgage Brokerage Corporation Often Needs Too',
+  'proc_h': 'How a Mortgage Brokerage Corporation Files a Quiet Year',
+  'proc_lede': u'Four steps, and the lender statements are read at the very start.',
+  'proc_note': u'Trailers and referral fees need tracing:',
+  'steps': [
+    (
+      u'Read Every Lender Statement',
+      u'Each lender is checked for a trailer or renewal payment in the year, because one of those puts commission income in it and ends this fee.',
+    ),
+    (
+      u'Settle the Receivables and the Book',
+      u'Commissions still owed stay on the balance sheet. A client book sold or transferred belongs to its own year, priced as a full return.',
+    ),
+    (
+      u'Draw Up the Return',
+      u'The two figure schedules, the notes checklist, Schedule 50, Schedule 8 where assets are carried, and Schedule 24 on an opening return.',
+    ),
+    (
+      u'Authorise Year by Year and File',
+      u'Every year authorised separately, then transmitted. The Agency confirms within 3 business days.',
+    ),
+  ],
+  'price_h': 'The Price of a Mortgage Brokerage Nil Return',
+  'price_eyebrow': 'A Fixed Amount Per Year',
+  'price_text': u'No placement, no trailer and no referral fee settles the year at $300.00 plus HST per tax year. The fee takes in a CPA reading the figures and the lender statements, the return drawn as the T2 with Schedule 50, Schedule 24 on a first return and the GIFI schedules where they are required, the T183CORP package sent to you for secure e-signing, transmission by a registered EFILE electronic filer, a corrected transmission at no charge if the first is rejected, and the CRA confirmation emailed inside 3 business days. Earn a commission, take a trailer or sell the book, and that year belongs at gondaliyacpa.ca at $350.00 plus HST per year.',
+  'geo_h': 'Mortgage Brokerage Corporations Filed Nationwide',
+  'cta_h': 'File the Years No Deal Was Placed',
+  'faq': [
+    (
+      u'I placed no mortgages all year. Does the company still file?',
+      u'It does, while it stays on the registry. Writing no business decides the figures and leaves the filing obligation untouched.',
+    ),
+    (
+      u'A lender paid a renewal commission on an old file. Is the year nil?',
+      u'It is not. A trailer is commission income in the year it is earned, so that year is quoted as an ordinary corporate return instead.',
+    ),
+    (
+      u'I hold the licence but broker under another brokerage now. What then?',
+      u'Your company files until it is dissolved. Commission earned through the other brokerage appears on whichever company earned it.',
+    ),
+    (
+      u'We paid the licence fee and the E and O premium and earned nothing. Nil?',
+      u'Those are costs rather than income. A year with costs and no revenue is not a nil year though, so it is prepared as a return with a loss at the higher fee.',
+    ),
+    (
+      u'A referral fee came in from another brokerage. Does that count?',
+      u'Yes. A referral fee received is revenue in the year it arrived, whatever its size.',
+    ),
+    (
+      u'Does money held on behalf of a client count as our income?',
+      u'No. Funds held for others are not the corporation’s revenue. Interest credited to the corporation itself is, however.',
+    ),
+    (
+      u'We sold our book of business to another brokerage. Which year reports it?',
+      u'The year of the sale, as a disposal, and that year is prepared as a full corporate return.',
+    ),
+    (
+      u'A lender settled a volume bonus after we stopped trading. Where does it go?',
+      u'Into the year it was earned. If that is a year you were treating as nil, the year is no longer nil.',
+    ),
+    (
+      u'Four years are unfiled. What is the process?',
+      u'Four separate returns, authorised one at a time. Any year without a commission in it is $300.00 plus HST per tax year.',
+    ),
+    (
+      u'What is the order if we are closing the brokerage corporation?',
+      u'Receivables and the client book come first, then the outstanding returns. Dissolution is last of all, and clearance has to be obtained before it can complete.',
+    ),
+  ],
+ },
+ 'franchise-corporations': {
+  'name': 'Franchise Corporations',
+  'short': 'franchise corporation',
+  'plural': 'franchise corporations',
+  'kw': 'nil t2 for franchise corporation',
+  'title': 'Franchise Corporation Nil T2 | Years After the Outlet Closed',
+  'desc': 'A franchisee corporation owes a T2 for every year it outlives the outlet. Why royalties paid after the outlet closed stop the year being nil, and what each year costs.',
+  'h1': 'Nil T2 Filing for Franchise Corporations',
+  'lede': u'The agreement usually outlives the outlet. Royalties and advertising fund contributions can stay payable after the doors shut, and a year with money going out is not a year in which nothing moved. A genuinely still year is $300.00 plus HST per tax year.',
+  'intro_h': 'Nil T2 Filing After a Franchise Outlet Closes',
+  'intro': (
+    u'Closing an outlet and ending a franchise agreement are two different events, and they rarely happen in the same month. A franchisee that has stopped serving customers can still owe royalties, a contribution to the advertising fund or a minimum fee under a term that runs for years yet. That matters for filing because a year in which money moved out is not a year in which nothing moved, so it is not a nil year even with no sales in it.',
+    u'The distinction decides the price. A year with no sales and no payments either way is $300.00 plus HST per tax year. A year with royalties or fund contributions going out and no revenue coming in is a return with a loss in it, which is prepared as an ordinary return. What also ends a still year: a transfer or renewal fee, a rebate from the franchisor, equipment sold back or on, and a territory right assigned. Both GIFI schedules go in with the notes checklist and the shareholder schedule.',
+  ),
+  'notnil_h': 'Where an Unfiled Year Leaves a Franchise Corporation',
+  'notnil_boxes': [
+    (
+      u'The Doors Shut, the Term Runs On',
+      u'An outlet can be closed for years while the agreement is still in force, and the corporation meets a year end in every one of them.',
+    ),
+    (
+      u'Money Going Out Still Counts as Movement',
+      u'Royalties and fund contributions paid in a year with no sales make that year a loss year rather than a nil one.',
+    ),
+    (
+      u'The Franchisor Checks Before It Consents',
+      u'A franchisor asked to consent to a transfer, or to release an indemnity, is where unfiled years get noticed.',
+    ),
+    (
+      u'The Franchise Right Is Itself Property',
+      u'What was paid for the franchise is property of the corporation, and what becomes of it has to be reported in the right year.',
+    ),
+  ],
+  'notnil_text': (
+    u'Franchise corporations are often kept registered because the agreement, the indemnities and sometimes a territory right are all in the company name and cannot be walked away from. Keeping it is sensible and it does not stop a year end.',
+    u'A year with no sales and nothing paid under the agreement is $300.00 plus HST per tax year. Open years are filed oldest first so the franchise right and any balance owing carry forward correctly.',
+  ),
+  'sched_h': 'Schedules a Franchise Corporation Files',
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Required',
+      u'What was paid for the franchise right, equipment and fit-out still owned, royalties still owing, the issued shares and the owner’s account.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Required',
+      u'Sales at nil, with royalties and fund contributions shown where any were paid in the year.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Required',
+      u'Identifies whoever drew the figures up and the footing they used.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Required',
+      u'Anyone with 10 per cent or more of the shares, typically the person who signed the agreement and the indemnity.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First return only',
+      u'Accompanies the opening return and is filed once.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      u'While the right and the fit-out are held',
+      u'What was paid for the franchise right, together with equipment and leasehold improvements, is depreciable property while the company holds it.',
+    ),
+  ],
+  'sched_note': u'Source: the schedules the Agency expects to accompany a T2, applied to a franchisee whose outlet did not trade. Reviewed 30 November 2026.',
+  'sched_boxes': [
+    (
+      u'Royalties Paid Make It a Loss Year',
+      u'A year with contributions going out and no sales coming in is not nil. It is a year with a loss in it, and it is prepared as an ordinary return.',
+    ),
+    (
+      u'A Transfer or Renewal Fee Is an Event',
+      u'A fee charged on transferring or renewing the franchise falls into the year it was charged and has to be reported there.',
+    ),
+    (
+      u'The Franchise Right Does Not Vanish',
+      u'What was paid for the right stays on the balance sheet until the agreement ends or the right is sold, and it is written down over time rather than at once.',
+    ),
+  ],
+  'chk_yes': [
+    u'The outlet made no sales at all in the year',
+    u'No royalty, minimum fee or fund contribution was paid',
+    u'No transfer, renewal or assignment fee was charged',
+    u'No equipment, fit-out or territory right was sold or assigned',
+    u'No interest was credited to any account the corporation holds',
+  ],
+  'chk_no': [
+    u'Sales of any amount went through the outlet',
+    u'A royalty or advertising fund contribution was paid out',
+    u'A transfer, renewal or assignment fee changed hands',
+    u'A rebate or allowance came back from the franchisor',
+    u'Equipment, the fit-out or a territory right was disposed of',
+  ],
+  'chk_both': [
+    u'A closed outlet still reaches a year end every year',
+    u'Nothing is transmitted before the T183CORP is signed',
+    u'Schedule 50 carries a line for each tenth of the shares',
+    u'The agreement, the indemnities and the lease run on their own terms',
+    u'Clearance comes before the company can be dissolved',
+  ],
+  'why_h': 'Why Franchise Corporations Choose This',
+  'why': [
+    (
+      u'The Year the Outlet Was Dark',
+      u'A year after the doors shut with the agreement still running, a year waiting on the franchisor to consent, a year holding a territory.',
+    ),
+    (
+      u'The Agreement Is Read Before a Price',
+      u'Whether anything was still payable under the term is what decides nil against loss, so the agreement is checked before any figure is quoted.',
+    ),
+    (
+      u'One Amount for a Year With No Movement',
+      u'No sales and nothing paid under the agreement comes to $300.00 plus HST per tax year.',
+    ),
+    (
+      u'Loss Years Are Prepared Properly',
+      u'Royalties paid with no sales is a loss year, and it is drawn as an ordinary corporate return at the higher fee.',
+    ),
+  ],
+  'strip': [
+    (
+      u'Outlet Closed, Term Running',
+      u'A shut outlet does not end the agreement or the year.',
+    ),
+    (
+      u'Earliest Open Year First',
+      u'Balances only carry forward in order.',
+    ),
+    (
+      u'Authorised in a Browser',
+      u'No printing and nothing in the post.',
+    ),
+  ],
+  'svc_h': 'What a Franchise Corporation Commonly Needs Alongside',
+  'proc_h': 'How a Franchise Corporation Files a Year With No Trading',
+  'proc_lede': u'Four steps, and the agreement is read before the year is priced.',
+  'proc_note': u'Royalties and fund contributions decide nil against loss:',
+  'steps': [
+    (
+      u'Read What Was Still Payable',
+      u'The agreement and the bank statements are checked for royalties, minimum fees and fund contributions, because a payment out makes the year a loss year.',
+    ),
+    (
+      u'Place the Right and the Fit-Out',
+      u'What was paid for the franchise and the equipment stays on the balance sheet. Anything sold or assigned belongs to its year, priced as a full return.',
+    ),
+    (
+      u'Assemble the Return',
+      u'Schedule 100 with Schedule 125, the notes checklist and Schedule 50, plus Schedule 8 for the franchise right and the fit-out, and Schedule 24 if this is the first return.',
+    ),
+    (
+      u'Authorise Each Year and Transmit',
+      u'One authorisation per year, then the returns are sent. Confirmation arrives inside 3 business days.',
+    ),
+  ],
+  'price_h': 'What a Franchise Corporation Nil Return Costs',
+  'price_eyebrow': 'One Charge for Each Still Year',
+  'price_text': u'A year with no sales and nothing paid under the agreement is $300.00 plus HST per tax year. For that: a CPA reads the figures and the agreement to settle nil against loss; the return is drawn as the T2 with the GIFI schedules where required, Schedule 50 and Schedule 24 on a first filing; the T183CORP package reaches you for secure e-signing; a registered EFILE electronic filer transmits it; a rejected first transmission is corrected and resent for nothing; and the CRA confirmation arrives by email within 3 business days. Pay a royalty, take a rebate or trade at all, and that year is handled as a full corporate return instead.',
+  'geo_h': 'Franchise Corporations Filed Across Every Province',
+  'cta_h': 'File the Years the Outlet Was Closed',
+  'faq': [
+    (
+      u'The outlet closed two years ago. Does the company still file?',
+      u'It does, for every year it stays on the registry. Closing the outlet does not end the corporation or its year ends.',
+    ),
+    (
+      u'We still pay royalties under the term. Is the year nil?',
+      u'No. Money going out is movement, so that year is a loss year rather than a nil one and is prepared at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+    (
+      u'Nothing at all moved, in or out. Is that the $300.00 year?',
+      u'That is exactly the year this fee is for: no sales, no royalty, no fee and no interest, at $300.00 plus HST per tax year.',
+    ),
+    (
+      u'What happened to the money we paid for the franchise itself?',
+      u'It stays on the balance sheet as property of the corporation and is written down over time rather than deducted in one year.',
+    ),
+    (
+      u'The franchisor charged a transfer fee when we sold. Which year?',
+      u'The year it was charged. That year is reported as an ordinary return.',
+    ),
+    (
+      u'A rebate came back from the franchisor after we closed. Nil or not?',
+      u'Not nil. A rebate received is revenue in the year it arrived, however modest.',
+    ),
+    (
+      u'The fit-out and the equipment went back to the landlord. Does that report?',
+      u'It does, in the year it happened, as a disposal set against whatever cost had not yet been claimed.',
+    ),
+    (
+      u'We are still named on an indemnity. Does that change the filing?',
+      u'An indemnity is an obligation rather than income or expense, so on its own it does not change whether the year is nil.',
+    ),
+    (
+      u'Three years have gone unfiled since the outlet shut. What now?',
+      u'Three returns and three authorisations, oldest first. Any year with nothing moving is $300.00 plus HST per tax year, and any year with royalties paid is quoted as a return with a loss.',
+    ),
+    (
+      u'What has to happen before the corporation can be dissolved?',
+      u'The agreement is brought to an end and the right and fit-out dealt with before the outstanding returns go in. Dissolution is the final step, and it waits on a clearance certificate.',
+    ),
+  ],
+ },
 }
