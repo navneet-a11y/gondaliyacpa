@@ -388,7 +388,7 @@ POSTS = [
    ["Tax numbers", ["CRA business number", "GST/HST number if registered", "Payroll account if hiring"]],
    ["First deposit", ["Share subscription paid into the account", "Shareholder loan documented", "No personal spending from the account"]],
    ["After opening", ["Connect QuickBooks Online or Xero", "Set payment approval limits", "Reconcile every month"]]]},
- {"dir": "ontario-business-startup-cost", "id": None, "short": "ontario-startup-cost",
+ {"dir": "ontario-business-startup-cost", "id": 11618, "short": "ontario-startup-cost",
   "topic": "starting a business in Ontario", "pdf_title": "Ontario Business Start-Up",
   "why": ("Start-up costs mapped", "Government fees, licences, WSIB and CRA accounts listed before you file."),
   "info": [

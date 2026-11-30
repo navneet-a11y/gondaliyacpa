@@ -115,9 +115,9 @@
   "to": "EI employer premium rate is 2.28% up to $68,900 annually."
  },
  {
-  "kind": "fact",
+  "kind": "editor",
   "from": "Alt text: Table listing municipal licence types with sample fees for major cities including Toronto",
-  "to": "Alt text: Chart listing municipal licence types for major cities including Toronto"
+  "to": "Alt text suggestion: Chart listing municipal licence types for major cities including Toronto"
  },
  {
   "kind": "fact",
