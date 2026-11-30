@@ -14034,3 +14034,46 @@ same day.
   Sharad Gondaliya as one question rather than 19.
 - Whether the 38 count survives at all, given Appendix A's slugs cannot be built
   as written.
+
+### 2026-11-30, later the same day — the F6 pilot PUBLISHED on Navneet's instruction
+
+Navneet: *"share url after publishng"*. I had held the page for the two reasons
+above; that instruction is the decision, so it is live.
+
+**https://corpnilfilingfor300.ca/best/nil-t2-filing-services-in-canada/** —
+`nil_listicle` ID **2989**, `cnf_family` f6 (term_taxonomy_id 19), HTTP 200.
+
+Verified the batch-19 way: fetched the URL and byte-diffed the rendered module,
+`<div class="si-hero">` to the closing `</script>`, against the local build.
+**13,081 bytes both sides, IDENTICAL**, stylesheet present, no entity
+substitution, title and meta description as built, no FAQPage or HowTo in the
+output. `/best/` resolves, so plan line 313's rewrite slug is confirmed on the
+live site and the Appendix A root-slug reading is settled in practice as well as
+on paper. The page is alone in `nil_listicle-sitemap.xml`.
+
+**What publishing did not resolve.** Both held reasons stand and are now live
+facts rather than hypotheticals:
+
+1. The six competitor figures are the plan's own from lines 1568 and 1569, dated
+   September 20, 2026, and line 2217 wants them re-captured monthly. They are
+   **ten weeks old on a live page**. The page states its capture dates in the
+   stamp and in a per-row column, so nothing on it is untrue, but the re-capture
+   is owed now rather than before launch.
+2. The no-superlative title pattern has not been through Sharad Gondaliya's Rule
+   217 review. It is live as the de facto pattern for the other 37.
+
+**Inbound links, line 1528.** The line wants 3 inbound from `/pricing/` and
+`/compare/nil-t2-filing-vs-t2-short-filing/`, anchored on the listicle title.
+One is done: the comparison page (ID 2520) now carries it, inserted with an
+anchored `wp_replace_in_post` on the eight-conditions paragraph and verified
+live. **`/pricing/` is not done and was deliberately left alone** — it is an
+Elementor page, so its body is in `_elementor_data` rather than `post_content`
+and a `post_content` edit would not reach it. That link needs an Elementor edit
+or Navneet's call. Until it exists the page has one inbound link of the three.
+
+**A false alarm worth recording, because I nearly raised it.** `/pricing/`
+headlines **$339.00**, which reads against hard rule 9 at first glance. It is
+not a breach: the page shows $300.00, $39.00 HST and $339.00 total labelled
+"total per tax year, including HST", and the 2026 entry at line 238 of this file
+records the decision that the fee is $300.00 **plus** HST so the customer pays
+$339.00. Checked before saying anything. Nothing was changed on that page.
