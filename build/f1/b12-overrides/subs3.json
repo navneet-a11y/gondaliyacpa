@@ -1,0 +1,29 @@
+{
+"bookkeeping-corporations": [
+ ["It does, in the year of the sale, against the cost not yet claimed.", "It does. The computers were the company's, so selling them is a disposal reported in that year, set against whatever cost had not been claimed on them yet."]
+],
+"film-production-corporations": [
+ ["It does, in the year of the sale, against the cost not yet claimed.", "Yes. The package belonged to the company, and the sale falls in the year it went, netted off against the undepreciated cost of the kit."],
+ ["A year of that kind is billed at $300.00 plus HST per tax year.", "That is an ordinary post-wrap year, and it comes to $300.00 plus HST per tax year however long the credit audit has been dragging on."]
+],
+"physiotherapy-corporations": [
+ ["It does, in the year of the sale, against the cost not yet claimed on them.", "It reports in the year the equipment left the room. The proceeds are set against whatever part of the tables' and modalities' cost had not yet been written down."],
+ ["$300.00 plus HST per tax year, and the same for each further year like it.", "A pause with nothing moving through it comes to $300.00 plus HST per tax year, for each year the pause lasted."]
+],
+"catering-corporations": [
+ ["The year of the sale, measured against the cost still unclaimed on them.", "In the year the ovens went out of the door. What you were paid for them is weighed against the part of their cost still sitting unclaimed."]
+],
+"pharmacy-corporations": [
+ ["The year of the sale, measured against the cost still unclaimed on it.", "In the year the robot was handed over. The proceeds come off whatever of its cost had not yet been written down."],
+ ["Such a year is billed at $300.00 plus HST per tax year.", "Then there was nothing in the year at all, and the charge is $300.00 plus HST per tax year, with each earlier year the same."]
+],
+"import-corporations": [
+ ["A year like that is billed at $300.00 plus HST per tax year.", "That is the year this price is built for. It comes to $300.00 plus HST per tax year, whether the warehouse is empty or still stacked with goods nobody has bought."]
+],
+"brewery-corporations": [
+ ["$300.00 plus HST per tax year, and the same again for each further idle year.", "Then the licence was held and nothing was made under it. That is $300.00 plus HST per tax year, and the duty returns still stand on their own."]
+],
+"architecture-corporations": [
+ ["It costs $300.00 plus HST per tax year, and the same again for each further unbilled year.", "An unbilled year of exactly that description is $300.00 plus HST per tax year, no matter how much unbilled work sits behind it."]
+]
+}

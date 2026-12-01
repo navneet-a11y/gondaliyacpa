@@ -1,0 +1,36 @@
+{
+"architecture-corporations": [
+ ["We billed nothing last year. Is a corporate return still due?", "We sent out no invoices at all last year. Does that still mean a T2?"],
+ ["Yes. The return follows the company's existence, so a year with no invoices in it still carries one.", "It does. What creates the obligation is the practice being on the register, not the work it managed to bill."],
+ ["$300.00 plus HST per tax year, once for each year in that state.", "It costs $300.00 plus HST per tax year, and the same again for each further unbilled year."],
+ ["Premiums going out make it a loss year, which is drawn as a full return rather than under this fee.", "No. Premiums are money leaving, which puts a loss in the year, and a loss year needs the fuller return."],
+ ["At the oldest and forward from there. Years with nothing in them are $300.00 plus HST per tax year.", "Start with the earliest and work up. Each unbilled year in the run is $300.00 plus HST per tax year."]
+],
+"esports-corporations": [
+ ["The roster disbanded last year. Is a corporate return still due?", "Our players all left last season. Does the company still have to file?"],
+ ["Yes. The company stayed registered through the year, and that is what creates the year end.", "Yes, because the company itself carried on existing. A year end arrives for it whether or not anyone competed."],
+ ["$300.00 plus HST per tax year, once for each year like it.", "Such a year costs $300.00 plus HST per tax year."],
+ ["Entry fees going out make it a loss year, which is drawn as a full return rather than under this fee.", "No. Entry fees are money spent, so the year carries a loss and needs the fuller return instead."],
+ ["At the oldest and forward. Years with nothing in them are $300.00 plus HST per tax year.", "Earliest year first, then upwards. Every year with no winnings in it is $300.00 plus HST per tax year."]
+],
+"bookkeeping-corporations": [
+ ["$300.00 plus HST per tax year, charged once for each year like it.", "Each of those years is billed at $300.00 plus HST per tax year."],
+ ["It does. Subscriptions are expenses, so a year with them and no fees is a loss year.", "Yes, it does. Licence payments are money out, which leaves a loss in the year rather than a nil position."],
+ ["At the oldest and forward. A year with nothing in it is $300.00 plus HST per tax year.", "Work up from the earliest unfiled year. Any year with no fees in it is $300.00 plus HST per tax year."]
+],
+"import-corporations": [
+ ["We imported nothing last year. Is a corporate return still due?", "Not a single container came in last year. Is there still a T2 to file?"],
+ ["Yes. The obligation follows the company, not the shipping, so every year on the registry carries a T2.", "There is. The return attaches to the company rather than to its trade, so a year with no freight in it still counts."],
+ ["$300.00 plus HST per tax year, once for each year in that state.", "A year like that is billed at $300.00 plus HST per tax year."],
+ ["Rent going out makes it a loss year. That is drawn as a full return rather than under this fee.", "Rent is money spent, so the year closes at a loss and the fuller return applies to it."],
+ ["At the oldest, moving forward so the stock figures line up. Years with nothing in them are $300.00 plus HST per tax year.", "Begin at the earliest so the stock figures line up, then work up. Each empty year is $300.00 plus HST per tax year."]
+],
+"film-production-corporations": [
+ ["$300.00 plus HST per tax year, once for each year in that state.", "A year of that kind is billed at $300.00 plus HST per tax year."],
+ ["At the oldest and forward, so the cost of the picture and the credits carry correctly. Quiet years are $300.00 plus HST per tax year.", "Earliest year first, so the cost of the picture and the credit position carry properly. Each quiet year is $300.00 plus HST per tax year."]
+],
+"pharmacy-corporations": [
+ ["$300.00 plus HST per tax year, charged once for each year in that position.", "Such a year is billed at $300.00 plus HST per tax year."],
+ ["At the oldest, working forward. A year with no plan money in it is $300.00 plus HST per tax year.", "Earliest first, then up through the run. A year with no plan money in it is $300.00 plus HST per tax year."]
+]
+}

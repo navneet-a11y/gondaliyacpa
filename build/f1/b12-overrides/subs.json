@@ -1,0 +1,57 @@
+{
+"event-planning-corporations": [
+ ["\"Always\", \"Client deposits", "\"Always\", \"Client deposits"]
+],
+"catering-corporations": [
+ ["Every year", "Required"],
+ ["Opening return", "First return only"],
+ ["Each holder of a tenth of a class, usually the chef who incorporated.", "Anyone holding 10 per cent or more, usually the chef who incorporated."],
+ ["with the notes checklist and the shareholder schedule, Schedule 8 while the kitchen kit is held", "with Schedule 141 and Schedule 50, Schedule 8 while the kitchen kit is held"]
+],
+"brewery-corporations": [
+ ["Opening return", "First T2 only"],
+ ["Each holder of a tenth of a class, which in a brewery is often several founders and an investor.", "Shareholders at 10 per cent or above, which in a brewery is often several founders and an investor."]
+],
+"import-corporations": [
+ ["Always", "In every return"],
+ ["Opening return", "Once, at the start"],
+ ["Every holder of a tenth of a class, often one importer or a pair of partners.", "Whoever holds a tenth or more, often one importer or a pair of partners."],
+ ["with the notes checklist and the shareholder schedule, Schedule 8 where racking or a forklift is owned", "with Schedules 141 and 50, Schedule 8 where racking or a forklift is owned"]
+],
+"pharmacy-corporations": [
+ ["Every year", "Each year"],
+ ["Opening return", "Opening year"],
+ ["Each holder of a tenth of a class, commonly the pharmacist and sometimes a holding company.", "Anyone at 10 per cent or above, commonly the pharmacist and sometimes a holding company."],
+ ["the notes checklist, the shareholder schedule, Schedule 8 while the fixtures are held", "the notes checklist plus Schedule 50, Schedule 8 while the fixtures are held"]
+],
+"physiotherapy-corporations": [
+ ["Always", "Goes in"],
+ ["Opening return", "First filing"],
+ ["Each holder of a tenth of a class, which in a professional corporation is limited to the practitioner and permitted family holders.", "Shareholders of a tenth or more, which in a professional corporation is limited to the practitioner and permitted family holders."],
+ ["the notes checklist and the shareholder schedule, Schedule 8 while the equipment is held", "Schedule 141, Schedule 50, Schedule 8 while the equipment is held"]
+],
+"architecture-corporations": [
+ ["Every year", "Mandatory"],
+ ["Opening return", "On the first return"],
+ ["Each holder of a tenth of a class, which in a practice is often two or three principals.", "Anyone with a tenth of a class or more, often two or three principals."],
+ ["with the notes checklist and the shareholder schedule, Schedule 8 while the studio kit is owned", "with the notes checklist and the list of shareholders, Schedule 8 while the studio kit is owned"]
+],
+"bookkeeping-corporations": [
+ ["Always", "Filed"],
+ ["Opening return", "Once only"],
+ ["Every holder of a tenth of a class, which in a one-person company is a single line.", "Holders of 10 per cent or more, which in a one-person company is one line."],
+ ["with the notes checklist and the shareholder schedule, Schedule 8 where the equipment is owned", "with Schedule 141 together with Schedule 50, Schedule 8 where the equipment is owned"]
+],
+"film-production-corporations": [
+ ["Every year", "Included"],
+ ["Opening return", "First T2"],
+ ["Each holder of a tenth of a class, on a single-picture company usually the producers and an investor.", "Anyone holding a tenth or above, on a single-picture company usually the producers and an investor."],
+ ["the notes checklist and the shareholder schedule, Schedule 8 where the company owns kit", "the notes checklist, then the shareholder schedule, Schedule 8 where the company owns kit"]
+],
+"esports-corporations": [
+ ["Always", "Yes"],
+ ["Opening return", "First return"],
+ ["Every holder of a tenth of a class, often two or three founders.", "Whoever holds 10 per cent or more, often two or three founders."],
+ ["with the notes checklist and the shareholder schedule, Schedule 8 where the gear is owned", "with Schedule 141 and the shareholder list, Schedule 8 where the gear is owned"]
+]
+}

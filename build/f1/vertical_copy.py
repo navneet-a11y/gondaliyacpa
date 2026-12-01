@@ -8595,4 +8595,2608 @@ VERTICALS = {
     ),
   ],
  },
+
+
+
+
+
+ 'event-planning-corporations': {
+  'name': (
+    'Event Planning Corporations'
+  ),
+  'short': (
+    'event planning corporation'
+  ),
+  'plural': (
+    'event planning corporations'
+  ),
+  'kw': (
+    'event planning corporation nil t2'
+  ),
+  'title': (
+    'Event Planning Nil T2 | The Season Nothing Was Booked'
+  ),
+  'desc': (
+    'Planners incorporate and then go a season without work. What makes an empty-diary year a nil year, which deposits break it, and the flat fee for each one.'
+  ),
+  'h1': (
+    'Nil T2 Filing for Event Planning Corporations'
+  ),
+  'lede': (
+    'A diary with nothing in it still reaches a year end. Where no event ran, no deposit was kept and no vendor was paid, the return for that year is $300.00 plus HST per tax year.'
+  ),
+  'intro_h': (
+    'Nil T2 Filing for a Planner With an Empty Diary'
+  ),
+  'intro': [
+    'Event work stops and starts. A corporation can run eleven weddings one year and nothing the next, and the quiet year still carries a year end and a return. What decides whether the return is a nil one is narrower than whether any event actually took place: a deposit the corporation was allowed to keep when a client cancelled is revenue, in the year the cancellation was settled, even though nobody ever walked into a room.',
+    'So the test is the bank and the client file rather than the calendar. Where no event ran, no deposit was forfeited to the corporation and nothing was invoiced, the year is nil and the return is $300.00 plus HST per tax year. Where a kept deposit, a planning retainer drawn down or a commission from a venue landed in the year, it is a year with revenue and goes in as an ordinary return.',
+  ],
+  'notnil_h': (
+    'What an Unfiled Year Does to an Event Planning Corporation'
+  ),
+  'notnil_boxes': [
+    (
+      'An Empty Calendar Is Still a Tax Year',
+      'A year with no bookings reaches its year end on the same date as a busy one, and the return for it falls due six months later.',
+    ),
+    (
+      'A Kept Deposit Is Revenue',
+      'When a client cancels and the corporation keeps the deposit, that money is earned in the year the cancellation was settled.',
+    ),
+    (
+      'Venues and Vendors Ask for Filings',
+      'A hotel or venue extending credit on a large booking often asks to see that the corporation\'s returns are up to date.',
+    ),
+    (
+      'Equipment Does Not Stop Depreciating',
+      'Staging, lighting and sound kit sitting in storage still has to be carried and claimed year by year.',
+    ),
+  ],
+  'notnil_text': [
+    'Planners rarely dissolve. The insurance, the vendor accounts and the trading name all live in the company, and a season off is an ordinary part of the trade rather than the end of it. None of that pauses a filing obligation.',
+    'Where the diary was empty and no deposit turned into the corporation\'s money, the fee is $300.00 plus HST per tax year. Several open seasons are worked from the oldest forward, because deposits held at one year end are the opening figure of the next.',
+  ],
+  'sched_h': (
+    'Schedules an Event Planning Corporation Files'
+  ),
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Always',
+      'Client deposits still held, what is owed to venues and vendors, the staging and lighting, the shares and the planner\'s own account.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Always',
+      'Fees at nil. A deposit the corporation kept on a cancellation is shown here, in the season the cancellation was settled.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Always',
+      'Who drew the figures up, and on what footing.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Always',
+      'Anyone at a tenth of a class or more. One planner, one line.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'Opening return',
+      'Once only, with the company\'s first T2.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'If the kit is owned',
+      'Staging, lighting, sound and a van, written down for as long as the company keeps them.',
+    ),
+  ],
+  'sched_note': (
+    'Source: Canada Revenue Agency material on what a T2 carries, read against a planner who ran no events in the year. Reviewed 1 December 2026.'
+  ),
+  'sched_boxes': [
+    (
+      'A Held Deposit Is Not Yet Earned',
+      'Money taken for an event still to come sits on the balance sheet as a liability. It becomes revenue when the event runs or when the client cancels and the corporation keeps it.',
+    ),
+    (
+      'A Venue Commission Counts',
+      'A rebate or commission paid by a hotel or venue on a booking is revenue in the year it was credited, however small the figure.',
+    ),
+    (
+      'Storage Rent Makes It a Loss Year',
+      'Paying to store staging through a year with no events is an expense, which makes that year a loss year rather than a nil one.',
+    ),
+  ],
+  'chk_yes': [
+    'Not one event went ahead, paid or unpaid',
+    'Every deposit held was either refunded or still owed to the client',
+    'No retainer was taken into fees',
+    'No venue, hotel or caterer credited a commission',
+    'Staging and lighting stayed in storage, unhired and unsold',
+  ],
+  'chk_no': [
+    'An event ran, however small the fee',
+    'A client cancelled and the corporation kept the deposit',
+    'A retainer held from an earlier year was taken into fees',
+    'A venue, hotel or caterer credited a commission',
+    'Staging, lighting or a vehicle was sold or traded',
+  ],
+  'chk_both': [
+    'A season off still produces a year end and a return behind it',
+    'Deposits held at the year end are reported whether or not they are earned',
+    'Each year transmitted needs its own signed T183CORP',
+    'Public liability cover and vendor accounts renew on their own dates',
+    'The company cannot be struck off while a year is outstanding',
+  ],
+  'why_h': (
+    'Why Planners Use This for a Dead Season'
+  ),
+  'why': [
+    (
+      'A Season Is a Normal Thing to Lose',
+      'Weddings move, corporate budgets get cut, a planner takes a year out. The service assumes the diary was empty rather than treating it as unusual.',
+    ),
+    (
+      'The Deposit Ledger Comes Before the Quote',
+      'Whether a cancelled client\'s money became the corporation\'s is the whole question, so that ledger is read before any figure is put in writing.',
+    ),
+    (
+      'Flat, However Many Seasons Are Open',
+      'An empty diary year is $300.00 plus HST per tax year, and four of them cost four times that with nothing added.',
+    ),
+    (
+      'A Kept Deposit Is Sent to the Right Service',
+      'Where a forfeited deposit or a commission landed, the year is a revenue year and is drawn at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+  ],
+  'strip': [
+    (
+      'A Dead Season Still Closes',
+      'The year end does not wait for a booking.',
+    ),
+    (
+      'Oldest Season Leads',
+      'Deposits held open one year start the next.',
+    ),
+    (
+      'All of It in a Browser',
+      'Nothing to print, nowhere to be.',
+    ),
+  ],
+  'svc_h': (
+    'What an Event Planning Corporation Usually Needs Alongside'
+  ),
+  'proc_h': (
+    'Filing a Season With Nothing in the Diary'
+  ),
+  'proc_lede': (
+    'Four steps. The deposit ledger decides the price, so it is read first.'
+  ),
+  'proc_note': (
+    'Where a cancellation went in the corporation\'s favour, the year has revenue:'
+  ),
+  'steps': [
+    (
+      'Follow Every Deposit to Its End',
+      'Each deposit on the books at the start of the season is traced to an event, a refund, or a cancellation the corporation profited from. Only the last of those is revenue.',
+    ),
+    (
+      'Say Where the Staging Stands',
+      'Lighting, staging and a van stay on the books and are written down each year. One sold mid-season belongs to the season it left in.',
+    ),
+    (
+      'Put the Return Together',
+      'The balance sheet and income statement schedules, the notes checklist and the shareholder schedule, with Schedule 8 for the kit and Schedule 24 if this is the company\'s first return.',
+    ),
+    (
+      'Sign Per Season, Then Transmit',
+      'One T183CORP a season, signed in the portal. A registered EFILE electronic filer sends them and the CRA confirmation follows inside 3 business days.',
+    ),
+  ],
+  'price_h': (
+    'The Fee for a Planner\'s Empty Year'
+  ),
+  'price_eyebrow': (
+    'Flat, Per Season'
+  ),
+  'price_text': (
+    'The deposit ledger and the bank are read first, and where the diary was empty the year is $300.00 plus HST per tax year. The work behind that figure: the T2 itself; the balance sheet and income statement schedules where they are required, with Schedule 141 and Schedule 50 alongside; Schedule 8 while the kit is owned; Schedule 24 if the company has never filed; a T183CORP signed securely online; a registered EFILE electronic filer to transmit it; a second attempt at no charge if the Agency rejects the first; and an emailed CRA confirmation inside 3 business days. A kept deposit or a venue commission puts the season at $350.00 plus HST per year, handled at gondaliyacpa.ca.'
+  ),
+  'geo_h': (
+    'Event Planning Corporations Filed in Every Province'
+  ),
+  'cta_h': (
+    'Close Off the Seasons With Nothing in Them'
+  ),
+  'faq': [
+    (
+      'We ran no events at all last year. Is a return still due?',
+      'Yes. The company was on the registry for the whole twelve months, which is what creates the year end and the return behind it.',
+    ),
+    (
+      'A couple cancelled and we kept the deposit. Is the year nil?',
+      'It is not. The moment that money stopped being refundable it became the corporation\'s, and it belongs to the season the cancellation was settled in.',
+    ),
+    (
+      'We refunded every deposit and ran nothing. What then?',
+      'Then nothing was earned and nothing kept, and the season is charged at $300.00 plus HST per tax year.',
+    ),
+    (
+      'Deposits for next year are sitting in the account. Does that count?',
+      'Not as revenue. Until the event runs or the client walks away, that money is owed back to them and sits as a liability on the balance sheet.',
+    ),
+    (
+      'A hotel paid us a commission on one booking. Which year?',
+      'The year the credit was taken. A commission is a fee by another name and it puts revenue in the season it arrived.',
+    ),
+    (
+      'Our staging is in a storage unit we pay for. Nil or not?',
+      'Rent going out means a loss, not a nil year, and a loss year is drawn as a full corporate return rather than this one.',
+    ),
+    (
+      'We sold the lighting rig to another planner. Does that report?',
+      'It does. The sale is set against whatever cost was still unclaimed on the rig, in the season it was sold.',
+    ),
+    (
+      'Three years went by with no events and no filings. What now?',
+      'Three returns and three signatures, working from the oldest forward so the deposit balances line up. Empty years are $300.00 plus HST per tax year each.',
+    ),
+    (
+      'Does the insurance we carry change whether the year is nil?',
+      'Premiums are an expense, so a year where the only movement was insurance going out is a loss year rather than a nil one.',
+    ),
+    (
+      'We want to close the company. What has to happen first?',
+      'Client deposits are settled, the kit is accounted for and every outstanding year goes in. A clearance certificate is the last thing before dissolution.',
+    ),
+  ],
+ },
+
+ 'catering-corporations': {
+  'name': (
+    'Catering Corporations'
+  ),
+  'short': (
+    'catering corporation'
+  ),
+  'plural': (
+    'catering corporations'
+  ),
+  'kw': (
+    'catering corporation nil t2'
+  ),
+  'title': (
+    'Catering Nil T2 | The Years After the Kitchen Closed'
+  ),
+  'desc': (
+    'A caterer\'s company usually outlives its kitchen. Why binned stock earns nothing but a late cheque does, and the flat fee for a year with no functions.'
+  ),
+  'h1': (
+    'Nil T2 Filing for Catering Corporations'
+  ),
+  'lede': (
+    'Kitchens go quiet before companies close. Where nothing was served, nothing invoiced and nothing collected in the year, the return for it is $300.00 plus HST per tax year.'
+  ),
+  'intro_h': (
+    'Nil T2 Filing for a Catering Company That Served Nobody'
+  ),
+  'intro': [
+    'A catering corporation often stops trading a long while before anyone gets round to winding it up. The kitchen lease ends, the staff move on, and the company sits there holding a name, a vehicle and perhaps a walk-in cooler. Each of those years has a year end and a return behind it, and the return has to be filed whether or not a single tray left the building.',
+    'Food thrown out is not a sale, and that catches people out in both directions. Writing off spoiled or donated stock does not create revenue, so it does not end a nil year on its own. Collecting the last invoice from a function served the previous year does, because the fee was earned by this corporation. A year with nothing served and nothing collected is $300.00 plus HST per tax year.',
+  ],
+  'notnil_h': (
+    'Where an Unfiled Year Leaves a Catering Corporation'
+  ),
+  'notnil_boxes': [
+    (
+      'The Year Ends With the Kitchen Closed',
+      'A corporation that served nobody still reaches its fiscal year end, and the return for that year is due six months after it.',
+    ),
+    (
+      'A Late Payment Lands in Its Own Year',
+      'An invoice from an earlier function paid this year is revenue now, which takes the year out of nil.',
+    ),
+    (
+      'Health and Licensing Files Outlive the Trading',
+      'A public health permit or a liquor endorsement held in the corporation\'s name keeps the company visible after it stops cooking.',
+    ),
+    (
+      'Equipment Carries On the Books',
+      'Ovens, a walk-in cooler and a van stay on the balance sheet and are claimed year by year until they go.',
+    ),
+  ],
+  'notnil_text': [
+    'The kitchen goes before the company does. A lease ends, the staff scatter, and what remains is a corporation holding a van, a cooler and a name somebody may yet want to buy. That is a sensible thing to hold on to, and it comes with a return every year.',
+    'Served nothing and collected nothing, and the year is $300.00 plus HST per tax year. Where several are outstanding, the oldest is drawn first so the equipment written down in one year opens the next at the right figure.',
+  ],
+  'sched_h': (
+    'Schedules a Catering Corporation Files'
+  ),
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Required',
+      'Ovens, refrigeration and the van, deposits taken for functions not yet served, anything still owed to the company, the shares and the chef\'s account.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Required',
+      'Sales at nil. A late payment on an old function appears here as revenue of the year it came in.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Required',
+      'Who assembled the figures, and on what basis.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Required',
+      'Anyone holding 10 per cent or more, usually the chef who incorporated.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First return only',
+      'Filed with the company\'s first T2 and never again.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'While the kit is held',
+      'Ovens, refrigeration, serving equipment and the vehicle, claimed year by year until disposal.',
+    ),
+  ],
+  'sched_note': (
+    'Source: the T2 schedule requirements the Canada Revenue Agency sets, taken against a caterer who served no functions in the tax year. Reviewed 1 December 2026.'
+  ),
+  'sched_boxes': [
+    (
+      'Spoiled Stock Is Not a Sale',
+      'Food written off, donated or binned produces no revenue. On its own it does not take a year out of nil, though it can create a deductible loss.',
+    ),
+    (
+      'The Last Invoice Decides the Year',
+      'A fee collected for a function served earlier is revenue in the year the money came in, and that is enough to end the nil year.',
+    ),
+    (
+      'Selling the Kitchen Out Is an Event',
+      'Ovens, refrigeration or a van sold to another operator is a disposal, reported in the year it happened against the cost not yet claimed.',
+    ),
+  ],
+  'chk_yes': [
+    'No function was served, including anything done as a favour',
+    'Nothing arrived on an invoice from an earlier year',
+    'No booking was cancelled with the deposit kept',
+    'The van and the cooler were neither hired out nor sold',
+    'No supplier sent a credit note or a rebate',
+  ],
+  'chk_no': [
+    'A function was served, including one done at cost',
+    'A payment arrived on an invoice from an earlier year',
+    'A booking was cancelled and the deposit kept',
+    'Kitchen equipment or the van changed hands',
+    'A supplier rebate or credit note came back to the corporation',
+  ],
+  'chk_both': [
+    'A shut kitchen does not stop the company meeting a year end',
+    'Equipment still owned is reported every year until it goes',
+    'A T183CORP is signed once for each year sent',
+    'Health permits and the vehicle plate run to their own renewal dates',
+    'No clearance certificate is issued while a return is outstanding',
+  ],
+  'why_h': (
+    'Why Caterers Use This After the Kitchen Goes'
+  ),
+  'why': [
+    (
+      'Written for the Company After the Kitchen',
+      'A year holding the van and the name, a year while a buyer is looked for, a year nobody has got round to closing. That is the year this is priced for.',
+    ),
+    (
+      'What Came Into the Bank Decides It',
+      'A function served is obvious. A payment on a function served two years ago is the one people miss, so the receipts are read before a price is quoted.',
+    ),
+    (
+      'Flat for Every Closed Year',
+      'Nothing served and nothing collected is $300.00 plus HST per tax year, and the figure does not change with the number of years outstanding.',
+    ),
+    (
+      'A Collected Invoice Goes Elsewhere',
+      'Money in makes it a trading year, drawn as a full return at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+  ],
+  'strip': [
+    (
+      'Stove Cold, Year Still Ends',
+      'Trading stops on its own schedule. The year does not.',
+    ),
+    (
+      'Oldest Closed Year First',
+      'Written-down equipment opens the next year.',
+    ),
+    (
+      'Signed From Anywhere',
+      'No paperwork in the post.',
+    ),
+  ],
+  'svc_h': (
+    'What a Catering Corporation Commonly Needs Alongside'
+  ),
+  'proc_h': (
+    'Filing a Year With the Kitchen Shut'
+  ),
+  'proc_lede': (
+    'Four steps. What came into the bank is what sets the price.'
+  ),
+  'proc_note': (
+    'An old function paid late is the usual thing that breaks a quiet year:'
+  ),
+  'steps': [
+    (
+      'Read the Bank Against the Invoice List',
+      'Every deposit is matched to a function. One that matches a function served in an earlier year is still revenue, and it is revenue of the year the money landed.',
+    ),
+    (
+      'Write the Stock Off Properly',
+      'Food binned or given away earns nothing but can support a loss. The ovens, the cooler and the van stay on the books until the day they are sold.',
+    ),
+    (
+      'Build the Return',
+      'The two GIFI schedules with Schedule 141 and Schedule 50, Schedule 8 while the kitchen kit is held, and Schedule 24 if the company has never filed.',
+    ),
+    (
+      'Authorise Each Year and Send',
+      'A T183CORP per year, signed in the portal, then a registered EFILE electronic filer transmits. Confirmation from the CRA lands inside 3 business days.',
+    ),
+  ],
+  'price_h': (
+    'The Fee for a Year With No Functions'
+  ),
+  'price_eyebrow': (
+    'One Price, Per Closed Year'
+  ),
+  'price_text': (
+    'Nothing served and nothing collected leaves the year at $300.00 plus HST per tax year. A CPA reads the bank against the invoice list and settles the nil question before anything is drawn. The return is the T2 with the GIFI schedules required of it, Schedule 141 with Schedule 50, Schedule 8 while the kitchen kit is held, and Schedule 24 on a first filing. Signing happens online on a T183CORP. A registered EFILE electronic filer transmits, a rejected first attempt is corrected and resent for nothing, and the CRA confirmation is emailed inside 3 business days. Serve a function or bank an old invoice and the year moves to gondaliyacpa.ca at $350.00 plus HST per year.'
+  ),
+  'geo_h': (
+    'Catering Corporations Filed Across Canada'
+  ),
+  'cta_h': (
+    'File the Closed Years and Be Done'
+  ),
+  'faq': [
+    (
+      'Our kitchen closed two years ago. Do we still file?',
+      'Yes, once for each year the company stays registered. Shutting the kitchen ended the trading and nothing else.',
+    ),
+    (
+      'We served nothing but collected an old invoice. Is that nil?',
+      'No. The cheque is revenue of the year it cleared, even though the work behind it was done long before.',
+    ),
+    (
+      'We threw out the walk-in stock. Does that make revenue?',
+      'Binned food earns nothing. It can support a loss, and a loss year is drawn as a full return rather than this one.',
+    ),
+    (
+      'Nothing was served and nothing came in. What is the cost?',
+      '$300.00 plus HST per tax year, charged once for each year like it.',
+    ),
+    (
+      'Deposits for spring functions are in the account. Nil or not?',
+      'Still nil on that account alone. Money taken for a function nobody has served yet is owed back, and it sits as a liability.',
+    ),
+    (
+      'We sold the ovens to another caterer. Which year does that fall in?',
+      'In the year the ovens went out of the door. What you were paid for them is weighed against the part of their cost still sitting unclaimed.',
+    ),
+    (
+      'Our public health permit is still active. Does that matter?',
+      'Not to the nil question. It does keep the company visible, and visible companies with gaps in their filings get noticed.',
+    ),
+    (
+      'We catered one family event at cost. Still nil?',
+      'No. Charging nothing above cost is still a function served, and the year is reported as a trading year.',
+    ),
+    (
+      'Four years are unfiled since the kitchen shut. Where do we start?',
+      'At the oldest, working forward. Each year with nothing in it is $300.00 plus HST per tax year.',
+    ),
+    (
+      'What has to be done before we can dissolve the company?',
+      'Deposits settled, equipment accounted for, every open year filed. Then the clearance certificate, which is the last step.',
+    ),
+  ],
+ },
+
+ 'brewery-corporations': {
+  'name': (
+    'Brewery Corporations'
+  ),
+  'short': (
+    'brewery corporation'
+  ),
+  'plural': (
+    'brewery corporations'
+  ),
+  'kw': (
+    'brewery corporation nil t2'
+  ),
+  'title': (
+    'Brewery Nil T2 | Idle Years, and Why Duty Is Separate'
+  ),
+  'desc': (
+    'Brewing stops long before a licence is given up. How a nil T2 year differs from the duty returns, and what an idle brewing year is charged at.'
+  ),
+  'h1': (
+    'Nil T2 Filing for Brewery Corporations'
+  ),
+  'lede': (
+    'Tanks can stand idle for a year while the licence stays live. Where no beer was brewed, packaged or removed, the corporate return for that year is $300.00 plus HST per tax year.'
+  ),
+  'intro_h': (
+    'Nil T2 Filing for a Brewery That Brewed Nothing'
+  ),
+  'intro': [
+    'A brewing year can come to nothing and the company still be very much alive: an excise licence held open, tanks and a canning line standing in a leased building, a brand nobody has decided what to do with. Every one of those years ends and carries a T2 behind it. The corporate return is due on the year, not on the output.',
+    'One point matters more here than on most quiet companies. The excise duty return is a separate filing on its own schedule, and holding a licence can keep it coming due whether or not a litre was brewed. A nil year on the T2 therefore settles nothing about excise, and the two should never be read as one obligation. Where nothing was brewed, nothing removed from the premises and nothing sold, the T2 for that year is $300.00 plus HST per tax year.',
+  ],
+  'notnil_h': (
+    'What an Unfiled Year Costs a Brewery Corporation'
+  ),
+  'notnil_boxes': [
+    (
+      'Idle Tanks Still Reach a Year End',
+      'A brewery that produced nothing meets its fiscal year end on the usual date, and the T2 for that year falls due six months later.',
+    ),
+    (
+      'Excise Is a Separate Obligation',
+      'Duty returns run on their own schedule under the licence. A nil corporate year does not answer them and the T2 does not include them.',
+    ),
+    (
+      'The Licence Keeps the Company Visible',
+      'A live brewing licence and the registrations behind it make an unfiled corporate year straightforward to notice.',
+    ),
+    (
+      'Tanks and the Line Keep Depreciating',
+      'Fermenters, a canning or bottling line, kegs and cold storage stay on the balance sheet and are claimed year by year.',
+    ),
+  ],
+  'notnil_text': [
+    'Brewers hold on to the company because the licence, the lease, the recipes and the mark are all inside it, and handing a licence back is a decision nobody takes early. Holding it is reasonable. It also means a return every year.',
+    'Nothing brewed, nothing removed and nothing sold puts the year at $300.00 plus HST per tax year. Outstanding years are drawn oldest first, so the stock counted at one year end becomes the opening stock of the next.',
+  ],
+  'sched_h': (
+    'Schedules a Brewery Corporation Files'
+  ),
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Every year',
+      'Fermenters, the packaging line, kegs and cold storage, beer and ingredients on hand, the shares and the founders\' accounts.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Every year',
+      'Sales at nil, with taproom, keg or merchandise takings shown wherever there were any.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Every year',
+      'Who compiled the figures, and the footing they used.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Every year',
+      'Shareholders at 10 per cent or above, which in a brewery is often several founders and an investor.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First T2 only',
+      'Goes with the first T2 the company ever files.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'While the plant is owned',
+      'Fermenters, the line, kegs, chillers and the taproom fit-out, written down until they are sold.',
+    ),
+  ],
+  'sched_note': (
+    'Source: Canada Revenue Agency material on the schedules a T2 carries, read against a licensed brewery with no production in the year. Duty returns under the licence are a separate filing. Reviewed 1 December 2026.'
+  ),
+  'sched_boxes': [
+    (
+      'Beer Removed From the Premises Is an Event',
+      'Duty attaches when packaged beer leaves the premises. A removal in the year is activity, and the year is reported as a trading year.',
+    ),
+    (
+      'Unsold Beer in Tank Is Inventory',
+      'Finished or fermenting beer the corporation still holds is stock on Schedule 100, not a sale, so holding it leaves a nil year intact.',
+    ),
+    (
+      'Spoiled or Dumped Beer Is a Loss',
+      'Product poured out produces no revenue. It can support a deductible loss, which makes the year a loss year rather than a nil one.',
+    ),
+  ],
+  'chk_yes': [
+    'No wort was made and no tank was filled',
+    'Nothing was packaged and nothing left the premises',
+    'The taproom took no money and no growler was filled',
+    'No contract or collaboration batch was invoiced',
+    'No kegs, plant or brand rights changed hands',
+  ],
+  'chk_no': [
+    'Beer was packaged and removed from the premises',
+    'The taproom, a festival or a growler fill took money',
+    'A contract or collaboration brew was invoiced',
+    'Equipment, kegs or a recipe was sold or licensed out',
+    'A supplier allowance or a grant was received in the year',
+  ],
+  'chk_both': [
+    'An idle year still ends and still carries a corporate return',
+    'Duty returns run under the licence and are nothing to do with the T2',
+    'Stock in tank is counted at every year end, sold or not',
+    'Each year sent needs its own signed T183CORP',
+    'Dissolution is blocked while any return is outstanding',
+  ],
+  'why_h': (
+    'Why Brewers Use This for an Idle Year'
+  ),
+  'why': [
+    (
+      'Built for the Year the Tanks Stood Empty',
+      'A licence held open while a buyer is found, a lease carried through a pause, a brand waiting on somebody to decide. None of that is brewing, and all of it still ends a year.',
+    ),
+    (
+      'Duty Is Named, Never Absorbed',
+      'The duty returns under a brewing licence are a separate obligation on their own schedule. This fee covers the corporate return and says so plainly.',
+    ),
+    (
+      'One Figure for a Year of Nothing',
+      'No brewing, no removals and no sales comes to $300.00 plus HST per tax year, whatever the plant is worth.',
+    ),
+    (
+      'A Pallet Out Changes the Price',
+      'Anything removed or sold makes it a trading year, drawn as a full return at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+  ],
+  'strip': [
+    (
+      'Licence Live, Tanks Empty',
+      'Holding a licence is not brewing, and the year ends anyway.',
+    ),
+    (
+      'Oldest Idle Year First',
+      'Closing stock in one year opens the next.',
+    ),
+    (
+      'Authorised Electronically',
+      'No couriers and no appointments.',
+    ),
+  ],
+  'svc_h': (
+    'What a Brewery Corporation Usually Needs Alongside'
+  ),
+  'proc_h': (
+    'Filing a Year With Nothing Through the Tanks'
+  ),
+  'proc_lede': (
+    'Four steps. What left the premises is what sets the price.'
+  ),
+  'proc_note': (
+    'A removal is the line between an idle year and a trading one:'
+  ),
+  'steps': [
+    (
+      'Read the Production and Removal Log',
+      'Brews, packaging runs and anything that left the premises are checked. A removal is what duty attaches to and it is what turns an idle year into a trading one.',
+    ),
+    (
+      'Count What Is Still in Tank',
+      'Finished beer, beer still fermenting and the ingredients on hand are stock at the year end. Anything poured away is recorded as a loss, not a sale.',
+    ),
+    (
+      'Draw Up the Return',
+      'Balance sheet and income statement schedules, the notes checklist, the shareholder schedule, Schedule 8 for the plant and kegs, and Schedule 24 if this is the opening return.',
+    ),
+    (
+      'Sign and Transmit, Year by Year',
+      'A T183CORP for each year, signed online. A registered EFILE electronic filer transmits and the CRA confirmation arrives within 3 business days.',
+    ),
+  ],
+  'price_h': (
+    'The Charge for an Idle Brewing Year'
+  ),
+  'price_eyebrow': (
+    'Per Year, Flat'
+  ),
+  'price_text': (
+    'An idle year is $300.00 plus HST per tax year, and the duty returns under the brewing licence are no part of it. For the corporate return: the production and sales records are read by a CPA to settle whether the year was nil, then the T2 is drawn with the GIFI schedules it requires, the notes checklist, the shareholder list, Schedule 8 for the plant, and Schedule 24 where this is a first filing. The T183CORP is signed online and transmitted by a registered EFILE electronic filer, with a corrected resend at no charge if the Agency rejects it, and the CRA confirmation inside 3 business days. Brew or sell anything and the year becomes a full return at $350.00 plus HST per year at gondaliyacpa.ca.'
+  ),
+  'geo_h': (
+    'Brewery Corporations Filed in Every Province'
+  ),
+  'cta_h': (
+    'File the Years the Line Never Ran'
+  ),
+  'faq': [
+    (
+      'We brewed nothing last year but kept the licence. Is a T2 due?',
+      'Yes. The company existed for the full twelve months, and that is what puts a year end and a return behind it.',
+    ),
+    (
+      'Does the nil T2 deal with our excise duty returns?',
+      'No, and it is worth being clear about. Duty returns are made under the brewing licence on their own schedule, and nothing in a T2 answers them.',
+    ),
+    (
+      'We have finished beer sitting in tank. Does holding it end the nil year?',
+      'Holding it does not. Beer in tank is stock at the year end, and it is the removal or the sale that produces revenue.',
+    ),
+    (
+      'One pallet went out to a bar in December. Still nil?',
+      'No. Something left the premises, so the year is a trading year and the return is drawn accordingly.',
+    ),
+    (
+      'We dumped a spoiled batch. Does that create revenue?',
+      'Nothing is earned by pouring beer away. It can support a loss, and a loss makes the year a full return rather than a nil one.',
+    ),
+    (
+      'Nothing brewed, nothing sold, nothing removed. What is the fee?',
+      'Then the licence was held and nothing was made under it. That is $300.00 plus HST per tax year, and the duty returns still stand on their own.',
+    ),
+    (
+      'Our fermenters are leased, not owned. Does that change the schedules?',
+      'Lease payments are an expense rather than plant, so Schedule 8 may not apply and a year with rent going out is a loss year.',
+    ),
+    (
+      'We sold the brand and the recipes. Which year does that land in?',
+      'The year the sale went through, reported as a disposal in a full return for that year.',
+    ),
+    (
+      'Three years are unfiled while we decided what to do. Where do we start?',
+      'Oldest first, so the stock and plant figures carry correctly. Idle years are $300.00 plus HST per tax year.',
+    ),
+    (
+      'We want to close the brewery company. What comes first?',
+      'The licence is surrendered properly, the plant and stock are accounted for and the outstanding returns go in. Clearance comes last.',
+    ),
+  ],
+ },
+
+ 'import-corporations': {
+  'name': (
+    'Import Corporations'
+  ),
+  'short': (
+    'import corporation'
+  ),
+  'plural': (
+    'import corporations'
+  ),
+  'kw': (
+    'import corporation nil t2'
+  ),
+  'title': (
+    'Import Nil T2 | Years Between Containers'
+  ),
+  'desc': (
+    'An importer\'s company can hold stock and accounts for years without a sale. Why warehoused goods earn nothing but a duty refund does, and the fee per year.'
+  ),
+  'h1': (
+    'Nil T2 Filing for Import Corporations'
+  ),
+  'lede': (
+    'An importer can hold accounts, a licence and a container of stock and still trade nothing all year. Where nothing was sold and nothing refunded, that year is $300.00 plus HST per tax year.'
+  ),
+  'intro_h': (
+    'Nil T2 Filing for an Importer With No Shipments'
+  ),
+  'intro': [
+    'Importing stops faster than the paperwork behind it. A corporation can keep its import and export account open, its broker on file and a pallet of unsold goods in a warehouse for years after the last container cleared. Each of those years reaches a year end, and the T2 for it is due regardless of whether anything moved.',
+    'Two things are easy to misread. Goods sitting in a warehouse, bonded or not, are inventory and not a sale, so holding them does not end a nil year. A duty or tax refund arriving from an earlier shipment does end it, because money came back to the corporation in that year. A year with nothing sold, nothing cleared and no refund received is $300.00 plus HST per tax year.',
+  ],
+  'notnil_h': (
+    'Where an Unfiled Year Leaves an Import Corporation'
+  ),
+  'notnil_boxes': [
+    (
+      'No Containers Does Not Mean No Year',
+      'A year in which nothing was imported or sold ends on the usual date and carries a corporate return with it.',
+    ),
+    (
+      'A Duty Refund Is Money Received',
+      'A drawback or a refund of duty or tax on an earlier shipment is received in a year, and that year is not a nil one.',
+    ),
+    (
+      'Import Accounts Keep the File Open',
+      'An import and export account left active keeps the corporation on the record long after the last shipment cleared.',
+    ),
+    (
+      'Warehoused Stock Has to Be Carried',
+      'Unsold goods remain the corporation\'s inventory and are reported on the balance sheet year after year.',
+    ),
+  ],
+  'notnil_text': [
+    'Importers keep the company because the supplier relationships, the account numbers and often a pallet of unsold goods all sit in it, and closing it means dealing with the goods first. Reasonable enough, and it leaves a return due each year.',
+    'No sale, no clearance and no refund puts the year at $300.00 plus HST per tax year. Outstanding years are drawn from the oldest forward, because stock counted at one year end is the opening figure of the next.',
+  ],
+  'sched_h': (
+    'Schedules an Import Corporation Files'
+  ),
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'In every return',
+      'Unsold goods wherever they are stored, duty and tax recoverable, what is owed to suppliers, the shares and the importer\'s account.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'In every return',
+      'Sales at nil, with any refund of duty or tax shown as income of the year it was paid.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'In every return',
+      'Who prepared the figures, and on what basis.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'In every return',
+      'Whoever holds a tenth or more, often one importer or a pair of partners.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'Once, at the start',
+      'Filed once, with the company\'s very first T2.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'If racking or a forklift is owned',
+      'Racking, a forklift and office equipment, written down for as long as they are held.',
+    ),
+  ],
+  'sched_note': (
+    'Source: the schedules the Canada Revenue Agency expects a T2 to carry, applied to an importer with no shipments and no sales in the year. Reviewed 1 December 2026.'
+  ),
+  'sched_boxes': [
+    (
+      'Stock in a Warehouse Is Not Revenue',
+      'Goods held, in free circulation or in bond, are inventory on Schedule 100. The sale, not the arrival, is what produces revenue.',
+    ),
+    (
+      'A Drawback Received Ends the Nil Year',
+      'Duty or tax refunded on an earlier import is money in, so the year it arrives is reported as an ordinary return.',
+    ),
+    (
+      'Storage and Broker Fees Make a Loss Year',
+      'Warehouse rent and broker charges paid in a year with no sales are expenses, so that year is a loss year rather than a nil one.',
+    ),
+  ],
+  'chk_yes': [
+    'Nothing was sold, here or abroad',
+    'No entry was made and nothing cleared customs',
+    'No duty or tax refund was paid to the company',
+    'No stock was written off or abandoned',
+    'No supplier sent a credit, allowance or rebate',
+  ],
+  'chk_no': [
+    'Goods were sold, including a clearance sale of old stock',
+    'A shipment cleared customs in the year',
+    'A drawback or refund of duty or tax came back',
+    'A supplier credit, allowance or rebate was received',
+    'Racking, a forklift or office equipment was sold',
+  ],
+  'chk_both': [
+    'A year without a container still ends and still carries a return',
+    'Unsold goods are counted at every year end wherever they sit',
+    'A T183CORP is signed for each year before it is sent',
+    'An import account stays open until it is closed, on its own terms',
+    'A clearance certificate comes before the company can be wound up',
+  ],
+  'why_h': (
+    'Why Importers Use This Between Containers'
+  ),
+  'why': [
+    (
+      'For the Year Between Containers',
+      'A year after the last shipment cleared, a year sitting on stock that will not move, a year keeping the accounts alive while a new supplier is found.',
+    ),
+    (
+      'Refunds Are Hunted Before Anything Is Quoted',
+      'A drawback or a duty refund is the one thing that quietly turns an empty year into a revenue year, so the bank and the broker\'s statements are read first.',
+    ),
+    (
+      'One Figure, However Much Stock Sits There',
+      'Nothing sold, nothing cleared and no refund received is $300.00 plus HST per tax year. The size of the inventory does not move the price.',
+    ),
+    (
+      'A Sale or a Refund Goes Elsewhere',
+      'Either one makes the year a trading year, drawn as a full return at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+  ],
+  'strip': [
+    (
+      'No Containers, Still a Year',
+      'The registry sets the year end, not the port.',
+    ),
+    (
+      'Oldest Year Leads',
+      'Closing stock becomes opening stock.',
+    ),
+    (
+      'Done in a Browser',
+      'Nothing printed and nothing couriered.',
+    ),
+  ],
+  'svc_h': (
+    'What an Import Corporation Commonly Needs Alongside'
+  ),
+  'proc_h': (
+    'Filing a Year With No Containers'
+  ),
+  'proc_lede': (
+    'Four steps. The broker\'s paperwork and the bank set the price.'
+  ),
+  'proc_note': (
+    'A refund coming back is what breaks a quiet year:'
+  ),
+  'steps': [
+    (
+      'Hunt for Refunds and Credits',
+      'The bank and the broker\'s file are read for a drawback, a duty or tax refund or a supplier credit. Any of those is money in, and money in ends the nil year.',
+    ),
+    (
+      'Count the Goods, Wherever They Are',
+      'Stock still held is reported at the year end whether it sits in a warehouse or in bond. Goods written off or abandoned are a loss rather than a sale.',
+    ),
+    (
+      'Prepare the Return',
+      'The two GIFI schedules with Schedules 141 and 50, Schedule 8 where racking or a forklift is owned, and Schedule 24 on a first return.',
+    ),
+    (
+      'Sign Each Year, Then Transmit',
+      'One T183CORP a year, signed online, and a registered EFILE electronic filer sends them. The CRA confirmation follows inside 3 business days.',
+    ),
+  ],
+  'price_h': (
+    'The Fee for a Year With No Shipments'
+  ),
+  'price_eyebrow': (
+    'Flat, Per Year'
+  ),
+  'price_text': (
+    'Three parts to it, and $300.00 plus HST per tax year covers all three. First, a CPA reads the bank and the broker\'s file and establishes whether anything came back to the company. Second, the return is drawn: the T2, its GIFI schedules, Schedules 141 and 50, Schedule 8 where racking or a forklift is owned, and Schedule 24 on a first filing. Third, you sign the T183CORP online. Transmission is by a registered EFILE electronic filer. If the Agency bounces the first attempt it is put right and sent again at no cost, and the confirmation from the CRA follows by email inside 3 business days. Sell goods or take a refund and that year is a full return at $350.00 plus HST per year at gondaliyacpa.ca.'
+  ),
+  'geo_h': (
+    'Import Corporations Filed Across Canada'
+  ),
+  'cta_h': (
+    'File the Years Nothing Came Through'
+  ),
+  'faq': [
+    (
+      'Not a single container came in last year. Is there still a T2 to file?',
+      'There is. The return attaches to the company rather than to its trade, so a year with no freight in it still counts.',
+    ),
+    (
+      'A pallet of old stock is still in the warehouse. Does that count?',
+      'Not as revenue. Unsold goods are counted as stock at the year end, and the sale is what produces income.',
+    ),
+    (
+      'A duty refund came back on a shipment from two years ago. Nil?',
+      'No. The money arrived this year, so this year is the revenue year, whatever year the shipment belonged to.',
+    ),
+    (
+      'Nothing sold, nothing cleared, no refund. What is the charge?',
+      'That is the year this price is built for. It comes to $300.00 plus HST per tax year, whether the warehouse is empty or still stacked with goods nobody has bought.',
+    ),
+    (
+      'We pay monthly warehouse rent and nothing else. Is the year nil?',
+      'Rent is money spent, so the year closes at a loss and the fuller return applies to it.',
+    ),
+    (
+      'Our import and export account is still open. Does it have to be closed?',
+      'Not for the T2. An open account does keep the company on the record, which is often how a gap in filings surfaces.',
+    ),
+    (
+      'We abandoned goods rather than pay the storage. Does that report?',
+      'It does, as stock written off in that year. A write-off is a loss, not a sale.',
+    ),
+    (
+      'We sold the racking and the forklift. Which year?',
+      'The year of the sale, set against whatever cost was still unclaimed on them.',
+    ),
+    (
+      'Five years went unfiled after the last shipment. Where do we begin?',
+      'Begin at the earliest so the stock figures line up, then work up. Each empty year is $300.00 plus HST per tax year.',
+    ),
+    (
+      'What must happen before the company can be wound up?',
+      'The goods are dealt with, the accounts are closed, the outstanding returns go in, and a clearance certificate is the final step.',
+    ),
+  ],
+ },
+
+ 'pharmacy-corporations': {
+  'name': (
+    'Pharmacy Corporations'
+  ),
+  'short': (
+    'pharmacy corporation'
+  ),
+  'plural': (
+    'pharmacy corporations'
+  ),
+  'kw': (
+    'pharmacy corporation nil t2'
+  ),
+  'title': (
+    'Pharmacy Nil T2 | Years After the Last Prescription'
+  ),
+  'desc': (
+    'Drug plans settle long after a dispensary closes. Why a plan payment for old scripts ends a nil year, and what a year with no dispensing is charged at.'
+  ),
+  'h1': (
+    'Nil T2 Filing for Pharmacy Corporations'
+  ),
+  'lede': (
+    'Third-party plans settle long after a dispensary stops filling scripts. Where no plan money arrived and nothing was dispensed or sold, the year is $300.00 plus HST per tax year.'
+  ),
+  'intro_h': (
+    'Nil T2 Filing After a Dispensary Stops Filling Scripts'
+  ),
+  'intro': [
+    'A pharmacy corporation usually survives the dispensary by a good while. The prescription records are transferred to another pharmacist, the stock goes back or across to a buyer, and the company is left holding an accreditation, a lease assignment and whatever the plans have not yet paid. Each remaining year ends and carries a corporate return.',
+    'The thing that most often ends a quiet year here is a drug plan. A payment from a public or private plan for prescriptions filled before the doors closed belongs to the year the money was received, and a reconciliation or clawback settled in the year does the same. So a year with no dispensing can still be a revenue year. Where no plan money came in, nothing was dispensed and nothing sold, the return is $300.00 plus HST per tax year.',
+  ],
+  'notnil_h': (
+    'What an Unfiled Year Costs a Pharmacy Corporation'
+  ),
+  'notnil_boxes': [
+    (
+      'A Closed Dispensary Still Has a Year End',
+      'The corporation reaches its fiscal year end whether or not a single prescription was filled, and the return falls due six months after.',
+    ),
+    (
+      'Plan Settlements Arrive Late',
+      'Public and private plans pay and reconcile months behind the dispensing, and money received in a year makes that year a revenue year.',
+    ),
+    (
+      'Accreditation Keeps the Company on File',
+      'A pharmacy accreditation or a licence held in the corporation\'s name keeps it visible well after the dispensing has stopped.',
+    ),
+    (
+      'Fixtures and Robotics Stay on the Books',
+      'Dispensing robotics, shelving, a safe and refrigeration remain the corporation\'s property and are claimed year by year.',
+    ),
+  ],
+  'notnil_text': [
+    'Pharmacists keep the company after a sale or a closure because the accreditation, the lease and the plan accounts are inside it and the remittances are still running off. That is prudence rather than neglect. It is also a return every year.',
+    'Nothing dispensed, no plan money and no sale leaves the year at $300.00 plus HST per tax year. Where years have stacked up, the oldest is drawn first so what the plans still owed at one year end opens the next.',
+  ],
+  'sched_h': (
+    'Schedules a Pharmacy Corporation Files'
+  ),
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Each year',
+      'What the drug plans still owe, stock on hand or returned, fixtures and robotics, the shares and the pharmacist\'s account.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Each year',
+      'Dispensing at nil, with any plan settlement or adjustment shown in the year it was settled.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Each year',
+      'Who put the figures together, and the basis used.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Each year',
+      'Anyone at 10 per cent or above, commonly the pharmacist and sometimes a holding company.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'Opening year',
+      'Filed once, with the company\'s first T2.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'While fixtures are held',
+      'Dispensing robotics, shelving, refrigeration, a safe and the fit-out, claimed until they go.',
+    ),
+  ],
+  'sched_note': (
+    'Source: Canada Revenue Agency material on what accompanies a T2, read against a pharmacy company that dispensed nothing in the year. Reviewed 1 December 2026.'
+  ),
+  'sched_boxes': [
+    (
+      'A Plan Payment Ends the Nil Year',
+      'Money from a public or private drug plan for earlier prescriptions is revenue of the year it was received, so that year is an ordinary return.',
+    ),
+    (
+      'A Clawback Is Also an Event',
+      'A plan recovering an overpayment moves money in the year it is settled, which puts figures on the income statement either way.',
+    ),
+    (
+      'Returned Stock Is Not a Sale',
+      'Drugs returned to a wholesaler for credit reduce inventory rather than produce sales, though a credit received is money in.',
+    ),
+  ],
+  'chk_yes': [
+    'Not one prescription was filled',
+    'No plan paid, reconciled or recovered anything',
+    'The front shop sold nothing at all',
+    'Fixtures, robotics and stock stayed where they were',
+    'No account in the company name was credited with interest',
+  ],
+  'chk_no': [
+    'A prescription was dispensed, however few',
+    'A public or private plan paid, reconciled or clawed back',
+    'Front-shop stock or a cosmetic line was sold',
+    'A wholesaler credit for returned stock was received',
+    'Robotics, shelving or refrigeration changed hands',
+  ],
+  'chk_both': [
+    'A closed dispensary does not stop the company meeting a year end',
+    'What the plans still owe is reported at each year end',
+    'Each year sent carries its own signed T183CORP',
+    'An accreditation lapses or is surrendered on its own terms',
+    'Winding up waits on a clearance certificate',
+  ],
+  'why_h': (
+    'Why Pharmacists Use This After a Closure'
+  ),
+  'why': [
+    (
+      'For the Years the Plans Are Still Settling',
+      'Records transferred, doors shut, and remittances still trickling in. The company has to stay filed through all of it, and this is the fee for the years nothing arrives.',
+    ),
+    (
+      'Remittances Read Before a Price',
+      'A plan settling an old claim is the usual reason a closed pharmacy\'s year is not nil, so the remittance history is checked before anything is quoted.',
+    ),
+    (
+      'Flat for Each Year With No Dispensing',
+      'Nothing filled, nothing paid and nothing sold is $300.00 plus HST per tax year, however long the run of years.',
+    ),
+    (
+      'A Settlement Sends the Year Elsewhere',
+      'Plan money or a front-shop sale makes it a revenue year, drawn as a full return at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+  ],
+  'strip': [
+    (
+      'Counter Closed, Year Open',
+      'The registry, not the dispensary, sets the year end.',
+    ),
+    (
+      'Oldest Year Leads',
+      'What the plans owed carries forward in order.',
+    ),
+    (
+      'Signed Online',
+      'Nothing to print and nothing to post.',
+    ),
+  ],
+  'svc_h': (
+    'What a Pharmacy Corporation Usually Needs Alongside'
+  ),
+  'proc_h': (
+    'Filing a Year With Nothing Dispensed'
+  ),
+  'proc_lede': (
+    'Four steps. The plan remittances are read before any price is given.'
+  ),
+  'proc_note': (
+    'Plan money arriving late is what breaks a quiet year:'
+  ),
+  'steps': [
+    (
+      'Work Through the Remittances',
+      'Every deposit is matched to a plan statement, because a settlement, an adjustment or a recovery all put figures into the year they were settled in.',
+    ),
+    (
+      'Place the Stock and the Fixtures',
+      'Drugs returned for credit reduce stock, and a credit received is money in. Robotics, shelving and refrigeration stay on the books until sold.',
+    ),
+    (
+      'Make Up the Return',
+      'Balance sheet and income statement schedules, the notes checklist plus Schedule 50, Schedule 8 while the fixtures are held, and Schedule 24 on an opening return.',
+    ),
+    (
+      'Authorise and Transmit Each Year',
+      'A T183CORP for every year, signed in the portal, then a registered EFILE electronic filer sends them. CRA confirmation arrives inside 3 business days.',
+    ),
+  ],
+  'price_h': (
+    'The Fee for a Year With No Dispensing'
+  ),
+  'price_eyebrow': (
+    'One Price Per Year'
+  ),
+  'price_text': (
+    'The charge for a year with nothing dispensed is $300.00 plus HST per tax year. A CPA goes through the remittance history and the bank to settle the nil question. The return is drawn as the T2, with the GIFI schedules where they are required, the notes checklist plus Schedule 50, Schedule 8 while fixtures are held, and Schedule 24 on a first filing. You sign one T183CORP in the portal. A registered EFILE electronic filer transmits it, any rejection is corrected and resent at no charge, and the CRA confirmation is emailed inside 3 business days. Plan money or a front-shop sale moves the year to gondaliyacpa.ca at $350.00 plus HST per year.'
+  ),
+  'geo_h': (
+    'Pharmacy Corporations Filed in Every Province'
+  ),
+  'cta_h': (
+    'File the Years Since the Doors Closed'
+  ),
+  'faq': [
+    (
+      'The dispensary closed last year. Does the company still file?',
+      'Yes, for every year it stays registered. Transferring the prescription records ended the dispensing and nothing more.',
+    ),
+    (
+      'A plan paid us for scripts filled before we closed. Is the year nil?',
+      'No. That money is income of the year it arrived, however long ago the prescriptions were filled.',
+    ),
+    (
+      'A plan clawed back an overpayment. Does that end the nil year?',
+      'It puts a figure on the income statement for that year, so the return is a full one rather than a nil one.',
+    ),
+    (
+      'Nothing dispensed, nothing received, nothing sold. What is the fee?',
+      'Then there was nothing in the year at all, and the charge is $300.00 plus HST per tax year, with each earlier year the same.',
+    ),
+    (
+      'We still hold the accreditation. Does that change anything?',
+      'Not the nil question. It does keep the company visible, and that is often how an unfiled year gets picked up.',
+    ),
+    (
+      'Stock went back to the wholesaler for credit. Nil or not?',
+      'Returning stock is not a sale, but a credit paid to the company is money in, and that ends the nil year.',
+    ),
+    (
+      'We sold the dispensing robot. Which year does it fall in?',
+      'In the year the robot was handed over. The proceeds come off whatever of its cost had not yet been written down.',
+    ),
+    (
+      'Does transferring patient records create any revenue?',
+      'The transfer by itself does not. A payment for goodwill or for the file is revenue of the year it was received.',
+    ),
+    (
+      'Two years are unfiled while the plans settled. Where do we start?',
+      'Earliest first, then up through the run. A year with no plan money in it is $300.00 plus HST per tax year.',
+    ),
+    (
+      'What has to happen before the pharmacy company is dissolved?',
+      'The accreditation and plan accounts are closed off, stock and fixtures are dealt with, outstanding years are filed, and clearance is last.',
+    ),
+  ],
+ },
+
+ 'physiotherapy-corporations': {
+  'name': (
+    'Physiotherapy Corporations'
+  ),
+  'short': (
+    'physiotherapy corporation'
+  ),
+  'plural': (
+    'physiotherapy corporations'
+  ),
+  'kw': (
+    'physiotherapy corporation nil t2'
+  ),
+  'title': (
+    'Physiotherapy Nil T2 | Years With the Room Unused'
+  ),
+  'desc': (
+    'A physiotherapy company can hold its certificate through a year with no treatment. Why an unused prepaid block becomes income, and the fee for a quiet year.'
+  ),
+  'h1': (
+    'Nil T2 Filing for Physiotherapy Corporations'
+  ),
+  'lede': (
+    'Insurers pay weeks behind the treatment and prepaid blocks go unredeemed. Where no patient was seen and no insurer paid, the year\'s return is $300.00 plus HST per tax year.'
+  ),
+  'intro_h': (
+    'Nil T2 Filing for a Clinic That Treated Nobody'
+  ),
+  'intro': [
+    'A physiotherapy professional corporation can hold its certificate of authorization through a year in which nobody was treated: a practitioner on leave, a clinic between premises, a corporation kept while a partnership is unwound. The year still ends on its usual date and the T2 behind it is still due.',
+    'Two patterns decide whether that year is nil. Insurers and extended health plans settle behind the treatment, so a payment landing this year for sessions given last year is revenue now. And a block of treatments a patient paid for in advance but never used stops being a liability and becomes revenue when the clinic treats it as forfeited. A year with nobody seen, no insurer payment and no forfeited block is $300.00 plus HST per tax year.',
+  ],
+  'notnil_h': (
+    'Where an Unfiled Year Leaves a Physiotherapy Corporation'
+  ),
+  'notnil_boxes': [
+    (
+      'A Year Without Patients Still Ends',
+      'The fiscal year arrives on schedule whether or not the treatment room was used, and the return is due six months later.',
+    ),
+    (
+      'Insurers Settle in Arrears',
+      'Direct billing is paid behind the treatment, so money for last year\'s sessions can be the only thing that lands in this one.',
+    ),
+    (
+      'The Certificate Keeps the Corporation Visible',
+      'A certificate of authorization held with the regulator keeps the company on the record after the practice pauses.',
+    ),
+    (
+      'Clinic Equipment Keeps Being Claimed',
+      'Tables, modalities, exercise equipment and the fit-out remain on the balance sheet and are written down year by year.',
+    ),
+  ],
+  'notnil_text': [
+    'A pause is common in this work: parental leave, a move between premises, a partnership being unwound. The certificate, the lease and the billing arrangements all stay in the company, because reinstating them is harder than holding them.',
+    'Nobody treated, no insurer payment and no forfeited prepayment leaves the year at $300.00 plus HST per tax year. Stacked years are drawn oldest first, so blocks owed to patients at one year end open the next.',
+  ],
+  'sched_h': (
+    'Schedules a Physiotherapy Corporation Files'
+  ),
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Goes in',
+      'What insurers still owe, treatment blocks paid for and not used, tables and equipment, the shares and the practitioner\'s account.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Goes in',
+      'Treatment at nil, with any settlement or released prepayment shown in the year it was taken to income.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Goes in',
+      'Who compiled the figures, and on what footing.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Goes in',
+      'Shareholders of a tenth or more, which in a professional corporation is limited to the practitioner and permitted family holders.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First filing',
+      'Accompanies the first T2 and is not repeated.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'While the equipment is held',
+      'Treatment tables, modalities, exercise equipment and leasehold improvements, claimed until disposal.',
+    ),
+  ],
+  'sched_note': (
+    'Source: the schedules the Canada Revenue Agency expects with a T2, applied to a physiotherapy professional corporation that treated nobody in the year. Reviewed 1 December 2026.'
+  ),
+  'sched_boxes': [
+    (
+      'An Unused Prepaid Block Becomes Revenue',
+      'Sessions paid for and never taken sit as a liability until the clinic treats them as forfeited, at which point they are revenue of that year.',
+    ),
+    (
+      'An Insurer Payment Lands in Its Own Year',
+      'A direct-billed settlement received this year for treatment given earlier is revenue now, which ends the nil year.',
+    ),
+    (
+      'A Locum Fee Paid Out Is an Expense',
+      'Paying a locum or a contractor in a year with no patient revenue is spending, so the year is a loss year rather than a nil one.',
+    ),
+  ],
+  'chk_yes': [
+    'No patient was seen, billed or otherwise',
+    'No insurer or health plan paid anything at all',
+    'No prepaid block was treated as forfeited',
+    'No braces, supports or supplies were sold',
+    'Nothing in the treatment room was sold or hired out',
+  ],
+  'chk_no': [
+    'A patient was treated, including a single assessment',
+    'An insurer settled a claim from any year',
+    'An unused prepaid block was treated as forfeited',
+    'Braces, supports or supplies were sold to a patient',
+    'Treatment equipment or the fit-out was sold or assigned',
+  ],
+  'chk_both': [
+    'A pause in practice does not pause the company\'s year end',
+    'Treatment blocks patients have paid for are reported until used or released',
+    'A T183CORP is signed once for each year sent',
+    'The certificate of authorization renews on the regulator\'s timetable',
+    'Dissolution is blocked while any year is outstanding',
+  ],
+  'why_h': (
+    'Why Physiotherapists Use This for a Pause'
+  ),
+  'why': [
+    (
+      'For the Year the Room Was Not Used',
+      'A year on leave, a year between premises, a year holding the certificate while a partnership is untangled. The company still meets a year end in each one.',
+    ),
+    (
+      'Two Things Are Checked First',
+      'An insurer settling an old claim, and a prepaid block nobody came back to use. Either one makes the year a revenue year, so both are checked before a price.',
+    ),
+    (
+      'Flat, However Long the Pause',
+      'Nobody treated, nothing paid and nothing forfeited is $300.00 plus HST per tax year, and a three-year pause is three of those.',
+    ),
+    (
+      'A Settlement Is Priced as a Revenue Year',
+      'Insurer money or a released block makes it a full return, drawn at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+  ],
+  'strip': [
+    (
+      'Practice Paused, Year Not',
+      'A year end arrives whether or not the room is used.',
+    ),
+    (
+      'Oldest Year First',
+      'Blocks owed carry forward in sequence.',
+    ),
+    (
+      'Authorised in a Browser',
+      'No printing and nowhere to be.',
+    ),
+  ],
+  'svc_h': (
+    'What a Physiotherapy Corporation Commonly Needs Alongside'
+  ),
+  'proc_h': (
+    'Filing a Year With No Treatment Given'
+  ),
+  'proc_lede': (
+    'Four steps. Insurer receipts and prepaid blocks come before the price.'
+  ),
+  'proc_note': (
+    'A settlement, or a block nobody came back for, breaks a quiet year:'
+  ),
+  'steps': [
+    (
+      'Match Deposits to Claims',
+      'An insurer paying this year for treatment given last year is income now. Every deposit is traced back to the claim behind it before the year is called nil.',
+    ),
+    (
+      'Look at the Unused Blocks',
+      'Sessions paid for and never taken are owed to the patient until the company releases them. The release is what turns them into income, in that year.',
+    ),
+    (
+      'Prepare the Return',
+      'The two GIFI schedules, Schedule 141, Schedule 50, Schedule 8 while the equipment is held, and Schedule 24 if this is a first return.',
+    ),
+    (
+      'Sign Per Year and Send',
+      'One T183CORP a year, signed online, then a registered EFILE electronic filer transmits. Confirmation from the CRA follows inside 3 business days.',
+    ),
+  ],
+  'price_h': (
+    'The Fee for a Year With No Treatment'
+  ),
+  'price_eyebrow': (
+    'Flat for the Year'
+  ),
+  'price_text': (
+    'For $300.00 plus HST per tax year: the insurer receipts and the unused blocks are read to settle whether the year was nil; the T2 is prepared with the GIFI schedules it requires, Schedule 141, Schedule 50, Schedule 8 while the equipment is held, and Schedule 24 where the company has not filed before; the T183CORP comes to you for secure online signing; a registered EFILE electronic filer sends it; a rejected transmission is corrected and resent for nothing; and the CRA confirmation is emailed within 3 business days. Treatment given or a settlement received makes it a full return at $350.00 plus HST per year at gondaliyacpa.ca.'
+  ),
+  'geo_h': (
+    'Physiotherapy Corporations Filed Across Canada'
+  ),
+  'cta_h': (
+    'File the Years Nobody Was Treated'
+  ),
+  'faq': [
+    (
+      'Nobody was treated last year. Is the corporate return still due?',
+      'Yes. The company existed through the year, and that is enough to create the year end and the return behind it.',
+    ),
+    (
+      'An insurer paid in March for treatment given in November. Which year?',
+      'The year the money arrived. Receipts fall into their own year regardless of when the treatment happened.',
+    ),
+    (
+      'Patients prepaid for blocks they never used. Does that count?',
+      'Not while the sessions are still owed to them. Once the company releases them they are income of the year of the release.',
+    ),
+    (
+      'Nothing treated, nothing received, nothing released. What is the charge?',
+      'A pause with nothing moving through it comes to $300.00 plus HST per tax year, for each year the pause lasted.',
+    ),
+    (
+      'We paid a locum but saw no patients ourselves. Is the year nil?',
+      'A fee going out makes it a loss year, which is drawn as a full return rather than under this fee.',
+    ),
+    (
+      'We hold the certificate but did not practise. Does it matter?',
+      'Not to whether the year is nil. It does keep the company visible to anyone looking at its filings.',
+    ),
+    (
+      'We sold the tables and modalities. Does that report?',
+      'It reports in the year the equipment left the room. The proceeds are set against whatever part of the tables\' and modalities\' cost had not yet been written down.',
+    ),
+    (
+      'Does rent on an empty clinic space change the year?',
+      'It does. Rent is an expense, so a year with rent and no treatment income is a loss year.',
+    ),
+    (
+      'Three years are unfiled while the practice was paused. Where do we start?',
+      'At the oldest and forward. Years with nothing in them are $300.00 plus HST per tax year.',
+    ),
+    (
+      'What comes first if we want to close the professional corporation?',
+      'The certificate is dealt with, prepaid blocks are settled with patients, every open year is filed, and clearance is the last step.',
+    ),
+  ],
+ },
+
+ 'architecture-corporations': {
+  'name': (
+    'Architecture Corporations'
+  ),
+  'short': (
+    'architecture corporation'
+  ),
+  'plural': (
+    'architecture corporations'
+  ),
+  'kw': (
+    'architecture corporation nil t2'
+  ),
+  'title': (
+    'Architecture Nil T2 | Years Waiting on Approvals'
+  ),
+  'desc': (
+    'Practices go a year without billing while projects wait on approvals. Why finished drawings earn nothing until invoiced, and the fee for an unbilled year.'
+  ),
+  'h1': (
+    'Nil T2 Filing for Architecture Corporations'
+  ),
+  'lede': (
+    'Projects stall for years with the drawings finished and the fee unbilled. Where no fee was billed or collected in the year, that return is $300.00 plus HST per tax year.'
+  ),
+  'intro_h': (
+    'Nil T2 Filing for a Practice With No Live Projects'
+  ),
+  'intro': [
+    'An architectural practice can go a whole year without billing: a development waiting on a rezoning, a client who has stopped answering, a sole practitioner holding the corporation while employed elsewhere. The certificate of practice stays with the regulator, the professional liability cover runs on, and the corporation reaches a year end exactly as it would in a busy year.',
+    'What ends the nil year is a billing, not a drawing. Work in progress on a stalled project sits unbilled and produces no revenue, so a year spent finishing drawings nobody has been invoiced for can still be nil. The moment a progress or milestone fee is billed, or a long-outstanding fee is collected, the year has revenue in it. A year with nothing billed and nothing collected is $300.00 plus HST per tax year.',
+  ],
+  'notnil_h': (
+    'What an Unfiled Year Costs an Architecture Corporation'
+  ),
+  'notnil_boxes': [
+    (
+      'A Year With No Billings Still Ends',
+      'The fiscal year arrives whether or not a fee went out, and the return behind it is due six months after that date.',
+    ),
+    (
+      'A Milestone Fee Ends the Nil Year',
+      'A progress billing on a project that finally moves is revenue of the year it was billed, however long the project stalled.',
+    ),
+    (
+      'The Certificate of Practice Is On File',
+      'A practice certificate held with the regulator keeps the corporation on the record through a year with no work.',
+    ),
+    (
+      'Software and Plotters Are Still Claimed',
+      'Workstations, a plotter and the office fit-out remain the corporation\'s property and are written down year after year.',
+    ),
+  ],
+  'notnil_text': [
+    'Practices hold the company through a quiet stretch because the certificate, the professional liability cover and the project files are all inside it, and a lapse costs more to repair than a pause costs to carry.',
+    'Nothing invoiced and nothing collected leaves the year at $300.00 plus HST per tax year. Where years have accumulated, the oldest is drawn first so work carried at cost in one year opens the next at that figure.',
+  ],
+  'sched_h': (
+    'Schedules an Architecture Corporation Files'
+  ),
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Mandatory',
+      'Fees billed and unpaid, work carried at cost, workstations and the plotter, the shares and the principals\' accounts.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Mandatory',
+      'Fees at nil, with any milestone billed or old fee collected shown in the year it fell.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Mandatory',
+      'Who drew the figures up, and on what basis.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Mandatory',
+      'Anyone with a tenth of a class or more, often two or three principals.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'On the first return',
+      'Goes in with the first T2 and never again.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'While the studio kit is owned',
+      'Workstations, a plotter, model-making and survey equipment and leasehold improvements, claimed until they go.',
+    ),
+  ],
+  'sched_note': (
+    'Source: Canada Revenue Agency material on the schedules a T2 carries, read against a practice that invoiced nothing during the year. Reviewed 1 December 2026.'
+  ),
+  'sched_boxes': [
+    (
+      'Unbilled Work Is Not Revenue Yet',
+      'Drawings completed on a stalled project are work in progress carried at cost. Revenue arises when the fee is billed or becomes receivable.',
+    ),
+    (
+      'Drawings Stay the Corporation\'s Property',
+      'The project records and the drawings belong to the corporation, and what becomes of them has to be reported in the year it happens.',
+    ),
+    (
+      'Liability Cover Paid Makes a Loss Year',
+      'Professional liability premiums paid in a year with no fees are an expense, so the year is a loss year rather than a nil one.',
+    ),
+  ],
+  'chk_yes': [
+    'No invoice went out to anyone',
+    'Nothing was collected on an invoice from an earlier year',
+    'No review, report or expert opinion was charged for',
+    'No design was licensed and no project file was sold',
+    'Nothing in the studio was sold or hired out',
+  ],
+  'chk_no': [
+    'A progress or milestone fee was billed',
+    'An old fee was collected, in whole or in part',
+    'A small review, report or expert opinion was invoiced',
+    'A design was licensed or a project file was sold',
+    'Workstations, a plotter or the fit-out changed hands',
+  ],
+  'chk_both': [
+    'A year without a single invoice still ends and still needs a return',
+    'Work carried at cost is reported at each year end until it is billed',
+    'A separate T183CORP is signed for every year that goes in',
+    'The practice certificate and the liability cover renew on their own dates',
+    'No clearance certificate is issued while a year is outstanding',
+  ],
+  'why_h': (
+    'Why Practices Use This for an Unbilled Year'
+  ),
+  'why': [
+    (
+      'For the Year the Approvals Never Came',
+      'A rezoning that took eighteen months, a client who stopped answering, a principal who took employment for a year. The practice still reached a year end in each case.',
+    ),
+    (
+      'Drawings Done Are Not Fees Earned',
+      'Finishing a set of drawings nobody has been invoiced for does not create revenue, and that distinction is what makes a working year still a nil one.',
+    ),
+    (
+      'One Figure for an Unbilled Year',
+      'Nothing invoiced and nothing collected is $300.00 plus HST per tax year, whatever sits unbilled on the books.',
+    ),
+    (
+      'An Invoice Changes the Service',
+      'A milestone billed or an old fee collected makes the year a full return, drawn at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+  ],
+  'strip': [
+    (
+      'Projects Stall, Years Do Not',
+      'The year end arrives on its own date.',
+    ),
+    (
+      'Oldest Year Leads',
+      'Work at cost carries forward in order.',
+    ),
+    (
+      'Signed From Anywhere',
+      'No printing and no courier.',
+    ),
+  ],
+  'svc_h': (
+    'What an Architecture Corporation Usually Needs Alongside'
+  ),
+  'proc_h': (
+    'Filing a Year With Nothing Invoiced'
+  ),
+  'proc_lede': (
+    'Four steps. The invoice book and the bank set the price.'
+  ),
+  'proc_note': (
+    'A milestone invoice, or an old fee paid late, breaks a quiet year:'
+  ),
+  'steps': [
+    (
+      'Read the Invoice Book',
+      'Every invoice and every deposit is checked. A milestone billed, or an old fee finally paid, is revenue of the year it happened and settles the question.',
+    ),
+    (
+      'Carry the Unbilled Work at Cost',
+      'Drawings finished on a stalled project sit on the balance sheet at cost. They stay there, earning nothing, until a fee actually goes out.',
+    ),
+    (
+      'Put the Return Together',
+      'Balance sheet and income statement schedules with the notes checklist and the list of shareholders, Schedule 8 while the studio kit is owned, and Schedule 24 on an opening return.',
+    ),
+    (
+      'Authorise Each Year and Transmit',
+      'A T183CORP per year, signed online. A registered EFILE electronic filer sends them and the CRA confirmation lands inside 3 business days.',
+    ),
+  ],
+  'price_h': (
+    'The Fee for an Unbilled Year'
+  ),
+  'price_eyebrow': (
+    'Per Year, One Figure'
+  ),
+  'price_text': (
+    'An unbilled year is $300.00 plus HST per tax year; a year with an invoice in it is a full return at $350.00 plus HST per year at gondaliyacpa.ca. For the first of those, the invoice book and the bank go to a CPA, who rules on the nil question before anything is drafted. The T2 then goes out carrying whichever GIFI schedules it needs, the notes checklist and the list of shareholders, Schedule 8 while the studio kit is owned, and Schedule 24 where the practice has never filed. You sign the T183CORP securely online. Only a registered EFILE electronic filer transmits it. A bounced first attempt costs nothing to correct and resend, and the CRA\'s confirmation is emailed within 3 business days.'
+  ),
+  'geo_h': (
+    'Architecture Corporations Filed in Every Province'
+  ),
+  'cta_h': (
+    'File the Years Nothing Was Invoiced'
+  ),
+  'faq': [
+    (
+      'We sent out no invoices at all last year. Does that still mean a T2?',
+      'It does. What creates the obligation is the practice being on the register, not the work it managed to bill.',
+    ),
+    (
+      'We finished drawings but never invoiced them. Is the year nil?',
+      'It can be. Unbilled work sits at cost on the balance sheet, so completing drawings creates no revenue on its own.',
+    ),
+    (
+      'A stalled project restarted and we billed a milestone. Which year?',
+      'The year the invoice went out. That year is reported as a full return.',
+    ),
+    (
+      'A client finally paid an invoice from two years ago. Nil or not?',
+      'Not nil. The money came in during that year, so that is the year it is reported in.',
+    ),
+    (
+      'Nothing billed and nothing collected. What does the year cost?',
+      'An unbilled year of exactly that description is $300.00 plus HST per tax year, no matter how much unbilled work sits behind it.',
+    ),
+    (
+      'We paid our liability insurance and nothing else. Is that nil?',
+      'No. Premiums are money leaving, which puts a loss in the year, and a loss year needs the fuller return.',
+    ),
+    (
+      'Do the drawings belong to the company or to us personally?',
+      'To the company, where the company did the work. What becomes of them is reported in the year it happens.',
+    ),
+    (
+      'We licensed a house design to a builder. Does that report?',
+      'It does. The licence fee is revenue of the year it was earned.',
+    ),
+    (
+      'Four years went unfiled while the practice was dormant. Where do we begin?',
+      'Start with the earliest and work up. Each unbilled year in the run is $300.00 plus HST per tax year.',
+    ),
+    (
+      'What has to happen before we can wind the practice up?',
+      'The certificate is dealt with, unbilled work and project files are settled, outstanding years are filed, and clearance comes last.',
+    ),
+  ],
+ },
+
+ 'bookkeeping-corporations': {
+  'name': (
+    'Bookkeeping Corporations'
+  ),
+  'short': (
+    'bookkeeping corporation'
+  ),
+  'plural': (
+    'bookkeeping corporations'
+  ),
+  'kw': (
+    'bookkeeping corporation nil t2'
+  ),
+  'title': (
+    'Bookkeeping Nil T2 | Years After the Last Client'
+  ),
+  'desc': (
+    'A bookkeeping company can lose its last client and stay registered for years. Why holding client files earns nothing but a retainer does, and the fee per year.'
+  ),
+  'h1': (
+    'Nil T2 Filing for Bookkeeping Corporations'
+  ),
+  'lede': (
+    'The software renews whether or not a client remains. Where no fee was earned, no retainer drawn down and nothing collected, the year\'s return is $300.00 plus HST per tax year.'
+  ),
+  'intro_h': (
+    'Nil T2 Filing for a Bookkeeping Company With No Clients'
+  ),
+  'intro': [
+    'A bookkeeping corporation can lose its last client and stay registered for years: a bookkeeper taking an employed role, a practice held while a buyer is found, a company kept because the client files and the software licences are inside it. Every one of those years ends and brings a T2 with it.',
+    'Holding client records is not income, which surprises people who assume the files themselves are worth something to the Agency. A retainer is different. Money a client left on account becomes revenue in the year it is drawn down against work or treated as forfeited, so a year with no new clients can still have revenue in it. A year with nothing earned, nothing drawn down and nothing collected is $300.00 plus HST per tax year.',
+  ],
+  'notnil_h': (
+    'Where an Unfiled Year Leaves a Bookkeeping Corporation'
+  ),
+  'notnil_boxes': [
+    (
+      'No Clients Does Not Mean No Year',
+      'A year with no engagements reaches its year end on the usual date, and the corporate return for it is due six months later.',
+    ),
+    (
+      'A Retainer Drawn Down Is Revenue',
+      'Money held on account becomes earned when it is applied to work or treated as forfeited, in the year that happens.',
+    ),
+    (
+      'Software Renewals Create a Loss Year',
+      'Subscriptions paid through a year with no fees are expenses, which makes the year a loss year rather than a nil one.',
+    ),
+    (
+      'Client Records Stay the Corporation\'s Responsibility',
+      'Files held for former clients remain in the company\'s care, which keeps the corporation in use after the work stops.',
+    ),
+  ],
+  'notnil_text': [
+    'Bookkeepers hold the company because the client files, the software licences and sometimes a membership sit inside it, and letting it go means dealing with the records first. That is the right instinct, and it carries a return each year.',
+    'Nothing earned, nothing drawn down and nothing collected puts the year at $300.00 plus HST per tax year. Stacked years go in oldest first, so retainers held at one year end become the opening figure of the next.',
+  ],
+  'sched_h': (
+    'Schedules a Bookkeeping Corporation Files'
+  ),
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Filed',
+      'Retainers still held on account, fees billed and unpaid, computers and office equipment, the shares and the owner\'s account.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Filed',
+      'Fees at nil, with any retainer applied or old fee collected shown in the year it was taken.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Filed',
+      'Who assembled the figures, and the basis used.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Filed',
+      'Holders of 10 per cent or more, which in a one-person company is one line.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'Once only',
+      'Filed once, with the first T2.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'If the equipment is owned',
+      'Computers, monitors, a scanner and office furniture, claimed while the company holds them.',
+    ),
+  ],
+  'sched_note': (
+    'Source: the schedules the Canada Revenue Agency expects a T2 to carry, applied to a bookkeeping company with no engagements in the year. Reviewed 1 December 2026.'
+  ),
+  'sched_boxes': [
+    (
+      'Holding Client Files Is Not Income',
+      'Records kept for former clients create an obligation of care, not revenue, so holding them leaves a nil year intact.',
+    ),
+    (
+      'A Forfeited Retainer Is Revenue',
+      'A retainer a client never came back for becomes income in the year the corporation treats it as its own.',
+    ),
+    (
+      'A Referral Fee Counts as Revenue',
+      'A payment for passing clients on to another bookkeeper is revenue of the year it was received, however small.',
+    ),
+  ],
+  'chk_yes': [
+    'No work was done for anybody',
+    'No retainer was applied to work or kept',
+    'Nothing came in on an old invoice',
+    'No fee was taken for passing a client on',
+    'No computer or office equipment was sold',
+  ],
+  'chk_no': [
+    'Work was done for a client, paid or unpaid',
+    'A retainer was applied to work or treated as forfeited',
+    'An invoice from an earlier year was paid',
+    'A referral fee came in for passing a client on',
+    'Computers or office equipment were sold',
+  ],
+  'chk_both': [
+    'A year with no engagements still ends and still carries a return',
+    'Retainers held on account are reported until applied or refunded',
+    'Every year sent carries a T183CORP signed beforehand',
+    'Client records stay the company\'s responsibility while it holds them',
+    'A clearance certificate comes before dissolution',
+  ],
+  'why_h': (
+    'Why Bookkeepers Use This Between Clients'
+  ),
+  'why': [
+    (
+      'For the Year After the Last Client Left',
+      'A bookkeeper who took a salaried role, a practice held while a buyer is found, a company kept because the files and licences live in it.',
+    ),
+    (
+      'Holding Files Is Not Earning',
+      'Records kept for former clients create a duty of care and nothing else. The year stays nil until money is actually applied or taken.',
+    ),
+    (
+      'One Figure for a Year With No Fees',
+      'Nothing earned, nothing applied and nothing collected is $300.00 plus HST per tax year.',
+    ),
+    (
+      'An Applied Retainer Goes Elsewhere',
+      'Once a retainer is earned or kept, the year is a revenue year, drawn at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+  ],
+  'strip': [
+    (
+      'No Clients, Year Still Closes',
+      'The registry decides the year, not the workload.',
+    ),
+    (
+      'Oldest Year Leads',
+      'Retainers held carry forward in order.',
+    ),
+    (
+      'All Online',
+      'Nothing printed and nothing posted.',
+    ),
+  ],
+  'svc_h': (
+    'What a Bookkeeping Corporation Commonly Needs Alongside'
+  ),
+  'proc_h': (
+    'Filing a Year With No Engagements'
+  ),
+  'proc_lede': (
+    'Four steps. The client ledger decides whether the year was nil.'
+  ),
+  'proc_note': (
+    'A retainer applied, or kept, is what breaks a quiet year:'
+  ),
+  'steps': [
+    (
+      'Work Through the Client Ledger',
+      'Retainers on the books at the start of the year are traced to work done, a refund, or money the company decided to keep. The last two are what matter.',
+    ),
+    (
+      'Account for the Subscriptions',
+      'Software and licence payments in a year with no fees are expenses, which makes the year a loss year rather than a nil one, and that changes the return.',
+    ),
+    (
+      'Prepare the Return',
+      'The two GIFI schedules with Schedule 141 together with Schedule 50, Schedule 8 where the equipment is owned, and Schedule 24 on a first return.',
+    ),
+    (
+      'Sign Each Year, Then Send',
+      'A T183CORP for each year, signed online, then a registered EFILE electronic filer transmits. The CRA confirmation arrives inside 3 business days.',
+    ),
+  ],
+  'price_h': (
+    'The Fee for a Year With No Engagements'
+  ),
+  'price_eyebrow': (
+    'Flat, Each Year'
+  ),
+  'price_text': (
+    '$300.00 plus HST per tax year, for a year with no engagements in it. A CPA reads the client ledger and the bank and settles whether a retainer was applied or kept. Then the T2, the GIFI schedules where required, Schedule 141 together with Schedule 50, Schedule 8 where the equipment is owned, and Schedule 24 on a first filing. The T183CORP is signed online. The transmission itself is made by a registered EFILE electronic filer. Should the Agency reject it, the resend costs nothing, and the CRA confirmation is emailed inside 3 business days. A fee earned or a retainer applied makes it a full return at $350.00 plus HST per year at gondaliyacpa.ca.'
+  ),
+  'geo_h': (
+    'Bookkeeping Corporations Filed Across Canada'
+  ),
+  'cta_h': (
+    'File the Years With No Clients on the Books'
+  ),
+  'faq': [
+    (
+      'Our last client left two years ago. Does the company still file?',
+      'Yes, for each year it remains registered. Losing the clients ended the work and nothing else.',
+    ),
+    (
+      'We still hold records for former clients. Is that income?',
+      'No. Holding files is a duty of care rather than earnings, so it leaves a nil year intact.',
+    ),
+    (
+      'A client\'s retainer was sitting on account and we kept it. Nil?',
+      'Not nil. Once the company treats that money as its own it is income of that year.',
+    ),
+    (
+      'Nothing earned, nothing applied, nothing collected. What is the fee?',
+      'Each of those years is billed at $300.00 plus HST per tax year.',
+    ),
+    (
+      'We pay for accounting software every month. Does that change the year?',
+      'Yes, it does. Licence payments are money out, which leaves a loss in the year rather than a nil position.',
+    ),
+    (
+      'We were paid for handing clients over. Which year?',
+      'The year the payment arrived. A fee for a referral is still a fee.',
+    ),
+    (
+      'We sold the computers when we stopped. Does that report?',
+      'It does. The computers were the company\'s, so selling them is a disposal reported in that year, set against whatever cost had not been claimed on them yet.',
+    ),
+    (
+      'Does holding a professional membership affect whether the year is nil?',
+      'The membership does not, but a membership fee paid out is an expense and makes the year a loss year.',
+    ),
+    (
+      'Three years are unfiled since the practice went quiet. Where do we start?',
+      'Work up from the earliest unfiled year. Any year with no fees in it is $300.00 plus HST per tax year.',
+    ),
+    (
+      'What has to be done before the company can be dissolved?',
+      'Client records are dealt with properly, retainers are refunded or taken to income, outstanding years are filed, and clearance is last.',
+    ),
+  ],
+ },
+
+ 'film-production-corporations': {
+  'name': (
+    'Film Production Corporations'
+  ),
+  'short': (
+    'film production corporation'
+  ),
+  'plural': (
+    'film production corporations'
+  ),
+  'kw': (
+    'film production corporation nil t2'
+  ),
+  'title': (
+    'Film Production Nil T2 | The Years After a Wrap'
+  ),
+  'desc': (
+    'A single-picture company outlives the shoot by years while credits are audited. Why a refunded credit ends a nil year, and the fee for a year after the wrap.'
+  ),
+  'h1': (
+    'Nil T2 Filing for Film Production Corporations'
+  ),
+  'lede': (
+    'A single-picture company outlives the shoot by years. Where no credit was refunded and no revenue arrived, the return for that year is $300.00 plus HST per tax year.'
+  ),
+  'intro_h': (
+    'Nil T2 Filing for a Production Company After the Wrap'
+  ),
+  'intro': [
+    'Productions are usually run through a corporation of their own, and that corporation does not disappear when the unit wraps. It holds the picture, the chain of title and whatever is still owed to it, often for several years while credits are audited and distribution is negotiated. Each of those years ends and carries a corporate return.',
+    'The thing that most often ends a quiet year in this family is a tax credit. A federal or provincial production credit refunded to the corporation is money received in that year, so a year in which nothing was shot and nothing was sold can still be a revenue year. Where no credit was refunded, no distribution money arrived and nothing was sold, the year is $300.00 plus HST per tax year.',
+  ],
+  'notnil_h': (
+    'What an Unfiled Year Costs a Film Production Corporation'
+  ),
+  'notnil_boxes': [
+    (
+      'The Company Outlives the Shoot',
+      'A production corporation reaches a year end for every year it stays registered, long after the last day of principal photography.',
+    ),
+    (
+      'A Credit Refund Is Money Received',
+      'A federal or provincial production credit paid to the corporation is revenue of the year it arrived, whatever year the spending was in.',
+    ),
+    (
+      'Credit Audits Take Years',
+      'Certification and audit of a production credit run well past the wrap, and the corporation has to stay filed while they do.',
+    ),
+    (
+      'The Picture Is an Asset on the Books',
+      'The completed production and the rights in it are property of the corporation and have to be carried and reported.',
+    ),
+  ],
+  'notnil_text': [
+    'A production company cannot be closed when the unit leaves. The chain of title, the guild and union obligations and the credit claims are all inside it, and the picture can only be delivered from there. Holding it is not optional.',
+    'No credit refunded, no distribution money and nothing sold leaves the year at $300.00 plus HST per tax year. Where years have accumulated the oldest is drawn first, so the cost of the picture carries forward correctly.',
+  ],
+  'sched_h': (
+    'Schedules a Film Production Corporation Files'
+  ),
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Included',
+      'The picture and the rights in it, credits claimed and not yet paid, deferments owed to cast and crew, the shares and the producers\' accounts.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Included',
+      'Revenue at nil, with any credit refund or distribution receipt shown in the year it was paid.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Included',
+      'Who compiled the figures, and on what footing.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Included',
+      'Anyone holding a tenth or above, on a single-picture company usually the producers and an investor.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First T2',
+      'Filed once, with the company\'s first T2.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'If the company owns kit',
+      'Camera, lighting and sound equipment owned outright, claimed for as long as it is held.',
+    ),
+  ],
+  'sched_note': (
+    'Source: Canada Revenue Agency material on the schedules a T2 carries, read against a production company with no shooting and no receipts in the year. Reviewed 1 December 2026.'
+  ),
+  'sched_boxes': [
+    (
+      'A Refunded Credit Ends the Nil Year',
+      'A production credit refunded to the corporation is a receipt of that year, so the year is reported as an ordinary corporate return.',
+    ),
+    (
+      'Deferments Owed Are Not Expenses Yet',
+      'Amounts deferred to cast and crew sit on the balance sheet as obligations until they are paid or released.',
+    ),
+    (
+      'A Distribution Advance Is Revenue',
+      'An advance or a committed minimum received against future exploitation is money in, in the year it was received.',
+    ),
+  ],
+  'chk_yes': [
+    'Nothing was shot, finished or delivered',
+    'No production credit was refunded to the company',
+    'No distributor, broadcaster or platform paid anything',
+    'No rights, footage or script changed hands',
+    'No camera, lighting or sound package was sold',
+  ],
+  'chk_no': [
+    'Any shooting, post or delivery work took place',
+    'A federal or provincial credit was refunded',
+    'A distributor, broadcaster or platform paid anything',
+    'Rights, footage or a script were sold or licensed',
+    'Camera, lighting or sound equipment was sold',
+  ],
+  'chk_both': [
+    'A year after the wrap still ends and still carries a return',
+    'The picture and the rights in it are reported at every year end',
+    'One signature per year, on the T183CORP, before anything moves',
+    'Guild, union and chain of title obligations run on their own terms',
+    'Dissolution waits on a clearance certificate',
+  ],
+  'why_h': (
+    'Why Producers Use This After a Wrap'
+  ),
+  'why': [
+    (
+      'For the Years Between Wrap and Delivery',
+      'A credit audit that ran eighteen months, a picture waiting on a distributor, a company holding a title nobody has licensed yet.',
+    ),
+    (
+      'A Claim Outstanding Is Not a Receipt',
+      'A credit claimed and still being audited is owed to the company rather than received by it, which is what lets a post-wrap year still be nil.',
+    ),
+    (
+      'One Figure for a Year With No Receipts',
+      'No credit paid, no distribution money and nothing sold is $300.00 plus HST per tax year.',
+    ),
+    (
+      'A Refund Sends the Year Elsewhere',
+      'Once a credit is paid or an advance lands, the year is a receipt year, drawn at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+  ],
+  'strip': [
+    (
+      'Wrapped, Not Finished',
+      'The unit leaves; the year ends arrive anyway.',
+    ),
+    (
+      'Oldest Year First',
+      'The cost of the picture carries forward in order.',
+    ),
+    (
+      'Authorised Online',
+      'No printing and nothing in the post.',
+    ),
+  ],
+  'svc_h': (
+    'What a Film Production Corporation Usually Needs Alongside'
+  ),
+  'proc_h': (
+    'Filing a Year With Nothing Received'
+  ),
+  'proc_lede': (
+    'Four steps. The credit claims are read against the bank first.'
+  ),
+  'proc_note': (
+    'A credit actually refunded is what breaks a quiet year:'
+  ),
+  'steps': [
+    (
+      'Set the Claims Against the Bank',
+      'Each credit claim is traced to a refund or to nothing. A refund received is a receipt of that year; a claim still in audit is not.',
+    ),
+    (
+      'Carry the Picture and the Deferments',
+      'The production and the rights in it stay on the balance sheet, and money deferred to cast and crew remains owed until it is paid or released.',
+    ),
+    (
+      'Assemble the Return',
+      'Balance sheet and income statement schedules, the notes checklist, then the shareholder schedule, Schedule 8 where the company owns kit, and Schedule 24 on an opening return.',
+    ),
+    (
+      'Sign Per Year and Transmit',
+      'A T183CORP for each year, signed online, then a registered EFILE electronic filer sends them. Confirmation from the CRA follows inside 3 business days.',
+    ),
+  ],
+  'price_h': (
+    'The Fee for a Year After the Wrap'
+  ),
+  'price_eyebrow': (
+    'One Figure Per Year'
+  ),
+  'price_text': (
+    'A claim still in audit is not a receipt, and a year with none is $300.00 plus HST per tax year. A CPA sets the credit claims against the bank and rules on whether the year was empty. The T2 follows, with the GIFI schedules it requires, the notes checklist, then the shareholder schedule, Schedule 8 where the company owns kit, and Schedule 24 if this is a first filing. The T183CORP is signed online. Filing is done by a registered EFILE electronic filer. Where the Agency refuses the first attempt, the correction and the resend are free, and the CRA confirmation comes by email inside 3 business days. A refunded credit or an advance makes the year a full return at $350.00 plus HST per year at gondaliyacpa.ca.'
+  ),
+  'geo_h': (
+    'Film Production Corporations Filed in Every Province'
+  ),
+  'cta_h': (
+    'File the Years Since the Unit Left'
+  ),
+  'faq': [
+    (
+      'We wrapped three years ago. Does the production company still file?',
+      'Yes, for each year it stays registered. Wrapping ended the shoot and nothing else.',
+    ),
+    (
+      'A provincial credit was refunded to us last year. Is that year nil?',
+      'No. The refund is a receipt of that year, so the return for it is a full one.',
+    ),
+    (
+      'Our credit claim is still being audited. Does that make the year nil?',
+      'It can. A claim in audit is owed to the company rather than received, and a year in which nothing was paid can still be nil.',
+    ),
+    (
+      'Nothing shot, nothing refunded, nothing received. What is the charge?',
+      'That is an ordinary post-wrap year, and it comes to $300.00 plus HST per tax year however long the credit audit has been dragging on.',
+    ),
+    (
+      'A distributor paid an advance against future sales. Which year?',
+      'The year the advance arrived. Money in belongs to its own year whatever it is an advance against.',
+    ),
+    (
+      'Deferments are still owed to the cast. Does that end the nil year?',
+      'Not on its own. Money deferred and unpaid is an obligation on the balance sheet, not an expense or a receipt.',
+    ),
+    (
+      'We sold the camera package after the shoot. Does that report?',
+      'Yes. The package belonged to the company, and the sale falls in the year it went, netted off against the undepreciated cost of the kit.',
+    ),
+    (
+      'Residuals arrived for a picture finished years ago. Nil or not?',
+      'Not nil. Residuals are income of the year they were received, however old the picture.',
+    ),
+    (
+      'Four years went unfiled while distribution was negotiated. Where do we begin?',
+      'Earliest year first, so the cost of the picture and the credit position carry properly. Each quiet year is $300.00 plus HST per tax year.',
+    ),
+    (
+      'What has to happen before the production company can be closed?',
+      'Credits are settled, deferments and residual obligations are dealt with, outstanding years are filed, and clearance is the last step.',
+    ),
+  ],
+ },
+
+ 'esports-corporations': {
+  'name': (
+    'Esports Corporations'
+  ),
+  'short': (
+    'esports corporation'
+  ),
+  'plural': (
+    'esports corporations'
+  ),
+  'kw': (
+    'esports corporation nil t2'
+  ),
+  'title': (
+    'Esports Nil T2 | Years After the Roster Broke Up'
+  ),
+  'desc': (
+    'A roster disbands while sponsor terms and channel balances run on. Why a platform payout ends a nil year but an unpaid balance does not, and the fee per year.'
+  ),
+  'h1': (
+    'Nil T2 Filing for Esports Corporations'
+  ),
+  'lede': (
+    'Rosters disband while sponsor terms and channel balances run on. Where no prize, payout or sponsor instalment arrived, the year is $300.00 plus HST per tax year.'
+  ),
+  'intro_h': (
+    'Nil T2 Filing for an Esports Company With No Competition'
+  ),
+  'intro': [
+    'Competitive gaming corporations go quiet quickly. A roster disbands, a team stops entering events, and what is left is a corporation holding a brand, a channel and perhaps a sponsorship term that has not run out. The corporation reaches a year end in each of those years and the T2 behind it is due.',
+    'What catches people here is the payout threshold. Earnings can sit in a platform or marketplace balance for months and reach the corporation only when a threshold is crossed, and it is the payout, not the view count, that is revenue of a year. Prize money works the same way. A year with no prize, no payout and no sponsor instalment is $300.00 plus HST per tax year.',
+  ],
+  'notnil_h': (
+    'Where an Unfiled Year Leaves an Esports Corporation'
+  ),
+  'notnil_boxes': [
+    (
+      'A Disbanded Roster Still Has a Year End',
+      'The corporation meets its fiscal year end whether or not a match was played, and the return is due six months after.',
+    ),
+    (
+      'A Platform Payout Is Revenue',
+      'Money released from a streaming or marketplace balance is revenue of the year it was paid out to the corporation.',
+    ),
+    (
+      'Sponsor Terms Outlast Rosters',
+      'A sponsorship agreement can keep paying instalments after the team stops competing, and each instalment is revenue.',
+    ),
+    (
+      'Gear and the Brand Stay on the Books',
+      'Workstations, peripherals and the team brand are property of the corporation and have to be carried and reported.',
+    ),
+  ],
+  'notnil_text': [
+    'Organisations keep the company because the brand, the channels, the sponsor contracts and sometimes a league slot all sit in it, and rebuilding any of that is harder than carrying it through a quiet year.',
+    'No prize, no payout and no sponsor instalment leaves the year at $300.00 plus HST per tax year. Stacked years are drawn oldest first, so a balance sitting unpaid at one year end opens the next.',
+  ],
+  'sched_h': (
+    'Schedules an Esports Corporation Files'
+  ),
+  'sched_rows': [
+    (
+      'Schedule 100',
+      'Balance sheet information',
+      'Yes',
+      'Balances sitting in platform and marketplace accounts, prize money awarded and unpaid, workstations and peripherals, the shares and the founders\' accounts.',
+    ),
+    (
+      'Schedule 125',
+      'Income statement information',
+      'Yes',
+      'Revenue at nil, with any prize, payout or sponsor instalment shown in the year it was received.',
+    ),
+    (
+      'Schedule 141',
+      'Notes checklist',
+      'Yes',
+      'Who compiled the figures, and the basis used.',
+    ),
+    (
+      'Schedule 50',
+      'Shareholder information',
+      'Yes',
+      'Whoever holds 10 per cent or more, often two or three founders.',
+    ),
+    (
+      'Schedule 24',
+      'First-time filer information',
+      'First return',
+      'Goes in with the first T2 and not again.',
+    ),
+    (
+      'Schedule 8',
+      'Capital cost allowance',
+      'If the gear is owned',
+      'Workstations, monitors, peripherals, cameras and streaming equipment, claimed while they are held.',
+    ),
+  ],
+  'sched_note': (
+    'Source: the schedules the Canada Revenue Agency expects with a T2, applied to an esports company that entered no events in the year. Reviewed 1 December 2026.'
+  ),
+  'sched_boxes': [
+    (
+      'A Balance Held Is Not Yet Received',
+      'Money sitting under a platform payout threshold is an amount owed to the corporation on Schedule 100 rather than revenue of that year.',
+    ),
+    (
+      'Prize Money Is Revenue of Its Year',
+      'A prize paid to the corporation is income in the year it was received, whatever year the tournament was played in.',
+    ),
+    (
+      'Entry Fees Paid Make a Loss Year',
+      'League or tournament entry fees paid in a year with no winnings are expenses, so the year is a loss year rather than a nil one.',
+    ),
+  ],
+  'chk_yes': [
+    'No event was entered and no match was played for money',
+    'No prize reached the company',
+    'No platform or marketplace released a payout',
+    'No sponsor, licensing or appearance money arrived',
+    'No gear, brand rights or channel was sold',
+  ],
+  'chk_no': [
+    'Prize money was received from any event',
+    'A platform released a payout to the corporation',
+    'A sponsor paid an instalment or a bonus',
+    'Merchandise, skins or digital goods were sold',
+    'Workstations, peripherals or a channel changed hands',
+  ],
+  'chk_both': [
+    'A year with no events still ends and still carries a return',
+    'Money held under a payout threshold is reported at each year end',
+    'No year is sent without its own T183CORP signed first',
+    'Sponsor agreements and league slots run to their own terms',
+    'Dissolution needs a clearance certificate, and that needs the returns',
+  ],
+  'why_h': (
+    'Why Organisations Use This for a Year Off'
+  ),
+  'why': [
+    (
+      'For the Year After the Roster Broke Up',
+      'Players gone, the brand and the channels still owned, and somebody still has to decide whether the organisation comes back. That year still ends.',
+    ),
+    (
+      'A Balance Held Is Not a Payout',
+      'Earnings sitting under a platform threshold are owed to the company rather than received by it, and that is what can keep a quiet year nil.',
+    ),
+    (
+      'One Figure for a Year Off',
+      'No prize, no payout and no sponsor money is $300.00 plus HST per tax year.',
+    ),
+    (
+      'A Release Changes the Service',
+      'Once a payout or a prize lands, the year is a revenue year, drawn at gondaliyacpa.ca at $350.00 plus HST per year.',
+    ),
+  ],
+  'strip': [
+    (
+      'Roster Gone, Year Ends',
+      'The registry, not the match calendar, sets the year.',
+    ),
+    (
+      'Oldest Year Leads',
+      'An unpaid balance carries forward in order.',
+    ),
+    (
+      'Signed in a Browser',
+      'Nothing printed and nowhere to be.',
+    ),
+  ],
+  'svc_h': (
+    'What an Esports Corporation Commonly Needs Alongside'
+  ),
+  'proc_h': (
+    'Filing a Year With No Events Entered'
+  ),
+  'proc_lede': (
+    'Four steps. Platform payouts are traced before anything is priced.'
+  ),
+  'proc_note': (
+    'A payout actually released is what breaks a quiet year:'
+  ),
+  'steps': [
+    (
+      'Trace Every Platform Account',
+      'Each streaming and marketplace account is read for a release. A payout reaching the company is income of the year it was paid, and a balance held is not.',
+    ),
+    (
+      'Place the Balances and the Gear',
+      'Money under a threshold is reported as owed to the company. Workstations, peripherals and streaming kit stay on the books until they are sold.',
+    ),
+    (
+      'Prepare the Return',
+      'The two GIFI schedules with Schedule 141 and the shareholder list, Schedule 8 where the gear is owned, and Schedule 24 on a first return.',
+    ),
+    (
+      'Authorise and Send, Year by Year',
+      'One T183CORP a year, signed online. A registered EFILE electronic filer transmits and the CRA confirmation arrives inside 3 business days.',
+    ),
+  ],
+  'price_h': (
+    'The Fee for a Year With No Winnings'
+  ),
+  'price_eyebrow': (
+    'Flat Per Year'
+  ),
+  'price_text': (
+    'Two states, two prices. A year with no prize and no released payout is $300.00 plus HST per tax year; a year with either is a full return at $350.00 plus HST per year at gondaliyacpa.ca. For the quiet one, a CPA works through the platform accounts and the bank and decides whether the year was genuinely empty. The T2 is then built with the GIFI schedules that apply, Schedule 141 and the shareholder list, Schedule 8 where the gear is owned, and Schedule 24 if this is a debut filing. The T183CORP is signed in a browser. A registered EFILE electronic filer does the transmitting. A refusal on the first attempt is fixed and resent without charge, and the CRA confirmation lands by email inside 3 business days.'
+  ),
+  'geo_h': (
+    'Esports Corporations Filed Across Canada'
+  ),
+  'cta_h': (
+    'File the Years With No Events Played'
+  ),
+  'faq': [
+    (
+      'Our players all left last season. Does the company still have to file?',
+      'Yes, because the company itself carried on existing. A year end arrives for it whether or not anyone competed.',
+    ),
+    (
+      'Our channel balance is below the payout threshold. Is the year nil?',
+      'It can be. Money held under a threshold is owed to the company, and income arises when it is actually released.',
+    ),
+    (
+      'A platform released a payout in December. Does that end the nil year?',
+      'It does. The payout is income of the year it reached the company.',
+    ),
+    (
+      'Prize money from a tournament arrived a year later. Which year?',
+      'The year it was received. When the event was played does not decide it.',
+    ),
+    (
+      'No prize, no payout, no sponsor money. What does the year cost?',
+      'Such a year costs $300.00 plus HST per tax year.',
+    ),
+    (
+      'A sponsor is still paying instalments. Nil or not?',
+      'Not nil. Each instalment received is income of its year whether or not anyone competed.',
+    ),
+    (
+      'We paid league entry fees and won nothing. Is that nil?',
+      'No. Entry fees are money spent, so the year carries a loss and needs the fuller return instead.',
+    ),
+    (
+      'We sold the team brand and the channels. Does that report?',
+      'It does, in the year of the sale, as a disposal in a full return for that year.',
+    ),
+    (
+      'Three years are unfiled since the organisation went quiet. Where do we start?',
+      'Earliest year first, then upwards. Every year with no winnings in it is $300.00 plus HST per tax year.',
+    ),
+    (
+      'What has to happen before the esports company can be closed?',
+      'Platform balances are withdrawn or written off, sponsor terms are dealt with, outstanding years are filed, and clearance is last.',
+    ),
+  ],
+ },
 }

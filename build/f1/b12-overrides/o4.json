@@ -1,0 +1,188 @@
+{
+"architecture-corporations": {
+ "desc": "Practices go a year without billing while projects wait on approvals. Why finished drawings earn nothing until invoiced, and the fee for an unbilled year.",
+ "title": "Architecture Nil T2 | Years Waiting on Approvals",
+ "kw": "architecture corporation nil t2",
+ "why_h": "Why Practices Use This for an Unbilled Year",
+ "proc_h": "Filing a Year With Nothing Invoiced",
+ "proc_lede": "Four steps. The invoice book and the bank set the price.",
+ "proc_note": "A milestone invoice, or an old fee paid late, breaks a quiet year:",
+ "price_h": "The Fee for an Unbilled Year",
+ "price_eyebrow": "Per Year, One Figure",
+ "notnil_text": [
+  "Practices hold the company through a quiet stretch because the certificate, the professional liability cover and the project files are all inside it, and a lapse costs more to repair than a pause costs to carry.",
+  "Nothing invoiced and nothing collected leaves the year at $300.00 plus HST per tax year. Where years have accumulated, the oldest is drawn first so work carried at cost in one year opens the next at that figure."
+ ],
+ "chk_both": [
+  "A year without a single invoice still ends and still needs a return",
+  "Work carried at cost is reported at each year end until it is billed",
+  "Each year transmitted needs its own signed T183CORP",
+  "The practice certificate and the liability cover renew on their own dates",
+  "No clearance certificate is issued while a year is outstanding"
+ ],
+ "chk_yes": [
+  "No invoice went out to anyone",
+  "Nothing was collected on an invoice from an earlier year",
+  "No review, report or expert opinion was charged for",
+  "No design was licensed and no project file was sold",
+  "Nothing in the studio was sold or hired out"
+ ],
+ "why": [
+  [
+   "For the Year the Approvals Never Came",
+   "A rezoning that took eighteen months, a client who stopped answering, a principal who took employment for a year. The practice still reached a year end in each case."
+  ],
+  [
+   "Drawings Done Are Not Fees Earned",
+   "Finishing a set of drawings nobody has been invoiced for does not create revenue, and that distinction is what makes a working year still a nil one."
+  ],
+  [
+   "One Figure for an Unbilled Year",
+   "Nothing invoiced and nothing collected is $300.00 plus HST per tax year, whatever sits unbilled on the books."
+  ],
+  [
+   "An Invoice Changes the Service",
+   "A milestone billed or an old fee collected makes the year a full return, drawn at gondaliyacpa.ca at $350.00 plus HST per year."
+  ]
+ ],
+ "strip": [
+  ["Projects Stall, Years Do Not", "The year end arrives on its own date."],
+  ["Oldest Year Leads", "Work at cost carries forward in order."],
+  ["Signed From Anywhere", "No printing and no courier."]
+ ],
+ "steps": [
+  [
+   "Read the Invoice Book",
+   "Every invoice and every deposit is checked. A milestone billed, or an old fee finally paid, is revenue of the year it happened and settles the question."
+  ],
+  [
+   "Carry the Unbilled Work at Cost",
+   "Drawings finished on a stalled project sit on the balance sheet at cost. They stay there, earning nothing, until a fee actually goes out."
+  ],
+  [
+   "Put the Return Together",
+   "Balance sheet and income statement schedules with the notes checklist and the shareholder schedule, Schedule 8 while the studio kit is owned, and Schedule 24 on an opening return."
+  ],
+  [
+   "Authorise Each Year and Transmit",
+   "A T183CORP per year, signed online. A registered EFILE electronic filer sends them and the CRA confirmation lands inside 3 business days."
+  ]
+ ],
+ "sched_rows": [
+  ["Schedule 100", "Balance sheet information", "Every year", "Fees billed and unpaid, work carried at cost, workstations and the plotter, the shares and the principals' accounts."],
+  ["Schedule 125", "Income statement information", "Every year", "Fees at nil, with any milestone billed or old fee collected shown in the year it fell."],
+  ["Schedule 141", "Notes checklist", "Every year", "Who drew the figures up, and on what basis."],
+  ["Schedule 50", "Shareholder information", "Every year", "Each holder of a tenth of a class, which in a practice is often two or three principals."],
+  ["Schedule 24", "First-time filer information", "Opening return", "Goes in with the first T2 and never again."],
+  ["Schedule 8", "Capital cost allowance", "While the studio kit is owned", "Workstations, a plotter, model-making and survey equipment and leasehold improvements, claimed until they go."]
+ ],
+ "sched_note": "Source: Canada Revenue Agency material on the schedules a T2 carries, read against a practice that invoiced nothing during the year. Reviewed 1 December 2026.",
+ "price_text": "An unbilled year, with nothing invoiced and nothing collected, is $300.00 plus HST per tax year. That covers the invoice book and the bank read by a CPA to settle the nil question, the T2, the GIFI schedules where required, Schedule 50, Schedule 8 while the studio kit is owned, Schedule 24 on a first return, the T183CORP signed securely online, transmission by a registered EFILE electronic filer, a corrected transmission at no charge if the first is rejected, and the CRA confirmation inside 3 business days. Bill a milestone or collect an old fee and that year is a full corporate return at $350.00 plus HST per year.",
+ "cta_h": "File the Years Nothing Was Invoiced",
+ "faq": [
+  ["We billed nothing last year. Is a corporate return still due?", "Yes. The return follows the company's existence, so a year with no invoices in it still carries one."],
+  ["We finished drawings but never invoiced them. Is the year nil?", "It can be. Unbilled work sits at cost on the balance sheet, so completing drawings creates no revenue on its own."],
+  ["A stalled project restarted and we billed a milestone. Which year?", "The year the invoice went out. That year is reported as a full return."],
+  ["A client finally paid an invoice from two years ago. Nil or not?", "Not nil. The money came in during that year, so that is the year it is reported in."],
+  ["Nothing billed and nothing collected. What does the year cost?", "$300.00 plus HST per tax year, once for each year in that state."],
+  ["We paid our liability insurance and nothing else. Is that nil?", "Premiums going out make it a loss year, which is drawn as a full return rather than under this fee."],
+  ["Do the drawings belong to the company or to us personally?", "To the company, where the company did the work. What becomes of them is reported in the year it happens."],
+  ["We licensed a house design to a builder. Does that report?", "It does. The licence fee is revenue of the year it was earned."],
+  ["Four years went unfiled while the practice was dormant. Where do we begin?", "At the oldest and forward from there. Years with nothing in them are $300.00 plus HST per tax year."],
+  ["What has to happen before we can wind the practice up?", "The certificate is dealt with, unbilled work and project files are settled, outstanding years are filed, and clearance comes last."]
+ ]
+},
+"bookkeeping-corporations": {
+ "desc": "A bookkeeping company can lose its last client and stay registered for years. Why holding client files earns nothing but a retainer does, and the fee per year.",
+ "title": "Bookkeeping Nil T2 | Years After the Last Client",
+ "kw": "bookkeeping corporation nil t2",
+ "why_h": "Why Bookkeepers Use This Between Clients",
+ "proc_h": "Filing a Year With No Engagements",
+ "proc_lede": "Four steps. The client ledger decides whether the year was nil.",
+ "proc_note": "A retainer applied, or kept, is what breaks a quiet year:",
+ "price_h": "The Fee for a Year With No Engagements",
+ "price_eyebrow": "Flat, Each Year",
+ "notnil_text": [
+  "Bookkeepers hold the company because the client files, the software licences and sometimes a membership sit inside it, and letting it go means dealing with the records first. That is the right instinct, and it carries a return each year.",
+  "Nothing earned, nothing drawn down and nothing collected puts the year at $300.00 plus HST per tax year. Stacked years go in oldest first, so retainers held at one year end become the opening figure of the next."
+ ],
+ "chk_both": [
+  "A year with no engagements still ends and still carries a return",
+  "Retainers held on account are reported until applied or refunded",
+  "One signed T183CORP is needed for each year transmitted",
+  "Client records stay the company's responsibility while it holds them",
+  "A clearance certificate comes before dissolution"
+ ],
+ "chk_yes": [
+  "No work was done for anybody",
+  "No retainer was applied to work or kept",
+  "Nothing came in on an old invoice",
+  "No fee was taken for passing a client on",
+  "No computer or office equipment was sold"
+ ],
+ "why": [
+  [
+   "For the Year After the Last Client Left",
+   "A bookkeeper who took a salaried role, a practice held while a buyer is found, a company kept because the files and licences live in it."
+  ],
+  [
+   "Holding Files Is Not Earning",
+   "Records kept for former clients create a duty of care and nothing else. The year stays nil until money is actually applied or taken."
+  ],
+  [
+   "One Figure for a Year With No Fees",
+   "Nothing earned, nothing applied and nothing collected is $300.00 plus HST per tax year."
+  ],
+  [
+   "An Applied Retainer Goes Elsewhere",
+   "Once a retainer is earned or kept, the year is a revenue year, drawn at gondaliyacpa.ca at $350.00 plus HST per year."
+  ]
+ ],
+ "strip": [
+  ["No Clients, Year Still Closes", "The registry decides the year, not the workload."],
+  ["Oldest Year Leads", "Retainers held carry forward in order."],
+  ["All Online", "Nothing printed and nothing posted."]
+ ],
+ "steps": [
+  [
+   "Work Through the Client Ledger",
+   "Retainers on the books at the start of the year are traced to work done, a refund, or money the company decided to keep. The last two are what matter."
+  ],
+  [
+   "Account for the Subscriptions",
+   "Software and licence payments in a year with no fees are expenses, which makes the year a loss year rather than a nil one, and that changes the return."
+  ],
+  [
+   "Prepare the Return",
+   "The two GIFI schedules with the notes checklist and the shareholder schedule, Schedule 8 where the equipment is owned, and Schedule 24 on a first return."
+  ],
+  [
+   "Sign Each Year, Then Send",
+   "A T183CORP for each year, signed online, then a registered EFILE electronic filer transmits. The CRA confirmation arrives inside 3 business days."
+  ]
+ ],
+ "sched_rows": [
+  ["Schedule 100", "Balance sheet information", "Always", "Retainers still held on account, fees billed and unpaid, computers and office equipment, the shares and the owner's account."],
+  ["Schedule 125", "Income statement information", "Always", "Fees at nil, with any retainer applied or old fee collected shown in the year it was taken."],
+  ["Schedule 141", "Notes checklist", "Always", "Who assembled the figures, and the basis used."],
+  ["Schedule 50", "Shareholder information", "Always", "Every holder of a tenth of a class, which in a one-person company is a single line."],
+  ["Schedule 24", "First-time filer information", "Opening return", "Filed once, with the first T2."],
+  ["Schedule 8", "Capital cost allowance", "If the equipment is owned", "Computers, monitors, a scanner and office furniture, claimed while the company holds them."]
+ ],
+ "sched_note": "Source: the schedules the Canada Revenue Agency expects a T2 to carry, applied to a bookkeeping company with no engagements in the year. Reviewed 1 December 2026.",
+ "price_text": "A year with nothing earned, no retainer applied and nothing collected is $300.00 plus HST per tax year. The fee covers the client ledger and the bank read by a CPA to settle the nil question, the T2, the GIFI schedules where required, Schedule 50, Schedule 8 where equipment is owned, Schedule 24 on a first return, the T183CORP package signed securely online, transmission by a registered EFILE electronic filer, one corrected transmission where the Agency rejects the first, and the CRA confirmation emailed inside 3 business days. Earn a fee or apply a retainer and the year is a full return at $350.00 plus HST per year.",
+ "cta_h": "File the Years With No Clients on the Books",
+ "faq": [
+  ["Our last client left two years ago. Does the company still file?", "Yes, for each year it remains registered. Losing the clients ended the work and nothing else."],
+  ["We still hold records for former clients. Is that income?", "No. Holding files is a duty of care rather than earnings, so it leaves a nil year intact."],
+  ["A client's retainer was sitting on account and we kept it. Nil?", "Not nil. Once the company treats that money as its own it is income of that year."],
+  ["Nothing earned, nothing applied, nothing collected. What is the fee?", "$300.00 plus HST per tax year, charged once for each year like it."],
+  ["We pay for accounting software every month. Does that change the year?", "It does. Subscriptions are expenses, so a year with them and no fees is a loss year."],
+  ["We were paid for handing clients over. Which year?", "The year the payment arrived. A fee for a referral is still a fee."],
+  ["We sold the computers when we stopped. Does that report?", "It does, in the year of the sale, against the cost not yet claimed."],
+  ["Does holding a professional membership affect whether the year is nil?", "The membership does not, but a membership fee paid out is an expense and makes the year a loss year."],
+  ["Three years are unfiled since the practice went quiet. Where do we start?", "At the oldest and forward. A year with nothing in it is $300.00 plus HST per tax year."],
+  ["What has to be done before the company can be dissolved?", "Client records are dealt with properly, retainers are refunded or taken to income, outstanding years are filed, and clearance is last."]
+ ]
+}
+}

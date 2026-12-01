@@ -1,0 +1,188 @@
+{
+"film-production-corporations": {
+ "desc": "A single-picture company outlives the shoot by years while credits are audited. Why a refunded credit ends a nil year, and the fee for a year after the wrap.",
+ "title": "Film Production Nil T2 | The Years After a Wrap",
+ "kw": "film production corporation nil t2",
+ "why_h": "Why Producers Use This After a Wrap",
+ "proc_h": "Filing a Year With Nothing Received",
+ "proc_lede": "Four steps. The credit claims are read against the bank first.",
+ "proc_note": "A credit actually refunded is what breaks a quiet year:",
+ "price_h": "The Fee for a Year After the Wrap",
+ "price_eyebrow": "One Figure Per Year",
+ "notnil_text": [
+  "A production company cannot be closed when the unit leaves. The chain of title, the guild and union obligations and the credit claims are all inside it, and the picture can only be delivered from there. Holding it is not optional.",
+  "No credit refunded, no distribution money and nothing sold leaves the year at $300.00 plus HST per tax year. Where years have accumulated the oldest is drawn first, so the cost of the picture carries forward correctly."
+ ],
+ "chk_both": [
+  "A year after the wrap still ends and still carries a return",
+  "The picture and the rights in it are reported at every year end",
+  "Each year sent needs its own signed T183CORP",
+  "Guild, union and chain of title obligations run on their own terms",
+  "Dissolution waits on a clearance certificate"
+ ],
+ "chk_yes": [
+  "Nothing was shot, finished or delivered",
+  "No production credit was refunded to the company",
+  "No distributor, broadcaster or platform paid anything",
+  "No rights, footage or script changed hands",
+  "No camera, lighting or sound package was sold"
+ ],
+ "why": [
+  [
+   "For the Years Between Wrap and Delivery",
+   "A credit audit that ran eighteen months, a picture waiting on a distributor, a company holding a title nobody has licensed yet."
+  ],
+  [
+   "A Claim Outstanding Is Not a Receipt",
+   "A credit claimed and still being audited is owed to the company rather than received by it, which is what lets a post-wrap year still be nil."
+  ],
+  [
+   "One Figure for a Year With No Receipts",
+   "No credit paid, no distribution money and nothing sold is $300.00 plus HST per tax year."
+  ],
+  [
+   "A Refund Sends the Year Elsewhere",
+   "Once a credit is paid or an advance lands, the year is a receipt year, drawn at gondaliyacpa.ca at $350.00 plus HST per year."
+  ]
+ ],
+ "strip": [
+  ["Wrapped, Not Finished", "The unit leaves; the year ends arrive anyway."],
+  ["Oldest Year First", "The cost of the picture carries forward in order."],
+  ["Authorised Online", "No printing and nothing in the post."]
+ ],
+ "steps": [
+  [
+   "Set the Claims Against the Bank",
+   "Each credit claim is traced to a refund or to nothing. A refund received is a receipt of that year; a claim still in audit is not."
+  ],
+  [
+   "Carry the Picture and the Deferments",
+   "The production and the rights in it stay on the balance sheet, and money deferred to cast and crew remains owed until it is paid or released."
+  ],
+  [
+   "Assemble the Return",
+   "Balance sheet and income statement schedules, the notes checklist and the shareholder schedule, Schedule 8 where the company owns kit, and Schedule 24 on an opening return."
+  ],
+  [
+   "Sign Per Year and Transmit",
+   "A T183CORP for each year, signed online, then a registered EFILE electronic filer sends them. Confirmation from the CRA follows inside 3 business days."
+  ]
+ ],
+ "sched_rows": [
+  ["Schedule 100", "Balance sheet information", "Every year", "The picture and the rights in it, credits claimed and not yet paid, deferments owed to cast and crew, the shares and the producers' accounts."],
+  ["Schedule 125", "Income statement information", "Every year", "Revenue at nil, with any credit refund or distribution receipt shown in the year it was paid."],
+  ["Schedule 141", "Notes checklist", "Every year", "Who compiled the figures, and on what footing."],
+  ["Schedule 50", "Shareholder information", "Every year", "Each holder of a tenth of a class, on a single-picture company usually the producers and an investor."],
+  ["Schedule 24", "First-time filer information", "Opening return", "Filed once, with the company's first T2."],
+  ["Schedule 8", "Capital cost allowance", "If the company owns kit", "Camera, lighting and sound equipment owned outright, claimed for as long as it is held."]
+ ],
+ "sched_note": "Source: Canada Revenue Agency material on the schedules a T2 carries, read against a production company with no shooting and no receipts in the year. Reviewed 1 December 2026.",
+ "price_text": "A year with no credit refunded, no distribution money and nothing sold is $300.00 plus HST per tax year. Included: the credit claims set against the bank by a CPA to settle the nil question, the T2, the GIFI schedules where required, Schedule 50, Schedule 8 where production kit is owned, Schedule 24 on a first return, the T183CORP signed securely online, transmission by a registered EFILE electronic filer, a corrected transmission at no charge if the first is rejected, and the CRA confirmation within 3 business days. A refunded credit or a receipt makes the year a full return at $350.00 plus HST per year.",
+ "cta_h": "File the Years Since the Unit Left",
+ "faq": [
+  ["We wrapped three years ago. Does the production company still file?", "Yes, for each year it stays registered. Wrapping ended the shoot and nothing else."],
+  ["A provincial credit was refunded to us last year. Is that year nil?", "No. The refund is a receipt of that year, so the return for it is a full one."],
+  ["Our credit claim is still being audited. Does that make the year nil?", "It can. A claim in audit is owed to the company rather than received, and a year in which nothing was paid can still be nil."],
+  ["Nothing shot, nothing refunded, nothing received. What is the charge?", "$300.00 plus HST per tax year, once for each year in that state."],
+  ["A distributor paid an advance against future sales. Which year?", "The year the advance arrived. Money in belongs to its own year whatever it is an advance against."],
+  ["Deferments are still owed to the cast. Does that end the nil year?", "Not on its own. Money deferred and unpaid is an obligation on the balance sheet, not an expense or a receipt."],
+  ["We sold the camera package after the shoot. Does that report?", "It does, in the year of the sale, against the cost not yet claimed."],
+  ["Residuals arrived for a picture finished years ago. Nil or not?", "Not nil. Residuals are income of the year they were received, however old the picture."],
+  ["Four years went unfiled while distribution was negotiated. Where do we begin?", "At the oldest and forward, so the cost of the picture and the credits carry correctly. Quiet years are $300.00 plus HST per tax year."],
+  ["What has to happen before the production company can be closed?", "Credits are settled, deferments and residual obligations are dealt with, outstanding years are filed, and clearance is the last step."]
+ ]
+},
+"esports-corporations": {
+ "desc": "A roster disbands while sponsor terms and channel balances run on. Why a platform payout ends a nil year but an unpaid balance does not, and the fee per year.",
+ "title": "Esports Nil T2 | Years After the Roster Broke Up",
+ "kw": "esports corporation nil t2",
+ "why_h": "Why Organisations Use This for a Year Off",
+ "proc_h": "Filing a Year With No Events Entered",
+ "proc_lede": "Four steps. Platform payouts are traced before anything is priced.",
+ "proc_note": "A payout actually released is what breaks a quiet year:",
+ "price_h": "The Fee for a Year With No Winnings",
+ "price_eyebrow": "Flat Per Year",
+ "notnil_text": [
+  "Organisations keep the company because the brand, the channels, the sponsor contracts and sometimes a league slot all sit in it, and rebuilding any of that is harder than carrying it through a quiet year.",
+  "No prize, no payout and no sponsor instalment leaves the year at $300.00 plus HST per tax year. Stacked years are drawn oldest first, so a balance sitting unpaid at one year end opens the next."
+ ],
+ "chk_both": [
+  "A year with no events still ends and still carries a return",
+  "Money held under a payout threshold is reported at each year end",
+  "Each year transmitted needs its own signed T183CORP",
+  "Sponsor agreements and league slots run to their own terms",
+  "No clearance certificate is issued while a year is outstanding"
+ ],
+ "chk_yes": [
+  "No event was entered and no match was played for money",
+  "No prize reached the company",
+  "No platform or marketplace released a payout",
+  "No sponsor, licensing or appearance money arrived",
+  "No gear, brand rights or channel was sold"
+ ],
+ "why": [
+  [
+   "For the Year After the Roster Broke Up",
+   "Players gone, the brand and the channels still owned, and somebody still has to decide whether the organisation comes back. That year still ends."
+  ],
+  [
+   "A Balance Held Is Not a Payout",
+   "Earnings sitting under a platform threshold are owed to the company rather than received by it, and that is what can keep a quiet year nil."
+  ],
+  [
+   "One Figure for a Year Off",
+   "No prize, no payout and no sponsor money is $300.00 plus HST per tax year."
+  ],
+  [
+   "A Release Changes the Service",
+   "Once a payout or a prize lands, the year is a revenue year, drawn at gondaliyacpa.ca at $350.00 plus HST per year."
+  ]
+ ],
+ "strip": [
+  ["Roster Gone, Year Ends", "The registry, not the match calendar, sets the year."],
+  ["Oldest Year Leads", "An unpaid balance carries forward in order."],
+  ["Signed in a Browser", "Nothing printed and nowhere to be."]
+ ],
+ "steps": [
+  [
+   "Trace Every Platform Account",
+   "Each streaming and marketplace account is read for a release. A payout reaching the company is income of the year it was paid, and a balance held is not."
+  ],
+  [
+   "Place the Balances and the Gear",
+   "Money under a threshold is reported as owed to the company. Workstations, peripherals and streaming kit stay on the books until they are sold."
+  ],
+  [
+   "Prepare the Return",
+   "The two GIFI schedules with the notes checklist and the shareholder schedule, Schedule 8 where the gear is owned, and Schedule 24 on a first return."
+  ],
+  [
+   "Authorise and Send, Year by Year",
+   "One T183CORP a year, signed online. A registered EFILE electronic filer transmits and the CRA confirmation arrives inside 3 business days."
+  ]
+ ],
+ "sched_rows": [
+  ["Schedule 100", "Balance sheet information", "Always", "Balances sitting in platform and marketplace accounts, prize money awarded and unpaid, workstations and peripherals, the shares and the founders' accounts."],
+  ["Schedule 125", "Income statement information", "Always", "Revenue at nil, with any prize, payout or sponsor instalment shown in the year it was received."],
+  ["Schedule 141", "Notes checklist", "Always", "Who compiled the figures, and the basis used."],
+  ["Schedule 50", "Shareholder information", "Always", "Every holder of a tenth of a class, often two or three founders."],
+  ["Schedule 24", "First-time filer information", "Opening return", "Goes in with the first T2 and not again."],
+  ["Schedule 8", "Capital cost allowance", "If the gear is owned", "Workstations, monitors, peripherals, cameras and streaming equipment, claimed while they are held."]
+ ],
+ "sched_note": "Source: the schedules the Canada Revenue Agency expects with a T2, applied to an esports company that entered no events in the year. Reviewed 1 December 2026.",
+ "price_text": "A year with no prize, no payout and no sponsor instalment is $300.00 plus HST per tax year. The fee covers the platform accounts and the bank read by a CPA to settle the nil question, the T2, the GIFI schedules where required, Schedule 50, Schedule 8 where gear is owned, Schedule 24 on a first return, the T183CORP package signed securely online, transmission by a registered EFILE electronic filer, one corrected transmission where the Agency rejects the first, and the CRA confirmation emailed inside 3 business days. A prize or a released payout makes the year a full return at $350.00 plus HST per year.",
+ "cta_h": "File the Years With No Events Played",
+ "faq": [
+  ["The roster disbanded last year. Is a corporate return still due?", "Yes. The company stayed registered through the year, and that is what creates the year end."],
+  ["Our channel balance is below the payout threshold. Is the year nil?", "It can be. Money held under a threshold is owed to the company, and income arises when it is actually released."],
+  ["A platform released a payout in December. Does that end the nil year?", "It does. The payout is income of the year it reached the company."],
+  ["Prize money from a tournament arrived a year later. Which year?", "The year it was received. When the event was played does not decide it."],
+  ["No prize, no payout, no sponsor money. What does the year cost?", "$300.00 plus HST per tax year, once for each year like it."],
+  ["A sponsor is still paying instalments. Nil or not?", "Not nil. Each instalment received is income of its year whether or not anyone competed."],
+  ["We paid league entry fees and won nothing. Is that nil?", "Entry fees going out make it a loss year, which is drawn as a full return rather than under this fee."],
+  ["We sold the team brand and the channels. Does that report?", "It does, in the year of the sale, as a disposal in a full return for that year."],
+  ["Three years are unfiled since the organisation went quiet. Where do we start?", "At the oldest and forward. Years with nothing in them are $300.00 plus HST per tax year."],
+  ["What has to happen before the esports company can be closed?", "Platform balances are withdrawn or written off, sponsor terms are dealt with, outstanding years are filed, and clearance is last."]
+ ]
+}
+}

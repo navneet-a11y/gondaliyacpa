@@ -1,0 +1,204 @@
+{
+"event-planning-corporations": {
+ "name": "Event Planning Corporations",
+ "short": "event planning corporation",
+ "plural": "event planning corporations",
+ "kw": "nil t2 for event planning corporation",
+ "title": "Event Planning Corporation Nil T2 | Years With No Events",
+ "desc": "An event planning corporation files a T2 for every year it stays registered. Why a deposit kept on a cancelled event ends the nil year, and the cost.",
+ "h1": "Nil T2 Filing for Event Planning Corporations",
+ "lede": "A diary with nothing in it still reaches a year end. Where no event ran, no deposit was kept and no vendor was paid, the return for that year is $300.00 plus HST per tax year.",
+ "intro_h": "Nil T2 Filing for a Planner With an Empty Diary",
+ "intro": [
+  "Event work stops and starts. A corporation can run eleven weddings one year and nothing the next, and the quiet year still carries a year end and a return. What decides whether the return is a nil one is narrower than whether any event actually took place: a deposit the corporation was allowed to keep when a client cancelled is revenue, in the year the cancellation was settled, even though nobody ever walked into a room.",
+  "So the test is the bank and the client file rather than the calendar. Where no event ran, no deposit was forfeited to the corporation and nothing was invoiced, the year is nil and the return is $300.00 plus HST per tax year. Where a kept deposit, a planning retainer drawn down or a commission from a venue landed in the year, it is a year with revenue and goes in as an ordinary return."
+ ],
+ "notnil_h": "What an Unfiled Year Does to an Event Planning Corporation",
+ "notnil_boxes": [
+  ["An Empty Calendar Is Still a Tax Year", "A year with no bookings reaches its year end on the same date as a busy one, and the return for it falls due six months later."],
+  ["A Kept Deposit Is Revenue", "When a client cancels and the corporation keeps the deposit, that money is earned in the year the cancellation was settled."],
+  ["Venues and Vendors Ask for Filings", "A hotel or venue extending credit on a large booking often asks to see that the corporation's returns are up to date."],
+  ["Equipment Does Not Stop Depreciating", "Staging, lighting and sound kit sitting in storage still has to be carried and claimed year by year."]
+ ],
+ "notnil_text": [
+  "Planners usually keep the corporation registered through a quiet stretch, because the insurance, the vendor accounts and the business name all sit inside it. That is a reasonable call and it does not pause the filing obligation.",
+  "A year with no events, no kept deposits and nothing invoiced is $300.00 plus HST per tax year. Several open years are filed from the earliest one forward, so client deposits still held and equipment balances land in the right year."
+ ],
+ "sched_h": "Schedules an Event Planning Corporation Files",
+ "sched_rows": [
+  ["Schedule 100", "Balance sheet information", "Required", "Deposits still held for events that never ran, amounts owed to venues and vendors, the issued shares and the owner's account."],
+  ["Schedule 125", "Income statement information", "Required", "Fees at nil, with any deposit the corporation was allowed to keep shown in the year the cancellation was settled."],
+  ["Schedule 141", "Notes checklist", "Required", "Records who compiled the figures and the basis they were compiled on."],
+  ["Schedule 50", "Shareholder information", "Required", "Every holder of a tenth or more of any class, which on a one-planner company is a single line."],
+  ["Schedule 24", "First-time filer information", "First return only", "Goes in with the opening return and is not repeated afterwards."],
+  ["Schedule 8", "Capital cost allowance", "While staging and sound kit are owned", "Staging, lighting, sound equipment and a van are depreciable property for as long as the corporation holds them."]
+ ],
+ "sched_note": "Source: the schedules the Agency expects to accompany a T2, read against a planner whose diary was empty for the whole year. Reviewed 1 December 2026.",
+ "sched_boxes": [
+  ["A Held Deposit Is Not Yet Earned", "Money taken for an event still to come sits on the balance sheet as a liability. It becomes revenue when the event runs or when the client cancels and the corporation keeps it."],
+  ["A Venue Commission Counts", "A rebate or commission paid by a hotel or venue on a booking is revenue in the year it was credited, however small the figure."],
+  ["Storage Rent Makes It a Loss Year", "Paying to store staging through a year with no events is an expense, which makes that year a loss year rather than a nil one."]
+ ],
+ "chk_yes": [
+  "No event of any kind ran in the year",
+  "No deposit was forfeited to the corporation on a cancellation",
+  "No planning retainer was drawn down",
+  "No commission or rebate came from a venue or supplier",
+  "No equipment was hired out, sold or written off"
+ ],
+ "chk_no": [
+  "An event ran, however small the fee",
+  "A client cancelled and the corporation kept the deposit",
+  "A retainer held from an earlier year was taken into fees",
+  "A venue, hotel or caterer credited a commission",
+  "Staging, lighting or a vehicle was sold or traded"
+ ],
+ "chk_both": [
+  "A year end arrives whether or not a single event was booked",
+  "Nothing is transmitted until the T183CORP is signed",
+  "Schedule 50 lists anyone at a tenth of the shares or more",
+  "Insurance, vendor accounts and the name renew on their own schedule",
+  "A clearance certificate comes before the corporation can be wound up"
+ ],
+ "why_h": "Why Event Planning Corporations Choose This",
+ "why": [
+  ["Built for the Season With No Bookings", "The service is written for the year nothing ran: a planner between contracts, a corporation held through a slow stretch, a company kept for its name."],
+  ["Deposits Are Looked At First", "Held deposits and cancellations are what usually decide nil against revenue, so the client file is read before a figure is quoted."],
+  ["One Figure for an Empty Year", "No event, no kept deposit and nothing invoiced comes to $300.00 plus HST per tax year."],
+  ["Years With Revenue Go Elsewhere", "A kept deposit or a venue commission makes the year an ordinary return, prepared at gondaliyacpa.ca at $350.00 plus HST per year."]
+ ],
+ "strip": [
+  ["No Events, Still a Year End", "An empty diary does not postpone anything."],
+  ["Oldest Open Year Leads", "Held deposits carry forward in sequence."],
+  ["Signed in a Browser", "No printing, no courier, no appointment."]
+ ],
+ "svc_h": "What an Event Planning Corporation Usually Needs Alongside",
+ "proc_h": "How an Event Planning Corporation Files a Year With No Events",
+ "proc_lede": "Four steps, with the deposit ledger read before the year is priced.",
+ "proc_note": "Cancellations are where a quiet year stops being nil:",
+ "steps": [
+  ["Read the Deposit Ledger", "Every deposit held at the start of the year is traced to an event that ran, a refund, or a cancellation where the corporation kept the money, because the last of those is revenue."],
+  ["Settle What the Equipment Is Worth", "Staging, lighting and sound kit stay on the balance sheet and are claimed year by year. Anything sold belongs in the year it went."],
+  ["Draw the Return", "Schedule 100 with Schedule 125, the notes checklist and Schedule 50, Schedule 8 where equipment is owned, and Schedule 24 if this is the opening return."],
+  ["Authorise and Send", "One T183CORP for each tax year, signed online, then a registered EFILE electronic filer transmits. Confirmation follows within 3 business days."]
+ ],
+ "price_h": "What an Event Planning Corporation Nil Return Costs",
+ "price_eyebrow": "One Figure for an Empty Diary",
+ "price_text": "A year with no events, no kept deposits and nothing invoiced is $300.00 plus HST per tax year. That covers a CPA reading the deposit ledger and the bank to settle whether the year was nil, the T2 drawn with the GIFI schedules where required, Schedule 50, Schedule 8 where equipment is held and Schedule 24 on a first filing, the T183CORP package for secure e-signing, transmission by a registered EFILE electronic filer, one corrected transmission at no charge where the first is rejected, and the CRA confirmation by email within 3 business days. A year with a kept deposit or a commission in it is an ordinary return at $350.00 plus HST per year at gondaliyacpa.ca.",
+ "geo_h": "Event Planning Corporations Filed in Every Province",
+ "cta_h": "File the Years the Diary Was Empty",
+ "faq": [
+  ["We ran no events at all last year. Is a return still due?", "It is. The corporation stayed on the registry, so the year ended and the T2 for it falls due six months after that date."],
+  ["A couple cancelled and we kept the deposit. Is the year nil?", "No. A deposit the corporation was entitled to keep is revenue in the year the cancellation was settled, so that year is an ordinary return."],
+  ["We refunded every deposit and ran nothing. What then?", "That is the year this fee is written for: nothing earned, nothing kept, no commission, at $300.00 plus HST per tax year."],
+  ["Deposits for next year are sitting in the account. Does that count?", "Money held for an event still to come is a liability on Schedule 100, not revenue, so on its own it does not end a nil year."],
+  ["A hotel paid us a commission on one booking. Which year?", "The year it was credited. That makes the year a revenue year, however modest the commission."],
+  ["Our staging is in a storage unit we pay for. Nil or not?", "Not nil. Rent paid out is an expense, so the year is a loss year and is prepared as a full return."],
+  ["We sold the lighting rig to another planner. Does that report?", "It does, in the year it was sold, measured against whatever cost had not yet been claimed on Schedule 8."],
+  ["Three years went by with no events and no filings. What now?", "Three returns and three authorisations, earliest year first. Any year with nothing in it is $300.00 plus HST per tax year."],
+  ["Does the insurance we carry change whether the year is nil?", "Premiums paid are an expense, so a year with insurance paid and no fees earned is a loss year rather than a nil one."],
+  ["We want to close the company. What has to happen first?", "Every outstanding year goes in, held deposits are dealt with and the equipment is accounted for. Dissolution waits on a clearance certificate."]
+ ]
+},
+"catering-corporations": {
+ "name": "Catering Corporations",
+ "short": "catering corporation",
+ "plural": "catering corporations",
+ "kw": "nil t2 for catering corporation",
+ "title": "Catering Corporation Nil T2 | Years With No Service Booked",
+ "desc": "A catering corporation owes a T2 for each year on the registry. Why food written off is not a sale but a last invoice collected is, and what a year costs.",
+ "h1": "Nil T2 Filing for Catering Corporations",
+ "lede": "Kitchens go quiet before companies close. Where nothing was served, nothing invoiced and nothing collected in the year, the return for it is $300.00 plus HST per tax year.",
+ "intro_h": "Nil T2 Filing for a Catering Company That Served Nobody",
+ "intro": [
+  "A catering corporation often stops trading a long while before anyone gets round to winding it up. The kitchen lease ends, the staff move on, and the company sits there holding a name, a vehicle and perhaps a walk-in cooler. Each of those years has a year end and a return behind it, and the return has to be filed whether or not a single tray left the building.",
+  "Food thrown out is not a sale, and that catches people out in both directions. Writing off spoiled or donated stock does not create revenue, so it does not end a nil year on its own. Collecting the last invoice from a function served the previous year does, because the fee was earned by this corporation. A year with nothing served and nothing collected is $300.00 plus HST per tax year."
+ ],
+ "notnil_h": "Where an Unfiled Year Leaves a Catering Corporation",
+ "notnil_boxes": [
+  ["The Year Ends With the Kitchen Closed", "A corporation that served nobody still reaches its fiscal year end, and the return for that year is due six months after it."],
+  ["A Late Payment Lands in Its Own Year", "An invoice from an earlier function paid this year is revenue now, which takes the year out of nil."],
+  ["Health and Licensing Files Outlive the Trading", "A public health permit or a liquor endorsement held in the corporation's name keeps the company visible after it stops cooking."],
+  ["Equipment Carries On the Books", "Ovens, a walk-in cooler and a van stay on the balance sheet and are claimed year by year until they go."]
+ ],
+ "notnil_text": [
+  "Caterers tend to hold the corporation after the kitchen closes because the vehicle, the equipment and sometimes a lease assignment are all in the company name. Keeping it is sensible. It does not stop a year end arriving.",
+  "A year with nothing served and nothing collected is $300.00 plus HST per tax year. Where several years are open they go in from the earliest forward, so equipment balances and any amount still owed to the corporation carry through correctly."
+ ],
+ "sched_h": "Schedules a Catering Corporation Files",
+ "sched_rows": [
+  ["Schedule 100", "Balance sheet information", "Required", "Kitchen equipment and the van still held, deposits taken for functions not yet served, amounts owing to the corporation, shares and the owner's account."],
+  ["Schedule 125", "Income statement information", "Required", "Sales at nil, with any late payment on an earlier function shown as revenue of the year it arrived."],
+  ["Schedule 141", "Notes checklist", "Required", "Names whoever put the figures together and the basis used."],
+  ["Schedule 50", "Shareholder information", "Required", "Anybody holding a tenth or more of a class of shares, commonly the chef who incorporated."],
+  ["Schedule 24", "First-time filer information", "First return only", "Filed once, with the corporation's opening return."],
+  ["Schedule 8", "Capital cost allowance", "While the kitchen kit is owned", "Ovens, refrigeration, serving equipment and a vehicle are depreciable property for as long as the corporation keeps them."]
+ ],
+ "sched_note": "Source: the schedules the Agency expects with a T2, applied to a catering corporation that served no functions during the year. Reviewed 1 December 2026.",
+ "sched_boxes": [
+  ["Spoiled Stock Is Not a Sale", "Food written off, donated or binned produces no revenue. On its own it does not take a year out of nil, though it can create a deductible loss."],
+  ["The Last Invoice Decides the Year", "A fee collected for a function served earlier is revenue in the year the money came in, and that is enough to end the nil year."],
+  ["Selling the Kitchen Out Is an Event", "Ovens, refrigeration or a van sold to another operator is a disposal, reported in the year it happened against the cost not yet claimed."]
+ ],
+ "chk_yes": [
+  "No function was served in the year, paid or unpaid",
+  "No invoice from an earlier year was collected",
+  "No deposit was taken and kept on a cancelled booking",
+  "No equipment or vehicle was sold, traded or hired out",
+  "No interest was credited on any account in the company name"
+ ],
+ "chk_no": [
+  "A function was served, including one done at cost",
+  "A payment arrived on an invoice from an earlier year",
+  "A booking was cancelled and the deposit kept",
+  "Kitchen equipment or the van changed hands",
+  "A supplier rebate or credit note came back to the corporation"
+ ],
+ "chk_both": [
+  "A closed kitchen does not stop the corporation's year end",
+  "One signed T183CORP is needed for every tax year filed",
+  "Schedule 50 carries each holder of a tenth of the shares",
+  "Health permits and the vehicle registration run on their own terms",
+  "Winding up needs a clearance certificate, which needs the returns"
+ ],
+ "why_h": "Why Catering Corporations Choose This",
+ "why": [
+  ["Written for the Year Nothing Was Served", "A year after the kitchen lease ended, a year holding the van and the name, a year waiting on a decision about the business."],
+  ["The Receivables Ledger Is Read First", "Late payments on old functions are the usual reason a quiet year turns out not to be nil, so that ledger is checked before anything is quoted."],
+  ["One Amount for a Year With No Service", "Nothing served and nothing collected comes to $300.00 plus HST per tax year."],
+  ["Trading Years Are Priced Properly", "A function served or an old invoice collected makes the year an ordinary return, prepared at gondaliyacpa.ca at $350.00 plus HST per year."]
+ ],
+ "strip": [
+  ["Kitchen Shut, Year Still Ends", "The registry, not the stove, decides the year end."],
+  ["Earliest Year Goes First", "Equipment balances need the order kept."],
+  ["Authorised Online", "Nothing to print and nothing to post."]
+ ],
+ "svc_h": "What a Catering Corporation Commonly Needs Alongside",
+ "proc_h": "How a Catering Corporation Files a Year With No Functions",
+ "proc_lede": "Four steps, with the receivables read before the year is priced.",
+ "proc_note": "A collected invoice is what usually ends a quiet year:",
+ "steps": [
+  ["Trace What Came In", "The bank is read against the invoice list, because a payment on a function served in an earlier year is revenue of the year the money landed."],
+  ["Deal With the Stock and the Kit", "Food written off is recorded as a loss rather than a sale. Equipment stays on the balance sheet until it is sold, and a sale belongs to its own year."],
+  ["Assemble the Return", "Schedule 100 with Schedule 125, the notes checklist and Schedule 50, Schedule 8 while the kitchen kit is held, and Schedule 24 on a first return."],
+  ["Sign Each Year and Transmit", "A T183CORP per tax year is signed in the portal, then a registered EFILE electronic filer sends the returns. Confirmation arrives inside 3 business days."]
+ ],
+ "price_h": "What a Catering Corporation Nil Return Costs",
+ "price_eyebrow": "One Charge for Each Quiet Year",
+ "price_text": "A year with no functions served and nothing collected is $300.00 plus HST per tax year. For that: a CPA reads the bank and the receivables to settle whether the year was nil; the T2 is drawn with the GIFI schedules where required, Schedule 50, Schedule 8 while equipment is held and Schedule 24 on a first filing; the T183CORP package reaches you for secure e-signing; a registered EFILE electronic filer transmits it; a first transmission the Agency rejects is corrected and resent at no charge; and the CRA confirmation is emailed within 3 business days. Serve a function or collect an old invoice and that year is a full corporate return at $350.00 plus HST per year.",
+ "geo_h": "Catering Corporations Filed Across Canada",
+ "cta_h": "File the Years the Kitchen Was Closed",
+ "faq": [
+  ["Our kitchen closed two years ago. Do we still file?", "Yes, for each year the corporation remains on the registry. Closing the kitchen ends the trading, not the year ends."],
+  ["We served nothing but collected an old invoice. Is that nil?", "No. The payment is revenue of the year it arrived, so that year goes in as an ordinary corporate return."],
+  ["We threw out the walk-in stock. Does that make revenue?", "It does not. Written-off food is a loss, not a sale, and on its own it leaves a nil year intact."],
+  ["Nothing was served and nothing came in. What is the cost?", "That is the year the flat fee is for: $300.00 plus HST per tax year, with each open year charged once."],
+  ["Deposits for spring functions are in the account. Nil or not?", "A deposit for a function still to be served is a liability on Schedule 100 rather than revenue, so it does not end the nil year by itself."],
+  ["We sold the ovens to another caterer. Which year does that fall in?", "The year of the sale, as a disposal measured against the cost still unclaimed on Schedule 8."],
+  ["Our public health permit is still active. Does that matter?", "Not to whether the year is nil. It does keep the corporation visible, which is often how an unfiled year gets noticed."],
+  ["We catered one family event at cost. Still nil?", "No. A function served at cost is still a sale, so the year is reported as an ordinary return."],
+  ["Four years are unfiled since the kitchen shut. Where do we start?", "At the earliest open year, working forward. Each year with nothing in it is $300.00 plus HST per tax year."],
+  ["What has to be done before we can dissolve the company?", "Every open year is filed, the equipment and any deposits are dealt with, and the clearance certificate is the last step before dissolution."]
+ ]
+}
+}

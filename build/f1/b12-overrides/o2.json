@@ -1,0 +1,188 @@
+{
+"brewery-corporations": {
+ "desc": "Brewing stops long before a licence is given up. How a nil T2 year differs from the duty returns, and what an idle brewing year is charged at.",
+ "title": "Brewery Nil T2 | Idle Years, and Why Duty Is Separate",
+ "kw": "brewery corporation nil t2",
+ "why_h": "Why Brewers Use This for an Idle Year",
+ "proc_h": "Filing a Year With Nothing Through the Tanks",
+ "proc_lede": "Four steps. What left the premises is what sets the price.",
+ "proc_note": "A removal is the line between an idle year and a trading one:",
+ "price_h": "The Charge for an Idle Brewing Year",
+ "price_eyebrow": "Per Year, Flat",
+ "notnil_text": [
+  "Brewers hold on to the company because the licence, the lease, the recipes and the mark are all inside it, and handing a licence back is a decision nobody takes early. Holding it is reasonable. It also means a return every year.",
+  "Nothing brewed, nothing removed and nothing sold puts the year at $300.00 plus HST per tax year. Outstanding years are drawn oldest first, so the stock counted at one year end becomes the opening stock of the next."
+ ],
+ "chk_both": [
+  "An idle year still ends and still carries a corporate return",
+  "Duty returns run under the licence and are nothing to do with the T2",
+  "Stock in tank is counted at every year end, sold or not",
+  "Each year sent needs its own signed T183CORP",
+  "Dissolution is blocked while any return is outstanding"
+ ],
+ "chk_yes": [
+  "No wort was made and no tank was filled",
+  "Nothing was packaged and nothing left the premises",
+  "The taproom took no money and no growler was filled",
+  "No contract or collaboration batch was invoiced",
+  "No kegs, plant or brand rights changed hands"
+ ],
+ "why": [
+  [
+   "Built for the Year the Tanks Stood Empty",
+   "A licence held open while a buyer is found, a lease carried through a pause, a brand waiting on somebody to decide. None of that is brewing, and all of it still ends a year."
+  ],
+  [
+   "Duty Is Named, Never Absorbed",
+   "The duty returns under a brewing licence are a separate obligation on their own schedule. This fee covers the corporate return and says so plainly."
+  ],
+  [
+   "One Figure for a Year of Nothing",
+   "No brewing, no removals and no sales comes to $300.00 plus HST per tax year, whatever the plant is worth."
+  ],
+  [
+   "A Pallet Out Changes the Price",
+   "Anything removed or sold makes it a trading year, drawn as a full return at gondaliyacpa.ca at $350.00 plus HST per year."
+  ]
+ ],
+ "strip": [
+  ["Licence Live, Tanks Empty", "Holding a licence is not brewing, and the year ends anyway."],
+  ["Oldest Idle Year First", "Closing stock in one year opens the next."],
+  ["Authorised Electronically", "No couriers and no appointments."]
+ ],
+ "steps": [
+  [
+   "Read the Production and Removal Log",
+   "Brews, packaging runs and anything that left the premises are checked. A removal is what duty attaches to and it is what turns an idle year into a trading one."
+  ],
+  [
+   "Count What Is Still in Tank",
+   "Finished beer, beer still fermenting and the ingredients on hand are stock at the year end. Anything poured away is recorded as a loss, not a sale."
+  ],
+  [
+   "Draw Up the Return",
+   "Balance sheet and income statement schedules, the notes checklist, the shareholder schedule, Schedule 8 for the plant and kegs, and Schedule 24 if this is the opening return."
+  ],
+  [
+   "Sign and Transmit, Year by Year",
+   "A T183CORP for each year, signed online. A registered EFILE electronic filer transmits and the CRA confirmation arrives within 3 business days."
+  ]
+ ],
+ "sched_rows": [
+  ["Schedule 100", "Balance sheet information", "Every year", "Fermenters, the packaging line, kegs and cold storage, beer and ingredients on hand, the shares and the founders' accounts."],
+  ["Schedule 125", "Income statement information", "Every year", "Sales at nil, with taproom, keg or merchandise takings shown wherever there were any."],
+  ["Schedule 141", "Notes checklist", "Every year", "Who compiled the figures, and the footing they used."],
+  ["Schedule 50", "Shareholder information", "Every year", "Each holder of a tenth of a class, which in a brewery is often several founders and an investor."],
+  ["Schedule 24", "First-time filer information", "Opening return", "Goes with the first T2 the company ever files."],
+  ["Schedule 8", "Capital cost allowance", "While the plant is owned", "Fermenters, the line, kegs, chillers and the taproom fit-out, written down until they are sold."]
+ ],
+ "sched_note": "Source: Canada Revenue Agency material on the schedules a T2 carries, read against a licensed brewery with no production in the year. Duty returns under the licence are a separate filing. Reviewed 1 December 2026.",
+ "price_text": "An idle year, with nothing brewed, nothing removed from the premises and nothing sold, is $300.00 plus HST per tax year. That buys the production and sales records read by a CPA to settle the nil question, the T2, the GIFI schedules where required, Schedule 50, Schedule 8 for the plant, Schedule 24 on an opening return, the T183CORP signed securely online, transmission by a registered EFILE electronic filer, a corrected transmission at no charge if the first is rejected, and the CRA confirmation inside 3 business days. Duty returns under the brewing licence are separate and are not part of this. A year with production or sales in it is a full return at $350.00 plus HST per year.",
+ "cta_h": "File the Years the Line Never Ran",
+ "faq": [
+  ["We brewed nothing last year but kept the licence. Is a T2 due?", "Yes. The company existed for the full twelve months, and that is what puts a year end and a return behind it."],
+  ["Does the nil T2 deal with our excise duty returns?", "No, and it is worth being clear about. Duty returns are made under the brewing licence on their own schedule, and nothing in a T2 answers them."],
+  ["We have finished beer sitting in tank. Does holding it end the nil year?", "Holding it does not. Beer in tank is stock at the year end, and it is the removal or the sale that produces revenue."],
+  ["One pallet went out to a bar in December. Still nil?", "No. Something left the premises, so the year is a trading year and the return is drawn accordingly."],
+  ["We dumped a spoiled batch. Does that create revenue?", "Nothing is earned by pouring beer away. It can support a loss, and a loss makes the year a full return rather than a nil one."],
+  ["Nothing brewed, nothing sold, nothing removed. What is the fee?", "$300.00 plus HST per tax year, and the same again for each further idle year."],
+  ["Our fermenters are leased, not owned. Does that change the schedules?", "Lease payments are an expense rather than plant, so Schedule 8 may not apply and a year with rent going out is a loss year."],
+  ["We sold the brand and the recipes. Which year does that land in?", "The year the sale went through, reported as a disposal in a full return for that year."],
+  ["Three years are unfiled while we decided what to do. Where do we start?", "Oldest first, so the stock and plant figures carry correctly. Idle years are $300.00 plus HST per tax year."],
+  ["We want to close the brewery company. What comes first?", "The licence is surrendered properly, the plant and stock are accounted for and the outstanding returns go in. Clearance comes last."]
+ ]
+},
+"import-corporations": {
+ "desc": "An importer's company can hold stock and accounts for years without a sale. Why warehoused goods earn nothing but a duty refund does, and the fee per year.",
+ "title": "Import Nil T2 | Years Between Containers",
+ "kw": "import corporation nil t2",
+ "why_h": "Why Importers Use This Between Containers",
+ "proc_h": "Filing a Year With No Containers",
+ "proc_lede": "Four steps. The broker's paperwork and the bank set the price.",
+ "proc_note": "A refund coming back is what breaks a quiet year:",
+ "price_h": "The Fee for a Year With No Shipments",
+ "price_eyebrow": "Flat, Per Year",
+ "notnil_text": [
+  "Importers keep the company because the supplier relationships, the account numbers and often a pallet of unsold goods all sit in it, and closing it means dealing with the goods first. Reasonable enough, and it leaves a return due each year.",
+  "No sale, no clearance and no refund puts the year at $300.00 plus HST per tax year. Outstanding years are drawn from the oldest forward, because stock counted at one year end is the opening figure of the next."
+ ],
+ "chk_both": [
+  "A year without a container still ends and still carries a return",
+  "Unsold goods are counted at every year end wherever they sit",
+  "One signed T183CORP is needed for each year transmitted",
+  "An import account stays open until it is closed, on its own terms",
+  "A clearance certificate comes before the company can be wound up"
+ ],
+ "chk_yes": [
+  "Nothing was sold, here or abroad",
+  "No entry was made and nothing cleared customs",
+  "No duty or tax refund was paid to the company",
+  "No stock was written off or abandoned",
+  "No supplier sent a credit, allowance or rebate"
+ ],
+ "why": [
+  [
+   "For the Year Between Containers",
+   "A year after the last shipment cleared, a year sitting on stock that will not move, a year keeping the accounts alive while a new supplier is found."
+  ],
+  [
+   "Refunds Are Hunted Before Anything Is Quoted",
+   "A drawback or a duty refund is the one thing that quietly turns an empty year into a revenue year, so the bank and the broker's statements are read first."
+  ],
+  [
+   "One Figure, However Much Stock Sits There",
+   "Nothing sold, nothing cleared and no refund received is $300.00 plus HST per tax year. The size of the inventory does not move the price."
+  ],
+  [
+   "A Sale or a Refund Goes Elsewhere",
+   "Either one makes the year a trading year, drawn as a full return at gondaliyacpa.ca at $350.00 plus HST per year."
+  ]
+ ],
+ "strip": [
+  ["No Containers, Still a Year", "The registry sets the year end, not the port."],
+  ["Oldest Year Leads", "Closing stock becomes opening stock."],
+  ["Done in a Browser", "Nothing printed and nothing couriered."]
+ ],
+ "steps": [
+  [
+   "Hunt for Refunds and Credits",
+   "The bank and the broker's file are read for a drawback, a duty or tax refund or a supplier credit. Any of those is money in, and money in ends the nil year."
+  ],
+  [
+   "Count the Goods, Wherever They Are",
+   "Stock still held is reported at the year end whether it sits in a warehouse or in bond. Goods written off or abandoned are a loss rather than a sale."
+  ],
+  [
+   "Prepare the Return",
+   "The two GIFI schedules with the notes checklist and the shareholder schedule, Schedule 8 where racking or a forklift is owned, and Schedule 24 on a first return."
+  ],
+  [
+   "Sign Each Year, Then Transmit",
+   "One T183CORP a year, signed online, and a registered EFILE electronic filer sends them. The CRA confirmation follows inside 3 business days."
+  ]
+ ],
+ "sched_rows": [
+  ["Schedule 100", "Balance sheet information", "Always", "Unsold goods wherever they are stored, duty and tax recoverable, what is owed to suppliers, the shares and the importer's account."],
+  ["Schedule 125", "Income statement information", "Always", "Sales at nil, with any refund of duty or tax shown as income of the year it was paid."],
+  ["Schedule 141", "Notes checklist", "Always", "Who prepared the figures, and on what basis."],
+  ["Schedule 50", "Shareholder information", "Always", "Every holder of a tenth of a class, often one importer or a pair of partners."],
+  ["Schedule 24", "First-time filer information", "Opening return", "Filed once, with the company's very first T2."],
+  ["Schedule 8", "Capital cost allowance", "If racking or a forklift is owned", "Racking, a forklift and office equipment, written down for as long as they are held."]
+ ],
+ "sched_note": "Source: the schedules the Canada Revenue Agency expects a T2 to carry, applied to an importer with no shipments and no sales in the year. Reviewed 1 December 2026.",
+ "price_text": "A year with no sale, no clearance and no refund is $300.00 plus HST per tax year. The fee covers the bank and broker records read by a CPA to settle the nil question, the T2, the GIFI schedules where required, Schedule 50, Schedule 8 where equipment is owned, Schedule 24 on a first return, the T183CORP package signed securely online, transmission by a registered EFILE electronic filer, one corrected transmission where the Agency rejects the first, and the CRA confirmation emailed inside 3 business days. Sell anything, or take a refund, and that year is a full corporate return at $350.00 plus HST per year.",
+ "cta_h": "File the Years Nothing Came Through",
+ "faq": [
+  ["We imported nothing last year. Is a corporate return still due?", "Yes. The obligation follows the company, not the shipping, so every year on the registry carries a T2."],
+  ["A pallet of old stock is still in the warehouse. Does that count?", "Not as revenue. Unsold goods are counted as stock at the year end, and the sale is what produces income."],
+  ["A duty refund came back on a shipment from two years ago. Nil?", "No. The money arrived this year, so this year is the revenue year, whatever year the shipment belonged to."],
+  ["Nothing sold, nothing cleared, no refund. What is the charge?", "$300.00 plus HST per tax year, once for each year in that state."],
+  ["We pay monthly warehouse rent and nothing else. Is the year nil?", "Rent going out makes it a loss year. That is drawn as a full return rather than under this fee."],
+  ["Our import and export account is still open. Does it have to be closed?", "Not for the T2. An open account does keep the company on the record, which is often how a gap in filings surfaces."],
+  ["We abandoned goods rather than pay the storage. Does that report?", "It does, as stock written off in that year. A write-off is a loss, not a sale."],
+  ["We sold the racking and the forklift. Which year?", "The year of the sale, set against whatever cost was still unclaimed on them."],
+  ["Five years went unfiled after the last shipment. Where do we begin?", "At the oldest, moving forward so the stock figures line up. Years with nothing in them are $300.00 plus HST per tax year."],
+  ["What must happen before the company can be wound up?", "The goods are dealt with, the accounts are closed, the outstanding returns go in, and a clearance certificate is the final step."]
+ ]
+}
+}

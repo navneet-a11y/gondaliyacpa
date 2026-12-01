@@ -1,0 +1,62 @@
+{
+"architecture-corporations": {
+ "price_text": "An unbilled year is $300.00 plus HST per tax year; a year with an invoice in it is a full return at $350.00 plus HST per year at gondaliyacpa.ca. For the first of those, the invoice book and the bank go to a CPA, who rules on the nil question before anything is drafted. The T2 then goes out carrying whichever GIFI schedules it needs, the notes checklist and the list of shareholders, Schedule 8 while the studio kit is owned, and Schedule 24 where the practice has never filed. You sign the T183CORP securely online. Only a registered EFILE electronic filer transmits it. A bounced first attempt costs nothing to correct and resend, and the CRA's confirmation is emailed within 3 business days.",
+ "chk_both": [
+  "A year without a single invoice still ends and still needs a return",
+  "Work carried at cost is reported at each year end until it is billed",
+  "A separate T183CORP is signed for every year that goes in",
+  "The practice certificate and the liability cover renew on their own dates",
+  "No clearance certificate is issued while a year is outstanding"
+ ]
+},
+"esports-corporations": {
+ "price_text": "Two states, two prices. A year with no prize and no released payout is $300.00 plus HST per tax year; a year with either is a full return at $350.00 plus HST per year at gondaliyacpa.ca. For the quiet one, a CPA works through the platform accounts and the bank and decides whether the year was genuinely empty. The T2 is then built with the GIFI schedules that apply, Schedule 141 and the shareholder list, Schedule 8 where the gear is owned, and Schedule 24 if this is a debut filing. The T183CORP is signed in a browser. A registered EFILE electronic filer does the transmitting. A refusal on the first attempt is fixed and resent without charge, and the CRA confirmation lands by email inside 3 business days.",
+ "chk_both": [
+  "A year with no events still ends and still carries a return",
+  "Money held under a payout threshold is reported at each year end",
+  "No year is sent without its own T183CORP signed first",
+  "Sponsor agreements and league slots run to their own terms",
+  "Dissolution needs a clearance certificate, and that needs the returns"
+ ]
+},
+"bookkeeping-corporations": {
+ "price_text": "$300.00 plus HST per tax year, for a year with no engagements in it. A CPA reads the client ledger and the bank and settles whether a retainer was applied or kept. Then the T2, the GIFI schedules where required, Schedule 141 together with Schedule 50, Schedule 8 where the equipment is owned, and Schedule 24 on a first filing. The T183CORP is signed online. The transmission itself is made by a registered EFILE electronic filer. Should the Agency reject it, the resend costs nothing, and the CRA confirmation is emailed inside 3 business days. A fee earned or a retainer applied makes it a full return at $350.00 plus HST per year at gondaliyacpa.ca.",
+ "chk_both": [
+  "A year with no engagements still ends and still carries a return",
+  "Retainers held on account are reported until applied or refunded",
+  "Every year sent carries a T183CORP signed beforehand",
+  "Client records stay the company's responsibility while it holds them",
+  "A clearance certificate comes before dissolution"
+ ]
+},
+"import-corporations": {
+ "price_text": "Three parts to it, and $300.00 plus HST per tax year covers all three. First, a CPA reads the bank and the broker's file and establishes whether anything came back to the company. Second, the return is drawn: the T2, its GIFI schedules, Schedules 141 and 50, Schedule 8 where racking or a forklift is owned, and Schedule 24 on a first filing. Third, you sign the T183CORP online. Transmission is by a registered EFILE electronic filer. If the Agency bounces the first attempt it is put right and sent again at no cost, and the confirmation from the CRA follows by email inside 3 business days. Sell goods or take a refund and that year is a full return at $350.00 plus HST per year at gondaliyacpa.ca.",
+ "chk_both": [
+  "A year without a container still ends and still carries a return",
+  "Unsold goods are counted at every year end wherever they sit",
+  "A T183CORP is signed for each year before it is sent",
+  "An import account stays open until it is closed, on its own terms",
+  "A clearance certificate comes before the company can be wound up"
+ ]
+},
+"film-production-corporations": {
+ "price_text": "A claim still in audit is not a receipt, and a year with none is $300.00 plus HST per tax year. A CPA sets the credit claims against the bank and rules on whether the year was empty. The T2 follows, with the GIFI schedules it requires, the notes checklist, then the shareholder schedule, Schedule 8 where the company owns kit, and Schedule 24 if this is a first filing. The T183CORP is signed online. Filing is done by a registered EFILE electronic filer. Where the Agency refuses the first attempt, the correction and the resend are free, and the CRA confirmation comes by email inside 3 business days. A refunded credit or an advance makes the year a full return at $350.00 plus HST per year at gondaliyacpa.ca.",
+ "chk_both": [
+  "A year after the wrap still ends and still carries a return",
+  "The picture and the rights in it are reported at every year end",
+  "One signature per year, on the T183CORP, before anything moves",
+  "Guild, union and chain of title obligations run on their own terms",
+  "Dissolution waits on a clearance certificate"
+ ]
+},
+"pharmacy-corporations": {
+ "price_text": "The charge for a year with nothing dispensed is $300.00 plus HST per tax year. A CPA goes through the remittance history and the bank to settle the nil question. The return is drawn as the T2, with the GIFI schedules where they are required, the notes checklist plus Schedule 50, Schedule 8 while fixtures are held, and Schedule 24 on a first filing. You sign one T183CORP in the portal. A registered EFILE electronic filer transmits it, any rejection is corrected and resent at no charge, and the CRA confirmation is emailed inside 3 business days. Plan money or a front-shop sale moves the year to gondaliyacpa.ca at $350.00 plus HST per year.",
+ "chk_both": [
+  "A closed dispensary does not stop the company meeting a year end",
+  "What the plans still owe is reported at each year end",
+  "Each year sent carries its own signed T183CORP",
+  "An accreditation lapses or is surrendered on its own terms",
+  "Winding up waits on a clearance certificate"
+ ]
+}
+}

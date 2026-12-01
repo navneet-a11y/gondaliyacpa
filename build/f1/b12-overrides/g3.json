@@ -1,0 +1,204 @@
+{
+"pharmacy-corporations": {
+ "name": "Pharmacy Corporations",
+ "short": "pharmacy corporation",
+ "plural": "pharmacy corporations",
+ "kw": "nil t2 for pharmacy corporation",
+ "title": "Pharmacy Corporation Nil T2 | Years After the Dispensary Shut",
+ "desc": "A pharmacy corporation owes a T2 for every year it stays registered. Why a drug plan payment for old scripts ends the nil year, and what a quiet year costs.",
+ "h1": "Nil T2 Filing for Pharmacy Corporations",
+ "lede": "Third-party plans settle long after a dispensary stops filling scripts. Where no plan money arrived and nothing was dispensed or sold, the year is $300.00 plus HST per tax year.",
+ "intro_h": "Nil T2 Filing After a Dispensary Stops Filling Scripts",
+ "intro": [
+  "A pharmacy corporation usually survives the dispensary by a good while. The prescription records are transferred to another pharmacist, the stock goes back or across to a buyer, and the company is left holding an accreditation, a lease assignment and whatever the plans have not yet paid. Each remaining year ends and carries a corporate return.",
+  "The thing that most often ends a quiet year here is a drug plan. A payment from a public or private plan for prescriptions filled before the doors closed belongs to the year the money was received, and a reconciliation or clawback settled in the year does the same. So a year with no dispensing can still be a revenue year. Where no plan money came in, nothing was dispensed and nothing sold, the return is $300.00 plus HST per tax year."
+ ],
+ "notnil_h": "What an Unfiled Year Costs a Pharmacy Corporation",
+ "notnil_boxes": [
+  ["A Closed Dispensary Still Has a Year End", "The corporation reaches its fiscal year end whether or not a single prescription was filled, and the return falls due six months after."],
+  ["Plan Settlements Arrive Late", "Public and private plans pay and reconcile months behind the dispensing, and money received in a year makes that year a revenue year."],
+  ["Accreditation Keeps the Company on File", "A pharmacy accreditation or a licence held in the corporation's name keeps it visible well after the dispensing has stopped."],
+  ["Fixtures and Robotics Stay on the Books", "Dispensing robotics, shelving, a safe and refrigeration remain the corporation's property and are claimed year by year."]
+ ],
+ "notnil_text": [
+  "Pharmacists often keep the corporation registered after a sale or a closure, because the accreditation, the lease and the plan accounts are all inside it and the receivables are still running off. That is prudent and it does not remove the year end.",
+  "A year with no dispensing, no plan payment and no sale is $300.00 plus HST per tax year. Open years are filed from the earliest forward, so receivables from the plans and the fixtures balance carry through in order."
+ ],
+ "sched_h": "Schedules a Pharmacy Corporation Files",
+ "sched_rows": [
+  ["Schedule 100", "Balance sheet information", "Required", "Amounts still owed by drug plans, stock returned or on hand, fixtures and robotics held, the shares issued and the owner's account."],
+  ["Schedule 125", "Income statement information", "Required", "Dispensing revenue at nil, with any plan settlement or adjustment received shown in the year it was received."],
+  ["Schedule 141", "Notes checklist", "Required", "Identifies who put the figures together and the basis used."],
+  ["Schedule 50", "Shareholder information", "Required", "Each holder of a tenth or more of a class, which in a pharmacy corporation is usually the pharmacist and sometimes a holding company."],
+  ["Schedule 24", "First-time filer information", "First return only", "Filed once, with the corporation's opening return."],
+  ["Schedule 8", "Capital cost allowance", "While fixtures and robotics are owned", "Dispensing robotics, shelving, refrigeration, a safe and the fit-out are depreciable property while the corporation keeps them."]
+ ],
+ "sched_note": "Source: the schedules the Agency expects with a T2, read against a pharmacy corporation that dispensed nothing during the year. Reviewed 1 December 2026.",
+ "sched_boxes": [
+  ["A Plan Payment Ends the Nil Year", "Money from a public or private drug plan for earlier prescriptions is revenue of the year it was received, so that year is an ordinary return."],
+  ["A Clawback Is Also an Event", "A plan recovering an overpayment moves money in the year it is settled, which puts figures on the income statement either way."],
+  ["Returned Stock Is Not a Sale", "Drugs returned to a wholesaler for credit reduce inventory rather than produce sales, though a credit received is money in."]
+ ],
+ "chk_yes": [
+  "No prescription was dispensed in the year",
+  "No payment or adjustment was received from any drug plan",
+  "No front-shop or over-the-counter sale was made",
+  "No fixtures, robotics or stock were sold",
+  "No interest was credited on any account in the company name"
+ ],
+ "chk_no": [
+  "A prescription was dispensed, however few",
+  "A public or private plan paid, reconciled or clawed back",
+  "Front-shop stock or a cosmetic line was sold",
+  "A wholesaler credit for returned stock was received",
+  "Robotics, shelving or refrigeration changed hands"
+ ],
+ "chk_both": [
+  "A closed dispensary does not stop the corporation's year end",
+  "One T183CORP is signed for each tax year transmitted",
+  "Schedule 50 lists every holder of a tenth of the shares",
+  "Accreditation, the lease and the plan accounts run on their own terms",
+  "Winding up needs a clearance certificate, which needs the returns"
+ ],
+ "why_h": "Why Pharmacy Corporations Choose This",
+ "why": [
+  ["Written for the Year Nothing Was Dispensed", "A year after the records were transferred, a year waiting on the plans to settle, a year holding the accreditation while a sale is agreed."],
+  ["Plan Receipts Are Read First", "A late plan settlement is the usual reason a quiet pharmacy year turns out not to be nil, so those receipts are checked before a figure is quoted."],
+  ["One Amount for a Year With No Dispensing", "Nothing dispensed, no plan money and no sale comes to $300.00 plus HST per tax year."],
+  ["Revenue Years Are Priced Properly", "A plan payment or a front-shop sale makes the year an ordinary return, prepared at gondaliyacpa.ca at $350.00 plus HST per year."]
+ ],
+ "strip": [
+  ["Dispensary Closed, Year Ends Anyway", "The registry sets the year end, not the counter."],
+  ["Earliest Open Year First", "Plan receivables carry forward in order."],
+  ["Authorised Online", "Nothing to print and nothing to post."]
+ ],
+ "svc_h": "What a Pharmacy Corporation Usually Needs Alongside",
+ "proc_h": "How a Pharmacy Corporation Files a Year With No Dispensing",
+ "proc_lede": "Four steps, with the plan receipts read before the year is priced.",
+ "proc_note": "Plan settlements are what usually end a quiet year:",
+ "steps": [
+  ["Read the Plan Receipts", "Every deposit is traced to a plan settlement, an adjustment or a clawback, because any of those is revenue or an expense of the year it was settled."],
+  ["Account for Stock and Fixtures", "Stock returned for credit reduces inventory, and robotics, shelving and refrigeration stay on the balance sheet until they are sold."],
+  ["Assemble the Return", "Schedule 100 with Schedule 125, the notes checklist and Schedule 50, Schedule 8 while fixtures are held, and Schedule 24 if this is the opening return."],
+  ["Sign Each Year and Send", "A T183CORP for every tax year is signed in the portal, then a registered EFILE electronic filer transmits. Confirmation follows within 3 business days."]
+ ],
+ "price_h": "What a Pharmacy Corporation Nil Return Costs",
+ "price_eyebrow": "One Charge for Each Quiet Year",
+ "price_text": "A year with nothing dispensed, no plan money received and no sale is $300.00 plus HST per tax year. That covers a CPA reading the plan receipts and the bank to settle whether the year was nil, the T2 drawn with the GIFI schedules where required, Schedule 50, Schedule 8 while fixtures are held and Schedule 24 on a first filing, the T183CORP package for secure e-signing, transmission by a registered EFILE electronic filer, one corrected transmission at no charge where the first is rejected, and the CRA confirmation by email within 3 business days. A year with a plan settlement or a sale in it is an ordinary return at $350.00 plus HST per year.",
+ "geo_h": "Pharmacy Corporations Filed in Every Province",
+ "cta_h": "File the Years After the Dispensary Closed",
+ "faq": [
+  ["The dispensary closed last year. Does the corporation still file?", "It does, for every year it remains on the registry. Transferring the prescription records ends the dispensing, not the year ends."],
+  ["A plan paid us for scripts filled before we closed. Is the year nil?", "No. That money is revenue of the year it was received, so the year goes in as an ordinary corporate return."],
+  ["A plan clawed back an overpayment. Does that end the nil year?", "It puts a figure on the income statement for that year, so the year is reported as a full return rather than a nil one."],
+  ["Nothing dispensed, nothing received, nothing sold. What is the fee?", "That is the year this price is for: $300.00 plus HST per tax year, charged once for each open year."],
+  ["We still hold the accreditation. Does that change anything?", "Not whether the year is nil. It does keep the corporation on the record, which is often how an unfiled year comes to light."],
+  ["Stock went back to the wholesaler for credit. Nil or not?", "The return of stock is not a sale, but a credit received is money in, so a credit in the year ends the nil year."],
+  ["We sold the dispensing robot. Which year does it fall in?", "The year of the sale, as a disposal measured against the cost still unclaimed on Schedule 8."],
+  ["Does transferring patient records create any revenue?", "Transferring records on its own does not. A payment received for goodwill or for the patient file is revenue in the year it arrived."],
+  ["Two years are unfiled while the plans settled. Where do we start?", "At the earliest open year and forward. A year with no plan money in it is $300.00 plus HST per tax year."],
+  ["What has to happen before the pharmacy corporation is dissolved?", "The accreditation and the plan accounts are closed off, the stock and fixtures are dealt with, every open year is filed, and a clearance certificate comes last."]
+ ]
+},
+"physiotherapy-corporations": {
+ "name": "Physiotherapy Corporations",
+ "short": "physiotherapy corporation",
+ "plural": "physiotherapy corporations",
+ "kw": "nil t2 for physiotherapy corporation",
+ "title": "Physiotherapy Corporation Nil T2 | Years With No Patients",
+ "desc": "A physiotherapy corporation files a T2 for each year it holds its certificate. Why an unused prepaid treatment block ends the nil year, and what a year costs.",
+ "h1": "Nil T2 Filing for Physiotherapy Corporations",
+ "lede": "Insurers pay weeks behind the treatment and prepaid blocks go unredeemed. Where no patient was seen and no insurer paid, the year's return is $300.00 plus HST per tax year.",
+ "intro_h": "Nil T2 Filing for a Clinic That Treated Nobody",
+ "intro": [
+  "A physiotherapy professional corporation can hold its certificate of authorization through a year in which nobody was treated: a practitioner on leave, a clinic between premises, a corporation kept while a partnership is unwound. The year still ends on its usual date and the T2 behind it is still due.",
+  "Two patterns decide whether that year is nil. Insurers and extended health plans settle behind the treatment, so a payment landing this year for sessions given last year is revenue now. And a block of treatments a patient paid for in advance but never used stops being a liability and becomes revenue when the clinic treats it as forfeited. A year with nobody seen, no insurer payment and no forfeited block is $300.00 plus HST per tax year."
+ ],
+ "notnil_h": "Where an Unfiled Year Leaves a Physiotherapy Corporation",
+ "notnil_boxes": [
+  ["A Year Without Patients Still Ends", "The fiscal year arrives on schedule whether or not the treatment room was used, and the return is due six months later."],
+  ["Insurers Settle in Arrears", "Direct billing is paid behind the treatment, so money for last year's sessions can be the only thing that lands in this one."],
+  ["The Certificate Keeps the Corporation Visible", "A certificate of authorization held with the regulator keeps the company on the record after the practice pauses."],
+  ["Clinic Equipment Keeps Being Claimed", "Tables, modalities, exercise equipment and the fit-out remain on the balance sheet and are written down year by year."]
+ ],
+ "notnil_text": [
+  "Practitioners keep the corporation through a pause because the certificate, the lease and the insurer billing arrangements are all in its name, and reinstating them later is harder than holding them. That is reasonable and it leaves the year end where it is.",
+  "A year with nobody treated, no insurer payment and no forfeited prepayment is $300.00 plus HST per tax year. Several open years go in from the earliest forward, so prepaid blocks and the equipment balance land in the right year."
+ ],
+ "sched_h": "Schedules a Physiotherapy Corporation Files",
+ "sched_rows": [
+  ["Schedule 100", "Balance sheet information", "Required", "Amounts still owed by insurers, treatment blocks patients have paid for and not used, equipment and fit-out held, shares and the owner's account."],
+  ["Schedule 125", "Income statement information", "Required", "Treatment revenue at nil, with any insurer settlement or forfeited prepayment shown in the year it was taken to revenue."],
+  ["Schedule 141", "Notes checklist", "Required", "Records whoever compiled the figures and the basis they were compiled on."],
+  ["Schedule 50", "Shareholder information", "Required", "Each holder of a tenth or more of a class, which in a professional corporation is restricted to the practitioner and permitted family holders."],
+  ["Schedule 24", "First-time filer information", "First return only", "Accompanies the opening return and is not repeated."],
+  ["Schedule 8", "Capital cost allowance", "While clinic equipment is owned", "Treatment tables, modalities, exercise equipment and leasehold improvements are depreciable property while the corporation holds them."]
+ ],
+ "sched_note": "Source: the schedules the Agency expects to accompany a T2, applied to a physiotherapy professional corporation that treated no patients in the year. Reviewed 1 December 2026.",
+ "sched_boxes": [
+  ["An Unused Prepaid Block Becomes Revenue", "Sessions paid for and never taken sit as a liability until the clinic treats them as forfeited, at which point they are revenue of that year."],
+  ["An Insurer Payment Lands in Its Own Year", "A direct-billed settlement received this year for treatment given earlier is revenue now, which ends the nil year."],
+  ["A Locum Fee Paid Out Is an Expense", "Paying a locum or a contractor in a year with no patient revenue is spending, so the year is a loss year rather than a nil one."]
+ ],
+ "chk_yes": [
+  "No patient was treated in the year, billed or unbilled",
+  "No insurer or extended health plan paid anything",
+  "No prepaid treatment block was taken to revenue",
+  "No equipment, braces or supplies were sold",
+  "No interest was credited on any account the corporation holds"
+ ],
+ "chk_no": [
+  "A patient was treated, including a single assessment",
+  "An insurer settled a claim from any year",
+  "An unused prepaid block was treated as forfeited",
+  "Braces, supports or supplies were sold to a patient",
+  "Treatment equipment or the fit-out was sold or assigned"
+ ],
+ "chk_both": [
+  "A year with no patients still ends and still carries a return",
+  "Nothing is transmitted until the T183CORP has been signed",
+  "Schedule 50 lists each holder of a tenth of the shares",
+  "The certificate of authorization renews on the regulator's schedule",
+  "A clearance certificate is needed before the corporation is dissolved"
+ ],
+ "why_h": "Why Physiotherapy Corporations Choose This",
+ "why": [
+  ["Written for the Year the Room Was Empty", "A year on leave, a year between clinic premises, a year holding the certificate while a partnership is unwound."],
+  ["Insurer Receipts and Prepayments First", "A settlement or a forfeited block is what usually ends a quiet year, so both are checked before a price is quoted."],
+  ["One Amount for a Year With No Treatment", "Nobody seen, no insurer payment and no forfeited prepayment comes to $300.00 plus HST per tax year."],
+  ["Revenue Years Are Prepared Fully", "An insurer settlement or a treatment fee makes the year an ordinary return, prepared at gondaliyacpa.ca at $350.00 plus HST per year."]
+ ],
+ "strip": [
+  ["No Patients, Year Ends Regardless", "A paused practice does not pause the year."],
+  ["Earliest Year Goes In First", "Prepaid blocks need the order kept."],
+  ["Signed in a Browser", "No printing and no appointment to keep."]
+ ],
+ "svc_h": "What a Physiotherapy Corporation Commonly Needs Alongside",
+ "proc_h": "How a Physiotherapy Corporation Files a Year With No Patients",
+ "proc_lede": "Four steps, with the insurer receipts and prepayments read first.",
+ "proc_note": "A settlement or a forfeited block ends a quiet year:",
+ "steps": [
+  ["Trace Insurer Settlements", "Deposits are matched to claims, because a payment received this year for treatment given earlier is revenue of this year and ends the nil year."],
+  ["Review Unused Prepaid Blocks", "Sessions paid for and not taken stay a liability on Schedule 100 until they are treated as forfeited, which makes them revenue of that year."],
+  ["Draw the Return", "Schedule 100 with Schedule 125, the notes checklist and Schedule 50, Schedule 8 while clinic equipment is held, and Schedule 24 on a first filing."],
+  ["Authorise Each Year and Transmit", "One T183CORP per tax year, signed online, then a registered EFILE electronic filer sends the returns. Confirmation arrives inside 3 business days."]
+ ],
+ "price_h": "What a Physiotherapy Corporation Nil Return Costs",
+ "price_eyebrow": "One Charge for Each Empty Year",
+ "price_text": "A year with nobody treated, no insurer payment and no forfeited prepayment is $300.00 plus HST per tax year. For that: a CPA reads the insurer receipts and the prepaid blocks to settle whether the year was nil; the T2 is drawn with the GIFI schedules where required, Schedule 50, Schedule 8 while equipment is held and Schedule 24 on a first filing; the T183CORP package reaches you for secure e-signing; a registered EFILE electronic filer transmits it; a first transmission the Agency rejects is corrected and resent for nothing; and the CRA confirmation is emailed within 3 business days. A year with treatment or a settlement in it is an ordinary return at $350.00 plus HST per year.",
+ "geo_h": "Physiotherapy Corporations Filed Across Canada",
+ "cta_h": "File the Years No Patients Were Seen",
+ "faq": [
+  ["Nobody was treated last year. Is the corporate return still due?", "It is. The corporation existed through the year, so the year ended and the T2 falls due six months after that date."],
+  ["An insurer paid in March for treatment given in November. Which year?", "The year the payment was received. That makes the receiving year a revenue year rather than a nil one."],
+  ["Patients prepaid for blocks they never used. Does that count?", "While the blocks are still owed to them they are a liability. When the clinic treats them as forfeited they become revenue of that year."],
+  ["Nothing treated, nothing received, nothing forfeited. What is the charge?", "That is the year this fee is written for: $300.00 plus HST per tax year, once for each open year."],
+  ["We paid a locum but saw no patients ourselves. Is the year nil?", "Not nil. A fee paid out is an expense, so the year has a loss in it and is prepared as a full return."],
+  ["We hold the certificate of authorization but did not practise. Does it matter?", "Not to whether the year is nil. The certificate does keep the corporation visible to anyone checking its filings."],
+  ["We sold the treatment tables and modalities. Does that report?", "It does, in the year of the sale, measured against the cost not yet claimed on Schedule 8."],
+  ["Does rent on an empty clinic space change the year?", "Rent paid is an expense, so a year with rent and no treatment revenue is a loss year rather than a nil one."],
+  ["Three years are unfiled while the practice was paused. Where do we start?", "At the earliest open year, working forward. Years with nothing in them are $300.00 plus HST per tax year."],
+  ["What comes first if we want to close the professional corporation?", "The certificate is dealt with, prepaid blocks are settled with patients, every open year is filed, and dissolution waits on a clearance certificate."]
+ ]
+}
+}
