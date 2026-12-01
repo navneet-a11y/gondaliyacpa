@@ -2413,5 +2413,100 @@
     "breadcrumb_title": "Franchise Corporations"
    }
   ]
+ },
+ "nil_vertical_f1_batch12": {
+  "note": "Family 1 batch 12, Appendix A verticals #35, #36, #39, #41, #44, #45, #50, #56, #57 and #59 (Navneet, 2026-12-01). IDs 3012 to 3021, all live, cnf_family f1 (term id 14) inherited from template page 2682, nil_vertical at 50 published and the nil_vertical sitemap at 50 entries. Ten subjects from ten distinct sectors rather than the next ten Appendix A lines, which are five food-service pages in a row plus import and export. Three override passes were needed: writing ten pages in one sitting made my own scaffolding the dominant shared text, and the first build measured 0.668 against the 0.60 ceiling with every offending pair new-against-new. Each entry's title and description are also the post's SEO title, meta description and excerpt; breadcrumb_title and slug are set per page, because a duplicate of 2682 inherits those plus the excerpt.",
+  "items": [
+   {
+    "id": 3012,
+    "slug": "nil-t2-filing-for-event-planning-corporations",
+    "appendix_a_number": 35,
+    "kw": "event planning corporation nil t2",
+    "title": "Event Planning Nil T2 | The Season Nothing Was Booked",
+    "desc": "Planners incorporate and then go a season without work. What makes an empty-diary year a nil year, which deposits break it, and the flat fee for each one.",
+    "breadcrumb_title": "Event Planning Corporations"
+   },
+   {
+    "id": 3013,
+    "slug": "nil-t2-filing-for-catering-corporations",
+    "appendix_a_number": 36,
+    "kw": "catering corporation nil t2",
+    "title": "Catering Nil T2 | The Years After the Kitchen Closed",
+    "desc": "A caterer's company usually outlives its kitchen. Why binned stock earns nothing but a late cheque does, and the flat fee for a year with no functions.",
+    "breadcrumb_title": "Catering Corporations"
+   },
+   {
+    "id": 3014,
+    "slug": "nil-t2-filing-for-brewery-corporations",
+    "appendix_a_number": 39,
+    "kw": "brewery corporation nil t2",
+    "title": "Brewery Nil T2 | Idle Years, and Why Duty Is Separate",
+    "desc": "Brewing stops long before a licence is given up. How a nil T2 year differs from the duty returns, and what an idle brewing year is charged at.",
+    "breadcrumb_title": "Brewery Corporations"
+   },
+   {
+    "id": 3015,
+    "slug": "nil-t2-filing-for-import-corporations",
+    "appendix_a_number": 41,
+    "kw": "import corporation nil t2",
+    "title": "Import Nil T2 | Years Between Containers",
+    "desc": "An importer's company can hold stock and accounts for years without a sale. Why warehoused goods earn nothing but a duty refund does, and the fee per year.",
+    "breadcrumb_title": "Import Corporations"
+   },
+   {
+    "id": 3016,
+    "slug": "nil-t2-filing-for-pharmacy-corporations",
+    "appendix_a_number": 44,
+    "kw": "pharmacy corporation nil t2",
+    "title": "Pharmacy Nil T2 | Years After the Last Prescription",
+    "desc": "Drug plans settle long after a dispensary closes. Why a plan payment for old scripts ends a nil year, and what a year with no dispensing is charged at.",
+    "breadcrumb_title": "Pharmacy Corporations"
+   },
+   {
+    "id": 3017,
+    "slug": "nil-t2-filing-for-physiotherapy-corporations",
+    "appendix_a_number": 45,
+    "kw": "physiotherapy corporation nil t2",
+    "title": "Physiotherapy Nil T2 | Years With the Room Unused",
+    "desc": "A physiotherapy company can hold its certificate through a year with no treatment. Why an unused prepaid block becomes income, and the fee for a quiet year.",
+    "breadcrumb_title": "Physiotherapy Corporations"
+   },
+   {
+    "id": 3018,
+    "slug": "nil-t2-filing-for-architecture-corporations",
+    "appendix_a_number": 50,
+    "kw": "architecture corporation nil t2",
+    "title": "Architecture Nil T2 | Years Waiting on Approvals",
+    "desc": "Practices go a year without billing while projects wait on approvals. Why finished drawings earn nothing until invoiced, and the fee for an unbilled year.",
+    "breadcrumb_title": "Architecture Corporations"
+   },
+   {
+    "id": 3019,
+    "slug": "nil-t2-filing-for-bookkeeping-corporations",
+    "appendix_a_number": 56,
+    "kw": "bookkeeping corporation nil t2",
+    "title": "Bookkeeping Nil T2 | Years After the Last Client",
+    "desc": "A bookkeeping company can lose its last client and stay registered for years. Why holding client files earns nothing but a retainer does, and the fee per year.",
+    "breadcrumb_title": "Bookkeeping Corporations"
+   },
+   {
+    "id": 3020,
+    "slug": "nil-t2-filing-for-film-production-corporations",
+    "appendix_a_number": 57,
+    "kw": "film production corporation nil t2",
+    "title": "Film Production Nil T2 | The Years After a Wrap",
+    "desc": "A single-picture company outlives the shoot by years while credits are audited. Why a refunded credit ends a nil year, and the fee for a year after the wrap.",
+    "breadcrumb_title": "Film Production Corporations"
+   },
+   {
+    "id": 3021,
+    "slug": "nil-t2-filing-for-esports-corporations",
+    "appendix_a_number": 59,
+    "kw": "esports corporation nil t2",
+    "title": "Esports Nil T2 | Years After the Roster Broke Up",
+    "desc": "A roster disbands while sponsor terms and channel balances run on. Why a platform payout ends a nil year but an unpaid balance does not, and the fee per year.",
+    "breadcrumb_title": "Esports Corporations"
+   }
+  ]
  }
 }

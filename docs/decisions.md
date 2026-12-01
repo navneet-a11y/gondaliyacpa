@@ -14269,3 +14269,113 @@ Unchanged by batch 11 and still owed:
 - 8 built F1 subjects are variants not in Appendix A.
 - The F1 template itself has never been signed off by Sharad Gondaliya, which
   Section 9 wants before any batch publishes. Forty pages deep.
+
+## 2026-12-01 — Family 1 batch 12: ten verticals, and what ten in a sitting costs
+
+Navneet asked for the next ten. Ten built, gated and live:
+
+| Appendix A | slug | id |
+|---|---|---|
+| #35 | `nil-t2-filing-for-event-planning-corporations` | 3012 |
+| #36 | `nil-t2-filing-for-catering-corporations` | 3013 |
+| #39 | `nil-t2-filing-for-brewery-corporations` | 3014 |
+| #41 | `nil-t2-filing-for-import-corporations` | 3015 |
+| #44 | `nil-t2-filing-for-pharmacy-corporations` | 3016 |
+| #45 | `nil-t2-filing-for-physiotherapy-corporations` | 3017 |
+| #50 | `nil-t2-filing-for-architecture-corporations` | 3018 |
+| #56 | `nil-t2-filing-for-bookkeeping-corporations` | 3019 |
+| #57 | `nil-t2-filing-for-film-production-corporations` | 3020 |
+| #59 | `nil-t2-filing-for-esports-corporations` | 3021 |
+
+`nil_vertical` is at **50 published**, `cnf_family` f1 at **50**, and the sitemap at
+**50 entries** with all ten in it. Every copy string from each page's ops file is on
+the live page, the breadcrumb JSON-LD names the right page on all ten, and no
+template 2682 wording survives on any of them.
+
+### Why these ten and not the next ten lines
+
+Appendix A's next ten are #35 to #46 and that run is five food-service subjects in
+a row plus import and export, which are close to the same page twice. Batch 11
+measured what clustering costs, so this batch took one subject from each of ten
+sectors: events, food service, beverage manufacturing with an excise licence,
+cross-border trade, regulated retail, a health professional corporation, a design
+professional corporation, professional services, media production and digital
+competition. Each page's distinctive fact is genuinely its own, which is the lever
+that actually moves the similarity measure.
+
+### Ten pages in one sitting is harder than two batches of five
+
+The first build came in at **0.668**, worse than batch 11's first pass at 0.628, and
+every pair over the ceiling was new-against-new. Writing ten pages consecutively
+made *my own* scaffolding the dominant shared text: the same price paragraph shape,
+the same four step names, the same FAQ answer shapes, the same schedule-table
+vocabulary, ten times over.
+
+The fix was measured rather than guessed, and the method is the part worth keeping:
+
+1. **Per-key similarity against the passing forty**, weighted by token count,
+   isolated where the damage was: `faq`, `why`, `steps`, `notnil_text`,
+   `sched_rows`, `price_text`, `chk_both`.
+2. **Copy-only similarity gave the target.** Stripping the shared CSS and JSON-LD,
+   the forty sit at **0.333** and the ten started at **0.441**. Working back through
+   the full-page measure, copy-only had to reach about **0.34**.
+3. Pass 1 rewrote the high-impact keys: 0.441 -> 0.371. Pass 2 gave each page its
+   own price paragraph and its own schedule-table vocabulary: worst pair 0.365 and
+   the tail collapsed. Pass 3 targeted the six pages still in failing pairs, where
+   the price paragraph's tail clause and the stock FAQ closers were still shared:
+   **0.626 -> 0.597**.
+
+Final state: **highest pair across all 50 is 0.599**, and it is the pre-existing
+`dormant-it-consulting / dormant-construction` pair, not one of mine. The worst new
+pair is 0.597, below every other old-old pair in the top ten.
+
+### Two defects found and fixed rather than shipped
+
+- **`guarantee` again.** The film page used "minimum guarantee", the industry term
+  for a distributor's floor payment. Rule 4 bans the word and a string gate cannot
+  read the sense, so it is now "a committed minimum". This is the second batch
+  running where the correct technical term tripped rule 4; the pattern is worth
+  remembering rather than rediscovering.
+- **Ten cross-page FAQ answer pairs over 0.80, one word-for-word identical.** The
+  "we sold the equipment, does that report?" answers collapsed into the same
+  sentence on five pages, and the "nothing happened, what is the fee?" answers on
+  six. Rewritten; all ten pages are now clean on that check, and the eight pairs
+  that remain over 0.80 are pre-existing among the old forty.
+
+### A verification artifact worth recording
+
+The live-page sweep first reported misses on all ten pages. Every missing string
+contained an apostrophe: WordPress texturizes a straight `'` into `’` on output, and
+this batch's copy used the straight character where batch 11 used the curly one. The
+pages were correct; the comparison was not. The sweep now normalises quotes and
+dashes on both sides before comparing. Worth knowing before anyone reads a future
+sweep's failures as page defects.
+
+### A better leakage check than mktpl's word list
+
+`mktpl.py` guards against unsubstituted source copy with a hardcoded list of
+medicine words, and three of these ten legitimately use them: a physiotherapy page
+says "clinic", "patient" and "locum", a pharmacy page says "patient", an
+architecture page says "billings". The word list cannot tell a leak from a page's
+own vocabulary.
+
+`build/f1/strongcheck.py` replaces it with a test that holds for any subject: **no
+source copy string may survive the substitution, and every destination copy string
+must be present.** It reported 0 surviving source strings on all ten, which is what
+actually establishes that nothing leaked. The only absences it finds are `title`,
+`kw` and the lower-case `plural`, which are Rank Math fields and never appear in the
+page body.
+
+### Unchanged by this batch
+
+All the standing F1 items are still open, now across 50 pages rather than 40: the 25
+pages from batches 1 to 8 still carrying template 2682's excerpt, every F1 page an
+orphan against line 1523's inbound-link requirement, all 215 Appendix A F1 URLs
+using the prefix `nil-t2-return-for-` while every live page uses
+`nil-t2-filing-for-`, `plus HST` on national pages where the 2026-11-12 sales-tax
+ruling never swept into F1, 8 built subjects that are variants not in Appendix A,
+and the F1 template sign-off still owed to Sharad Gondaliya.
+
+The FAQ near-duplicate check still has no gate of its own. It has now caught real
+defects in two consecutive batches, both of which would have shipped silently. It
+should be a gate before batch 13.
