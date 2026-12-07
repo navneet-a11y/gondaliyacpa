@@ -14850,3 +14850,96 @@ return 200.
 - **42 inbound links owed under 6(g), 1 in place.** The `/pricing/` Elementor edit is
   the first and the only one the plan names a source for.
 - The six `/compare/` brand pages and the September 20 price re-capture.
+
+## 2026-12-07 — Family 6 batch 6: Alberta, and British Columbia left as the only hold
+
+Navneet: *"do one more make it 15"*. One built, gated and live:
+
+| Appendix A slug | live URL | id |
+|---|---|---|
+| `/best-way-to-file-a-nil-t2-for-an-alberta-corporation/` | `/best/way-to-file-a-nil-t2-for-an-alberta-corporation/` | 3093 |
+
+`nil_listicle` at **15 published**, `cnf_family` f6 at **15**, sitemap at **15**.
+Rendered module byte-diffed: **14,114 bytes both sides, IDENTICAL**. All twelve
+internal links return 200.
+
+### Reversing a hold, with a reason rather than because more pages were wanted
+
+Batch 4 held all three province subjects. Batch 5 built Ontario because its real
+subject was the 2021 registry change rather than the province. Alberta is built on
+the same test and passes it on two grounds:
+
+1. **It has an axis nothing else in the family has.** Alberta administers its own
+   corporate income tax under the Alberta Corporate Tax Act, so an Alberta
+   corporation can owe **two corporate income tax returns for one twelve-month
+   period**. The table is seven items in two columns, the federal T2 and the AT1,
+   and the third column is entirely things Alberta decides without reference to
+   what CRA received.
+2. **The hard rules already require the content.** CLAUDE.md rule 8: *"Quebec pages
+   state CO-17 is a separate return; Alberta pages say the same for AT1."* This page
+   makes that structural rather than a footnote: the AT1 is named as a separate
+   provincial return in the hero, in every cell of the table's third column, in the
+   warn block, in a dark card and in two FAQ answers.
+
+**British Columbia is now the only unbuilt `best-way-to-` subject, and the hold on
+it is positive rather than cautious.** BC has neither a separate corporate income
+tax return (unlike Alberta) nor a registry change worth a page (unlike Ontario). Its
+corporate tax rides with the federal T2 exactly as Ontario's does, so a BC page
+would be the Ontario page with the interesting row taken out. That is a page not to
+write, and it is recorded as such rather than left looking like an omission.
+
+### Where the 19 subjects have landed
+
+| outcome | count | subjects |
+|---|---|---|
+| Built | 13 | online, holding, startup, back years, fixed fee, dissolving, demand letter, short first year, Ontario, Alberta, federal, outside Canada, records lost, every year on time — 14 pages counting the pilot, which is not an Appendix A subject |
+| Struck as duplicates | 4 | dormant, numbered company, without accounting software, without visiting an accountant |
+| Held with a reason | 1 | British Columbia |
+| Not started | 19 | every `cheapest-way-to-` subject |
+
+So Appendix A's 38 F6 URLs have resolved to **15 live pages and 19 unanswered
+questions**, not 38 pages. That is the count question for Sharad Gondaliya, now with
+the whole `best-way-to-` half worked through rather than part of it.
+
+### One careful omission, and one dodged gate trap
+
+The page does **not** state Alberta's AT1 filing-exemption test. Alberta applies its
+own test and it turns on matters such as permanent establishment; the page says that
+plainly, points at the provincial return requirement checker and the AT1 guide, and
+does not invent a threshold. Stating a figure nobody verified would be worse than
+sending the reader to the test.
+
+The gate trap avoided on the way: Alberta registry annual returns are filed through
+what the province calls an *authorized* service provider, and `gate.py` fails on a
+bare `authorized` under rule 1. The page says **registry agent**, which is accurate
+and clears the rule. Worth recording as the third time correct terminology has
+collided with a hard rule, after `guarantee` in F1 batches 11 and 12.
+
+No qualification block on this page: it has a deadline row but is about which return
+rather than about being late, and it makes no penalty claim. Same reading as the
+short-first-year and fixed-fee pages.
+
+### The date came from the site, as it now always should
+
+The clock was checked immediately before publishing, per the batch 3 lesson, and had
+rolled past midnight into **December 7** while the page was being built. The stamp,
+the schema `dateModified`, `cnf_last_verified_et` and the post date are all the 7th.
+Batch 5 is the 6th; the two are a few hours apart in reality.
+
+### Measures
+
+15 of 15 clear `gate.py`, the mandatory `/compare/nil-t2-filing-vs-t2-short-filing/`
+target included. Decoys: 33 mutations across 14 render2 pages, **462 of 462 caught**,
+plus 22 of 22 on the pilot. Similarity clear on **105 page pairs and 7,140 FAQ
+pairs**; worst page pair 0.589 (the pilot/online pair), Alberta's worst 0.52, worst
+FAQ pair 0.731. No earlier page changed byte for byte.
+
+### Still open
+
+- Sharad Gondaliya's Rule 217 sign-off on the no-superlative title pattern, fifteen
+  pages deep.
+- The 19 `cheapest-way-to-` subjects, as one question.
+- **45 inbound links owed under 6(g), 1 in place.** `/pricing/` is the only source
+  6(b) names and needs an Elementor edit. This is the family's largest defect and it
+  grows by three with every page added.
+- The six `/compare/` brand pages and the September 20 price re-capture.

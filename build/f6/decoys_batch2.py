@@ -24,7 +24,8 @@ PAGES = ['way-to-file-a-nil-t2-online-in-canada',
          'way-to-file-a-nil-t2-with-a-fixed-fee',
          'way-to-file-a-nil-t2-for-a-federal-corporation',
          'way-to-file-a-nil-t2-every-year-on-time',
-         'way-to-file-a-nil-t2-for-an-ontario-corporation']
+         'way-to-file-a-nil-t2-for-an-ontario-corporation',
+         'way-to-file-a-nil-t2-for-an-alberta-corporation']
 TMP = os.path.join(HERE, '_decoy2.html')
 FILER = 'registered EFILE electronic filer'
 STAMP = '<p class="si-rev">Last reviewed: '

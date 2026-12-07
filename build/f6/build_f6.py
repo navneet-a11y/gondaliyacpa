@@ -404,6 +404,7 @@ import batch2
 import batch3
 import batch4
 import batch5
+import batch6
 
 def _cells(cells, ours):
     cls = ' class="si-hl"' if ours else ''
@@ -416,7 +417,7 @@ def _dates(r):
     for batch 3: render2() previously read the module-level B2_* constants, so
     adding a batch with a different date would have restamped the earlier one
     on the next build."""
-    for mod in (batch2, batch3, batch4, batch5):
+    for mod in (batch2, batch3, batch4, batch5, batch6):
         if any(x is r for x in mod.PAGES):
             return mod.REVIEWED, mod.ISO
     raise KeyError(r.get('slug'))
@@ -595,7 +596,7 @@ if __name__ == '__main__':
              html.count('<details>')))
 
     out = []
-    for r in batch2.PAGES + batch3.PAGES + batch4.PAGES + batch5.PAGES:
+    for r in batch2.PAGES + batch3.PAGES + batch4.PAGES + batch5.PAGES + batch6.PAGES:
         h = render2(r)
         io.open(os.path.join(HERE, r['slug'] + '.html'), 'w',
                 encoding='utf-8').write(h)
