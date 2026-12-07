@@ -2508,5 +2508,63 @@
     "breadcrumb_title": "Esports Corporations"
    }
   ]
+ },
+ "nil_listicle_f6": {
+  "note": "Family 6, best and route listicles, all five live pages. The pilot (2989, 2026-11-30) was never recorded in this file; it is included here so the family has one record. The four of batch 2 (Navneet, asked 2026-12-07, published at his instruction with a post date of 2026-11-29) are IDs 3064 to 3067, cnf_family f6 (term id 19), nil_listicle at 5 published and the nil_listicle sitemap at 5 entries. URLs are /best/<slug>/, because the CPT is registered with rewrite slug best (plan line 313); Appendix A lists root-level slugs beginning best-way-to- and cheapest-way-to-, and the slug here is the Appendix A slug minus its leading best-, which is the form the plan itself uses at lines 1144 and 1167. No title, H1 or H2 on any of the five carries a superlative: that pattern is still awaiting Sharad Gondaliya's Rule 217 review. None of the five names a competitor or carries a competitor price. The 19 cheapest-way-to- subjects are deliberately not started.",
+  "items": [
+   {
+    "id": 2989,
+    "slug": "nil-t2-filing-services-in-canada",
+    "appendix_a_slug": "not in Appendix A; plan line 1271 head keyword",
+    "kw": "how to choose a nil t2 filing service canada",
+    "title": "How to Choose a Nil T2 Filing Service in Canada",
+    "desc": "The four routes to getting a nil T2 filed, what each asks of you, and the six questions a price does not answer. No provider is named and none is ranked.",
+    "breadcrumb_title": "How to Choose a Nil T2 Filing Service in Canada",
+    "list_axis": "the four routes to getting a return filed"
+   },
+   {
+    "id": 3064,
+    "slug": "way-to-file-a-nil-t2-online-in-canada",
+    "appendix_a_slug": "/best-way-to-file-a-nil-t2-online-in-canada/",
+    "kw": "file a nil t2 online in canada",
+    "title": "How to File a Nil T2 Return Online in Canada",
+    "desc": "The two electronic channels CRA accepts for a nil T2 return, what permits each transmission and what comes back from each. No provider is named and none is ranked.",
+    "breadcrumb_title": "How to File a Nil T2 Return Online in Canada",
+    "list_axis": "the electronic channels CRA accepts"
+   },
+   {
+    "id": 3065,
+    "slug": "way-to-file-a-nil-t2-for-a-holding-company",
+    "appendix_a_slug": "/best-way-to-file-a-nil-t2-for-a-holding-company/",
+    "kw": "nil t2 filing for a holding company",
+    "title": "Filing a T2 for a Holding Corporation With a Quiet Year",
+    "desc": "A holding corporation that received a dividend, interest or rent is not nil. What makes a holding year genuinely quiet, and what the return carries when it is not.",
+    "breadcrumb_title": "Filing a T2 for a Holding Corporation With a Quiet Year",
+    "list_axis": "what the corporation did in the year, and whether that leaves it nil",
+    "rule_8": "four of the five rows state the year is not nil and route to gondaliyacpa.ca"
+   },
+   {
+    "id": 3066,
+    "slug": "way-to-file-a-nil-t2-for-multiple-back-years",
+    "appendix_a_slug": "/best-way-to-file-a-nil-t2-for-multiple-back-years/",
+    "kw": "file multiple years of nil t2 returns",
+    "title": "How to File Several Back Years of Nil T2 Returns",
+    "desc": "Each outstanding tax year is its own return, filed oldest first so the closing balances of one open the next. What changes as the number of open years grows.",
+    "breadcrumb_title": "How to File Several Back Years of Nil T2 Returns",
+    "list_axis": "how many tax years are open",
+    "rule_3": "carries the full plan line 1590 late-filing qualification block"
+   },
+   {
+    "id": 3067,
+    "slug": "way-to-file-a-nil-t2-after-a-cra-demand-letter",
+    "appendix_a_slug": "/best-way-to-file-a-nil-t2-after-a-cra-demand-letter/",
+    "kw": "cra demand to file a t2 return",
+    "title": "What to Do After a CRA Demand to File a T2",
+    "desc": "A reminder, a demand under subsection 150(2) and a notional assessment are four different positions with four different clocks. What each one gives you, and what ends it.",
+    "breadcrumb_title": "What to Do After a CRA Demand to File a T2",
+    "list_axis": "which stage of CRA contact has been reached",
+    "rule_3": "carries the full plan line 1590 late-filing qualification block"
+   }
+  ]
  }
 }

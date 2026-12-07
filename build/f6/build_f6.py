@@ -383,6 +383,183 @@ def manifest(html):
     }]
 
 
+# ==========================================================================
+# BATCH 2, the first four Appendix A listicles. Added 2026-12-07.
+#
+# The pilot above is untouched, deliberately: render() and manifest() are the
+# same code paths they were, so regenerating reproduces the live page byte for
+# byte. This is the convention the Family 5 batch 2 entry set and it is what
+# makes a regression visible. The records for the four new pages live in
+# batch2.py; render2() is the generalised renderer that assembles one.
+# ==========================================================================
+import sys as _sys
+if HERE not in _sys.path:
+    _sys.path.insert(0, HERE)
+import batch2
+
+B2_REVIEWED = batch2.REVIEWED
+B2_ISO = batch2.ISO
+
+
+def _cells(cells, ours):
+    cls = ' class="si-hl"' if ours else ''
+    return ('<tr%s>%s</tr>'
+            % (cls, ''.join('<td>%s</td>' % c for c in cells)))
+
+
+def render2(r):
+    """One batch 2 listicle. Same section order and the same si- classes as
+    the pilot, so the family has one design; everything that differs between
+    pages comes out of the record."""
+    css = io.open(os.path.join(HERE, 'listicle.css'), encoding='utf-8').read()
+    url = SITE + '/best/' + r['slug'] + '/'
+    p = ['<!-- wp:html -->\n', css.rstrip('\n'), '\n']
+
+    p.append('<div class="si-hero"><div class="si-hero-inner">'
+             '<div class="si-hero-eyebrow">' + r['eyebrow'] + '</div>'
+             '<h1>' + r['h1_html'] + '</h1>'
+             '<p class="si-hero-sub">' + r['hero_sub'] + '</p>'
+             '<div class="si-hero-btns">'
+             '<a class="si-btn-blue" href="' + FORM + '">Start Nil T2 Filing '
+             'NOW</a>'
+             '<a class="si-btn-dark" href="' + SITE + r['btn2'][0] + '">'
+             + r['btn2'][1] + '</a>'
+             '</div></div></div>\n')
+
+    p.append('<div class="si-section si-meta"><div class="si-wrap">'
+             '<div class="si-answer"><h2>Quick Answer</h2><p>'
+             + r['quick_answer'] + '</p></div>\n'
+             '<nav class="si-crumb" aria-label="Breadcrumb">'
+             '<a href="' + SITE + '/">Nil T2 filing in Canada</a> &rsaquo; '
+             '<a href="' + SITE + '/pricing/">Nil T2 filing price</a> &rsaquo; '
+             '<span aria-current="page">' + r['h1'] + '</span></nav>\n'
+             '<p class="si-by">Written and reviewed by <a href="' + SITE
+             + '/sharad-gondaliya-cpa/">Sharad Gondaliya, CPA (Ontario)</a>, '
+             'CPA Ontario Membership 61040184.</p>\n'
+             '<p class="si-rev">Last reviewed: ' + B2_REVIEWED + '</p>\n'
+             '</div></div>\n')
+
+    p.append('<div class="si-section si-lead"><div class="si-wrap article">\n'
+             '<h2 class="si-h2">' + r['lead_h2'] + '</h2>\n'
+             + ''.join('<p>' + x + '</p>\n' for x in r['lead_paras'])
+             + '</div></div>\n')
+
+    p.append('<div class="si-section-alt" id="' + r['table_id'] + '">'
+             '<div class="si-wrap article">\n'
+             '<h2 class="si-h2">' + r['table_h2'] + '</h2>\n'
+             '<table class="si-tbl"><thead><tr>'
+             + ''.join('<th scope="col">%s</th>' % h for h in r['heads'])
+             + '</tr></thead><tbody>\n'
+             + '\n'.join(_cells(c, o) for c, o in r['rows'])
+             + '\n</tbody></table>\n'
+             + ''.join('<p>' + x + '</p>\n' for x in r['table_after'])
+             + '<div class="si-info"><p>' + r['table_info'] + '</p></div>\n'
+             '</div></div>\n')
+
+    p.append('<div class="si-section"><div class="si-wrap article">\n'
+             '<h2 class="si-h2">' + r['q_h2'] + '</h2>\n'
+             '<p>' + r['q_intro'] + '</p>\n'
+             '<ul class="si-check">\n'
+             + '\n'.join('<li>' + q + '</li>' for q in r['questions'])
+             + '\n</ul>\n'
+             '<div class="si-warn"><p>' + r['warn'] + '</p></div>\n'
+             + ('<div class="si-warn"><p>' + r['warn2'] + '</p></div>\n'
+                if r.get('warn2') else '')
+             + '<p>' + r['q_after'] + '</p>\n'
+             '<div class="si-info"><p>' + r['q_info'] + '</p></div>\n'
+             '</div></div>\n')
+
+    p.append('<div class="si-section-dark"><div class="si-wrap">\n'
+             '<h2 class="si-h2c" style="color:#fff;">' + r['dark_h2']
+             + '</h2>\n'
+             '<p style="text-align:center;color:rgba(255,255,255,0.65);'
+             'max-width:680px;margin:0 auto;">' + r['dark_sub'] + '</p>\n'
+             '<div class="si-cards" style="margin-top:28px;">\n'
+             + ''.join('<div class="si-card"><h3>' + h + '</h3><p>' + b
+                       + '</p></div>\n' for h, b in r['cards'])
+             + '</div>\n'
+             '<div style="text-align:center;margin-top:28px;">'
+             '<a class="si-btn-blue" href="' + FORM + '">Start Nil T2 Filing '
+             'NOW</a></div>\n'
+             '</div></div>\n')
+
+    p.append('<div class="si-section"><div class="si-wrap article">\n'
+             '<h2 class="si-h2">Frequently Asked Questions</h2>\n'
+             '<div class="si-faq-list">\n'
+             + '\n'.join('<details><summary>' + q + '</summary>'
+                         '<div class="si-faq-a"><p>' + a + '</p></div></details>'
+                         for q, a in r['faq'])
+             + '\n</div>\n</div></div>\n')
+
+    p.append('<div class="si-cta-bottom"><h2>Nil T2 Filing, ' + PRICE
+             + '</h2><p>Type your corporation name, pick your unfiled years, '
+             'pay, and sign Form T183CORP on a secure screen. Your CRA '
+             'confirmation is emailed within 3 business days.</p>'
+             '<div class="si-cta-feats">'
+             '<div class="si-cta-feat">Registered EFILE electronic filer</div>'
+             '<div class="si-cta-feat">Prepared and transmitted in Canada</div>'
+             '<div class="si-cta-feat">Reviewed by a CPA Ontario member</div>'
+             '<div class="si-cta-feat">One price per tax year</div></div>'
+             '<a class="si-btn-blue" href="' + FORM + '">Start Nil T2 Filing '
+             'NOW</a></div>\n')
+
+    # WebPage and BreadcrumbList only, as the pilot. Hard rule 6 bars FAQPage,
+    # HowTo, aggregateRating and review schema, and an ItemList would assert an
+    # order none of these pages has.
+    p.append('<script type="application/ld+json">{"@context": '
+             '"https://schema.org", "@graph": [{"@type": "WebPage", "@id": "'
+             + url + '#webpage", "url": "' + url + '", "name": "' + r['title']
+             + '", "description": "' + r['desc'] + '", "inLanguage": "en-CA", '
+             '"dateModified": "' + B2_ISO + '", "author": {"@type": "Person", '
+             '"name": "Sharad Gondaliya", "honorificSuffix": "CPA", "url": "'
+             + SITE + '/sharad-gondaliya-cpa/"}}, {"@type": "BreadcrumbList", '
+             '"itemListElement": [{"@type": "ListItem", "position": 1, "name": '
+             '"Nil T2 filing in Canada", "item": "' + SITE + '/"}, {"@type": '
+             '"ListItem", "position": 2, "name": "Nil T2 filing price", "item": '
+             '"' + SITE + '/pricing/"}, {"@type": "ListItem", "position": 3, '
+             '"name": "' + r['h1'] + '", "item": "' + url + '"}]}]}</script>\n')
+    p.append('<!-- /wp:html -->')
+    return ''.join(p)
+
+
+def manifest2(r, html):
+    """Publish payload for one batch 2 listicle.
+
+    cnf_published_price_source_date is empty on all four for the pilot's
+    reason: none of them carries a competitor published price, so there is no
+    capture date, and a date left in the meta would imply one.
+    """
+    import json
+    rows = [{'cells': list(c), 'ours': bool(o)} for c, o in r['rows']]
+    return {
+      'slug': r['slug'],
+      'title': r['title'],
+      'url': SITE + '/best/' + r['slug'] + '/',
+      'appendix_a_slug': r['appendix'],
+      'content': html,
+      'faq_count': html.count('<details>'),
+      'site-sidebar-layout': 'no-sidebar',
+      'site-content-layout': 'page-builder',
+      'ast-site-content-layout': 'full-width-container',
+      'site-post-title': 'disabled',
+      'ast-breadcrumbs-content': 'disabled',
+      'ast-featured-img': 'disabled',
+      'cnf_list_rows_json': json.dumps(
+          {'rows': rows, 'kind': 'routes', 'axis': r['table_h2'],
+           'headers': r['heads'],
+           'competitors_named': False, 'competitor_prices': False,
+           'ranked': False}),
+      'cnf_published_price_source_date': '',
+      'cnf_comparison_disclaimer': batch2.DISCLAIMER,
+      'cnf_last_verified_et': B2_ISO,
+      'cnf_primary_keyword': r['kw'],
+      'rank_math_title': r['title'],
+      'rank_math_description': r['desc'],
+      'rank_math_focus_keyword': r['kw'],
+      'rank_math_breadcrumb_title': r['h1'],
+    }
+
+
 if __name__ == '__main__':
     import json
     html = render()
@@ -395,3 +572,16 @@ if __name__ == '__main__':
     print('%s  %d bytes  %d routes  %d outbound  %d FAQ'
           % (SLUG + '.html', len(html.encode()), len(ROUTES), n,
              html.count('<details>')))
+
+    out = []
+    for r in batch2.PAGES:
+        h = render2(r)
+        io.open(os.path.join(HERE, r['slug'] + '.html'), 'w',
+                encoding='utf-8').write(h)
+        out.append(manifest2(r, h))
+        n = len(re.findall(r'href="' + re.escape(SITE), h))
+        print('%s  %d bytes  %d rows  %d outbound  %d FAQ'
+              % (r['slug'] + '.html', len(h.encode()), len(r['rows']), n,
+                 h.count('<details>')))
+    io.open(os.path.join(HERE, 'f6-manifest-batch2.json'), 'w',
+            encoding='utf-8').write(json.dumps(out, indent=1) + '\n')

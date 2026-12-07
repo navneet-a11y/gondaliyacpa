@@ -259,6 +259,23 @@ for m in re.finditer(r'href="https?://(?!corpnilfilingfor300\.ca)([^/"]+)', c):
 if c.count('<h1') != 1: bad('h1 count %d' % c.count('<h1'))
 if '<details>' not in c:
     bad('the FAQ is not built on details, so it needs JavaScript to open')
+# WordPress texturizes a straight quote, a double hyphen and three dots on
+# output, so a page carrying them in prose cannot be byte-diffed against its
+# build: the live page is right and the comparison is wrong, which is a whole
+# verification sweep lost (F1 batch 12 lost one to apostrophes, and the first
+# publish of this batch lost one to a pair of double quotes). The entities are
+# written explicitly instead, and this test holds the family to that.
+# Tested on prose with the ENTITIES STILL INTACT. _prose above normalises
+# &rsquo; to a straight apostrophe for the ranking tests, which would make
+# every page fail this one.
+_rawprose = re.sub(r'<style>.*?</style>', ' ', c, flags=re.S)
+_rawprose = re.sub(r'<script.*?</script>', ' ', _rawprose, flags=re.S)
+_rawprose = re.sub(r'<[^>]+>', ' ', _rawprose)
+for _s, _n in (('"', 'straight double quote'), ("'", 'straight apostrophe'),
+               ('--', 'double hyphen'), ('...', 'three dots')):
+    if _s in _rawprose:
+        bad('wptexturize would rewrite a %s in the prose: write the entity '
+            'instead, or the live page cannot be byte-diffed' % _n)
 nb = sorted({ch for ch in c if ord(ch) > 127})
 if nb: bad('non-ascii %r' % nb)
 if '647-212-9559' in c: bad('the sister office phone number is on the page')

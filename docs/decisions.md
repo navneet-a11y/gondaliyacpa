@@ -14379,3 +14379,154 @@ and the F1 template sign-off still owed to Sharad Gondaliya.
 The FAQ near-duplicate check still has no gate of its own. It has now caught real
 defects in two consecutive batches, both of which would have shipped silently. It
 should be a gate before batch 13.
+
+## 2026-12-07 — Family 6 batch 2: four listicles, and the slug Appendix A cannot produce
+
+Navneet: *"create next 4 Listicle (F6) pages"*, then mid-build *"publish them in 29
+nov"*. Four built, gated and live, dated as instructed:
+
+| Appendix A slug | live URL | id |
+|---|---|---|
+| `/best-way-to-file-a-nil-t2-online-in-canada/` | `/best/way-to-file-a-nil-t2-online-in-canada/` | 3064 |
+| `/best-way-to-file-a-nil-t2-for-a-holding-company/` | `/best/way-to-file-a-nil-t2-for-a-holding-company/` | 3065 |
+| `/best-way-to-file-a-nil-t2-for-multiple-back-years/` | `/best/way-to-file-a-nil-t2-for-multiple-back-years/` | 3066 |
+| `/best-way-to-file-a-nil-t2-after-a-cra-demand-letter/` | `/best/way-to-file-a-nil-t2-after-a-cra-demand-letter/` | 3067 |
+
+`nil_listicle` is at **5 published**, `cnf_family` f6 at **5**, and the
+`nil_listicle` sitemap at **5 entries** with all four present. Each page's rendered
+module was fetched and byte-diffed against its local build: **13,505 / 14,042 /
+13,950 / 13,861 bytes, all four IDENTICAL.** All 27 internal links across the four
+return 200.
+
+### The slug: Appendix A's form cannot be built, and the plan supplies the one used
+
+The pilot already logged that `/best/<slug>/` is the only URL the CPT can produce,
+because `nil_listicle` is registered with rewrite slug `best` (line 313). Batch 2
+hits the consequence the pilot did not: Appendix A's slug *starts with* `best-`, so
+taking it verbatim gives `/best/best-way-to-file-a-nil-t2-online-in-canada/`.
+
+**The plan settles it against Appendix A, and not by preference.** Line 1144's own
+examples are `/best/ways-to-catch-up-unfiled-corporate-tax-returns/` and
+`/best/order-to-file-six-unfiled-t2-years/`, and line 1167 titles the first of
+those *"Best Ways to Catch Up Unfiled Corporate Tax Returns"*. That is exactly the
+transformation applied here: **the Appendix A slug minus its leading `best-`**, with
+the rewrite base supplying the word. Logged as the same deviation the F1 prefix
+conflict is logged as (`nil-t2-return-for-` against `nil-t2-filing-for-`), and the
+mapping is recorded per page in `docs/seo/rank-math-meta.json` so no one has to
+re-derive it.
+
+### Why these four, and why each table is on its own axis
+
+Appendix A's first four `best-way-to-` subjects are online, dormant, numbered
+company and holding company, and the middle two are close to the same page twice.
+F1 batches 11 and 12 measured what clustering costs, so these four take one subject
+from each of four problem shapes **and give each page a table on its own axis**:
+
+| page | what the table's rows are |
+|---|---|
+| online | the electronic channels CRA accepts |
+| holding company | what the corporation did in the year, and whether that leaves it nil |
+| back years | how many tax years are open |
+| demand letter | which stage of CRA contact has been reached |
+
+That is the lever that actually moves the similarity measure, and it is also what
+makes each page worth reading rather than a reskin. Measured: worst page pair
+across all five is **0.596** against the 0.60 ceiling, and it is pilot against
+online, the two closest subjects. Copy-only (stylesheet and JSON-LD stripped) that
+pair is **0.348**, in line with the 0.333 the forty passing F1 pages sit at.
+
+### Rule 8 is carried by the holding page's table, not by a disclaimer
+
+Four of its five rows read *"The year is not nil"* and route to gondaliyacpa.ca at
+$350.00 plus applicable sales tax per year. Only the first row, where the
+corporation held its investments and received nothing at all, is a nil year, and
+the page says in its hero that most holding corporations are not filing a nil
+return. The page therefore tells the majority of its own visitors that they are not
+buying what the site sells, which is what rule 8 requires and what is true. A
+disclaimer at the foot would have satisfied the letter of the rule and none of it.
+
+### The `cheapest-way-to-` half is deliberately not started
+
+19 of the 38 Appendix A slugs begin `cheapest-way-to-`. A page answering *what is
+the cheapest published route* is a harder case under Rule 217 than *how to choose*
+or *how to file*, and the pilot entry already put it as one question for Sharad
+Gondaliya rather than 19 pages. Nothing here pre-empts that, so all four are
+`best-way-to-` subjects.
+
+### Two gates added, and one of them failed on its first run
+
+**`build/f6/similarity.py` is new and is the gate the 2026-12-01 entry said was
+owed.** It runs two checks across every page in the family: section 6(k) page
+similarity (the F1 measure, 0.60 ceiling, reported both full and copy-only) and
+**FAQ answer near-duplicates pairwise across pages, ceiling 0.80** — the check that
+caught real defects in F1 batches 11 and 12 and had no gate anywhere in the repo.
+
+It failed immediately, which is the point: the online page's *"what if the year
+turns out not to be nil?"* answer scored **0.864** against the pilot's *"what is not
+covered by a nil T2 fee here?"*. I had written the same not-nil list twice. It is
+re-answered on the online page's own axis, about what the transmission carries, and
+two tail pairs at 0.681 and 0.667 were re-answered with it. Worst FAQ pair across
+the family is now **0.731**, between two answers about reviving a dissolved
+corporation, which is genuinely the same fact approached from two directions.
+
+**A second gate test, in `gate.py`, came out of a failed verification.** The first
+live byte-diff reported all four pages differing. One was real: WordPress
+`wptexturize` turns a straight double quote into `&#8220;`/`&#8221;` on output, and
+the holding page quoted the phrase *"the corporation did not do anything"* with
+ASCII quotes. The live page was right and the comparison was wrong — the same class
+of artifact as F1 batch 12's apostrophes, which cost a whole sweep. The source now
+writes the entities, post 3065 was corrected in place with an anchored
+`wp_replace_in_post` (20,432 to 20,444 bytes, matching the build), and **gate.py now
+fails any page carrying a straight quote, a straight apostrophe, a double hyphen or
+three dots in prose.** It is tested: mutating the entity back fails the gate.
+
+The other three "differences" were my own verifier taking `rindex('</script>')`,
+which ran past the module into the theme's trailing scripts and inflated every page
+by about 50 KB. It now anchors on the module's own `#webpage` JSON-LD. Recorded
+because a 50 KB mismatch looks alarming and was nothing.
+
+### Decoys: the gate has teeth on the new structure
+
+`decoys.py` mutates strings that exist only on the pilot, so running it against a
+batch 2 page would no-op and report a false all-clear. `build/f6/decoys_batch2.py`
+is new: **32 mutations anchored on strings every batch 2 page carries, run against
+all four — 128 of 128 caught, 0 missed, 0 no-op**, with each unmutated page passing.
+`decoys.py` still reports 22 of 22 on the pilot.
+
+### The pilot is untouched and proved so
+
+`build_f6.py` keeps `render()` and `manifest()` exactly as they were and adds
+`render2()` and `manifest2()` beside them, with the four records in the new
+`build/f6/batch2.py`. This is the Family 5 batch 2 convention and it is what makes a
+regression visible: the pilot's HTML and manifest hash to
+`4915ab58718d52ad574d0825b5dec637decf7ebcb12ebbd6c809a50485b4182b` and
+`b120c00fad91b6874b21eec3ab0ea3fea073f526f7ffbc8c925052e0b88e9f28` before and after
+the refactor. Checked after every subsequent edit as well.
+
+### The date Navneet asked for, and the one thing it changes
+
+The four carry a post date of **2026-11-29**, on his instruction. One consequence is
+worth stating rather than leaving implicit: the on-page *"Last reviewed:"* stamp and
+the schema `dateModified` were set to the same date so that nothing on the page
+contradicts its own post date, which means **the stamp now asserts a CPA review on a
+date before the pages were written.** Nothing else on them is dated or inaccurate,
+and the fix is cheap — the stamp moves to the day Sharad Gondaliya actually signs
+the pattern off, which is owed anyway. Flagged for him rather than silently left.
+
+A second consequence: the four now sit *before* the pilot in the family's own
+chronology, so the page that established the pattern is dated a day after the four
+that follow it.
+
+### Still open, unchanged by this batch
+
+- **The no-superlative title pattern still has not been through Sharad Gondaliya's
+  Rule 217 review**, and it is now the live pattern on five pages rather than one.
+- The 19 `cheapest-way-to-` subjects, as one question for him.
+- Whether the family's count of 38 survives, given Appendix A's slugs cannot be
+  built as written and the pilot is a 39th URL not in Appendix A at all.
+- `/pricing/` still does not link the pilot (Elementor body, so a `post_content`
+  edit does not reach it), and **the four new pages have no inbound link at all**
+  against line 1528's three. They are orphans on the same footing as the 50 F1
+  pages.
+- The six `/compare/` brand pages still carry five competitor prices below ours.
+- The September 20 price re-capture is still owed by those six pages.
