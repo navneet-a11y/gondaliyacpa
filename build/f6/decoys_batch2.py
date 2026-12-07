@@ -23,7 +23,8 @@ PAGES = ['way-to-file-a-nil-t2-online-in-canada',
          'way-to-file-a-nil-t2-for-a-startup-with-no-revenue',
          'way-to-file-a-nil-t2-with-a-fixed-fee',
          'way-to-file-a-nil-t2-for-a-federal-corporation',
-         'way-to-file-a-nil-t2-every-year-on-time']
+         'way-to-file-a-nil-t2-every-year-on-time',
+         'way-to-file-a-nil-t2-for-an-ontario-corporation']
 TMP = os.path.join(HERE, '_decoy2.html')
 FILER = 'registered EFILE electronic filer'
 STAMP = '<p class="si-rev">Last reviewed: '
@@ -114,6 +115,9 @@ DECOYS = [
  ('structure: the FAQ needs JavaScript',
   lambda s: s.replace('<details>', '<div class="q">').replace('</details>',
                                                               '</div>')),
+ ('6(g): the mandatory t2-short comparison target removed',
+  lambda s: s.replace('/compare/nil-t2-filing-vs-t2-short-filing/',
+                      '/compare/diy-vs-cpa-nil-t2/', 1)),
  ('rule 5: the EFILE number on the page',
   lambda s: s.replace('<h2>Quick Answer</h2>',
                       '<h2>Quick Answer</h2><p>Our EFILE number is on '

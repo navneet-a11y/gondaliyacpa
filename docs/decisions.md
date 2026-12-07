@@ -14736,3 +14736,117 @@ clear on 78 page pairs.
   three inbound each, and this is now the largest single gap in the family.
 - The six `/compare/` brand pages still carry five competitor prices below ours,
   with the September 20 re-capture owed.
+
+## 2026-12-06 — Family 6 batch 5: one listicle, and a mandatory link target missing from all thirteen
+
+Navneet: *"create one more. btw where should we link them according to plan"*. The
+second half of that question turned up a live rule breach, so this entry is mostly
+about the breach.
+
+### 6(g) names TWO mandatory link targets for F6, and only one was being honoured
+
+Plan line 1528 is the 6(g) internal linking table. Its F6 row reads:
+
+| column | value |
+|---|---|
+| Minimum inbound internal links | **3** |
+| Maximum body outbound internal links | 30 |
+| **Mandatory link targets** | **`/pricing/`, `/compare/nil-t2-filing-vs-t2-short-filing/`** |
+| Anchor rule | Listicle title |
+| Orphan check cadence | Monthly |
+| Owner | Navneet |
+| Notes | External links to competitors are nofollow |
+
+The "Mandatory link targets" column is what the page must link **out** to, as the F1
+row makes plain by naming `/guides/dormant-and-inactive-corporations/`,
+`/pricing/nil-t2-filing-cost/` and `/`. **The earlier entries in this file read that
+column as inbound sources, which was wrong**, and the consequence was real:
+`/pricing/` was satisfied by the breadcrumb on every page, and
+`/compare/nil-t2-filing-vs-t2-short-filing/` was carried by **0 of 13 live pages**.
+The only `/compare/` link anywhere in the family was the pilot's
+`/compare/diy-vs-cpa-nil-t2/`, which is not the mandated target.
+
+`gate.py` tested `/pricing/`, the home page, the cost page, `/guides/` and the
+breadcrumb, and did not test this one. That is why the breach shipped through four
+batches: eight pages went live against a rule nothing checked.
+
+Fixed in one pass rather than left for later:
+
+- `gate.py` now fails any page missing the target.
+- `decoys_batch2.py` gains a mutation that repoints it, and catches it on all 13.
+- Both `render()` and `render2()` emit a "Read next" line after the FAQ, anchored on
+  the comparison's own title per the F7 anchor rule.
+- **All thirteen live pages were patched in place** with an anchored
+  `wp_replace_in_post`, and the fourteenth was built with it. Live byte counts after
+  the patch match the rebuilt files on all fourteen, and 14 of 14 fetched pages
+  carry the link.
+
+**The pilot's hash changed deliberately.** It was
+`4915ab58718d52ad574d0825b5dec637decf7ebcb12ebbd6c809a50485b4182b` and is now
+`37f7da298010c04d71812120bd723e45fd7e67390d1282aeec3ff63d4bd15305`. The
+reproduce-byte-for-byte property that `render()` was frozen for is worth less than
+a rule being honoured, so it was broken on purpose and the old hash is recorded
+here.
+
+### What the plan says about the other half, the inbound links
+
+Still outstanding and now quantified: **3 inbound per page, anchored on the listicle
+title, orphan-checked monthly, owner Navneet.** Fourteen pages means **42 inbound
+links** and the family currently has one (the comparison page 2520 into the pilot).
+
+Where they should come from, reading 6(b) at line 1201 rather than guessing:
+
+- **`/pricing/` is the pillar this family feeds.** Its 6(b) row lists its children as
+  "F7, F8, F6" with 73 inbound, so `/pricing/` linking down to the listicles is the
+  one source the plan names. It is an Elementor page, so this needs an
+  `_elementor_data` edit rather than a `post_content` one.
+- **The F7 `/compare/` pages** are the natural second source: the family already links
+  out to one of them by mandate, and 6(g) caps F7 outbound at 20, which leaves room.
+- **F13 blog posts** are the third. F1's row specifies "inbound from 3 blog posts plus
+  1 pillar" and F6's note does not, so this is the pattern applied by analogy rather
+  than a quoted requirement.
+
+**There is no `/best/` hub and one cannot simply be added**: the 2026-11-30 entry
+records that it would be a sixth F16 hub, a 969th structural URL against a signed-off
+968, and a change to the home page and the main menu. So the inbound links have to
+come from existing pages.
+
+### The page itself: Ontario, on a then-and-now axis
+
+| Appendix A slug | live URL | id |
+|---|---|---|
+| `/best-way-to-file-a-nil-t2-for-an-ontario-corporation/` | `/best/way-to-file-a-nil-t2-for-an-ontario-corporation/` | 3079 |
+
+Batch 4 held the three province subjects as duplicative of Family 4. Ontario is built
+now because its axis is not the province: it is the 2021 change that moved the Ontario
+annual return off Schedule 546 and the T2 and onto the Ontario Business Registry. The
+table is five filings in two columns, how each used to reach its authority and how it
+does now, and only one row changed.
+
+That row is the page's reason to exist. A quiet Ontario corporation whose only annual
+event is a nil T2 used to file its annual return automatically as part of it, and now
+does not, so it accumulates unfiled annual returns with nothing to signal it and can
+be dissolved by the province while its CRA account stays clean. Rows one and two also
+settle the opposite confusion: Ontario corporate income tax has ridden with the
+federal T2 since 2009, so there is no second tax return to sell anybody.
+
+**British Columbia and Alberta stay held.** Neither has an equivalent change, and an
+AT1 page would be the Alberta column of this table, which is one page twice.
+
+### Measures
+
+14 of 14 clear `gate.py`. Decoys: 33 mutations across the 13 render2 pages, **429 of
+429 caught**, plus 22 of 22 on the pilot. Similarity clear on **91 page pairs and
+6,216 FAQ pairs**: worst page pair 0.589 (the pre-existing pilot/online pair), worst
+new pair 0.549 (federal against Ontario, which share the annual-return distinction
+and little else), worst FAQ pair 0.731. All twelve internal links on the new page
+return 200.
+
+### Still open
+
+- Sharad Gondaliya's Rule 217 sign-off on the no-superlative title pattern, now on
+  fourteen pages.
+- The 19 `cheapest-way-to-` subjects, not started, one question for him.
+- **42 inbound links owed under 6(g), 1 in place.** The `/pricing/` Elementor edit is
+  the first and the only one the plan names a source for.
+- The six `/compare/` brand pages and the September 20 price re-capture.

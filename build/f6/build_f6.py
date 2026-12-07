@@ -307,7 +307,12 @@ def render():
              + '\n'.join('<details><summary>' + q + '</summary>'
                          '<div class="si-faq-a"><p>' + a + '</p></div></details>'
                          for q, a in FAQ)
-             + '\n</div>\n</div></div>\n')
+             + '\n</div>\n'
+             + '<p>Read next: <a href="' + SITE + '/compare/nil-t2-filing-vs-t2-'
+             'short-filing/">Nil T2 Filing vs T2 Short Filing</a>, which '
+             'settles whether it is the tax year or the form that is in '
+             'question before any of the routes above matter.</p>\n'
+             + '</div></div>\n')
 
     p.append('<div class="si-cta-bottom"><h2>Nil T2 Filing, ' + PRICE
              + '</h2><p>Type your corporation name, pick your unfiled years, '
@@ -398,6 +403,7 @@ if HERE not in _sys.path:
 import batch2
 import batch3
 import batch4
+import batch5
 
 def _cells(cells, ours):
     cls = ' class="si-hl"' if ours else ''
@@ -410,7 +416,7 @@ def _dates(r):
     for batch 3: render2() previously read the module-level B2_* constants, so
     adding a batch with a different date would have restamped the earlier one
     on the next build."""
-    for mod in (batch2, batch3, batch4):
+    for mod in (batch2, batch3, batch4, batch5):
         if any(x is r for x in mod.PAGES):
             return mod.REVIEWED, mod.ISO
     raise KeyError(r.get('slug'))
@@ -499,7 +505,12 @@ def render2(r):
              + '\n'.join('<details><summary>' + q + '</summary>'
                          '<div class="si-faq-a"><p>' + a + '</p></div></details>'
                          for q, a in r['faq'])
-             + '\n</div>\n</div></div>\n')
+             + '\n</div>\n'
+             + '<p>Read next: <a href="' + SITE + '/compare/nil-t2-filing-vs-t2-'
+             'short-filing/">Nil T2 Filing vs T2 Short Filing</a>, which '
+             'settles whether it is the tax year or the form that is in '
+             'question before any of the routes above matter.</p>\n'
+             + '</div></div>\n')
 
     p.append('<div class="si-cta-bottom"><h2>Nil T2 Filing, ' + PRICE
              + '</h2><p>Type your corporation name, pick your unfiled years, '
@@ -584,7 +595,7 @@ if __name__ == '__main__':
              html.count('<details>')))
 
     out = []
-    for r in batch2.PAGES + batch3.PAGES + batch4.PAGES:
+    for r in batch2.PAGES + batch3.PAGES + batch4.PAGES + batch5.PAGES:
         h = render2(r)
         io.open(os.path.join(HERE, r['slug'] + '.html'), 'w',
                 encoding='utf-8').write(h)

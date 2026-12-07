@@ -246,6 +246,13 @@ if 'href="https://corpnilfilingfor300.ca/"' not in c:
 if 'href="https://corpnilfilingfor300.ca/pricing/"' not in c:
     bad('6(b) line 1201 no link up to the /pricing/ pillar')
 if '/guides/' not in c: bad('6(g) no matching guide link')
+# 6(g) names TWO mandatory link targets for this family: /pricing/ and the
+# t2-short comparison. Only the first was tested, and on 2026-12-06 all
+# thirteen live pages turned out to be missing the second -- a rule breach that
+# had been shipped eight times because nothing looked for it.
+if '/compare/nil-t2-filing-vs-t2-short-filing/' not in c:
+    bad('6(g) mandatory link target /compare/nil-t2-filing-vs-t2-short-filing/ '
+        'is missing')
 crumbs = re.findall(r'<nav class="si-crumb".*?</nav>', c, re.S)
 if len(crumbs) != 1 or crumbs[0].count('&rsaquo;') != 2:
     bad('breadcrumb is not the 3 levels home, pricing, page')
