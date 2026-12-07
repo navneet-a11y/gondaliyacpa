@@ -14636,3 +14636,103 @@ family where that is true.
   (Elementor body) and nothing links the eight. Line 1528 wants three inbound each.
 - The six `/compare/` brand pages still carry five competitor prices below ours, and
   the September 20 re-capture is still owed on them.
+
+## 2026-12-06 — Family 6 batch 4: thirteen of the family live, and four subjects struck
+
+Navneet: *"create next 4"*. Four built, gated and live:
+
+| Appendix A slug | live URL | id |
+|---|---|---|
+| `/best-way-to-file-a-nil-t2-for-a-startup-with-no-revenue/` | `/best/way-to-file-a-nil-t2-for-a-startup-with-no-revenue/` | 3075 |
+| `/best-way-to-file-a-nil-t2-with-a-fixed-fee/` | `/best/way-to-file-a-nil-t2-with-a-fixed-fee/` | 3076 |
+| `/best-way-to-file-a-nil-t2-for-a-federal-corporation/` | `/best/way-to-file-a-nil-t2-for-a-federal-corporation/` | 3077 |
+| `/best-way-to-file-a-nil-t2-every-year-on-time/` | `/best/way-to-file-a-nil-t2-every-year-on-time/` | 3078 |
+
+`nil_listicle` at **13 published**, `cnf_family` f6 at **13**, sitemap at **13**.
+Modules byte-diffed: **14,035 / 14,141 / 13,747 / 13,776, all four IDENTICAL**, and
+the earlier eight re-fetched and still identical. All 32 internal links return 200.
+Dated 2026-12-06 from the site clock, per the lesson in the batch 3 entry; the
+clock was checked before building rather than after a refused publish.
+
+### Four of the eleven remaining subjects are struck, and that is a decision
+
+Recorded so nobody builds them later believing they were just skipped:
+
+| subject | why not |
+|---|---|
+| `for-a-dormant-corporation` | the same page as `for-a-numbered-company`, and both duplicate Family 1 and Family 4 coverage already live |
+| `for-a-numbered-company` | as above |
+| `without-accounting-software` | the batch 2 online page at a slight angle: its real content is the two electronic channels, which that page already carries |
+| `without-visiting-an-accountant` | as above |
+
+That leaves the three province subjects and `for-a-federal-corporation` of the
+original 19. The federal one is built here. **The three province subjects remain
+deliberately unbuilt**: they would cluster with each other and duplicate Family
+4's twelve Ontario service pages, and the federal page now carries the
+federal-versus-provincial content that was the only distinctive thing in them.
+
+So Appendix A's 19 `best-way-to-` subjects resolve to **12 pages built, 4 struck
+as duplicates, 3 held as duplicative** — which is a materially different number
+from 19 and belongs in front of Sharad Gondaliya with the count question that is
+already open.
+
+### Twelve pages, twelve axes
+
+| page | what the rows are |
+|---|---|
+| startup, no revenue | what the spending does to the return and to the losses |
+| with a fixed fee | what sits inside a fixed price and what sits outside |
+| federal corporation | which authority each filing goes to |
+| every year on time | the recurring dates through a year |
+
+Worst page pair across all thirteen is **0.583** against the 0.60 ceiling, still
+the pre-existing pilot-against-online pair; the highest involving a new page is
+0.534. Worst FAQ pair across **5,356** pairs is 0.731, unchanged for three
+batches. The axis discipline is holding the measure without any rewriting passes,
+which is the opposite of what F1 needed.
+
+### The startup page tells most of its readers not to buy, deliberately
+
+Five of its six rows are expenses-only years, which are not nil, and the hero
+says so before the fee appears. The useful content is the reverse of a sale: a
+pre-revenue year with spending in it creates a non-capital loss available for up
+to twenty years, and **a year nobody filed reports no loss to carry anywhere**. A
+founder who files nothing for two years to save two fees has lost two years of
+losses instead. That argument is worth more to the reader than the nil return is
+to us, and it routes them to gondaliyacpa.ca.
+
+### The fixed-fee page is the one most exposed to Rule 217, so it is built defensively
+
+It is about the price, which is exactly the ground 1214, 1215 and 2218 point at.
+It names no competitor, makes no comparison and carries no competitor figure. The
+five items **outside** the fee are set out at the same length as the six inside,
+and its own disclaimer says the six questions are ones to ask of any fixed price
+including this one. The sixth inside item is the one worth noting as a commitment
+rather than a feature: a second transmission after a refusal is inside the fee,
+because a refused transmission is not a filed return.
+
+### The gate caught one defect, on its first outing against new copy
+
+`gate.py`'s wptexturize test, added in batch 2 after a lost verification sweep,
+failed the startup page: the lead paragraph quoted a founder saying *"we have not
+made any money yet"* with ASCII double quotes. Entities now, and the page was
+never published in the broken state — which is the difference between this batch
+and batch 2, where the same class of defect was found only after publishing and
+needed an in-place correction.
+
+Everything else passed first time: 13 of 13 on `gate.py`, 384 of 384 decoys
+across the twelve render2 pages, 22 of 22 on the pilot, and the similarity gate
+clear on 78 page pairs.
+
+### Still open, unchanged
+
+- **Sharad Gondaliya's Rule 217 sign-off on the no-superlative title pattern**,
+  now live on thirteen pages, and the fixed-fee page raises the stakes on it.
+- The 19 `cheapest-way-to-` subjects, still not started, still one question.
+- The family's count: 38 in Appendix A, which now resolves to roughly 12 plus 19
+  cheapest plus whatever survives of the struck seven.
+- **All twelve pages after the pilot are orphans.** `/pricing/` still does not
+  link the pilot (Elementor body), and nothing links the twelve. Line 1528 wants
+  three inbound each, and this is now the largest single gap in the family.
+- The six `/compare/` brand pages still carry five competitor prices below ours,
+  with the September 20 re-capture owed.

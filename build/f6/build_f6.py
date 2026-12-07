@@ -397,6 +397,7 @@ if HERE not in _sys.path:
     _sys.path.insert(0, HERE)
 import batch2
 import batch3
+import batch4
 
 def _cells(cells, ours):
     cls = ' class="si-hl"' if ours else ''
@@ -409,7 +410,7 @@ def _dates(r):
     for batch 3: render2() previously read the module-level B2_* constants, so
     adding a batch with a different date would have restamped the earlier one
     on the next build."""
-    for mod in (batch2, batch3):
+    for mod in (batch2, batch3, batch4):
         if any(x is r for x in mod.PAGES):
             return mod.REVIEWED, mod.ISO
     raise KeyError(r.get('slug'))
@@ -583,7 +584,7 @@ if __name__ == '__main__':
              html.count('<details>')))
 
     out = []
-    for r in batch2.PAGES + batch3.PAGES:
+    for r in batch2.PAGES + batch3.PAGES + batch4.PAGES:
         h = render2(r)
         io.open(os.path.join(HERE, r['slug'] + '.html'), 'w',
                 encoding='utf-8').write(h)
@@ -592,5 +593,5 @@ if __name__ == '__main__':
         print('%s  %d bytes  %d rows  %d outbound  %d FAQ'
               % (r['slug'] + '.html', len(h.encode()), len(r['rows']), n,
                  h.count('<details>')))
-    io.open(os.path.join(HERE, 'f6-manifest-batch2-3.json'), 'w',
+    io.open(os.path.join(HERE, 'f6-manifest-render2.json'), 'w',
             encoding='utf-8').write(json.dumps(out, indent=1) + '\n')

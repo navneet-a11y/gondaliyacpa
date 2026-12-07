@@ -19,7 +19,11 @@ PAGES = ['way-to-file-a-nil-t2-online-in-canada',
          'way-to-file-a-nil-t2-before-dissolving',
          'way-to-file-a-nil-t2-for-a-short-first-tax-year',
          'way-to-file-a-nil-t2-when-you-live-outside-canada',
-         'way-to-file-a-nil-t2-when-you-have-lost-your-records']
+         'way-to-file-a-nil-t2-when-you-have-lost-your-records',
+         'way-to-file-a-nil-t2-for-a-startup-with-no-revenue',
+         'way-to-file-a-nil-t2-with-a-fixed-fee',
+         'way-to-file-a-nil-t2-for-a-federal-corporation',
+         'way-to-file-a-nil-t2-every-year-on-time']
 TMP = os.path.join(HERE, '_decoy2.html')
 FILER = 'registered EFILE electronic filer'
 STAMP = '<p class="si-rev">Last reviewed: '
