@@ -2769,5 +2769,56 @@
     "breadcrumb_title": "Solar Installation Corporations"
    }
   ]
+ },
+ "nil_vertical_f1_batch14": {
+  "note": "Family 1 batch 14, the five industries the site footer already lists (Navneet, 2026-12-07, published the same day). IDs 3184, 3188, 3189, 3190 and 3191, all live, cnf_family f1 (term id 14) inherited from template page 2682, nil_vertical at 60 published and nothing left in draft. Each entry's title and description are also the post's SEO title, meta description and excerpt; breadcrumb_title and slug are set per page, because a duplicate of 2682 inherits those plus the excerpt. WHY THESE FIVE: the footer carries an \"Industries\" column of twelve labels written to Appendix A's names, of which only two resolved to a live page (dental-professional and e-commerce) and the other ten render as plain spans. Navneet asked for five. These five were chosen because none duplicates a live page's subject: seven of the twelve name a topic a live page already covers under a prefixed slug. Each of these takes a different slice from its live sibling -- shelf never traded at all against shell traded once then stopped, real-estate-holding owns the building against brokerage earns the commission, numbered-holding holds the group against numbered where the number is the name, closed-restaurant after the doors shut against restaurant before they open. APPENDIX A: four of the five are Appendix A F1 tokens (shell #5, restaurant #10, real-estate-brokerage #53, holding #81 of the 215). numbered-corporations is NOT one: Appendix A carries eleven prefixed numbered-* entries and no bare \"Numbered Corporations\", so the footer label \"Numbered\" maps to no single plan URL. It is built here as the base form the footer asks for and recorded as an off-plan addition for Navneet and Sharad Gondaliya, alongside the eight off-plan slugs already open. MEDICAL PROFESSIONAL was deliberately excluded: Appendix A #7 is medical-professional-corporations and the live page is medicine-professional-corporations, which is the same corporation under the term the College authorises in Ontario. That one is a re-slug with a 301, not a build. RULE 8: holding-corporations and real-estate-brokerage both state that a corporation receiving dividends, interest, rent, commission or trust interest is not nil, in the lede, the not-nil boxes, the checklist and the FAQ rather than once in passing. GATES AT PUBLISH: page similarity worst pair 0.599, the pre-existing dormant-it-consulting / dormant-construction pair, zero pairs over the 0.60 ceiling and worst new pair 0.588; the FAQ-answer gate 0 new pairs over 0.80 against the recorded baseline of 7, reached only after 11 answers were rewritten; strongcheck 0 template strings surviving and 0 own strings missing on all five; banned phrases 0 and price-form variances 0. Live sweep clear on all five: 110 copy strings each (109 on restaurant) present on the rendered page, 13 CTA buttons each carrying a real href, two JSON-LD blocks and no third, breadcrumb and Service @id naming the page itself, no FAQPage, HowTo or aggregateRating, every price in full form, CO-17 and AT1 both named, no bare T183, and EFILE only inside \"registered EFILE electronic filer\". The full 60-page family sweep run after publishing reports 36 clear and the same 24 pre-existing findings recorded for batch 13, with no new finding on any page.",
+  "items": [
+   {
+    "id": 3184,
+    "slug": "nil-t2-filing-for-shell-corporations",
+    "appendix_a_number": 5,
+    "kw": "shell corporation nil t2",
+    "title": "Nil T2 Filing for Shell Corporations",
+    "desc": "A corporation kept registered after the business stopped still reaches a year end. What makes an empty year nil, what breaks it, and the flat fee for each one.",
+    "breadcrumb_title": "Shell Corporations"
+   },
+   {
+    "id": 3188,
+    "slug": "nil-t2-filing-for-real-estate-brokerage-corporations",
+    "appendix_a_number": 53,
+    "kw": "real estate brokerage corporation nil t2",
+    "title": "Nil T2 Filing for Real Estate Brokerage Corporations",
+    "desc": "A registered brokerage can hold its registration through a year with no deal closed. Why one commission ends a nil year, and the flat fee for a quiet one.",
+    "breadcrumb_title": "Real Estate Brokerage Corporations"
+   },
+   {
+    "id": 3189,
+    "slug": "nil-t2-filing-for-holding-corporations",
+    "appendix_a_number": 81,
+    "kw": "holding corporation nil t2",
+    "title": "Nil T2 Filing for Holding Corporations",
+    "desc": "A holdco that received a dividend, interest or rent is not nil. Where the shares below it paid nothing, the year is, and it costs a flat fee.",
+    "breadcrumb_title": "Holding Corporations"
+   },
+   {
+    "id": 3190,
+    "slug": "nil-t2-filing-for-numbered-corporations",
+    "appendix_a_number": null,
+    "appendix_a_note": "No Appendix A F1 token. The eleven numbered-* entries are all prefixed compounds; the bare base form is an off-plan addition made for the footer label \"Numbered\" and is open for Navneet and Sharad Gondaliya.",
+    "kw": "numbered corporation nil t2",
+    "title": "Nil T2 Filing for Numbered Corporations",
+    "desc": "The number is the legal name, and it files like any other corporation. What makes a quiet year nil, what breaks it, and the flat fee per year.",
+    "breadcrumb_title": "Numbered Corporations"
+   },
+   {
+    "id": 3191,
+    "slug": "nil-t2-filing-for-restaurant-corporations",
+    "appendix_a_number": 10,
+    "kw": "restaurant corporation nil t2",
+    "title": "Nil T2 Filing for Restaurant Corporations",
+    "desc": "A restaurant corporation reaches a year end before it ever serves anyone. Why a deposit or a gift card ends a nil year, and what a quiet one costs.",
+    "breadcrumb_title": "Restaurant Corporations"
+   }
+  ]
  }
 }

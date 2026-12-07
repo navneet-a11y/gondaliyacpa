@@ -15408,3 +15408,123 @@ The sweep is deliberately left strict. It is reporting real things, and a
 gate tuned until it passes is not a gate. The template-wording check is now
 skipped on post 2682 itself, which is both the template and the genuine
 numbered-holding page, so its own wording belongs there.
+
+## 2026-12-07 — Family 1 batch 14: the five industries the footer already lists
+
+Navneet: *"now create these verticles which are in footer start wityh 5"*.
+
+Five new F1 verticals, written, gated and published the same day. `nil_vertical`
+is at **60 published** with nothing left in draft.
+
+| Page | ID | Appendix A |
+|---|---|---|
+| `/nil-t2-filing-for-shell-corporations/` | 3184 | F1 token #5 |
+| `/nil-t2-filing-for-restaurant-corporations/` | 3191 | F1 token #10 |
+| `/nil-t2-filing-for-real-estate-brokerage-corporations/` | 3188 | F1 token #53 |
+| `/nil-t2-filing-for-holding-corporations/` | 3189 | F1 token #81 |
+| `/nil-t2-filing-for-numbered-corporations/` | 3190 | **none — see below** |
+
+### Why these five and not the first five in the footer column
+
+The footer's "Industries" column lists twelve labels written to Appendix A's
+names. Two resolved to a live page before today (dental-professional and
+e-commerce); the other ten render as plain spans, which is the only reason the
+site is not already serving ten broken links.
+
+Seven of the twelve name a topic a live page already covers under a prefixed
+slug, so a second page on the same topic would be a near-duplicate whatever it
+is called. These five were chosen because each one takes a different slice from
+its live sibling rather than repeating it:
+
+- `shelf` never traded at all — `shell` traded once, then stopped
+- `real-estate-holding` owns the building — `brokerage` earns the commission
+- `numbered-holding` holds the group — `numbered` is about the name itself
+- `closed-restaurant` is after the doors shut — `restaurant` is before they open
+- `numbered-holding` is a forgotten entity — `holding` is a deliberate structure
+
+That was not taken on faith. Every sibling pair was measured: all land between
+**0.450 and 0.535** against the 0.60 page ceiling.
+
+**Medical Professional is deliberately not here.** Appendix A #7 is
+`medical-professional-corporations` and the live page is
+`medicine-professional-corporations`. Those are the same corporation —
+"medicine professional corporation" is the term the College authorises in
+Ontario, "medical" is the colloquial form. Two pages would be one topic twice.
+That one is a re-slug with a 301, not a build, and it waits with the other
+off-plan slugs.
+
+### One of the five is off-plan, and Navneet should know
+
+`numbered-corporations` is **not an Appendix A F1 token.** Appendix A carries
+eleven prefixed `numbered-*` entries — real-estate-numbered, dormant-numbered,
+struck-off-numbered, shelf-numbered, single-director-numbered,
+numbered-holding, numbered-rental-property, numbered-trucking,
+numbered-investment-holding, federal-numbered, provincial-numbered — and no
+bare "Numbered Corporations". The footer label "Numbered" therefore maps to no
+single plan URL.
+
+It was built because the footer asks for it and because the base form is the
+one a person searching "nil t2 for numbered company" (an Appendix A keyword at
+line 1230 of the plan) would land on. It is logged here as an off-plan addition
+for Navneet and Sharad Gondaliya, alongside the eight off-plan slugs already
+open in this file. If it is refused, it is a delete plus a 301 to
+`numbered-holding`, not a rewrite.
+
+### Rule 8 does the most work on two of these pages
+
+`holding-corporations` is the page where Rule 8 matters most: a holding
+corporation that received a dividend, interest or rent **is not nil**. That is
+said in the lede, in the not-nil boxes, in the four-point checklist and in the
+FAQ, not once in passing. `real-estate-brokerage` carries the same sentence for
+commission and trust interest. Neither page is allowed to read as though
+holding assets were by itself a nil year.
+
+### Gates
+
+- **Page similarity:** worst pair 0.599, which is the pre-existing
+  `dormant-it-consulting` / `dormant-construction` pair. Zero pairs over the
+  0.60 ceiling; worst *new* pair 0.588.
+- **FAQ answers:** 0 new pairs over 0.80 against the recorded baseline of 7 —
+  but only on the second run. The first run failed at **0.985** with 14 new
+  pairs over the ceiling, because I had reused near-identical boilerplate for
+  FAQ #8 ("There is no cap…") and #9 across all five pages, plus holding #1
+  against numbered-holding #2 at 0.976 and numbered #1 against
+  numbered-holding #7 at 0.896. Eleven answers were rewritten with distinct
+  framings per page. The lesson is the obvious one: the shared answers are the
+  ones that collide, and they are exactly the ones easiest to copy forward.
+- **strongcheck:** 0 template strings surviving, 0 own strings missing, all five.
+- **Banned phrases 0, price-form variances 0.** `mkout --verify` IDENTICAL on
+  the four pages re-checked.
+- **Live sweep clear on all five** — 110 copy strings each (109 on restaurant),
+  13 CTA buttons each with a real `href`, two JSON-LD blocks and no third,
+  breadcrumb and Service `@id` naming the page, no FAQPage/HowTo/
+  aggregateRating, every price in full form, CO-17 and AT1 named, no bare T183,
+  EFILE only inside "registered EFILE electronic filer".
+- **Full 60-page family sweep after publishing: 36 clear, 24 with findings —
+  the same 24 recorded as the batch 13 baseline, no new finding anywhere.**
+- `gate_rank_math.py` still reports its 15 pre-existing non-HST FAILs and
+  nothing from batch 14, so ledger rules and cross-URL title uniqueness pass.
+
+### One change to sweep_live.py
+
+The template-wording check now skips a phrase that appears in the page's **own**
+authored copy. `numbered-corporations` carries an FAQ that contrasts itself with
+a numbered holding corporation on purpose — "How is this different from a
+numbered holding corporation?" — and the sweep was reading that as leftover
+template 2682 text. A phrase the copy was written with is not a leftover, so the
+test is derived from the source rather than hardcoded as an exception for one
+slug. Both live occurrences on that page were checked against the source first;
+there are exactly two and both are the intended FAQ.
+
+### What this unlocks, and what it does not
+
+Five of the twelve footer labels become linkable, joining dental-professional
+and e-commerce: **7 of 12.** The remaining five (Consulting, IT and Tech,
+Medical Professional, Law Professional, Trucking) are the ones whose topics are
+already live under a prefixed slug, so they are blocked on the off-plan-slug
+decision rather than on a build.
+
+The footer links themselves are **not added in this entry.** That is the next
+step and it is deliberately separate, because linking seven of twelve labels
+while five stay as plain spans is a visible inconsistency Navneet should see
+before it ships.

@@ -11208,6 +11208,12 @@ VERTICALS = {
 from batch13_copy import BATCH13   # noqa: E402
 VERTICALS.update(BATCH13)
 
+# Batch 14: the five Appendix A industries the site footer already lists.
+# Same arrangement as batch 13 -- a separate module per batch, merged before
+# the assertions below so the new entries are held to them too.
+from batch14_copy import BATCH14   # noqa: E402
+VERTICALS.update(BATCH14)
+
 # ---- Rank Math title: one pattern for the whole family --------------------
 # Until 2026-12-07 each entry carried its own hand-written SEO title with a
 # hook after a pipe ("Cannabis Nil T2 | Licence Held, Nothing Sold"). Every

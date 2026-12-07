@@ -73,9 +73,15 @@ for slug in sys.argv[1:]:
     # the template itself. Post 2682 IS the numbered-holding page as well as
     # the page every other F1 vertical is duplicated from, so its own wording
     # belongs there and this check does not apply to it.
+    # A phrase this page's own copy was written with is not leftover template
+    # text: numbered-corporations carries an FAQ contrasting itself with a
+    # numbered holding corporation on purpose, so the phrase is skipped there.
     if slug != TPL:
+        own = norm(' '.join(flat(v)))
         for w in ('numbered holding corporation', 'Numbered Holding',
                   TPL, 'A numbered holding corporation files a T2'):
+            if norm(w) in own:
+                continue
             if norm(w) in h:
                 probs.append('template 2682 wording survives: %r' % w)
     # this page's own identity in the graph
