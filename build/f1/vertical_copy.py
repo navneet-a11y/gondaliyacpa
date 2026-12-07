@@ -11208,6 +11208,31 @@ VERTICALS = {
 from batch13_copy import BATCH13   # noqa: E402
 VERTICALS.update(BATCH13)
 
+# ---- Rank Math title: one pattern for the whole family --------------------
+# Until 2026-12-07 each entry carried its own hand-written SEO title with a
+# hook after a pipe ("Cannabis Nil T2 | Licence Held, Nothing Sold"). Every
+# other name the page gives itself already read "Nil T2 Filing for <name>":
+# the WordPress post title, the H1, the slug, the Service schema name and the
+# page's own breadcrumb. The title tag was the only one out of step, and it was
+# off-plan too, since that string is exactly the plan's F1 H1 exemplar.
+#
+# The plan's F1 title-tag exemplar is "Nil T2 for Numbered Holding
+# Corporations | $300.00 Incl HST". That cannot be used as written: Rule 9
+# requires the full "$300.00 plus HST per tax year", and the shortest industry
+# name plus that phrase is already past the 60-character cap. So the price
+# stays out of the title, and the hook moves to the meta description, which
+# has room for it and already carries it. Title answers the query; description
+# earns the click.
+#
+# Derived from 'name' rather than retyped per entry, so it cannot drift from
+# the post title and the schema, which are built from the same field.
+for _slug, _v in VERTICALS.items():
+    _v['title_hook'] = _v['title']          # kept: the old hand-written title
+    _v['title'] = 'Nil T2 Filing for %s' % _v['name']
+
+assert len({_v['title'] for _v in VERTICALS.values()}) == len(VERTICALS), \
+    'two verticals would share one SEO title'
+
 # ---- Rank Math title and description lengths ------------------------------
 # Every vertical's 'title' and 'desc' go straight to rank_math_title and
 # rank_math_description, and 'desc' is also the Service schema description and

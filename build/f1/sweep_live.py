@@ -44,7 +44,12 @@ def flat(v):
             for i in x:
                 w(i)
     for k in v:
-        if k in ('title', 'kw', 'short', 'plural', 'fee', 'overflow'):
+        # 'title' and 'title_hook' are Rank Math fields, never body copy:
+        # title_hook is the retired hand-written SEO title, kept only for
+        # the record. 'fee' and 'overflow' are the sales-tax migration's
+        # mechanism; the fee reaches the page through geo_html and schema.
+        if k in ('title', 'title_hook', 'kw', 'short', 'plural',
+                 'fee', 'overflow'):
             continue
         w(v[k])
     return [s for s in out if len(s) >= 12]
@@ -64,11 +69,15 @@ for slug in sys.argv[1:]:
     if missing:
         probs.append('%d copy strings missing, first: %r'
                      % (len(missing), missing[0][:90]))
-    # template wording and the template's own slug must be gone
-    for w in ('numbered holding corporation', 'Numbered Holding',
-              TPL, 'A numbered holding corporation files a T2'):
-        if norm(w) in h:
-            probs.append('template 2682 wording survives: %r' % w)
+    # Template wording and the template's own slug must be gone -- except on
+    # the template itself. Post 2682 IS the numbered-holding page as well as
+    # the page every other F1 vertical is duplicated from, so its own wording
+    # belongs there and this check does not apply to it.
+    if slug != TPL:
+        for w in ('numbered holding corporation', 'Numbered Holding',
+                  TPL, 'A numbered holding corporation files a T2'):
+            if norm(w) in h:
+                probs.append('template 2682 wording survives: %r' % w)
     # this page's own identity in the graph
     for w in ('#service', '#breadcrumb', 'nil-t2-filing-for-%s/' % slug):
         if w not in html:

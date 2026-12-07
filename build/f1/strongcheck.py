@@ -3,7 +3,9 @@ substitution, and every DST copy string must be present. Works for any slug,
 including one whose own wording overlaps the source industry's vocabulary.
 
 Four fields are excluded from the "must be present" side, because none of them
-reaches the page body: `title` and `kw` are Rank Math fields, `short` is used
+reaches the page body: `title` and `kw` are Rank Math fields, `title_hook` is the retired
+hand-written title kept only for the record, `fee` and `overflow` are the
+sales-tax migration's mechanism, `short` is used
 in prose only where a page happens to need it, and `plural` appears with its
 first letter raised, so the lower-case form is legitimately absent. Batch 12
 recorded all four as the expected absences and read the resulting exit code as
@@ -28,7 +30,8 @@ for slug in sys.argv[1:]:
     survived=[s for s in set(flat(VERTICALS[SRC])) if len(s)>=12
               and s not in set(flat(VERTICALS[slug]))
               and (enc(s) in raw or s in raw)]
-    NOT_IN_BODY = ('title', 'kw', 'short', 'plural')
+    NOT_IN_BODY = ('title', 'title_hook', 'kw', 'short', 'plural',
+                   'fee', 'overflow')
     body = {k: v for k, v in VERTICALS[slug].items() if k not in NOT_IN_BODY}
     missing=[s for s in set(flat(body)) if len(s)>=12
              and enc(s) not in raw and s not in raw]

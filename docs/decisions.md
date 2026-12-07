@@ -15313,3 +15313,98 @@ has perfectly correct text.
 Whether the six SERVICES cards and other shared chrome carry any further unset
 links was not audited beyond the button widgets. Worth a sweep of the whole
 2682 template for empty `link` settings on other widget types.
+
+## 2026-12-07 — Family 1 SEO titles: one pattern, and what a full-family sweep found
+
+Navneet asked whether `Nil T2 Filing for Cannabis Corporations` was not a
+better title than what was live. It is, and the plan already said so.
+
+### The title tag was the only name out of step
+
+Every F1 page gives itself a name in six places. Five of them already agreed:
+
+| Where | Value |
+|---|---|
+| WordPress post title | `Nil T2 Filing for Cannabis Corporations` |
+| H1 | `Nil T2 Filing for Cannabis Corporations` |
+| Slug | `/nil-t2-filing-for-cannabis-corporations/` |
+| Service schema `name` | `Nil T2 Filing for Cannabis Corporations` |
+| Page's own breadcrumb, position 3 | `Nil T2 Filing for Cannabis Corporations` |
+| **Rank Math title tag** | **`Cannabis Nil T2 \| Licence Held, Nothing Sold`** |
+
+So this was not a new pattern. It brought one field into line with five, and
+that string is **exactly the plan's F1 H1 exemplar** (Section: copy-paste title
+tag, meta description and H1, one exemplar per family).
+
+### Why the plan's own title-tag exemplar could not be used
+
+The plan's F1 title tag is `Nil T2 for Numbered Holding Corporations | $300.00
+Incl HST`. That is unusable as written, and the reason is worth recording:
+
+- **Rule 9** requires the full form, `$300.00 plus HST per tax year`. The
+  exemplar's `$300.00 Incl HST` is an abbreviation Rule 9 does not permit.
+- With the full form, the title cannot fit. The shortest F1 industry name
+  gives `Nil T2 for Gym Corporations | $300.00 plus HST per tax year` at 63
+  characters, already past the 60-character cap, before the longer names.
+
+Rule 9 and the 60-character cap are mutually unsatisfiable with a price in an
+F1 title. So the price stays out, the title answers the query, and the hook
+that used to sit after the pipe moves to the meta description, which has 70 to
+160 characters and already carries it. **This is a deviation from the plan's F1
+title-tag exemplar and needs Sharad Gondaliya's sign-off**, alongside the F6
+title pattern already owed.
+
+### Derived, not retyped
+
+`vertical_copy.py` now computes the title from `name`, the same field the post
+title and the Service schema are built from, so the six cannot drift apart
+again. The old hand-written title is kept per entry as `title_hook` rather than
+deleted. Uniqueness is asserted on import.
+
+Lengths across all 55: 34 to 56 characters, none over the cap, all unique, and
+all 387 titles in the ledger still unique after the change.
+
+Three gates needed the new key added to their "never in body copy" list, which
+is the cost of adding a field: `strongcheck.py`, `sweep_live.py` and the ledger
+pass. `fee` and `overflow` were missing from those lists too and are now in.
+
+### Applied and verified
+
+45 ledger titles rewritten (batches 5 to 13; batches 1 to 4 were never in the
+ledger), a 45-line diff touching nothing but title values. Then 55
+`wp_rm_update_post_seo` calls, one per page. No cache purge was needed; the SEO
+write clears the page cache itself. All 55 live `<title>` values verified
+against the derived string, `og:title` in step on every page, every meta
+description byte-unchanged, and `mkout --verify` still IDENTICAL on four pages,
+confirming the title never reaches body copy.
+
+### What the first full-family sweep turned up
+
+`sweep_live.py` was written for batch 13 and had only ever run on five pages.
+Run across all 55 it reports **31 clear and 24 with findings**, all
+pre-existing and none from this change. Recorded here as a baseline:
+
+**21 pages still serve template 2682's excerpt as social metadata.** This was
+already on the list as "25 pages from batches 1 to 8 still carrying template
+2682's excerpt", but the live effect is worse than a stale stored field. The
+excerpt is what Blog2Social writes into `og:description` and
+`twitter:description`, so 21 F1 pages currently tell Facebook and Twitter:
+
+> A numbered holding corporation files a T2 for every tax year it exists...
+
+An Amazon FBA page shared to social reads as a numbered holding corporation
+page. It also appears in Elementor's inline `post.excerpt` JSON. Worth doing
+before launch, and it is a single `rank_math_description`-style pass per page.
+
+**4 pages carry a price figure outside the full form.** Three are sentence
+variants that drop "per tax year" (`$300.00 plus HST, with no hourly billing`
+on closed-restaurant and inactive-trucking, `$300.00 plus HST, filed oldest
+first.` on dormant-consulting). The fourth is an FAQ question on franchise,
+"Nothing at all moved, in or out. Is that the $300.00 year?", which reads
+fine but states a bare figure. All four are Rule 9 judgement calls for Sharad
+Gondaliya rather than obvious defects, so nothing was changed.
+
+The sweep is deliberately left strict. It is reporting real things, and a
+gate tuned until it passes is not a gate. The template-wording check is now
+skipped on post 2682 itself, which is both the template and the genuine
+numbered-holding page, so its own wording belongs there.
