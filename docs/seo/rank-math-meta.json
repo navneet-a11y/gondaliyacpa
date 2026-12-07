@@ -2674,5 +2674,50 @@
     "rule_8": "the AT1 is stated as a separate provincial return in the hero, the table third column, the warn block, the dark cards and two FAQ answers"
    }
   ]
+ },
+ "nil_calculator_batch20": {
+  "note": "Family 2 batch 20, Appendix A tools #122 to #126 (Navneet, 2026-12-07, published the same day). IDs 3094 to 3098, all live, cnf_family f2 (term_taxonomy_id 15), nil_calculator at 126 published and nothing in draft or future. One tool per tools-hub group as batches 18 and 19 did: deadlines, the schedules, shareholders, the registry and the non-resident group. All five carded on /tools/ in the same pass, which now links 126 of 126 with the count shortcode rendering 126. Every page verified live by fetching the URL and byte-diffing the rendered module, hero to the module's own closing script tag, against the local build: all five IDENTICAL with no entity substitution. test_f2t_dom.js runs 62 checks over the five result screens, 52 assertions and 10 decoys, all passing.",
+  "items": [
+   {
+    "id": 3094,
+    "slug": "cra-letter-response-deadline-calculator",
+    "appendix_a_line": 3018,
+    "kw": "cra letter response deadline",
+    "title": "CRA Letter Response Deadline Calculator",
+    "desc": "Four kinds of CRA letter run on four different clocks. Enter the date on yours and the days it allows to get the date to act by."
+   },
+   {
+    "id": 3095,
+    "slug": "schedule-33-taxable-capital-checker",
+    "appendix_a_line": 2896,
+    "kw": "schedule 33 taxable capital",
+    "title": "Schedule 33 Taxable Capital Checker",
+    "desc": "Schedule 33 is filed where taxable capital employed in Canada passes ten million dollars. Enter the balance sheet figures to see whether yours reaches it."
+   },
+   {
+    "id": 3096,
+    "slug": "paid-up-capital-calculator",
+    "appendix_a_line": 2980,
+    "kw": "paid up capital calculator",
+    "title": "Paid-Up Capital Calculator",
+    "desc": "Paid-up capital is what the corporation received for a class of shares, not what a shareholder paid. Enter the class figures and any redemption amount."
+   },
+   {
+    "id": 3097,
+    "slug": "ontario-corporate-key-checker",
+    "appendix_a_line": 2942,
+    "kw": "ontario company key",
+    "title": "Ontario Corporate Key Checker",
+    "desc": "The Ontario Business Registry will not take a direct filing without a company key, and the key is not instant. Four positions and the next step in each."
+   },
+   {
+    "id": 3098,
+    "slug": "t1134-filing-requirement-checker",
+    "appendix_a_line": 2812,
+    "kw": "t1134 filing requirement",
+    "title": "T1134 Filing Requirement Checker",
+    "desc": "A foreign affiliate needs one per cent held by the corporation and ten across the related group. Enter the percentages and the year end for the due date."
+   }
+  ]
  }
 }

@@ -14943,3 +14943,98 @@ FAQ pair 0.731. No earlier page changed byte for byte.
   6(b) names and needs an Elementor edit. This is the family's largest defect and it
   grows by three with every page added.
 - The six `/compare/` brand pages and the September 20 price re-capture.
+
+## 2026-12-07 — Family 2 batch 20: five calculators, and the /tools/ drift identified
+
+Tools #122 to #126, all five Appendix A entries, built, gated, DOM-tested,
+published and carded in one run. Family 2 now stands at **126 of the 150**
+Appendix A slugs. IDs 3094 to 3098, every one live, every one on `cnf_family`
+f2, `nil_calculator` at 126 published with nothing in draft or future. Full
+record in [`build/f2/PUBLISH-f2t.md`](../build/f2/PUBLISH-f2t.md).
+
+| # | slug | plan line | what it decides |
+|---|---|---|---|
+| 122 | cra-letter-response-deadline-calculator | 3018 | Which of four clocks a CRA letter started, and the date it runs to |
+| 123 | schedule-33-taxable-capital-checker | 2896 | Whether taxable capital employed in Canada reaches $10,000,000.00 |
+| 124 | paid-up-capital-calculator | 2980 | Paid-up capital per class and per share, and subsection 84(3) on a redemption |
+| 125 | ontario-corporate-key-checker | 2942 | Whether a company key is needed, obtainable in time, and in what order |
+| 126 | t1134-filing-requirement-checker | 2812 | Whether a non-resident corporation is a foreign affiliate, and the T1134 date |
+
+Why these five. Each one rests on a figure or a rule the plan states outright,
+so nothing enters the site unverified: the ninety days of subsection 165(1), the
+ten million dollars for Schedule 33, subsection 84(3), the ten-month T1134 date
+and the one and ten per cent affiliate tests. Each was screened against all 121
+existing pages first and none duplicates one. Four of the five are Appendix A
+slugs that earlier batches **skipped** for want of a stated threshold
+(`schedule-33-taxable-capital-checker`, `paid-up-capital-calculator` and
+`t1134-filing-requirement-checker` were all recorded as blocked in batch 6's
+header, and `ontario-corporate-key-checker` was one of the eight behind the
+Ontario annual return due date). They build now because each takes the figure
+from the visitor rather than publishing one: tool 125 asks for the Ontario due
+date instead of computing it, which is what unblocks it without the site
+asserting a date the plan never gave.
+
+### Two things found while verifying, both corrections to earlier entries
+
+**The byte probe had been wrong at the tail twice.** Batch 19 recorded that
+`rindex('</script>')` runs past the module into the theme's scripts; the fix it
+adopted, ending on the local span's last 40 characters, was then replaced in
+this session's F6 work by ending on the page's own `#webpage` JSON-LD, which
+stops short of the calculator JavaScript. The probe now anchors both ends: hero
+`<div>` to the first `\n})();\n</script>` after it, in live page and local file
+alike. All five pages IDENTICAL on that span.
+
+**The page 1187 drift is not 0.8 KB and is not body copy.** Batches 18 and 19
+both recorded "roughly 0.8 KB" of live content that `build_tools_hub.py` does not
+produce, and both declined to overwrite it. The figure came from subtracting a
+local build *with* five new cards from a live measurement taken *before* them.
+Measured on one state, the drift is **2,245 bytes**, and all of it is in the
+JSON-LD: the rendered module is byte-identical to the local build apart from the
+`[cnf_child_count]` shortcode rendering 126, while the live JSON-LD is 2,931
+bytes against the generator's 1,004. Live carries a richer author graph, with
+`@id`, `jobTitle`, `image` and a `worksFor` organization, and `dateModified`
+2026-11-09.
+
+So the instinct not to republish was right for a reason nobody had checked: the
+live page carries a better schema graph than the generator writes. **Open item
+for Navneet:** teach `build_tools_hub.py` that graph rather than keep inserting
+around it. It is not a transcription job, because the live person `@id` points at
+`gondaliyacpa.ca/team/sharad-gondaliya-cpa/#person`, and a person `@id` on
+another domain is a decision.
+
+Page 1187's own price wording is `$300.00 plus HST per tax year`, in its bottom
+CTA and its schema description. That is the pre-ruling form and page 1187 is
+inside the open `plus HST` migration already recorded against the 2026-11-12
+sales-tax ruling, not a new divergence.
+
+### A defect I introduced earlier in this session, still open
+
+`gate_rank_math.py` reports 20 failures. Fifteen are the long-standing
+`nil_cost_non_hst_jurisdictions` ones. **The other five are mine**, and none is
+in Family 2:
+
+| item | description length | cap |
+|---|---|---|
+| nil_listicle_f6:3064 | 163 | 160 |
+| nil_listicle_f6:3065 | 163 | 160 |
+| nil_listicle_f6:3067 | 170 | 160 |
+| nil_listicle_f6:3073 | 171 | 160 |
+| nil_vertical_f1_batch11:3008 | 167 | 160 |
+
+Four are F6 pages from this session's batches 2 and 3 and one is an F1 page from
+batch 11. The cause is that the F6 and F1 builds carry no description-length
+assertion, where `build_f2.py` has enforced 70 to 160 since the family began. The
+live Rank Math descriptions are over the cap and will be truncated in a snippet.
+Not fixed in this pass, because it is four pages' copy plus a gate test in two
+generators and does not belong inside a Family 2 batch. **Owed: the length
+assertion in `build/f6/gate.py` and the F1 gate, then the five descriptions
+trimmed and re-pushed to the live posts.**
+
+### Family 2 open items, unchanged
+
+- 24 of the 150 Appendix A slugs unbuilt. The count of genuinely distinct
+  subjects among them is lower than 24: batch 6's header records 27 of the then
+  130 as synonyms of pages already live.
+- The `plus HST` to `plus applicable sales tax` migration. 100 of the 126 tool
+  pages still carry the pre-ruling wording in `PRICE_JS`; the 26 newest carry
+  the approved one.

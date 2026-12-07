@@ -141,6 +141,10 @@ GROUPS = [
    'CRA Demand to File Deadline Calculator',
    'A demand names a date. Enter the letter date and the days it allows for '
    'the deadline and the time left.'),
+  ('cra-letter-response-deadline-calculator',
+   'CRA Letter Response Deadline Calculator',
+   'Four kinds of letter on four clocks: ninety days to object, the date a '
+   'demand names, and a collections letter that runs none at all.'),
  ]),
 
  ('Choosing and Changing a Year-End', [
@@ -299,6 +303,10 @@ GROUPS = [
    'Schedule 11 Shareholder Transactions Checker',
    'Transactions with shareholders, officers and employees are what it '
    'reports. A balance that did not move in the year is not one.'),
+  ('schedule-33-taxable-capital-checker',
+   'Schedule 33 Taxable Capital Checker',
+   'The schedule starts at $10,000,000.00 of taxable capital employed in '
+   'Canada, and the test is applied across the related group.'),
  ]),
 
  ('Shareholders and Share Capital', [
@@ -336,6 +344,9 @@ GROUPS = [
   ('shareholder-benefit-checker', 'Shareholder Benefit Checker',
    'Subsection 15(1) puts the value in the shareholder income and gives '
    'the corporation no deduction. A loan is tested under 15(2) instead.'),
+  ('paid-up-capital-calculator', 'Paid-Up Capital Calculator',
+   'What the corporation received for a class, spread across its shares, and '
+   'the deemed dividend a redemption above that figure produces.'),
  ]),
 
  ('Unfiled Years and Catching Up', [
@@ -473,6 +484,9 @@ GROUPS = [
    'Notice of Change Requirement Checker',
    'Fifteen days to notify a change of registered office or of directors. '
    'A name change is articles of amendment, not a notice.'),
+  ('ontario-corporate-key-checker', 'Ontario Corporate Key Checker',
+   'The registry takes no direct filing without a company key, and the key '
+   'goes to the address on the record. Four positions, four next steps.'),
  ]),
 
  ('Winding Up and Dissolution', [
@@ -518,6 +532,10 @@ GROUPS = [
    'T1135 Foreign Property Checker',
    'Specified foreign property over $100,000.00 in cost at any point in '
    'the year, which is a cost test rather than an income one.'),
+  ('t1134-filing-requirement-checker',
+   'T1134 Filing Requirement Checker',
+   'One per cent held by the corporation and ten across the related group '
+   'make a foreign affiliate. The return is due ten months out.'),
  ]),
  ('Signing, Transmission and What the Fee Covers', [
   ('t183corp-retention-expiry-calculator', 'T183CORP Retention Calculator',
