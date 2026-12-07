@@ -15097,3 +15097,122 @@ Elementor schema together.
 Note for the next F1 copy change: the same nine-places problem applies to every
 one of them, and the search-replace route is the cheap one, but only after a dry
 run proves the string is unique to the page.
+
+## 2026-12-07 — Family 1 batch 13: five verticals, and why not the next five
+
+**IDs 3108, 3112, 3116, 3120 and 3124, all live.** Appendix A verticals #65,
+#72, #74, #76 and #78: towing, mining exploration, farming, cannabis and solar
+installation. `nil_vertical` now 55 published with nothing in draft, and
+`cnf_family` f1 (term 14) inherited from template page 2682 on all five.
+
+| Appendix A | slug | ID |
+|---|---|---|
+| #72 | `nil-t2-filing-for-mining-exploration-corporations` | 3108 |
+| #76 | `nil-t2-filing-for-cannabis-corporations` | 3112 |
+| #74 | `nil-t2-filing-for-farming-corporations` | 3116 |
+| #65 | `nil-t2-filing-for-towing-corporations` | 3120 |
+| #78 | `nil-t2-filing-for-solar-installation-corporations` | 3124 |
+
+### Why these five and not the next five lines
+
+This is the finding worth keeping from the inventory run. Of the 173 unbuilt
+Appendix A entries in Family 1, only about 33 are new industries. Roughly 135
+are **state or ownership prefixes** on subjects that already exist: `dormant-`,
+`inactive-`, `struck-off-`, `pre-revenue-`, `post-sale-`, `wound-down-`,
+`seasonal-`, `paused-`, `shelf-`, `spousal-`, `single-director-`,
+`two-shareholder-`, `numbered-`, `named-`, `federal-`, `provincial-`,
+`non-resident-owned-`, `immigrant-founder-` and `student-founder-`. A further
+seven of the lines immediately next duplicate variant pages already live.
+
+So Family 1's remaining 165 URLs are not 165 subjects, and taking Appendix A in
+order would have produced five near-duplicates in a row and pushed the
+similarity gate straight into the override passes batch 12 recorded. Five
+distinct resource and field sectors were taken instead. The prefix families
+still have to be built, but they need a different treatment from a new-subject
+page, and that is now a known open question rather than a surprise.
+
+### The fee wording, reversed mid-build
+
+Batch 13 was first written with the approved "plus applicable sales tax". Then
+`geo_html()` turned out to hardcode "plus HST", and the six SERVICES cards are
+shared chrome the layout ops never touch, so they say "plus HST" on all fifty
+existing pages. Publishing batch 13 with the new wording would have put two
+different fee phrasings on the same five pages.
+
+Batch 13 was therefore reverted to the family wording, and both hardcoded
+places were parameterised instead:
+
+```python
+'description': v.get('fee', '$300.00 plus HST per tax year'),
+```
+
+The default keeps the fifty existing pages rebuilding byte-identical, and
+`fee`/`overflow` per entry is now the mechanism the `plus HST` to
+`plus applicable sales tax` migration will use when it runs. That migration is
+still open and still covers all 55 F1 pages, 100 of 126 tool pages and the
+`/tools/` hub.
+
+### Similarity: one diagnosis pass instead of three override passes
+
+The first build measured **0.637** with seven new-against-new pairs over the
+0.60 ceiling — batch 12's lesson reproduced exactly, because writing five pages
+in one sitting makes my own scaffolding the dominant shared text. Rather than
+rewrite and re-measure three times, a per-key weighted breakdown was run first.
+It named the offenders precisely: nine keys where I had repeated lines verbatim
+across the five that the existing fifty vary per page (`sched_rows`,
+`sched_note`, `chk_both`, `steps`, `why`, `notnil_text`, `strip`, `lede`,
+`desc`). One rewrite pass over those nine cleared it.
+
+Final gates: worst pair **0.599**, which is the pre-existing
+`dormant-it-consulting` / `dormant-construction` pair and not new work; zero
+pairs over 0.60; worst new pair 0.592. The new FAQ-answer gate found 0 new
+pairs over 0.80 against its recorded baseline of 7. `strongcheck.py` reported 0
+template strings surviving and 0 own strings missing on all five.
+
+### mkout.py, because the source export is gone
+
+`build_vertical.py` reads `PLAN` against the 39-section source export of page
+2682, which this repository no longer has — feeding it an `out/` file fails on
+`section 1 widget 0 (image) has no 'title'`, because out files are finished
+25-section templates. `build/f1/mkout.py` works around it without the export:
+it learns the 78 copy slots from the medicine model page and evaluates the same
+recipes for a new entry. It self-verifies with `--verify <slug>`, which
+regenerates an existing page and compares visible word tokens. Confirmed
+IDENTICAL on esports (2336 tokens), catering (2459) and numbered-holding
+(2561) before it was trusted for new pages.
+
+One trap recorded: `sys.argv` is overwritten for `build_vertical`'s
+import-time read, so `ARGS = sys.argv[1:]` has to be captured **before** the
+overwrite or the slug argument is lost.
+
+### The live sweep, and two false alarms in the sweep itself
+
+`build/f1/sweep_live.py` is new and checks the rendered page rather than the
+stored post: all 110 copy strings present, two JSON-LD blocks and no third,
+breadcrumb and Service `@id` naming the page itself, no FAQPage, HowTo or
+aggregateRating, no template 2682 wording surviving, every price in full form,
+CO-17 and AT1 both named, no bare T183, and EFILE only inside "registered
+EFILE electronic filer". All five clear.
+
+Two things about the sweep are worth recording, because both will recur:
+
+- **Quotes and dashes must be normalised on both sides.** `wptexturize`
+  rewrites straight apostrophes and hyphens on output, so a literal comparison
+  reports misses on pages that are correct. This is batch 12's lesson, and the
+  sweep now carries it in a comment.
+- **The price check has to exempt site chrome.** It first failed on all five
+  for `$300` outside the full form. Every body occurrence was correct; the
+  matches were the site title "Corporation Nil Filing for $300 Only", the logo
+  alt text, the two RSS feed titles and a CSS comment — present on every page
+  of the site, because the brand *is* the domain name. Rule 9 governs the
+  prices a page quotes, not the brand, so those three strings are whitelisted.
+
+### Still open, unchanged by this batch
+
+The live `robots` tag on all five reads `follow, index`, identical to the
+pre-existing batch 1 pages. That is the site-wide **Rule 10 noindex breach**
+already owed to Navneet, not something batch 13 introduced, but it now covers
+five more pages. Also unchanged: the 25 pages from batches 1 to 8 still
+carrying template 2682's excerpt, and the seven pre-existing F1 FAQ duplicate
+pairs, now a documented baseline in `similarity.py` rather than an invisible
+problem.

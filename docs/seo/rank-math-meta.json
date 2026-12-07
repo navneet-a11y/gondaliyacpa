@@ -2719,5 +2719,55 @@
     "desc": "A foreign affiliate needs one per cent held by the corporation and ten across the related group. Enter the percentages and the year end for the due date."
    }
   ]
+ },
+ "nil_vertical_f1_batch13": {
+  "note": "Family 1 batch 13, Appendix A verticals #65, #72, #74, #76 and #78 (Navneet, 2026-12-07, published the same day). IDs 3108, 3112, 3116, 3120 and 3124, all live, cnf_family f1 (term id 14) inherited from template page 2682, nil_vertical at 55 published and nothing left in draft. Each entry's title and description are also the post's SEO title, meta description and excerpt; breadcrumb_title and slug are set per page, because a duplicate of 2682 inherits those plus the excerpt. Five resource and field sectors were chosen over the next five Appendix A lines: of the 173 unbuilt entries roughly 135 are state or ownership prefixes (dormant-, struck-off-, numbered-, single-director- and sixteen others) rather than new subjects, and seven of the lines immediately next duplicate verticals already live. Gates at publish: similarity worst pair 0.599, which is the pre-existing dormant-it-consulting / dormant-construction pair, zero pairs over the 0.60 ceiling and worst new pair 0.592; the new FAQ-answer gate 0 new pairs over 0.80 against a recorded baseline of 7; strongcheck 0 template strings surviving and 0 own strings missing on all five. Live sweep clear on all five: 110 copy strings each present on the rendered page, two JSON-LD blocks and no third, breadcrumb and Service @id naming the page itself, no FAQPage, HowTo or aggregateRating, every price in full form, CO-17 and AT1 both named, no bare T183, and EFILE only inside \"registered EFILE electronic filer\".",
+  "items": [
+   {
+    "id": 3108,
+    "slug": "nil-t2-filing-for-mining-exploration-corporations",
+    "appendix_a_number": 72,
+    "kw": "mining exploration corporation nil t2",
+    "title": "Mining Exploration Nil T2 | Years Between Programs",
+    "desc": "A corporation holding mineral claims between drill programs still reaches a year end. Why optioning a claim ends a nil year, and what a quiet one costs.",
+    "breadcrumb_title": "Mining Exploration Corporations"
+   },
+   {
+    "id": 3112,
+    "slug": "nil-t2-filing-for-cannabis-corporations",
+    "appendix_a_number": 76,
+    "kw": "cannabis corporation nil t2",
+    "title": "Cannabis Nil T2 | Licence Held, Nothing Sold",
+    "desc": "A licence can be held through a year in which nothing was sold. What the excise account still expects, and what a quiet corporate year costs.",
+    "breadcrumb_title": "Cannabis Corporations"
+   },
+   {
+    "id": 3116,
+    "slug": "nil-t2-filing-for-farming-corporations",
+    "appendix_a_number": 74,
+    "kw": "farming corporation nil t2",
+    "title": "Farming Nil T2 | The Year Nothing Was Harvested",
+    "desc": "A farm corporation that grew nothing still reaches a year end. Why a program payment or an insurance settlement ends a nil year, and what a quiet one costs.",
+    "breadcrumb_title": "Farming Corporations"
+   },
+   {
+    "id": 3120,
+    "slug": "nil-t2-filing-for-towing-corporations",
+    "appendix_a_number": 65,
+    "kw": "towing corporation nil t2",
+    "title": "Towing Nil T2 | Trucks Off the Road, Lot Still Full",
+    "desc": "A towing company off the road still owns a lot and a licence. Why a lien sale or storage billing ends a nil year, and what a year off the road costs.",
+    "breadcrumb_title": "Towing Corporations"
+   },
+   {
+    "id": 3124,
+    "slug": "nil-t2-filing-for-solar-installation-corporations",
+    "appendix_a_number": 78,
+    "kw": "solar installation corporation nil t2",
+    "title": "Solar Installation Nil T2 | After the Last Array",
+    "desc": "An installer with no jobs booked still reaches a year end. Why a released holdback or a warranty claim ends a nil year, and what a quiet year costs.",
+    "breadcrumb_title": "Solar Installation Corporations"
+   }
+  ]
  }
 }

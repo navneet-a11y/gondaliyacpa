@@ -1,0 +1,121 @@
+"""Live verification sweep for a Family 1 page.
+
+Checks, on the rendered HTML rather than on the stored post:
+  every copy string from vertical_copy.py is present; no template 2682 wording
+  survives anywhere, excerpt and breadcrumb included; the breadcrumb and
+  Service JSON-LD name this page; two JSON-LD blocks and no third; no FAQPage,
+  HowTo or aggregateRating; the accordion carries ten items; the price lines
+  appear in their full form; "registered EFILE electronic filer" and no other
+  CRA wording; no bare T183; CO-17 and AT1 each named.
+
+Quotes and dashes are normalised on BOTH sides before comparing. Batch 12's
+sweep first reported misses on all ten pages because WordPress texturizes a
+straight apostrophe into a curly one on output: the pages were right and the
+comparison was wrong.
+
+Usage: python3 sweep_live.py <slug> [...]
+"""
+import re, subprocess, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from vertical_copy import VERTICALS
+
+SITE = 'https://corpnilfilingfor300.ca'
+TPL = 'numbered-holding-corporations'
+
+
+def norm(s):
+    for a, b in (('’', "'"), ('‘', "'"), ('&#8217;', "'"),
+                 ('&rsquo;', "'"), ('&#039;', "'"), ('&#39;', "'"),
+                 ('“', '"'), ('”', '"'), ('&#8220;', '"'),
+                 ('&#8221;', '"'), ('&quot;', '"'), ('—', '-'),
+                 ('–', '-'), ('&#8212;', '-'), ('&#8211;', '-'),
+                 ('&mdash;', '-'), ('&ndash;', '-'), ('&amp;', '&'),
+                 (' ', ' ')):
+        s = s.replace(a, b)
+    return re.sub(r'\s+', ' ', s)
+
+
+def flat(v):
+    out = []
+    def w(x):
+        if isinstance(x, str):
+            out.append(x)
+        else:
+            for i in x:
+                w(i)
+    for k in v:
+        if k in ('title', 'kw', 'short', 'plural', 'fee', 'overflow'):
+            continue
+        w(v[k])
+    return [s for s in out if len(s) >= 12]
+
+
+bad = 0
+for slug in sys.argv[1:]:
+    v = VERTICALS[slug]
+    url = '%s/nil-t2-filing-for-%s/' % (SITE, slug)
+    html = subprocess.run(['curl', '-s', url], capture_output=True,
+                          text=True).stdout
+    h = norm(html)
+    probs = []
+    if len(html) < 20000:
+        probs.append('page is only %d bytes' % len(html))
+    missing = [s for s in flat(v) if norm(s) not in h]
+    if missing:
+        probs.append('%d copy strings missing, first: %r'
+                     % (len(missing), missing[0][:90]))
+    # template wording and the template's own slug must be gone
+    for w in ('numbered holding corporation', 'Numbered Holding',
+              TPL, 'A numbered holding corporation files a T2'):
+        if norm(w) in h:
+            probs.append('template 2682 wording survives: %r' % w)
+    # this page's own identity in the graph
+    for w in ('#service', '#breadcrumb', 'nil-t2-filing-for-%s/' % slug):
+        if w not in html:
+            probs.append('missing from the graph: %r' % w)
+    n_ld = html.count('application/ld+json')
+    if n_ld != 2:
+        probs.append('%d JSON-LD blocks, expected 2' % n_ld)
+    for w in ('FAQPage', 'HowTo', 'aggregateRating'):
+        if w in html:
+            probs.append('banned schema %r' % w)
+    items = len(re.findall(r'e-n-accordion-item', html))
+    if items < 10:
+        probs.append('%d accordion item markers, expected at least 10' % items)
+    # Site chrome carries the brand, which IS the domain name: the site title,
+    # the logo alt text, the two RSS feed titles and a CSS comment. Those are
+    # on all 55 F1 pages and on every other page of the site; they are not a
+    # price. Rule 9 governs the prices the page quotes, checked below.
+    CHROME = ('Corporation Nil Filing for $300', 'Corp Nil Filing $300 logo',
+              'a short price ("$300.00" at 45px)')
+    for m in re.finditer(r'\$300(?:\.00)?', html):
+        if any(c in html[m.start() - 40:m.start() + 40] for c in CHROME):
+            continue
+        if not (html.startswith('$300.00 plus HST per tax year', m.start())
+                or html.startswith('$300.00 plus HST.', m.start())
+                or html.startswith('$300.00 plus HST fee', m.start())
+                or html.startswith('$300.00 plus HST and', m.start())
+                or html.startswith('$300.00 plus HST per year', m.start())
+                or html.startswith('$300.00", "priceCurrency', m.start())):
+            probs.append('price not in full form: %r'
+                         % html[m.start():m.start() + 40])
+            break
+    for m in re.finditer(r'EFILE', html):
+        if not html.startswith('EFILE electronic filer', m.start()):
+            probs.append('EFILE outside the approved phrase')
+            break
+    if re.search(r'\bT183\b(?!CORP)', html):
+        probs.append('bare T183')
+    for w in ('CO-17', 'AT1'):
+        if w not in html:
+            probs.append('%s not named' % w)
+    for w in ('cra authorized', 'authorized by cra', 'cra approved',
+              'cra agent', 'cheapest', 'guarantee'):
+        if w in h.lower():
+            probs.append('banned phrase %r' % w)
+    print(('FAIL  ' if probs else 'clear ') + '%-34s %6d bytes, %3d copy '
+          'strings checked' % (slug, len(html), len(flat(v))))
+    for p in probs:
+        print('    -', p)
+        bad = 1
+sys.exit(bad)

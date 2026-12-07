@@ -295,7 +295,8 @@ def geo_html(v):
         'Two provinces add a return the federal T2 does not cover. A Quebec '
         'corporation also files the CO-17 and an Alberta corporation also '
         'files the AT1. Both are separate provincial returns, and neither is '
-        'included in the $300.00 plus HST fee.')
+        'included in the ' + v.get('fee', '$300.00 plus HST per tax year')
+        .replace(' per tax year', '') + ' fee.')
 
 
 FAQ_CSS = (
@@ -335,9 +336,14 @@ def schema(v, slug):
          'provider': {'@type': 'Organization',
                       'name': 'Gondaliya CPA Professional Corporation',
                       'url': SITE},
+         # The fee line comes from the entry. The fifty pages written before
+         # the 2026-11-12 sales-tax ruling carry "plus HST" and have no 'fee'
+         # key, so the default keeps them byte-for-byte as published; batch 13
+         # onwards sets it to the approved wording.
          'offers': {'@type': 'Offer', 'price': '300.00',
                     'priceCurrency': 'CAD',
-                    'description': '$300.00 plus HST per tax year',
+                    'description': v.get('fee',
+                                         '$300.00 plus HST per tax year'),
                     'url': PRICE}},
         {'@type': 'BreadcrumbList', '@id': url + '#breadcrumb',
          'itemListElement': [

@@ -11201,6 +11201,13 @@ VERTICALS = {
  },
 }
 
+# Batch 13's five live in their own module, as Family 6's batches do, so that a
+# 557 KB dict literal does not have to be reopened to review five pages. The
+# update runs before the length assertions below, so the new entries are held
+# to them too.
+from batch13_copy import BATCH13   # noqa: E402
+VERTICALS.update(BATCH13)
+
 # ---- Rank Math title and description lengths ------------------------------
 # Every vertical's 'title' and 'desc' go straight to rank_math_title and
 # rank_math_description, and 'desc' is also the Service schema description and
