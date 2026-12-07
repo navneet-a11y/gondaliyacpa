@@ -396,10 +396,7 @@ import sys as _sys
 if HERE not in _sys.path:
     _sys.path.insert(0, HERE)
 import batch2
-
-B2_REVIEWED = batch2.REVIEWED
-B2_ISO = batch2.ISO
-
+import batch3
 
 def _cells(cells, ours):
     cls = ' class="si-hl"' if ours else ''
@@ -407,10 +404,22 @@ def _cells(cells, ours):
             % (cls, ''.join('<td>%s</td>' % c for c in cells)))
 
 
+def _dates(r):
+    """Which batch a record belongs to, and therefore its review date. Added
+    for batch 3: render2() previously read the module-level B2_* constants, so
+    adding a batch with a different date would have restamped the earlier one
+    on the next build."""
+    for mod in (batch2, batch3):
+        if any(x is r for x in mod.PAGES):
+            return mod.REVIEWED, mod.ISO
+    raise KeyError(r.get('slug'))
+
+
 def render2(r):
     """One batch 2 listicle. Same section order and the same si- classes as
     the pilot, so the family has one design; everything that differs between
     pages comes out of the record."""
+    reviewed, iso = _dates(r)
     css = io.open(os.path.join(HERE, 'listicle.css'), encoding='utf-8').read()
     url = SITE + '/best/' + r['slug'] + '/'
     p = ['<!-- wp:html -->\n', css.rstrip('\n'), '\n']
@@ -436,7 +445,7 @@ def render2(r):
              '<p class="si-by">Written and reviewed by <a href="' + SITE
              + '/sharad-gondaliya-cpa/">Sharad Gondaliya, CPA (Ontario)</a>, '
              'CPA Ontario Membership 61040184.</p>\n'
-             '<p class="si-rev">Last reviewed: ' + B2_REVIEWED + '</p>\n'
+             '<p class="si-rev">Last reviewed: ' + reviewed + '</p>\n'
              '</div></div>\n')
 
     p.append('<div class="si-section si-lead"><div class="si-wrap article">\n'
@@ -510,7 +519,7 @@ def render2(r):
              '"https://schema.org", "@graph": [{"@type": "WebPage", "@id": "'
              + url + '#webpage", "url": "' + url + '", "name": "' + r['title']
              + '", "description": "' + r['desc'] + '", "inLanguage": "en-CA", '
-             '"dateModified": "' + B2_ISO + '", "author": {"@type": "Person", '
+             '"dateModified": "' + iso + '", "author": {"@type": "Person", '
              '"name": "Sharad Gondaliya", "honorificSuffix": "CPA", "url": "'
              + SITE + '/sharad-gondaliya-cpa/"}}, {"@type": "BreadcrumbList", '
              '"itemListElement": [{"@type": "ListItem", "position": 1, "name": '
@@ -551,7 +560,7 @@ def manifest2(r, html):
            'ranked': False}),
       'cnf_published_price_source_date': '',
       'cnf_comparison_disclaimer': batch2.DISCLAIMER,
-      'cnf_last_verified_et': B2_ISO,
+      'cnf_last_verified_et': _dates(r)[1],
       'cnf_primary_keyword': r['kw'],
       'rank_math_title': r['title'],
       'rank_math_description': r['desc'],
@@ -574,7 +583,7 @@ if __name__ == '__main__':
              html.count('<details>')))
 
     out = []
-    for r in batch2.PAGES:
+    for r in batch2.PAGES + batch3.PAGES:
         h = render2(r)
         io.open(os.path.join(HERE, r['slug'] + '.html'), 'w',
                 encoding='utf-8').write(h)
@@ -583,5 +592,5 @@ if __name__ == '__main__':
         print('%s  %d bytes  %d rows  %d outbound  %d FAQ'
               % (r['slug'] + '.html', len(h.encode()), len(r['rows']), n,
                  h.count('<details>')))
-    io.open(os.path.join(HERE, 'f6-manifest-batch2.json'), 'w',
+    io.open(os.path.join(HERE, 'f6-manifest-batch2-3.json'), 'w',
             encoding='utf-8').write(json.dumps(out, indent=1) + '\n')

@@ -9,10 +9,17 @@ worth distrusting, which is the whole point of this file.
 import io, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+# Every page render2() builds, which is batch 2 and batch 3. The mutations are
+# anchored on strings all of them carry, so a new batch needs only its slug
+# here. Batch 3 added four on 2026-12-07.
 PAGES = ['way-to-file-a-nil-t2-online-in-canada',
          'way-to-file-a-nil-t2-for-a-holding-company',
          'way-to-file-a-nil-t2-for-multiple-back-years',
-         'way-to-file-a-nil-t2-after-a-cra-demand-letter']
+         'way-to-file-a-nil-t2-after-a-cra-demand-letter',
+         'way-to-file-a-nil-t2-before-dissolving',
+         'way-to-file-a-nil-t2-for-a-short-first-tax-year',
+         'way-to-file-a-nil-t2-when-you-live-outside-canada',
+         'way-to-file-a-nil-t2-when-you-have-lost-your-records']
 TMP = os.path.join(HERE, '_decoy2.html')
 FILER = 'registered EFILE electronic filer'
 STAMP = '<p class="si-rev">Last reviewed: '

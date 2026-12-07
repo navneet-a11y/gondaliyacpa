@@ -14530,3 +14530,109 @@ that follow it.
   pages.
 - The six `/compare/` brand pages still carry five competitor prices below ours.
 - The September 20 price re-capture is still owed by those six pages.
+
+## 2026-12-07 — Family 6 batch 3: four more listicles, nine of the family live
+
+Navneet: *"create next 4"*. Four built, gated and live:
+
+| Appendix A slug | live URL | id |
+|---|---|---|
+| `/best-way-to-file-a-nil-t2-before-dissolving/` | `/best/way-to-file-a-nil-t2-before-dissolving/` | 3069 |
+| `/best-way-to-file-a-nil-t2-for-a-short-first-tax-year/` | `/best/way-to-file-a-nil-t2-for-a-short-first-tax-year/` | 3072 |
+| `/best-way-to-file-a-nil-t2-when-you-live-outside-canada/` | `/best/way-to-file-a-nil-t2-when-you-live-outside-canada/` | 3073 |
+| `/best-way-to-file-a-nil-t2-when-you-have-lost-your-records/` | `/best/way-to-file-a-nil-t2-when-you-have-lost-your-records/` | 3074 |
+
+`nil_listicle` is at **9 published**, `cnf_family` f6 at **9**, and the sitemap at
+**9 entries** with all nine present. Rendered modules byte-diffed against their
+builds: **14,439 / 13,002 / 13,852 / 14,049 bytes, all four IDENTICAL**, and batch
+2's four re-fetched and still identical. All 31 internal links on the new pages
+return 200. Slug derivation is batch 2's and unchanged.
+
+### These four and not the next four lines
+
+Appendix A's unbuilt `best-way-to-` subjects in order are dormant, numbered
+company, startup with no revenue, without accounting software, with a fixed fee,
+before dissolving, short first tax year, three provinces, federal, outside Canada,
+without visiting an accountant, records lost, every year on time.
+
+Taking the next four in order gives dormant, numbered company and startup, which
+are **the same page three times** (a corporation that did nothing), plus "without
+accounting software", which is batch 2's online page at a slight angle. The three
+province subjects would cluster with each other and duplicate Family 4, which
+already holds twelve Ontario service pages.
+
+So the choice was made on the table axis, which is the thing that actually
+separates these pages:
+
+| page | what the rows are |
+|---|---|
+| before dissolving | the order of the closing sequence, six steps |
+| short first tax year | the shape of the first period, four cases |
+| outside Canada | where the corporation and its directors are, four situations |
+| records lost | what the return needs against where it comes from, six figures |
+
+With batch 2's four, that is **eight pages on eight axes**. Measured across all
+nine: worst page pair **0.583** against the 0.60 ceiling, which is *lower* than the
+five-page figure of 0.596 because batch 2's online page lost three near-duplicate
+FAQ answers in the process. Worst FAQ pair across 2,556 pairs is 0.731, unchanged.
+
+### Three carry the qualification block and one does not
+
+Plan line 392 puts the late-filing block on every catch-up, unfiled and deadline
+page. The dissolution page turns on unfiled years blocking a clearance certificate,
+the outside-Canada page on the non-resident daily charge (so the $25.00 and
+$2,500.00 figures inside the block are that page's own subject rather than
+boilerplate), and the records page is a catch-up page. **The short-first-year page
+does not discuss late filing at all**, so the block is not owed on it and was not
+added; padding a page with a disclosure it has no occasion for is not compliance.
+
+### A real defect the live site caught, not a gate
+
+The first publish of 3069 came back with **`status: "future"`** rather than
+`publish`. The reason is worth recording because it will recur: the session clock
+was 2026-12-07, but **the site runs on `America/Toronto`, where it was still
+2026-12-06 at the time**. WordPress correctly refused to publish a post dated in
+its own future and scheduled it instead.
+
+Had I not read the response, four pages would have been reported as live while
+sitting in `future`. The whole batch is therefore stamped **December 6, 2026** on
+its post date, its `Last reviewed:` line, its schema `dateModified` and
+`cnf_last_verified_et`, which is the site's own date and makes the review stamp
+accurate rather than forward-dated. 3069 was corrected in place with two anchored
+`wp_replace_in_post` calls and republished at 19:18 Toronto.
+
+**The lesson for every future batch: take the date from the site, not from the
+session.** `TZ=America/Toronto date` is the check, and a create that returns
+`status: "future"` means the date was wrong, not that the publish worked.
+
+### The generator now keeps each batch's own date
+
+`render2()` previously read module-level `B2_REVIEWED` and `B2_ISO`, so adding a
+batch with a different date would have **restamped batch 2's four pages on the next
+build** and silently broken their byte-diff against the live site. `_dates(r)` now
+resolves the record to its own batch module. Proved: after the change batch 2's four
+rebuild to 19,907 / 20,444 / 20,352 / 20,263 bytes, the same figures as before, and
+the pilot still hashes to `4915ab58718d52ad574d0825b5dec637decf7ebcb12ebbd6c809a50485b4182b`.
+
+### Gates
+
+All nine pages clear `gate.py`. `decoys_batch2.py` now runs its 32 mutations
+against all eight render2 pages: **256 of 256 caught, 0 missed, 0 no-op**, every
+unmutated page passing. `decoys.py` still 22 of 22 on the pilot. `similarity.py`
+clear on 36 page pairs and 2,556 FAQ pairs.
+
+Nothing new was needed in the gate this round, which is the first batch in this
+family where that is true.
+
+### Still open, unchanged
+
+- **Sharad Gondaliya's Rule 217 sign-off on the no-superlative title pattern**, now
+  live on nine pages.
+- The 19 `cheapest-way-to-` subjects, deliberately not started, as one question for
+  him rather than 19 pages.
+- Whether the family's count of 38 survives, given Appendix A's slugs cannot be
+  built as written and the pilot is a URL not in Appendix A at all.
+- **All eight new pages are orphans**: `/pricing/` still does not link the pilot
+  (Elementor body) and nothing links the eight. Line 1528 wants three inbound each.
+- The six `/compare/` brand pages still carry five competitor prices below ours, and
+  the September 20 re-capture is still owed on them.

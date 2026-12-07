@@ -2510,7 +2510,7 @@
   ]
  },
  "nil_listicle_f6": {
-  "note": "Family 6, best and route listicles, all five live pages. The pilot (2989, 2026-11-30) was never recorded in this file; it is included here so the family has one record. The four of batch 2 (Navneet, asked 2026-12-07, published at his instruction with a post date of 2026-11-29) are IDs 3064 to 3067, cnf_family f6 (term id 19), nil_listicle at 5 published and the nil_listicle sitemap at 5 entries. URLs are /best/<slug>/, because the CPT is registered with rewrite slug best (plan line 313); Appendix A lists root-level slugs beginning best-way-to- and cheapest-way-to-, and the slug here is the Appendix A slug minus its leading best-, which is the form the plan itself uses at lines 1144 and 1167. No title, H1 or H2 on any of the five carries a superlative: that pattern is still awaiting Sharad Gondaliya's Rule 217 review. None of the five names a competitor or carries a competitor price. The 19 cheapest-way-to- subjects are deliberately not started.",
+  "note": "Family 6, best and route listicles, all five live pages. The pilot (2989, 2026-11-30) was never recorded in this file; it is included here so the family has one record. The four of batch 2 (Navneet, asked 2026-12-07, published at his instruction with a post date of 2026-11-29) are IDs 3064 to 3067, cnf_family f6 (term id 19), nil_listicle at 5 published and the nil_listicle sitemap at 5 entries. URLs are /best/<slug>/, because the CPT is registered with rewrite slug best (plan line 313); Appendix A lists root-level slugs beginning best-way-to- and cheapest-way-to-, and the slug here is the Appendix A slug minus its leading best-, which is the form the plan itself uses at lines 1144 and 1167. No title, H1 or H2 on any of the five carries a superlative: that pattern is still awaiting Sharad Gondaliya's Rule 217 review. None of the five names a competitor or carries a competitor price. The 19 cheapest-way-to- subjects are deliberately not started. BATCH 3 (Navneet, 2026-12-07, \"create next 4\"): IDs 3069, 3072, 3073 and 3074, dated 2026-12-06 because the site runs on America/Toronto, where it was still December 6 when they were built. nil_listicle at 9 published, cnf_family f6 at 9, sitemap at 9. Subjects chosen from Appendix A for four unused table axes rather than in list order: the dormant, numbered-company and startup subjects next in the list are the same page three times, and the three province subjects would cluster with each other and duplicate Family 4. Three of the four carry the plan line 1590 qualification block; the short-first-year page does not discuss late filing so it does not.",
   "items": [
    {
     "id": 2989,
@@ -2563,6 +2563,49 @@
     "desc": "A reminder, a demand under subsection 150(2) and a notional assessment are four different positions with four different clocks. What each one gives you, and what ends it.",
     "breadcrumb_title": "What to Do After a CRA Demand to File a T2",
     "list_axis": "which stage of CRA contact has been reached",
+    "rule_3": "carries the full plan line 1590 late-filing qualification block"
+   },
+   {
+    "id": 3069,
+    "slug": "way-to-file-a-nil-t2-before-dissolving",
+    "appendix_a_slug": "/best-way-to-file-a-nil-t2-before-dissolving/",
+    "kw": "final nil t2 before dissolving a corporation",
+    "title": "What to File Before Dissolving a Canadian Corporation",
+    "desc": "The returns, the CRA accounts and the clearance certificate run in one fixed order, and the registry filing is last. What each step closes and what blocks it.",
+    "breadcrumb_title": "What to File Before Dissolving a Canadian Corporation",
+    "list_axis": "the order of the closing sequence, six steps",
+    "rule_3": "carries the full plan line 1590 late-filing qualification block"
+   },
+   {
+    "id": 3072,
+    "slug": "way-to-file-a-nil-t2-for-a-short-first-tax-year",
+    "appendix_a_slug": "/best-way-to-file-a-nil-t2-for-a-short-first-tax-year/",
+    "kw": "nil t2 for a short first tax year",
+    "title": "Filing a Nil T2 for a Short First Tax Year",
+    "desc": "A first tax year can be any length up to 53 weeks, and the first return is what fixes the year-end. What the first return adds and when it falls due.",
+    "breadcrumb_title": "Filing a Nil T2 for a Short First Tax Year",
+    "list_axis": "the shape of the first period, four cases"
+   },
+   {
+    "id": 3073,
+    "slug": "way-to-file-a-nil-t2-when-you-live-outside-canada",
+    "appendix_a_slug": "/best-way-to-file-a-nil-t2-when-you-live-outside-canada/",
+    "kw": "file a nil t2 from outside canada",
+    "title": "Filing a Nil T2 From Outside Canada",
+    "desc": "Where the directors live does not change a Canadian corporation's filing obligation. It changes the signing, the residence question and the late exposure. Four situations.",
+    "breadcrumb_title": "Filing a Nil T2 From Outside Canada",
+    "list_axis": "where the corporation and its directors are, four situations",
+    "rule_3": "carries the full plan line 1590 qualification block; the $25.00 daily charge inside it is this page own subject"
+   },
+   {
+    "id": 3074,
+    "slug": "way-to-file-a-nil-t2-when-you-have-lost-your-records",
+    "appendix_a_slug": "/best-way-to-file-a-nil-t2-when-you-have-lost-your-records/",
+    "kw": "file a nil t2 without records",
+    "title": "Filing a Nil T2 When the Records Are Gone",
+    "desc": "A quiet year needs six figures, and each of them can be rebuilt from somewhere other than the file that went missing. Where each one comes from.",
+    "breadcrumb_title": "Filing a Nil T2 When the Records Are Gone",
+    "list_axis": "what the return needs against where it comes from, six figures",
     "rule_3": "carries the full plan line 1590 late-filing qualification block"
    }
   ]
