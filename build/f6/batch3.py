@@ -402,7 +402,7 @@ PAGES.append(dict(
  title='Filing a Nil T2 From Outside Canada',
  desc=('Where the directors live does not change a Canadian '
        'corporation&rsquo;s filing obligation. It changes the signing, the '
-       'residence question and the late exposure. Four situations.'),
+       'residence question and the exposure.'),
  kw='file a nil t2 from outside canada',
  eyebrow='Outside Canada &#183; Nil T2 Return &#183; Canada',
  hero_sub=('A Canadian corporation files wherever its directors live. What '

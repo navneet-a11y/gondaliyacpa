@@ -73,7 +73,7 @@ PAGES.append(dict(
  title='How to File a Nil T2 Return Online in Canada',
  desc=('The two electronic channels CRA accepts for a nil T2 return, what '
        'permits each transmission and what comes back from each. No provider '
-       'is named and none is ranked.'),
+       'is named or ranked.'),
  kw='file a nil t2 online in canada',
  eyebrow='Filing Online &#183; Nil T2 Return &#183; Canada',
  hero_sub=('The two electronic channels CRA accepts, what each one needs '
@@ -245,7 +245,7 @@ PAGES.append(dict(
  title='Filing a T2 for a Holding Corporation With a Quiet Year',
  desc=('A holding corporation that received a dividend, interest or rent is '
        'not nil. What makes a holding year genuinely quiet, and what the '
-       'return carries when it is not.'),
+       'return carries if not.'),
  kw='nil t2 filing for a holding company',
  eyebrow='Holding Corporations &#183; T2 Return &#183; Canada',
  hero_sub=('Most holding corporations are not filing a nil return. What the '
@@ -598,9 +598,9 @@ PAGES.append(dict(
  h1='What to Do After a CRA Demand to File a T2',
  h1_html='What to Do After a <span>CRA Demand to File</span> a T2',
  title='What to Do After a CRA Demand to File a T2',
- desc=('A reminder, a demand under subsection 150(2) and a notional '
-       'assessment are four different positions with four different clocks. '
-       'What each one gives you, and what ends it.'),
+ desc=('A reminder, a demand, a notional assessment and collection contact '
+       'are four positions on four different clocks. What each one gives '
+       'you, and what ends it.'),
  kw='cra demand to file a t2 return',
  eyebrow='Demand to File &#183; Nil T2 Return &#183; Canada',
  hero_sub=('A reminder and a demand are not the same letter, and a notional '

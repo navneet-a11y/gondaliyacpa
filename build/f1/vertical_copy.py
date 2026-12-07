@@ -8386,7 +8386,7 @@ VERTICALS = {
   'plural': 'franchise corporations',
   'kw': 'nil t2 for franchise corporation',
   'title': 'Franchise Corporation Nil T2 | Years After the Outlet Closed',
-  'desc': 'A franchisee corporation owes a T2 for every year it outlives the outlet. Why royalties paid after the outlet closed stop the year being nil, and what each year costs.',
+  'desc': 'A franchisee corporation owes a T2 for every year it outlives the outlet. Why royalties paid after the outlet closed stop a year being nil, and what it costs.',
   'h1': 'Nil T2 Filing for Franchise Corporations',
   'lede': u'The agreement usually outlives the outlet. Royalties and advertising fund contributions can stay payable after the doors shut, and a year with money going out is not a year in which nothing moved. A genuinely still year is $300.00 plus HST per tax year.',
   'intro_h': 'Nil T2 Filing After a Franchise Outlet Closes',
@@ -11200,3 +11200,19 @@ VERTICALS = {
   ],
  },
 }
+
+# ---- Rank Math title and description lengths ------------------------------
+# Every vertical's 'title' and 'desc' go straight to rank_math_title and
+# rank_math_description, and 'desc' is also the Service schema description and
+# the post excerpt. build_f2.py has asserted 70 to 160 on a description since
+# Family 2 began; this family had none, and the franchise page went live at 167
+# characters, where Rank Math truncates the snippet. Asserted on import, so any
+# F1 build fails on a breach rather than a later gate_rank_math.py run finding
+# it after publication.
+for _slug, _v in VERTICALS.items():
+    assert len(_v['title']) <= 60, (
+        '%s: title is %d characters, over the 60 Rank Math shows'
+        % (_slug, len(_v['title'])))
+    assert 70 <= len(_v['desc']) <= 160, (
+        '%s: desc is %d characters, outside 70 to 160'
+        % (_slug, len(_v['desc'])))

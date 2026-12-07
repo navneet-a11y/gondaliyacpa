@@ -123,6 +123,18 @@ DECOYS = [
   lambda s: s.replace('<h2>Quick Answer</h2>',
                       '<h2>Quick Answer</h2><p>Our EFILE number is on '
                       'file.</p>', 1)),
+ # Four pages went live with a description over the 160-character Rank Math cap
+ # because nothing in this family measured it. The gate measures it now, and
+ # this holds the gate to it.
+ ('rank math: description past the 160-character cap',
+  lambda s: s.replace('", "inLanguage"',
+                      ' and this tail exists only to push the description '
+                      'past the one hundred and sixty character cap that '
+                      'Rank Math truncates a snippet at.", "inLanguage"', 1)),
+ ('rank math: title past the 60-character cap',
+  lambda s: s.replace('"name": "', '"name": "A Deliberately Overlong Title '
+                      'Written Only to Pass Sixty Characters and Fail the '
+                      'Gate, ', 1)),
 ]
 
 

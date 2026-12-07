@@ -283,6 +283,27 @@ for _s, _n in (('"', 'straight double quote'), ("'", 'straight apostrophe'),
     if _s in _rawprose:
         bad('wptexturize would rewrite a %s in the prose: write the entity '
             'instead, or the live page cannot be byte-diffed' % _n)
+# ---- Rank Math title and description lengths -----------------------------
+# The page's own #webpage JSON-LD carries exactly the two strings that go to
+# Rank Math: "name" is rank_math_title and "description" is
+# rank_math_description. build_f2.py has asserted 70 to 160 on a description
+# since Family 2 began; this family had no such test, and four pages went live
+# over the 160-character cap (3064 at 163, 3065 at 163, 3067 at 170 and 3073
+# at 171), where Rank Math truncates the snippet. gate_rank_math.py found them
+# afterwards, from the JSON file, which is one publish too late. Checked here,
+# on the page, before anything is published.
+_m = re.search(r'"name": "(.*?)", "description": "(.*?)", "inLanguage"', c)
+if not _m:
+    bad('the #webpage JSON-LD has no name and description pair to measure')
+else:
+    _t, _d = _m.group(1), _m.group(2)
+    if len(_t) > 60:
+        bad('rank_math_title is %d characters, over the 60 Rank Math shows'
+            % len(_t))
+    if not 70 <= len(_d) <= 160:
+        bad('rank_math_description is %d characters, outside 70 to 160'
+            % len(_d))
+
 nb = sorted({ch for ch in c if ord(ch) > 127})
 if nb: bad('non-ascii %r' % nb)
 if '647-212-9559' in c: bad('the sister office phone number is on the page')

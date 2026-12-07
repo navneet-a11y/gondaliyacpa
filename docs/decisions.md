@@ -15025,10 +15025,9 @@ Four are F6 pages from this session's batches 2 and 3 and one is an F1 page from
 batch 11. The cause is that the F6 and F1 builds carry no description-length
 assertion, where `build_f2.py` has enforced 70 to 160 since the family began. The
 live Rank Math descriptions are over the cap and will be truncated in a snippet.
-Not fixed in this pass, because it is four pages' copy plus a gate test in two
-generators and does not belong inside a Family 2 batch. **Owed: the length
-assertion in `build/f6/gate.py` and the F1 gate, then the five descriptions
-trimmed and re-pushed to the live posts.**
+Not fixed inside the Family 2 batch, because it is four pages' copy plus a gate
+test in two generators. **Fixed in the pass immediately after it, recorded in
+the next entry.**
 
 ### Family 2 open items, unchanged
 
@@ -15038,3 +15037,63 @@ trimmed and re-pushed to the live posts.**
 - The `plus HST` to `plus applicable sales tax` migration. 100 of the 126 tool
   pages still carry the pre-ruling wording in `PRICE_JS`; the 26 newest carry
   the approved one.
+
+## 2026-12-07 — The five over-length meta descriptions, fixed, and the gate both families lacked
+
+Navneet asked for the five descriptions flagged in the entry above to be fixed.
+All five are now under the 160-character cap, live, and `gate_rank_math.py` is
+back to its 15 long-standing `nil_cost_non_hst_jurisdictions` failures with
+nothing of mine in the list.
+
+| post | page | was | now |
+|---|---|---|---|
+| 3064 | /best/way-to-file-a-nil-t2-online-in-canada/ | 163 | 154 |
+| 3065 | /best/way-to-file-a-nil-t2-for-a-holding-company/ | 163 | 155 |
+| 3067 | /best/way-to-file-a-nil-t2-after-a-cra-demand-letter/ | 170 | 154 |
+| 3073 | /best/way-to-file-a-nil-t2-when-you-live-outside-canada/ | 171 | 155 |
+| 3008 | /nil-t2-filing-for-franchise-corporations/ | 167 | 158 |
+
+Four were trimmed without losing anything: a redundant clause came off each
+one. **3067 was not only long, it was wrong.** It read "a reminder, a demand
+under subsection 150(2) and a notional assessment are four different positions"
+— three things named, four claimed. The page's own table has four rows, and the
+one the description dropped was collection contact on an assessed amount. It
+now names all four, which is why that one lost 16 characters rather than 9.
+
+### The gate neither family had
+
+`build_f2.py` has asserted 70 to 160 characters on a description since Family 2
+began, which is why no calculator has ever breached it. Families 6 and 1 had no
+such test, so the cap was only ever checked by `gate_rank_math.py`, which reads
+the JSON record **after** publication. Both now fail before anything ships:
+
+- **`build/f6/gate.py`** reads the two strings out of the page's own `#webpage`
+  JSON-LD, where `name` is `rank_math_title` and `description` is
+  `rank_math_description`, and asserts 60 and 70-to-160. Verified with a decoy:
+  a description pushed to 279 characters fails the gate.
+- **`build/f1/vertical_copy.py`** asserts the same on import, so any F1 build
+  fails on a breach. Run across all fifty verticals, the franchise page was the
+  only one over, which is worth recording: this was one page's slip, not a
+  family-wide pattern.
+
+### How each live page was updated
+
+The F6 four were two calls each: `wp_replace_in_post` on the one JSON-LD line,
+with `expected_count` 1, then `wp_rm_update_post_seo` for the meta. All four
+re-verified byte-identical to the rebuilt local file, hero to the end of the
+page's own JSON-LD.
+
+The F1 page needed a different route, and this is worth keeping. On an F1 page
+the description is stored in **nine** places: `rank_math_description`, the post
+excerpt, the Service schema inside `_elementor_data`, and copies of all of those
+across the page's three revisions. `wp_replace_in_post` cannot reach meta, and
+rewriting `_elementor_data` by hand means re-sending a 76 KB JSON blob. So it
+went through `wp_privileged_search_replace_run` on the sentence itself: dry run
+first, which reported 8 cells in two tables and nothing outside post 3008 and
+its revisions (3011 confirmed as a revision of it, not another page), then
+applied, 11 cells, `reversible: true`. One pass covered meta, excerpt and the
+Elementor schema together.
+
+Note for the next F1 copy change: the same nine-places problem applies to every
+one of them, and the search-replace route is the cheap one, but only after a dry
+run proves the string is unique to the page.
