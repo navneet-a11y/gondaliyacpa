@@ -79,6 +79,30 @@ for slug in sys.argv[1:]:
     for w in ('FAQPage', 'HowTo', 'aggregateRating'):
         if w in html:
             probs.append('banned schema %r' % w)
+    # Every CTA must be a real link. Until 2026-12-07 twelve of the thirteen
+    # buttons on every F1 page rendered as <a role="button"> with no href,
+    # because the button widgets' link setting was empty in template 2682 and
+    # all 55 pages are duplicates of it. Targets match /toronto/ and the home
+    # page, which carry the identical button text already linked.
+    btns = re.findall(r'(<a class="elementor-button[^>]*>)\s*'
+                      r'<span class="elementor-button-content-wrapper">\s*'
+                      r'(?:<span[^>]*>)?\s*'
+                      r'<span class="elementor-button-text">([^<]*)</span>',
+                      html, re.S)
+    WANT = {'Start Nil T2 Filing NOW': SITE + '/form/',
+            'See the price': SITE + '/pricing/',
+            'Start now and enter your corporation name': SITE + '/form/'}
+    for tag, txt in btns:
+        txt = txt.strip()
+        href = re.search(r'href="([^"]*)"', tag)
+        if not href:
+            probs.append('button has no href (not clickable): %r' % txt)
+        elif txt in WANT and href.group(1) != WANT[txt]:
+            probs.append('button %r points at %r, expected %r'
+                         % (txt, href.group(1), WANT[txt]))
+    if len(btns) != 13:
+        probs.append('%d buttons, expected 13' % len(btns))
+
     items = len(re.findall(r'e-n-accordion-item', html))
     if items < 10:
         probs.append('%d accordion item markers, expected at least 10' % items)

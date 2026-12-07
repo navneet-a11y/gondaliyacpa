@@ -15216,3 +15216,100 @@ five more pages. Also unchanged: the 25 pages from batches 1 to 8 still
 carrying template 2682's excerpt, and the seven pre-existing F1 FAQ duplicate
 pairs, now a documented baseline in `similarity.py` rather than an invisible
 problem.
+
+## 2026-12-07 — The dead CTA buttons: 12 of 13 on every Family 1 page
+
+Navneet reported that the hero buttons on the cannabis page were not clickable.
+They were not, and nor were ten others, on all 55 pages.
+
+### What was wrong
+
+Every Family 1 page rendered 12 of its 13 Elementor buttons as:
+
+```html
+<a class="elementor-button elementor-size-sm" role="button">
+```
+
+No `href`. An anchor without an href is not a link: it does not navigate, it
+does not take keyboard focus, and it has no pointer cursor. Elementor emits
+exactly this when a button widget's `link` setting is empty, and a read of
+post 2682 confirmed all 12 stored as `{"url": "", "is_external": "",
+"nofollow": "", "custom_attributes": ""}`.
+
+The cause is the family's own build method. Every F1 page is a duplicate of
+**template 2682**, the buttons are shared chrome that the `genops.py` ops never
+touch, and 2682 itself was published with the links unset. So the defect was
+inherited by all 55 pages, 660 dead CTAs in total, and every future duplicate
+would have inherited it too.
+
+**It is F1-only.** The home page, `/toronto/`, `/services/`, `/tools/` and
+`/pricing/nil-t2-filing-cost/` all measured 0 dead buttons.
+
+### The targets, and where they came from
+
+Not invented. `/toronto/` and `/services/` carry the identical button text,
+already linked, and the home page carries the same primary CTA:
+
+| Button text | Target | Count per page |
+|---|---|---|
+| `Start Nil T2 Filing NOW` | `https://corpnilfilingfor300.ca/form/` | 7 |
+| `See the price` | `https://corpnilfilingfor300.ca/pricing/` | 5 |
+
+Same tab, no `nofollow`, matching those pages exactly. Only the header's
+`Start now and enter your corporation name` uses `target="_blank"`, and that
+button lives in the Elementor header, not in the page layout, which is why it
+was the one working button all along. Both targets return 200.
+
+Note for the pricing link: `/pricing/` and not `/pricing/nil-t2-filing-cost/`,
+because `/toronto/` and `/services/` both point `See the price` at `/pricing/`
+and consistency across the families matters more than depth here.
+
+### The element addresses, for the next time
+
+All 55 pages share 2682's element ids, so one ops recipe fits every page:
+
+- `Start Nil T2 Filing NOW`: `4c14c2d6`, `2ee8bdb3`, `4fecf3b6`, `1fc7c4f6`,
+  `5090854d`, `3ec19a87`, `795e31d0`
+- `See the price`: `5f3e9f63`, `624d583c`, `4043e330`, `385705c1`, `6632594a`
+
+### How it was applied
+
+`wp_update_page_layout` with twelve `set_link` ops per page, **2682 first** so
+future duplicates inherit the fix, verified live, then the other 54. One
+`wp_get_page_layout` read per page for its `version`, which the write requires;
+passing `element` rather than a depth keeps that read small.
+
+A `dry_run` on 2682 first confirmed the diagnosis before anything was saved:
+all twelve reported `before.url` empty and `changed: true`. Every one of the
+55 writes returned `saved: true` with its own revision (3129 to 3183), so each
+page is individually revertible.
+
+Deliberately **not** done through `wp_privileged_search_replace_run` on
+`_elementor_data`, which would have been 12 calls instead of 110. The empty-link
+JSON fragment is byte-identical for all twelve buttons, so nothing in the string
+distinguishes a form button from a pricing one, and the route bypasses
+Elementor's own save, leaving stale element CSS and no revisions. Correctness
+over call count on 55 live pages.
+
+### Verified
+
+All 55 pages re-scanned after the cache purge: 13 buttons, 0 dead, 7 pointing
+at `/form/`, 5 at `/pricing/`, 1 new-tab header button. Identical on every
+page, and identical to `/toronto/`. The copy sweep still passes on all five
+batch-13 pages, and page size grew by about 700 bytes, which is the twelve
+added href attributes and nothing else.
+
+### Now a permanent gate
+
+`sweep_live.py` gained a CTA check: every Elementor button must have an `href`,
+the three known button texts must point at their expected targets, and the page
+must carry exactly 13. Confirmed with a decoy that removes one href from live
+HTML; the gate catches it. This class of defect was invisible to every existing
+gate, because all of them read copy, schema and meta, and a button with no href
+has perfectly correct text.
+
+### Still open
+
+Whether the six SERVICES cards and other shared chrome carry any further unset
+links was not audited beyond the button widgets. Worth a sweep of the whole
+2682 template for empty `link` settings on other widget types.
