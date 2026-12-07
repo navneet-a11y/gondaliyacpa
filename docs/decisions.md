@@ -15528,3 +15528,75 @@ The footer links themselves are **not added in this entry.** That is the next
 step and it is deliberately separate, because linking seven of twelve labels
 while five stay as plain spans is a visible inconsistency Navneet should see
 before it ships.
+
+## 2026-12-07 — `/nil-t2-filing-quebec/` body width: the live page had drifted from its builder
+
+Navneet: *"fix width https://corpnilfilingfor300.ca/nil-t2-filing-quebec/"*.
+
+The page body and the hero both ran edge to edge at 1440px instead of sitting in
+the 1000px measure every other service page uses. Fixed on post 2285, verified
+live: `.cnf-w` is 1000px wide at left 220, `.cnf-hero-in` is 1140px at left 150,
+and at 390px there is no horizontal overflow (`scrollWidth` 391 against a 390
+viewport, which is the site-wide baseline, not this page).
+
+### What was actually wrong
+
+Not the markup, not the meta, and not a cache. The page's own style block carries
+`.cnf-w{max-width:1000px}` and it was loading — every other `.cnf-w` rule on the
+page was applying. The measure alone was lost, because Astra beats it:
+
+```
+.ast-page-builder-template .entry-content[data-ast-blocks-layout] > * { max-width: none }
+```
+
+Three classes against one, so the theme wins on specificity and the computed
+`max-width` on `.cnf-w` was `none`. This is the same cause already recorded on
+2026-10-15 (Ontario) and 2026-11-16 (Family 15), and it has the same remedy,
+which `build_f4_qc.py` has carried in `_FIX` since 2026-11-12:
+
+```
+.cnf-w{max-width:1000px!important;margin-left:auto!important;margin-right:auto!important;float:none!important}
+.entry-content>.cnf-w,.ast-container>.cnf-w{max-width:1000px!important}
+.cnf-hero-in{max-width:1140px!important;margin-left:auto!important;margin-right:auto!important;float:none!important}
+```
+
+**The builder was already right. The live page was stale.** Post 2285 was
+published at 15:48 on 2026-11-12; Navneet reported the full-width problem later
+that same day and `_FIX` went into the builder in response, but the five Quebec
+pages published before that moment were never re-pushed. The repository's
+`build/f4/nil-t2-filing-quebec.html` has been correct on disk for three weeks.
+
+So there is **no source change in this commit.** The three rules were inserted
+into post 2285's stored content at exactly the point the builder puts them, and
+the stored content is now 11,488 bytes — the same length as the built file it is
+supposed to match.
+
+### This is not one page. It is 28.
+
+Every one of the 53 Family 4 jurisdiction pages was checked live for the
+override:
+
+| Province | Carries the fix | Missing it |
+|---|---|---|
+| Ontario | 12 of 12 (inline-style variant from 2026-10-15) | — |
+| Saskatchewan | 5 of 5 | — |
+| Quebec | 8 of 12 (including 2285, fixed today) | **4** |
+| British Columbia | 0 of 12 | **12** |
+| Alberta | 0 of 12 | **12** |
+
+The four Quebec stragglers are `catch-up-nil-t2-filing-quebec`,
+`dormant-corporation-filing-quebec`, `final-t2-before-dissolution-quebec` and
+`t2-short-filing-quebec` — the four published in the same minutes as 2285 and
+cut off by the same timing. British Columbia and Alberta never got it at all;
+spot checks confirm both render at 1440px.
+
+**Twenty-eight pages are serving full-bleed body copy right now.** The fix is
+identical on every one of them and it is a single insertion per page, but it is
+28 content edits and 28 revisions, so it is not being done under a request that
+named one URL. It is the obvious next job and it should be one pass.
+
+**Worth checking at the same time:** Ontario is fixed with inline `style=`
+attributes on the elements while Quebec and Saskatchewan use the stylesheet
+rules. Both work. Having two mechanisms for one defect is how this drift stayed
+invisible for three weeks, and the two should converge on the stylesheet form
+when the 28 are done.
