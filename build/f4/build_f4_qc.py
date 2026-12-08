@@ -67,15 +67,13 @@ from build_f4_bc import CSS as _CSS, NOT_NIL_1, NOT_NIL_2, a, SITE, FORM
 # The first diagnosis was that this was a stale cache. It was not: the body
 # text sat at the wrapper's own 20px padding, which only happens when the rule
 # is applied and the max-width alone is being beaten.
-_FIX = (
- "\n.cnf-w{max-width:1000px!important;margin-left:auto!important;"
- "margin-right:auto!important;float:none!important}"
- "\n.entry-content>.cnf-w,.ast-container>.cnf-w{max-width:1000px!important}"
- "\n.cnf-hero-in{max-width:1140px!important;margin-left:auto!important;"
- "margin-right:auto!important;float:none!important}")
-
-assert _CSS.rstrip().endswith('</style>')
-CSS = _CSS.rstrip()[:-len('</style>')] + _FIX + '</style>'
+# 2026-12-08: the rules themselves moved into build_f4_bc.CSS, which is the
+# stylesheet every province shares, so British Columbia and Alberta get them
+# too. Keeping them here as well would emit them twice. The comment above is
+# left in place because it records why they exist and what was tried first.
+assert '.cnf-w{max-width:1000px!important' in _CSS, \
+    'the container fix is missing from the shared stylesheet'
+CSS = _CSS
 
 import jur_data as JD
 

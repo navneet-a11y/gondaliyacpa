@@ -58,6 +58,33 @@ CSS = """<style>.cnf-hero{background-image:linear-gradient(rgba(11,26,51,.82),rg
 .cnf-btn{display:inline-block;background:#314d8a;color:#fff!important;padding:16px 36px;border-radius:35px;font-family:Poppins,sans-serif;font-weight:600;text-decoration:none;margin:8px 12px 8px 0}.cnf-btn:hover{background:#2087c9}
 .cnf-foot{text-align:center;font-size:15px;color:#636363;border-top:1px solid #dfe6ef;padding-top:18px;margin-top:40px}</style>"""
 
+# 2026-12-08. The container fix lives here now, in the base stylesheet every
+# province shares, rather than in build_f4_qc where it was written on
+# 2026-11-12. It was in the wrong file for three weeks: Quebec and
+# Saskatchewan read their CSS through build_f4_qc and got it, while British
+# Columbia and Alberta read it from here and never did, so all 24 of their
+# pages shipped full width.
+#
+# What it is for: Astra's page-builder template sets
+# `.ast-page-builder-template .entry-content[data-ast-blocks-layout] > *
+# { max-width: none }`, which is three classes against the one in `.cnf-w`
+# and therefore wins. The computed max-width on the wrapper is `none` and the
+# body copy runs the full viewport. `float:none` matters as well, because a
+# floated box shrink-wraps instead of honouring max-width (see the 2026-11-16
+# Family 15 entry). Changing the page's site-content-layout meta does not fix
+# it; `ast-site-content-layout: full-width-container` is the key that drives
+# it, so the widths are asserted here instead and hold in either container
+# mode.
+_FIX = (
+ "\n.cnf-w{max-width:1000px!important;margin-left:auto!important;"
+ "margin-right:auto!important;float:none!important}"
+ "\n.entry-content>.cnf-w,.ast-container>.cnf-w{max-width:1000px!important}"
+ "\n.cnf-hero-in{max-width:1140px!important;margin-left:auto!important;"
+ "margin-right:auto!important;float:none!important}")
+
+assert CSS.rstrip().endswith('</style>')
+CSS = CSS.rstrip()[:-len('</style>')] + _FIX + '</style>'
+
 NOT_NIL_1 = ('This service is for a corporation with no activity in the tax year. A '
              'corporation with investment income, rental income, or dividends paid or '
              'received is not nil.')

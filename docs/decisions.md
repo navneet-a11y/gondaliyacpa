@@ -15600,3 +15600,71 @@ attributes on the elements while Quebec and Saskatchewan use the stylesheet
 rules. Both work. Having two mechanisms for one defect is how this drift stayed
 invisible for three weeks, and the two should converge on the stylesheet form
 when the 28 are done.
+
+## 2026-12-08 — The container fix moved into the shared stylesheet, and the other 28 pages
+
+Navneet, on the 28 full-width pages logged yesterday: *"fix all"*.
+
+All 53 Family 4 jurisdiction pages now render at the right measure. Verified
+live, every one of them: `.cnf-w` 1000px, `.cnf-hero-in` 1140px, no horizontal
+overflow, and at 390px the wrapper fills the viewport with its own 20px padding
+as it should.
+
+### The source fix: the rules were in the wrong file
+
+`_FIX` was written into `build_f4_qc.py` on 2026-11-12. That is where the
+problem was first seen, but it is not where the rules belong. The CSS flows
+like this:
+
+```
+build_f4_bc.py  defines CSS  ->  build_f4_ab.py imports CSS from bc
+                             ->  build_f4_qc.py imported CSS from bc, appended _FIX
+                             ->  build_f4_sk.py imports CSS from qc
+```
+
+So Quebec and Saskatchewan read the patched stylesheet and British Columbia and
+Alberta read the unpatched one. Both of their builders had been emitting
+full-width pages for seven weeks and nobody could see it from the file, because
+the file that was wrong was the one nobody had edited.
+
+`_FIX` now lives in `build_f4_bc.CSS`, the base every province shares, with the
+explanation beside it. `build_f4_qc.py` keeps its original comment — it records
+what was tried first and why `float:none` is in there — and now asserts the
+rules are present in the imported stylesheet instead of appending them again,
+which would have emitted them twice.
+
+**The refactor is provably neutral.** Re-running all four builders changed 24
+files, all British Columbia and Alberta, each by the same three inserted lines.
+The 17 Quebec and Saskatchewan files are byte-identical to what they were, which
+is the check that the move did not change their output. `gate.py` clear on all
+12 British Columbia pages.
+
+### The live fix: 28 surgical insertions, not 28 rewrites
+
+The three rules were inserted into each post's stored style block at the exact
+point the builder puts them, with `expected_count: 1` on every call so a page
+whose markup had drifted would have been refused rather than mangled. None was.
+
+Nothing else on those pages was touched. That matters here: the Alberta and
+British Columbia posts were all modified on 2026-11-16 by the sales-tax wording
+pass, so their stored content is ahead of some of what is in the repository, and
+a full re-push from the built files would have quietly reverted that. Inserting
+only the CSS cannot.
+
+| Province | Pages fixed today | IDs |
+|---|---|---|
+| Quebec | 4 | 2286, 2287, 2288, 2289 |
+| British Columbia | 12 | 1025, 1027, 1029, 1031, 1033, 1104, 1106, 1108, 1110, 1112, 1114, 1116 |
+| Alberta | 12 | 1538-1542, 1603, 1605, 1607, 1609, 1611, 1613, 1615 |
+
+With post 2285 yesterday, that is 29 pages in two days.
+
+### Still open: Ontario uses a different mechanism
+
+Ontario's 12 pages are fixed with inline `style=` attributes written by
+`build_ontario.py` on 2026-10-15; the other 41 now use the stylesheet rules.
+Both render correctly, so nothing is broken and nothing was changed there today.
+It is left open deliberately: two mechanisms for one defect is exactly what let
+this hide for seven weeks, and if Ontario is ever rebuilt from a shared CSS it
+will need the stylesheet form. Worth converging the next time those pages are
+touched for another reason.
