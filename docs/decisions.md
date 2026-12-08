@@ -15668,3 +15668,118 @@ It is left open deliberately: two mechanisms for one defect is exactly what let
 this hide for seven weeks, and if Ontario is ever rebuilt from a shared CSS it
 will need the stylesheet form. Worth converging the next time those pages are
 touched for another reason.
+
+## 2026-12-08 — Family 1 batch 15: five subjects, not five prefixes
+
+Navneet: *"now next industry pages"*.
+
+Five new F1 verticals, written, gated and published the same day. `nil_vertical`
+is at **65 published** with nothing left in draft.
+
+| Page | ID | Appendix A |
+|---|---|---|
+| `/nil-t2-filing-for-veterinary-corporations/` | 3250 | F1 token #48 |
+| `/nil-t2-filing-for-auto-repair-corporations/` | 3234 | F1 token #64 |
+| `/nil-t2-filing-for-equipment-rental-corporations/` | 3238 | F1 token #67 |
+| `/nil-t2-filing-for-security-guard-corporations/` | 3242 | F1 token #68 |
+| `/nil-t2-filing-for-fishing-corporations/` | 3246 | F1 token #77 |
+
+### The selection problem is now the interesting part of this family
+
+164 of the 215 Appendix A F1 tokens were unbuilt when this batch was written,
+and that number is misleading. Roughly **100 of them are a prefix on a subject
+that is already live**: `dormant-`, `struck-off-`, `numbered-`, `wound-down-`,
+`paused-`, `shelf-`, `single-director-`, `two-shareholder-`, `spousal-`,
+`post-sale-`, `pre-revenue-`, `immigrant-founder-`, `student-founder-` and the
+rest. `paused-gym-corporations` is the live gym page with a different adjective
+in front of it. Building those is how a family of 215 turns into a family of
+215 near-duplicates, and the 0.60 similarity ceiling would start refusing them
+somewhere in the middle of the run.
+
+So this batch took five **subjects** — trades the live sixty does not cover at
+all — and each was checked against its nearest live sibling before a word was
+written:
+
+| New page | Nearest live sibling | What separates them |
+|---|---|---|
+| auto-repair | towing | towing earns from moving and storing vehicles, and files around liens |
+| equipment-rental | moving | a mover sells labour and uses its own trucks; a rental yard earns when the machine leaves without it |
+| security-guard | staffing-agency | a staffing agency places people with an employer; a guard agency employs them and sells the hours |
+| fishing | farming | a farm grows a crop it owns; a fishing licence can earn on its own, leased to another operator |
+| veterinary | dental-professional, medicine-professional | both treat people; a veterinary practice also has a dispensary and boarding |
+
+Measured after the fact, the worst new pair is **0.581** (veterinary against
+security-guard, the two with the most licence-and-permit language) and no new
+page comes within 0.02 of the ceiling.
+
+### Rule 8 on the rental page
+
+`equipment-rental` is a rental business. Rule 8 is written for holding, rental
+and investment corporations, and the plain reading covers a corporation that
+rents out machines, so the page says a corporation which received rent of any
+kind is **not nil** — in the lede, the not-nil boxes, the checklist and the
+first FAQ, which opens "We rented out one machine for a week. Is the year still
+nil?" and answers no. That is the first sentence of the page's intro as well,
+before any of the nil cases. Arguing that Rule 8 means only property rental
+would have been the convenient reading; it is not the plain one.
+
+### What ends a nil year, page by page
+
+This is the thing that actually keeps the family apart, and it is worth having
+written down:
+
+- **auto-repair** — one repair invoiced, a vehicle sold off the lot (including
+  one a customer abandoned), scrap weighed in or cores returned
+- **equipment-rental** — one machine hired out for any period, a unit sold, an
+  insurance settlement on a wrecked machine, yard space let for storage
+- **security-guard** — one shift billed, a standby retainer with nobody posted,
+  a mobile patrol, a guard subcontracted to another agency
+- **fishing** — a landing sold, or the licence or quota leased to another
+  operator, which earns with the boat still on its mooring
+- **veterinary** — one consultation, a dispensary sale, a boarding fee, or
+  locum work invoiced *through the corporation* rather than paid personally
+
+### One copy fix before publishing, and why it matters
+
+The five "why" cards inherited batch 14's construction, which strips "per tax
+year" off the fee and renders it `$300.00 plus HST`. That is exactly the Rule 9
+variance already recorded as open on four older pages (`closed-restaurant`,
+`inactive-trucking`, `dormant-consulting`, `franchise`). `sweep_live.py`
+tolerates the short form because the allowance was added for those pages, so
+the gate would not have caught it.
+
+All five sentences were rewritten to carry the full form. Adding five fresh
+instances of a wording that is already sitting on Sharad Gondaliya's desk as a
+judgement call would have made that list nine items long for no reason.
+**Batch 14's five pages still carry the short form** and are not changed here —
+they go with the existing four whenever that decision is made.
+
+### Gates
+
+- **Page similarity:** worst pair 0.599, the pre-existing
+  `dormant-it-consulting` / `dormant-construction` pair. Zero over the 0.60
+  ceiling; worst new pair 0.581.
+- **FAQ answers:** 0 new pairs over 0.80 against the baseline of 7, on the
+  first run. Batch 14 needed 11 answers rewritten at this step; writing the
+  three generic closers (catch-up, signatures, dissolution) differently from
+  the start was the whole difference.
+- **strongcheck** clean on all five. **Banned phrases 0, price-form variances
+  0** after the fix above. `mkout --verify` IDENTICAL on esports, cannabis,
+  numbered-holding and shell.
+- **Live sweep clear on all five** — 109 copy strings each (110 on
+  security-guard), 13 CTA buttons with real `href`s, two JSON-LD blocks,
+  breadcrumb and Service `@id` naming the page, no FAQPage/HowTo/
+  aggregateRating, prices in full form, CO-17 and AT1 named, no bare T183.
+- `gate_rank_math.py` still reports its 15 pre-existing non-HST FAILs and
+  nothing from batch 15.
+
+### What this leaves
+
+Roughly 159 Appendix A tokens unbuilt, of which **about 59 are still genuine
+subjects** — bakery, food-truck, chiropractic, optometry, engineering,
+land-surveying, insurance-brokerage, forestry, oil-and-gas-service, greenhouse,
+ev-charging, drone-services, rental-property and so on. Those are the next
+batches. The ~100 prefixed compounds should wait for a decision about whether
+this family wants them at all, because at roughly 0.6 similarity to their own
+base page they are the kind of page that dilutes the family rather than
+extending it. Worth putting to Sharad Gondaliya before the number gets large.

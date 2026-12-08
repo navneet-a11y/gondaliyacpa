@@ -2820,5 +2820,55 @@
     "breadcrumb_title": "Restaurant Corporations"
    }
   ]
+ },
+ "nil_vertical_f1_batch15": {
+  "note": "Family 1 batch 15, five Appendix A industries with no live counterpart (Navneet, 2026-12-08, published the same day). IDs 3234, 3238, 3242, 3246 and 3250, all live, cnf_family f1 (term id 14) inherited from template page 2682, nil_vertical at 65 published and nothing left in draft. Each entry's title and description are also the post's SEO title, meta description and excerpt; breadcrumb_title and slug are set per page, because a duplicate of 2682 inherits those plus the excerpt. WHY THESE FIVE: of the 215 Appendix A F1 tokens, 164 were unbuilt and roughly 100 of those are state or ownership prefixes (dormant-, struck-off-, numbered-, wound-down-, paused-, immigrant-founder-, student-founder-) sitting on a subject that is already live, which makes them near-duplicates rather than new pages. These five are subjects, and each is a trade the live sixty does not cover. Each was checked against its nearest live sibling: auto-repair against towing (lots, liens and storage), equipment-rental against moving (sells labour, uses its own trucks), security-guard against staffing-agency (places people with an employer), fishing against farming (grows a crop it owns outright), veterinary against dental-professional and medicine-professional (treat people, no dispensary or boarding revenue). RULE 8 ON THE RENTAL PAGE: equipment-rental is a rental business, so the page states in the lede, the not-nil boxes, the checklist and the FAQ that a corporation which received rent of any kind is not nil. The rule is written for holding, rental and investment corporations and the plain reading covers a corporation renting out machines, so it is carried in full rather than argued around. WHAT ENDS A NIL YEAR, PER PAGE, which is what keeps these apart: auto-repair one repair invoiced, a vehicle sold, scrap or core returns; equipment-rental one machine hired out, a unit sold, an insurance payout; security-guard one shift billed, a standby retainer, a subcontract to another agency; fishing a landing sold or the licence or quota leased to another operator; veterinary one consultation billed, dispensary income, boarding fees or a locum invoice. ONE COPY FIX BEFORE PUBLISHING: the five 'why' cards inherited batch 14's construction, which renders the fee as \"$300.00 plus HST\" without \"per tax year\". That is the Rule 9 variance already open on four older pages, so all five sentences were rewritten to carry the full form rather than add five more instances of it. GATES AT PUBLISH, all passed on the first run except the price form above: page similarity worst pair 0.599, the pre-existing dormant-it-consulting / dormant-construction pair, zero pairs over the 0.60 ceiling and worst new pair 0.581 (veterinary against security-guard); the FAQ-answer gate 0 new pairs over 0.80 against the recorded baseline of 7, with no rewriting needed this time; strongcheck 0 template strings surviving and 0 own strings missing on all five; banned phrases 0 and price-form variances 0; mkout --verify IDENTICAL on esports, cannabis, numbered-holding and shell. Live sweep clear on all five: 109 copy strings each (110 on security-guard) present on the rendered page, 13 CTA buttons each carrying a real href, two JSON-LD blocks and no third, breadcrumb and Service @id naming the page itself, no FAQPage, HowTo or aggregateRating, every price in full form, CO-17 and AT1 both named, no bare T183, and EFILE only inside \"registered EFILE electronic filer\".",
+  "items": [
+   {
+    "id": 3234,
+    "slug": "nil-t2-filing-for-auto-repair-corporations",
+    "appendix_a_number": 64,
+    "kw": "auto repair corporation nil t2",
+    "title": "Nil T2 Filing for Auto Repair Corporations",
+    "desc": "A repair shop can stand through a year with the hoists down and the bay empty. Why one invoice or one sold vehicle ends a nil year, and what a quiet one costs.",
+    "breadcrumb_title": "Auto Repair Corporations"
+   },
+   {
+    "id": 3238,
+    "slug": "nil-t2-filing-for-equipment-rental-corporations",
+    "appendix_a_number": 67,
+    "kw": "equipment rental corporation nil t2",
+    "title": "Nil T2 Filing for Equipment Rental Corporations",
+    "desc": "A rental corporation that collected rent in the year is not nil. Where the fleet never left the yard, the year is, and this is what it costs.",
+    "breadcrumb_title": "Equipment Rental Corporations"
+   },
+   {
+    "id": 3242,
+    "slug": "nil-t2-filing-for-security-guard-corporations",
+    "appendix_a_number": 68,
+    "kw": "security guard corporation nil t2",
+    "title": "Nil T2 Filing for Security Guard Corporations",
+    "desc": "An agency can hold its licence through a year with no site to staff. Why one shift billed ends a nil year, and what a year without a contract costs.",
+    "breadcrumb_title": "Security Guard Corporations"
+   },
+   {
+    "id": 3246,
+    "slug": "nil-t2-filing-for-fishing-corporations",
+    "appendix_a_number": 77,
+    "kw": "fishing corporation nil t2",
+    "title": "Nil T2 Filing for Fishing Corporations",
+    "desc": "A boat can stay tied up for a whole season and the corporation still reaches a year end. Why leasing the licence ends a nil year, and what a tied-up one costs.",
+    "breadcrumb_title": "Fishing Corporations"
+   },
+   {
+    "id": 3250,
+    "slug": "nil-t2-filing-for-veterinary-corporations",
+    "appendix_a_number": 48,
+    "kw": "veterinary corporation nil t2",
+    "title": "Nil T2 Filing for Veterinary Corporations",
+    "desc": "A veterinary corporation can hold its permit through a year with no animal seen. Why dispensing or boarding ends a nil year, and what a quiet one costs.",
+    "breadcrumb_title": "Veterinary Corporations"
+   }
+  ]
  }
 }
