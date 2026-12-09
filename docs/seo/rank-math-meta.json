@@ -2870,5 +2870,47 @@
     "breadcrumb_title": "Veterinary Corporations"
    }
   ]
+ },
+ "nil_vertical_f1_batch16": {
+  "note": "Family 1 batch 16, the four footer \"Industries\" labels that still had no page of their own (Navneet, 2026-12-08, published the same day). IDs 3254, 3258, 3262 and 3266, all live, cnf_family f1 (term id 14) inherited from template page 2682, nil_vertical at 69 published and nothing left in draft. Each entry's title and description are also the post's SEO title, meta description and excerpt; breadcrumb_title and slug are set per page, because a duplicate of 2682 inherits those plus the excerpt. WHY THESE FOUR: the footer carries twelve industry labels and eight already pointed at a live page. Of the remaining four, three are Appendix A tokens (trucking 3, it-consulting 8, law-professional 49) and consulting-corporations is not in Appendix A at all, which is logged as a deviation in docs/decisions.md. The twelfth label, Medical Professional Corporations, needed no page: it points at the live /nil-t2-filing-for-medicine-professional-corporations/ instead, because a second page on the same subject would be a near-duplicate of it. EACH IS THE OTHER HALF OF A LIFECYCLE ALREADY LIVE: dormant-consulting, dormant-it-consulting, inactive-law-professional and inactive-trucking all cover a corporation that traded and stopped. These four cover the corporation that has not started: the year before the first engagement, the first platform payout, the first account rendered and the first load. The pre-revenue framing is what keeps each apart from its prefixed sibling, and the gate measured 0.456 to 0.468 on those four pairs. WHAT ENDS A NIL YEAR, PER PAGE: consulting, a retainer or a deposit the corporation banked; it-consulting, the first platform or app-store payout, a licence fee or a pre-sold subscription; law-professional, an account rendered and paid, a recovered disbursement or interest credited to the firm, never money held in trust; trucking, a carrier settlement for a load hauled under the corporation's own authority, a signing advance, a trailer let out, or the tractor sold. GATES: page similarity worst pair 0.599 (the pre-existing dormant-it-consulting / dormant-construction pair), worst new pair 0.586 after ten scaffolding slots were rewritten -- the first pass put law/trucking at 0.614, law/consulting at 0.609 and law/security-guard at 0.600, all over the 0.60 page ceiling, because the four shared a spine. The FAQ gate then failed on four answer pairs over the 0.80 ceiling (trucking #10 against fishing #10 at 0.941, veterinary #10 against it-consulting #10 at 0.881, trucking #3 against law #3 at 0.878, security-guard #5 against law #6 at 0.806), all of them reused closers; those four answers were rewritten and the gate passed at 0.865 worst pair with none new over the ceiling. strongcheck passed on all four, banned phrases nil, price-form variances nil.",
+  "items": [
+   {
+    "id": 3254,
+    "slug": "nil-t2-filing-for-consulting-corporations",
+    "appendix_a_number": null,
+    "appendix_a_note": "not an Appendix A token; off-plan slug, logged in docs/decisions.md",
+    "kw": "consulting corporation nil t2",
+    "title": "Nil T2 Filing for Consulting Corporations",
+    "desc": "A consulting corporation can exist for a year before its first engagement, or beside a salary. Why a retainer ends a nil year, and what a quiet one costs.",
+    "breadcrumb_title": "Consulting Corporations"
+   },
+   {
+    "id": 3258,
+    "slug": "nil-t2-filing-for-it-consulting-corporations",
+    "appendix_a_number": 8,
+    "kw": "it consulting corporation nil t2",
+    "title": "Nil T2 Filing for IT Consulting Corporations",
+    "desc": "A technology corporation can write code for a year and earn nothing. Why the first platform payout ends a nil year, and what a pre-revenue one costs.",
+    "breadcrumb_title": "IT Consulting Corporations"
+   },
+   {
+    "id": 3262,
+    "slug": "nil-t2-filing-for-law-professional-corporations",
+    "appendix_a_number": 49,
+    "kw": "law professional corporation nil t2",
+    "title": "Nil T2 Filing for Law Professional Corporations",
+    "desc": "A law corporation can hold its certificate for a year before the first account. Why a recovered disbursement ends a nil year, and what a quiet one costs.",
+    "breadcrumb_title": "Law Professional Corporations"
+   },
+   {
+    "id": 3266,
+    "slug": "nil-t2-filing-for-trucking-corporations",
+    "appendix_a_number": 3,
+    "kw": "trucking corporation nil t2",
+    "title": "Nil T2 Filing for Trucking Corporations",
+    "desc": "A trucking corporation can own a truck for a year before its first load. Why one carrier settlement ends a nil year, and what a year before the road costs.",
+    "breadcrumb_title": "Trucking Corporations"
+   }
+  ]
  }
 }

@@ -76,18 +76,40 @@ for slug in sys.argv[1:]:
     # A phrase this page's own copy was written with is not leftover template
     # text: numbered-corporations carries an FAQ contrasting itself with a
     # numbered holding corporation on purpose, so the phrase is skipped there.
+    # Astra's prev/next post navigation names the two neighbouring posts in
+    # the nil_vertical order. On the page next to post 2682 in that order
+    # that is the numbered-holding page, by title and by URL, and it is
+    # theme chrome rather than copy -- the same reasoning as CHROME below.
+    # It is cut out before the wording check and nowhere else.
+    nav = re.compile(r'<nav class="navigation post-navigation".*?</nav>',
+                     re.S)
+    body = norm(nav.sub('', html))
     if slug != TPL:
         own = norm(' '.join(flat(v)))
         for w in ('numbered holding corporation', 'Numbered Holding',
                   TPL, 'A numbered holding corporation files a T2'):
             if norm(w) in own:
                 continue
-            if norm(w) in h:
+            if norm(w) in body:
                 probs.append('template 2682 wording survives: %r' % w)
     # this page's own identity in the graph
     for w in ('#service', '#breadcrumb', 'nil-t2-filing-for-%s/' % slug):
         if w not in html:
             probs.append('missing from the graph: %r' % w)
+    # Rank Math's own BreadcrumbList, which is separate from the hand-built
+    # graph above, takes its last crumb from rank_math_breadcrumb_title. A
+    # duplicate of 2682 inherits that field, so a page published without it
+    # being set names "Numbered Holding Corporations" as itself. Five pages
+    # did until 2026-12-08. The crumb is the SEO title without the family
+    # prefix, which is how every correct page reads.
+    crumb = re.search(r'"position":"2","item":\{"@id":"[^"]*","name":'
+                      r'"([^"]*)"', html)
+    want_crumb = v['title'].replace('Nil T2 Filing for ', '')
+    if not crumb:
+        probs.append('no Rank Math breadcrumb crumb 2 found')
+    elif norm(crumb.group(1)) != norm(want_crumb):
+        probs.append('breadcrumb names %r, expected %r'
+                     % (crumb.group(1), want_crumb))
     n_ld = html.count('application/ld+json')
     if n_ld != 2:
         probs.append('%d JSON-LD blocks, expected 2' % n_ld)

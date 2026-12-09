@@ -365,7 +365,7 @@ VERTICALS = {
      'return that reports nothing.'),
     ('Catch-Up Is the Normal Case',
      'Consultants usually arrive with three or four years outstanding. Each '
-     'is $300.00 plus HST, filed oldest first.'),
+     'is $300.00 plus HST per tax year, filed oldest first.'),
     ('The Expense Check Happens First',
      'The year is tested against subscriptions and fees before anything is '
      'charged, because that is what usually breaks a nil year.'),
@@ -796,8 +796,8 @@ VERTICALS = {
      'The undepreciated balance carries forward correctly, so the figures are '
      'right when the truck is eventually sold.'),
     ('One Price While the Truck Sits',
-     'Every year the equipment sits unused is $300.00 plus HST, with no '
-     'hourly billing.'),
+     'Every year the equipment sits unused is $300.00 plus HST per tax '
+     'year, with no hourly billing.'),
     ('Reviewed by a CPA',
      'A CPA Ontario member reviews the return before it is transmitted '
      'electronically.'),
@@ -867,8 +867,9 @@ VERTICALS = {
     'year rather than nil. If the premium was paid personally and never '
     'charged through, the year can still be nil.'),
    ('Can I file three parked years at once?',
-    'Yes. Each year is a separate T2 at $300.00 plus HST with its own '
-    'T183CORP, filed oldest first so the capital cost balance carries forward '
+    'Yes. Each year is a separate T2 at $300.00 plus HST per tax year with '
+    'its own T183CORP, filed oldest first so the capital cost balance '
+    'carries forward '
     'correctly.'),
    ('I drove for a carrier as an employee instead. Does the corporation care?',
     'No. Personal employment income is yours, not the corporation’s. The '
@@ -1005,8 +1006,8 @@ VERTICALS = {
      'Filing the outstanding years is what clears the way for a clearance '
      'certificate and a wind-up.'),
     ('One Price Per Year',
-     'Three years sitting empty is three times $300.00 plus HST, with no '
-     'hourly billing.'),
+     'Three years sitting empty is three times $300.00 plus HST per tax '
+     'year, with no hourly billing.'),
     ('The Closing Year Goes Elsewhere',
      'A year with an equipment sale in it is sent to the right service '
      'rather than filed as nil.'),
@@ -8562,7 +8563,7 @@ VERTICALS = {
       u'No. Money going out is movement, so that year is a loss year rather than a nil one and is prepared at gondaliyacpa.ca at $350.00 plus HST per year.',
     ),
     (
-      u'Nothing at all moved, in or out. Is that the $300.00 year?',
+      u'Nothing at all moved, in or out. Is that the flat-fee year?',
       u'That is exactly the year this fee is for: no sales, no royalty, no fee and no interest, at $300.00 plus HST per tax year.',
     ),
     (
@@ -11216,6 +11217,9 @@ VERTICALS.update(BATCH14)
 
 from batch15_copy import BATCH15   # noqa: E402
 VERTICALS.update(BATCH15)
+
+from batch16_copy import BATCH16   # noqa: E402
+VERTICALS.update(BATCH16)
 
 # ---- Rank Math title: one pattern for the whole family --------------------
 # Until 2026-12-07 each entry carried its own hand-written SEO title with a

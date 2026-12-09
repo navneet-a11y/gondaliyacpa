@@ -15783,3 +15783,114 @@ batches. The ~100 prefixed compounds should wait for a decision about whether
 this family wants them at all, because at roughly 0.6 similarity to their own
 base page they are the kind of page that dilutes the family rather than
 extending it. Worth putting to Sharad Gondaliya before the number gets large.
+
+## 2026-12-08 — Family 1 batch 16: the four footer labels with no page, and three defects the sweep found behind them
+
+**Decision.** Build the four remaining footer "Industries" labels as F1
+verticals, point the twelfth label at a page that already exists, and link all
+twelve. Family 1 goes from 65 to **69 published**.
+
+| Label | Slug | ID | Appendix A |
+|---|---|---|---|
+| Consulting Corporations | `nil-t2-filing-for-consulting-corporations` | 3254 | **not in Appendix A** |
+| IT and Tech Corporations | `nil-t2-filing-for-it-consulting-corporations` | 3258 | 8 |
+| Law Professional Corporations | `nil-t2-filing-for-law-professional-corporations` | 3262 | 49 |
+| Trucking Corporations | `nil-t2-filing-for-trucking-corporations` | 3266 | 3 |
+
+### Why these four, and why not a fifth
+
+Twelve labels sit in the footer. Eight already had a live page. Of the four
+left, three are Appendix A tokens and `consulting-corporations` is not one —
+it is **off-plan**, added because the footer promises it. That joins the
+existing off-plan slug list (`numbered-corporations`, `holding-corporations`,
+`restaurant-corporations`, `shell-corporations`,
+`real-estate-brokerage-corporations`) which still needs Sharad Gondaliya's
+sign-off as a set.
+
+**Medical Professional Corporations was not built.** The live
+`/nil-t2-filing-for-medicine-professional-corporations/` (post 2720) is the
+same subject, and a second page would have been a near-duplicate of it. The
+footer label points there instead. That is a link decision, not a missing page.
+
+### What makes each of the four its own page
+
+Four prefixed pages already cover the corporation that traded and stopped:
+`dormant-consulting`, `dormant-it-consulting`, `inactive-law-professional`,
+`inactive-trucking`. These four cover **the corporation that has not started** —
+the year before the first engagement, the first platform payout, the first
+account rendered, the first load. Measured against those siblings the pairs
+came in at **0.456 to 0.468**, which is the widest separation any batch has
+managed on a same-subject pair.
+
+What ends a nil year, per page: consulting, a retainer or deposit banked;
+it-consulting, the first platform or app-store payout, a licence fee or a
+pre-sold subscription; law-professional, an account rendered and paid, a
+recovered disbursement or interest credited to the firm — **never** money held
+in trust; trucking, a carrier settlement for a load hauled under the
+corporation's own authority, a signing advance, a trailer let out, or the
+tractor sold.
+
+### Gates
+
+- **Page similarity:** worst pair 0.599 (pre-existing `dormant-it-consulting` /
+  `dormant-construction`), worst new pair **0.586**. The first pass failed:
+  law/trucking 0.614, law/consulting 0.609, law/security-guard 0.600, all over
+  the 0.60 ceiling because the four shared a spine. Ten scaffolding slots were
+  rewritten.
+- **FAQ answers:** failed first too, four pairs over 0.80 — trucking #10 vs
+  fishing #10 at **0.941**, veterinary #10 vs it-consulting #10 at 0.881,
+  trucking #3 vs law #3 at 0.878, security-guard #5 vs law #6 at 0.806, every
+  one a reused closer. Those four answers were rewritten; the gate then passed
+  at 0.865 worst pair, 0 new over the ceiling.
+- **strongcheck** clean on all four. Banned phrases 0, price-form variances 0.
+- **Live sweep clear on all four**, then clear on **all 69**.
+
+### Three defects the 69-page sweep found, all pre-existing, all fixed
+
+The full-family sweep came back with 24 FAILs. None were batch 16's. They were
+three separate faults and one false positive:
+
+1. **15 pages served template 2682's excerpt** as `og:description`,
+   `twitter:description` and Elementor's post excerpt: 2840, 2847, 2850, 2854,
+   2859, 2874, 2877, 2880, 2883, 2886, 2889, 2890, 2891, 2892, 2893. A
+   duplicate of 2682 inherits the excerpt and these were published without it
+   being set. Each is now its own `desc` from `vertical_copy.py`, which is what
+   every correct page carries. This closes the F1 half of the long-standing
+   "21 pages serving the template excerpt" item.
+2. **5 pages named "Numbered Holding Corporations" as themselves** in Rank
+   Math's own BreadcrumbList, because `rank_math_breadcrumb_title` is inherited
+   too: 2914 electrical-contracting, 2915 roofing, 2916 tutoring, 2917
+   translation, 2918 travel-agency. All five set. `sweep_live.py` now checks
+   crumb 2 against the SEO title minus the family prefix, so this cannot
+   recur silently.
+3. **5 price-form variances on 4 pages**, the Rule 9 item that has been open
+   since batch 11: `closed-restaurant` and `inactive-trucking` ("$300.00 plus
+   HST, with no hourly billing"), `inactive-trucking` again in an FAQ answer,
+   `dormant-consulting` ("$300.00 plus HST, filed oldest first"), and
+   `franchise`, whose FAQ title read "Is that the $300.00 year?" — a bare price
+   in an accordion heading that cannot carry the qualification. All four now
+   read **$300.00 plus HST per tax year**; the franchise title reads "Is that
+   the flat-fee year?" instead. Source and live were changed together.
+   **Rule 9 price-form variances across Family 1 are now zero.** Batch 14's
+   five `$300.00 plus HST` instances without "per tax year" are a different
+   question — those are the short *form*, not a different qualification — and
+   stay on Sharad Gondaliya's desk.
+
+The false positive: Astra's prev/next post navigation names the two
+neighbouring posts in the `nil_vertical` order, so the page next to post 2682
+in that order shows "Nil T2 Filing for Numbered Holding Corporations" by title
+and URL. That is theme chrome, not copy. `sweep_live.py` now cuts the
+`<nav class="navigation post-navigation">` block before the template-wording
+check and nowhere else — the same reasoning as the existing `CHROME`
+allowance for the site title and logo.
+
+### The footer links
+
+The Industries column (text-editor `6aca8e18` in footer template **post 116**,
+not post 138, which belongs to gondaliyacpa.ca) held twelve plain `<span>`
+labels and no links. All twelve are now anchors, styled like the Our Locations
+links already in that footer, each verified **200**. Eleven point at their own
+page; Medical Professional points at `medicine-professional-corporations`.
+
+**Service Areas is still unlinked** and stays that way: 9 of its 13 provinces
+have no page, so linking it would publish 9 dead links. That item stands.
