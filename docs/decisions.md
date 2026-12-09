@@ -16116,3 +16116,84 @@ than about being late.
   6(b) names and it needs an Elementor edit. This remains the family's largest
   defect.
 - The six `/compare/` brand pages and the September 20 price re-capture.
+
+## 2026-12-09 — The price in title tags: where the plan puts it, and the Rule 9 form
+
+Navneet asked why a price is being put in every title and whether the plan says
+so. It is not in every title, the plan does say so for the places it is in, and
+the form we were using was wrong. All three answers below.
+
+### It is in 9 titles, not in each one
+
+A sweep of one live page per family:
+
+| Family | live title tag | price |
+|---|---|---|
+| F1 | `Nil T2 Filing for Trucking Corporations` | no |
+| F2 | `T2 Short Eligibility Checker \| All Eight Conditions` | no |
+| **F3** | `Nil T2 Filing in Toronto \| $300.00 Plus HST Per Year` | **yes** |
+| F4 | `Nil T2 Filing in Ontario \| Corporate Tax Return` | no |
+| F5 | `Does an Inactive Corporation Have to File a T2?` | no |
+| F6 | `The Order Six Unfiled T2 Years Go In` | no |
+| F7 | `Nil T2 Filing vs T2 Short Filing \| Year or Form` | no |
+| **F8** | `Nil T2 Filing Cost \| $300.00 plus HST per tax year` | **yes** |
+| F9, F10, F13, F14, F15, F16 | keyword-led, no figure | no |
+| **Home** | `Nil T2 Filing in Canada \| $300.00 plus HST per tax year` | **yes** |
+
+So it is the 7 city hubs, `/pricing/nil-t2-filing-cost/` and the home page. Nine
+titles out of roughly a thousand live URLs.
+
+### The plan's own title exemplars put it in exactly those places
+
+Section 6's copy-paste table gives one title tag per family. Five carry a price
+and twelve do not:
+
+| plan exemplar | price |
+|---|---|
+| F1 `Nil T2 for Numbered Holding Corporations \| $300.00 Incl HST` | yes |
+| F3 `Nil T2 Filing in Toronto \| $300.00 Incl HST Per Year` | yes |
+| F4 `Nil T2 Filing Ontario \| $300.00 Incl HST Per Tax Year` | yes |
+| F8 `Nil T2 Filing Cost \| $300.00 Including HST Per Tax Year` | yes |
+| Home `Nil T2 Filing Online \| $300.00 Incl HST Per Tax Year` | yes |
+| F2, F5, F6, F7, F9 to F16 | no |
+
+F3, F8 and the home page are therefore **doing what the plan asks**, and nothing
+is being added that the plan did not specify. The families with no price in the
+title have none because the plan gives them none.
+
+### Two places where the live titles do NOT do what the plan asks
+
+- **F1** drops the price the plan's exemplar carries. That is the 2026-12-07
+  decision and its reason stands: Rule 9's full form plus the 60-character cap
+  are mutually unsatisfiable on an F1 name. Logged, pending Sharad Gondaliya.
+- **F4** drops it too, and that was never logged. It is 336 URLs and the same
+  arithmetic decides it case by case: `Nil T2 Filing in Ontario | $300.00 plus
+  HST per tax year` is 56 characters and fits, but the same line for
+  Newfoundland and Labrador is 74 and cannot. A family where the rule can only
+  be honoured on the short place names is a decision rather than a sweep, so it
+  goes to Sharad Gondaliya with F1 and F6 rather than being half-applied.
+
+### What was actually wrong, and is now fixed
+
+The seven city hubs read **`$300.00 Plus HST Per Year`** — title case, and
+missing the word *tax*. That is neither the plan's `Incl HST Per Year` nor the
+family's settled form, and the F1 title decision had already ruled that an
+abbreviated price in a title is not permitted under Rule 9. The same reasoning
+applies here, so the full form is used instead and it fits every city:
+
+| city | characters |
+|---|---|
+| Ottawa | 55 |
+| Toronto, Markham, Vaughan | 56 |
+| Brampton, Hamilton | 57 |
+| **Mississauga** | **60**, exactly at the cap |
+
+All seven rewritten with `wp_rm_update_post_seo` and verified live. Mississauga
+has no headroom left, so any F3 city with a longer name than Mississauga will
+not take the full form and will have to drop the price the way F1 did. None of
+the eight unbuilt cities is longer: Richmond Hill, at 62, is the only one that
+would breach it, and it is next in the build order — **so the F3 title question
+returns at Richmond Hill**, and it is worth settling with Sharad Gondaliya
+before that page rather than after.
+
+Nothing else changed: no meta description, no H1, no body copy, no slug.
