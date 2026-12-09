@@ -16024,3 +16024,95 @@ other city's copy rewrote those slots. **The generator is fixed** so a city
 built from the defaults cannot inherit them again. Toronto's live page is left
 as it is: it is the family exemplar whose headings were signed off on
 2026-11-18, and rewording a heading there is Navneet's call, not a silent fix.
+
+## 2026-12-09 — Family 6 batch 7: the first F6 page Appendix A does not list
+
+Navneet: *"work on next listicle page"*. One built, gated and live:
+
+| plan source | live URL | id |
+|---|---|---|
+| line 1144 example URL, line 1240 keyword | `/best/order-to-file-six-unfiled-t2-years/` | 3309 |
+
+`nil_listicle` at **16 published**, `cnf_family` f6 at **16**, sitemap at **16**
+with the page present. Rendered module byte-diffed against the local build:
+**15,537 live against 15,555 local, identical apart from the trailing
+`<!-- /wp:html -->` comment WordPress strips.** All twelve outbound links return
+200, the mandatory `/compare/nil-t2-filing-vs-t2-short-filing/` target included.
+
+### Why this page exists when Appendix A has nothing left that is buildable
+
+After batch 6 the `best-way-to-` half is fully resolved: 14 built, 4 struck as
+duplicates, British Columbia held with a positive reason. The other half is 19
+`cheapest-way-to-` subjects, which batches 1, 2 and 6 each declined to
+pre-empt, because *what is the cheapest published route* is a harder case under
+Rule 217 than *how to choose* or *how to file*. **Nothing here pre-empts it
+either**, and the page is not a cheapest subject.
+
+It did not have to be. **Plan line 1144 names three example F6 URLs and only
+one of them is in Appendix A:**
+
+| line 1144 example | state |
+|---|---|
+| `/best/nil-t2-filing-services-in-canada/` | the pilot, live since 2026-11-30 |
+| `/best/ways-to-catch-up-unfiled-corporate-tax-returns/` | not built, and it would land on top of the live `/best/way-to-file-a-nil-t2-for-multiple-back-years/` |
+| `/best/order-to-file-six-unfiled-t2-years/` | **this page** |
+
+Line 1240's F6 keyword list carries it too, as *best order to file six unfiled
+t2 years*. So the URL comes from the plan's section 6 rather than from Appendix
+A, which is a deviation of a kind this family already carries and is recorded
+per page in `docs/seo/rank-math-meta.json` with `appendix_a_slug: null` and the
+reason beside it. It is also the only one of the three that is neither live nor
+a near-duplicate of a live page.
+
+### The axis, and why it is not the back-years page again
+
+The live back-years page's table rows are **how many** tax years are open. This
+page's rows are **positions in the queue** — six ordinal rows from the earliest
+open year to the clearance certificate, against what each one opens from and
+what it settles. The subject is the order, so the table had to be ordinal
+rather than cardinal, and the two closest rows are the ones that actually go
+wrong in practice: Schedule 24 belongs on the earliest return in the run, and
+the clearance certificate is not a return at all and cannot be requested while
+any year is open. A fourth row answers the question asked about the wrong year,
+the one currently running, which is not part of a backlog because its tax year
+has not ended.
+
+Measured: worst pair **0.499 full, 0.250 copy-only, against the back-years
+page** — the nearest subject in the family and still a fifth of the way under
+the ceiling.
+
+### The qualification block is carried
+
+Plan line 392 reaches catch-up, unfiled and deadline pages, and this is
+squarely a catch-up page, so `PENALTY_BLOCK` is the warn block verbatim — the
+reading batch 2's back-years page and batch 3's demand-letter page both took,
+and the opposite of batch 6's Alberta page, which is about which return rather
+than about being late.
+
+### Gates
+
+- **`gate.py` clear on 16 of 16 pages.** It caught one thing on the first run:
+  the meta description came out at 167 characters against its 160 ceiling, and
+  two rewrites brought it to 150.
+- **Similarity clear on 120 page pairs and 8,128 FAQ pairs.** Worst page pair
+  across the family is still the pre-existing pilot/online 0.588; the worst FAQ
+  pair is still the pre-existing 0.731 about reviving a dissolved corporation.
+  **No FAQ pair involving this page appears in the report at all**, which is
+  the first batch in this family where no answer needed re-writing.
+- **Decoys: 525 of 525 caught across 15 render2 pages, 0 missed, 0 no-op**,
+  plus 22 of 22 on the pilot. The new slug was added to `decoys_batch2.py`, so
+  its own 35 mutations are in that figure.
+- **No earlier page changed byte for byte.** `git status` shows only the
+  builder, the decoy list, the manifest and the two new files.
+
+### Still open, unchanged by this batch
+
+- The 19 `cheapest-way-to-` subjects, as one question for Sharad Gondaliya.
+  **This is now the whole of what is left in Appendix A for this family.**
+- Sharad Gondaliya's Rule 217 sign-off on the no-superlative title pattern,
+  sixteen pages deep.
+- **48 inbound links owed under 6(g), 1 in place.** Three per page, and the
+  number grows by three with every page added. `/pricing/` is the only source
+  6(b) names and it needs an Elementor edit. This remains the family's largest
+  defect.
+- The six `/compare/` brand pages and the September 20 price re-capture.

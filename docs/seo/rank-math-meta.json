@@ -2672,6 +2672,18 @@
     "breadcrumb_title": "Two Corporate Returns: the T2 and the Alberta AT1",
     "list_axis": "one year split across two corporate income tax returns, seven items against the T2 and the AT1",
     "rule_8": "the AT1 is stated as a separate provincial return in the hero, the table third column, the warn block, the dark cards and two FAQ answers"
+   },
+   {
+    "id": 3309,
+    "slug": "order-to-file-six-unfiled-t2-years",
+    "appendix_a_slug": null,
+    "appendix_a_note": "NOT an Appendix A slug. Plan line 1144 names /best/order-to-file-six-unfiled-t2-years/ as one of the family's three example URLs and line 1240 carries the keyword 'best order to file six unfiled t2 years', so the URL comes from the plan's section 6 rather than from Appendix A. Of the three line 1144 examples, the pilot is live and ways-to-catch-up-unfiled-corporate-tax-returns would land on top of the live way-to-file-a-nil-t2-for-multiple-back-years, which leaves this one. Built 2026-12-09 (batch 7, Navneet) while the 19 cheapest-way-to- subjects remain one question for Sharad Gondaliya; nothing on this page pre-empts it.",
+    "kw": "order to file six unfiled t2 years",
+    "title": "The Order Six Unfiled T2 Years Go In",
+    "desc": "Six unfiled corporate years go in earliest first, because each year opens from the one before it. What each position settles, and what the fee covers.",
+    "breadcrumb_title": "The Order Six Unfiled T2 Years Go In",
+    "list_axis": "position in the queue: six ordinal rows from the earliest open year to the clearance certificate, against what each one opens from and what it settles. The live back-years page's rows are how MANY years are open, which is the cardinal question; this page is the ordinal one",
+    "rule_3": "carries the full plan line 1590 late-filing qualification block, because plan line 392 reaches catch-up and unfiled pages and this is one"
    }
   ]
  },

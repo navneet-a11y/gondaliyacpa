@@ -25,7 +25,10 @@ PAGES = ['way-to-file-a-nil-t2-online-in-canada',
          'way-to-file-a-nil-t2-for-a-federal-corporation',
          'way-to-file-a-nil-t2-every-year-on-time',
          'way-to-file-a-nil-t2-for-an-ontario-corporation',
-         'way-to-file-a-nil-t2-for-an-alberta-corporation']
+         'way-to-file-a-nil-t2-for-an-alberta-corporation',
+         # Batch 7, 2026-12-09. The first F6 page whose URL comes from the
+         # plan's section 6 rather than from Appendix A.
+         'order-to-file-six-unfiled-t2-years']
 TMP = os.path.join(HERE, '_decoy2.html')
 FILER = 'registered EFILE electronic filer'
 STAMP = '<p class="si-rev">Last reviewed: '
