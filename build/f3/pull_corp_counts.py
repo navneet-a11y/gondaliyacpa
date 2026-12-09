@@ -34,8 +34,17 @@ CITIES = {
                              'Etobicoke', 'York', 'East York']),
     'mississauga':   ('ON', ['Mississauga']),
     'brampton':      ('ON', ['Brampton']),
-    'markham':       ('ON', ['Markham']),
-    'vaughan':       ('ON', ['Vaughan', 'Woodbridge', 'Thornhill',
+    # Unionville was absorbed by Markham in 1971 and is unambiguously
+    # Markham, so it counts here.
+    'markham':       ('ON', ['Markham', 'Unionville']),
+    # Thornhill is deliberately absent from BOTH Markham and Vaughan. The
+    # community straddles the boundary -- Yonge Street divides the Vaughan
+    # side from the Markham side -- and the bulk file records only the city
+    # name, so there is no way to resolve which municipality a Thornhill
+    # registered office sits in. Its 2,980 rows are counted for neither
+    # city rather than claimed by one. King City and Nobleton are in King
+    # Township, not Vaughan, and are likewise absent.
+    'vaughan':       ('ON', ['Vaughan', 'Woodbridge',
                              'Maple', 'Concord', 'Kleinburg']),
     'richmond-hill': ('ON', ['Richmond Hill']),
     'oakville':      ('ON', ['Oakville']),

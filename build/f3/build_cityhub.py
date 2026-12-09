@@ -45,6 +45,34 @@ NEEDS_DATE = '[[PULL DATE]]'
 # used because the sentence claims a registered office *in Toronto*, and the
 # source line names the method so the pull stays reproducible.
 CITY_DATA = {
+ 'markham': {
+   # Unionville was absorbed in 1971 and carries 414 registered offices, 3%
+   # of the figure. Thornhill is NOT counted: the community straddles the
+   # Markham/Vaughan boundary and the bulk file records only a city name, so
+   # its 2,980 rows are claimed by neither city. See pull_corp_counts.py.
+   'count':    '13,687',
+   'includes': 'including the former village of Unionville',
+   'pulled':   'December 9, 2026',
+ },
+ 'vaughan': {
+   # Woodbridge, Maple, Concord and Kleinburg became the Town of Vaughan in
+   # 1971 and carry 5,427 registered offices between them, 46% of the
+   # figure, so the clause is required to make the number readable. Thornhill
+   # is excluded for the reason above; King City and Nobleton are in King
+   # Township, not Vaughan.
+   'count':    '11,886',
+   'includes': 'including Woodbridge, Maple, Concord and Kleinburg',
+   'pulled':   'December 9, 2026',
+ },
+ 'hamilton': {
+   # Stoney Creek, Ancaster, Waterdown, Dundas and Flamborough joined
+   # Hamilton in the 2001 amalgamation and carry 2,816 registered offices,
+   # 28% of the figure, which is Toronto's and Ottawa's situation.
+   'count':    '10,182',
+   'includes': 'including the former municipalities of Stoney Creek, '
+               'Ancaster, Dundas, Waterdown and Flamborough',
+   'pulled':   'December 9, 2026',
+ },
  'ottawa': {
    # Nepean, Kanata, Gloucester, Orleans and Stittsville joined Ottawa in the
    # 2001 amalgamation and carry 7,718 registered offices between them, 22% of
@@ -107,7 +135,7 @@ SERVICES = [
  ('dormant-corporation-filing-{p}','Dormant Corporation Filing','For a corporation that has stopped trading but has not been dissolved.'),
  ('final-t2-before-dissolution-{p}','Final T2 Before Dissolution','The last return for a corporation being wound up, due within six months of dissolution.'),
  ('t2-short-filing-{p}','T2 Short Filing','The two-page T2 Short return, where every CRA condition for using it is met.'),
- ('nil-t2-filing-cost-in-{p}','Nil T2 Filing Cost','What the $300.00 fee covers and what it does not.'),
+ ('nil-t2-filing-cost-in-{p}','Nil T2 Filing Cost','What the fee covers and what it does not.'),
  ('unfiled-corporate-tax-returns-{p}','Unfiled Corporate Tax Returns','Returns for years already past their due date. An unfiled year stays open until it is filed.'),
  ('no-activity-corporation-tax-return-{p}','No Activity Corporation Tax Return','No revenue, no bank activity and no employees. The filing obligation still applies.'),
  ('numbered-corporation-nil-filing-{p}','Numbered Corporation Nil Filing','For a numbered corporation that was incorporated and never traded, or has gone quiet.'),
@@ -295,7 +323,7 @@ def faq_html(name, slug, qa=None):
      ('My corporation only holds shares or property. Is that nil?',
       f'<p>Usually not. A holding corporation with investment income, rental '
       f'income or dividends paid or received is not nil, and the return is not a '
-      f'$300.00 nil filing. '
+      f'nil filing at this fee. '
       f'<a href="{B}/inactive-holding-corporation-t2-filing-{slug}/">What applies '
       f'instead</a>.</p>'),
      (f'I live outside Canada and my corporation is registered in {name}. Can you '
@@ -416,7 +444,7 @@ def build(slug,name,kind,jkey,supplied):
      # the twelve Family 4 service pages for this place
      (9,None,{}),
      # What the fee buys. Six cards, every claim one this site already makes.
-     (16,[('ekit_heading_title',f'What You Get for $300.00 in {name}'),
+     (16,[('ekit_heading_title',f'What the Fee Covers in {name}'),
           ('ekit_image_box_title_text','CPA Prepared and Reviewed'),
           ('ekit_image_box_description_text',
            'Your T2 is prepared and reviewed by a CPA Ontario registered firm, '

@@ -15894,3 +15894,133 @@ page; Medical Professional points at `medicine-professional-corporations`.
 
 **Service Areas is still unlinked** and stays that way: 9 of its 13 provinces
 have no page, so linking it would publish 9 dead links. That item stands.
+
+## 2026-12-09 — Family 3 batch 2: Markham, Vaughan and Hamilton, and two defects a duplicate carries
+
+**Decision.** Build the next three city hubs. Family 3 goes from 4 to
+**7 of 15 published**. Chosen on the same proxy the Ottawa entry used, the
+addressable market from our own pull, re-pulled today:
+
+| City | Corporations | Note |
+|---|---|---|
+| **Markham** | **13,687** | literal 13,273 + Unionville 414 |
+| **Vaughan** | **11,886** | literal 6,459 + Woodbridge, Maple, Concord, Kleinburg |
+| **Hamilton** | **10,182** | literal 7,366 + Stoney Creek, Ancaster, Waterdown, Dundas, Flamborough |
+| Richmond Hill | 10,091 | next |
+| Oakville | 10,080 | |
+| Oshawa | 4,935 | |
+| Windsor | 4,705 | |
+| Guelph | 2,511 | |
+
+Hamilton is 91 corporations ahead of Richmond Hill and 102 ahead of Oakville,
+which is a tie on this measure. It goes third because it is a separate census
+metropolitan area with its own search demand rather than a GTA suburb — the
+same reasoning that put Ottawa ahead of Vaughan in November.
+
+### Thornhill is counted for neither Markham nor Vaughan
+
+The community straddles the boundary between them, Yonge Street dividing the
+Vaughan side from the Markham side, and the Corporations Canada bulk file
+records only a city name. Its **2,980** registered offices therefore cannot be
+resolved to a municipality, and `pull_corp_counts.py` now excludes Thornhill
+from both alias lists rather than letting one city claim it. Both captions say
+so on the page, because a reader who re-runs the pull would otherwise get a
+different number. Unionville, which is unambiguously Markham since 1971, was
+added to Markham's list. King City and Nobleton stay out of Vaughan: they are
+in King Township.
+
+Figures move month to month — Toronto 106,120 to 106,053, Ottawa 42,154 to
+42,146, Mississauga 36,448 to 36,498, Brampton 67,667 to 67,705 — so the four
+November hubs are **due their monthly refresh** under plan line 1570. Not done
+here; their captions correctly carry the November 18 pull date meanwhile.
+
+### The source export is gone, so a city is built from a sibling
+
+`build_cityhub.py` composes a city from the supplied 334-section Elementor
+export, which is not in this repository (the same loss recorded for Family 1 on
+2026-12-02). A new module, **`city_copy_full.py`**, holds each city's copy as
+whole strings keyed by widget slot in `genops.py`'s own addressing, and
+**`city_from_sibling.py`** writes them into an already-built sibling's
+template. It refuses to write unless every slot exists, the repeater lengths
+match, and no token of the sibling's place — its name, its communities, its
+count, its pull date, its slug in a URL — survives in the output. The old
+pair-substitution mechanism in `city_copy.py` is left in place for the three
+cities that used it.
+
+One thing the slot map did not cover and the guard caught: the intro
+photograph's **alt text** names the sibling's city, and `audit_visible.py` does
+not read alt, so Ottawa's wording would have shipped on every later city.
+
+### Each city's own angle
+
+Toronto is definitional, Mississauga is the company that never started,
+Brampton is catching up, Ottawa is the intermittent year. These three:
+
+- **Markham** — the corporation idle while its owner is on somebody else's
+  payroll. A salary is paid to the person, never passes through the company,
+  and leaves the company's own year nil.
+- **Vaughan** — the corporation that still owns things. A van, a trailer and a
+  leased unit in Concord do not make a year active; selling one or renting it
+  out does.
+- **Hamilton** — the corporation being wound up. Outstanding years block the
+  clearance certificate, they go in earliest first, and the closing return is
+  a separate thing due six months after dissolution. Dissolution is the
+  strongest converting theme on the site and no hub had used it.
+
+### Gates
+
+- **6(k) pairwise similarity across all seven hubs: worst pair 0.498**, then
+  **0.490** after the FAQ rewrites below. Ceiling 0.60. Worst new pairs
+  Markham/Vaughan 0.490, Vaughan/Ottawa 0.487, Markham/Ottawa 0.484.
+- **A new FAQ answer gate, `build/f3/faq_gate.py`.** Family 1 has measured FAQ
+  answers pairwise since batch 13; Family 3 had nothing, and page-level
+  similarity hides them — ten short answers are a small part of a hub's word
+  count, so two hubs can answer the same question almost identically and still
+  pass at 0.49. It failed on the first run with **four pairs over 0.80**:
+  Ottawa #6 against Vaughan #8 at 0.944, Markham #10 against Ottawa #10 at
+  0.944, Markham #10 against Mississauga #8 at 0.833, Markham #9 against
+  Ottawa #8 at 0.824. Three answers were rewritten and it passes at **0.778**,
+  which is exactly the four live hubs' own pre-existing worst pair — so the
+  batch added nothing.
+- `audit_visible.py` 0 failures on all seven, 81 strings each.
+
+### Two defects that a duplicate carries, found only on the live page
+
+Both shipped and were fixed within the hour. Neither would have been caught by
+anything that reads the stored post, which is why Family 3 now has its own
+**`build/f3/sweep_live.py`**, modelled on Family 1's.
+
+1. **Blog2Social keeps its own Open Graph block per post** in
+   `_b2s_post_meta`, and `wp_duplicate_post` copies it. All three pages served
+   `og:title` **"Nil T2 Filing in Ottawa"** and Ottawa's hero text as
+   `og:description`, in the first of the page's two Open Graph blocks — the one
+   most scrapers read — while the body, Rank Math's own block, the post title
+   and `post_content` were all correct. A LiteSpeed purge did not change it, an
+   Elementor element-cache purge did not, and a full resave did not. Deleting
+   the key did: Blog2Social then regenerates from the live post. Only twelve
+   posts site-wide carry that key, so this is a duplicate-only trap. **Anything
+   built by duplicating a post has to have `_b2s_post_meta` deleted.**
+2. **The plan's own custom fields were Ottawa's.** Line 310 requires
+   `cnf_place_name`, `cnf_place_slug`, `cnf_place_type`,
+   `cnf_primary_keyword`, `cnf_last_verified_et` and the rest on every F3
+   item; the duplicate inherited Ottawa's values, so each page claimed to be
+   Ottawa in its metadata. Set per city, with `cnf_last_verified_et`
+   2026-12-09.
+
+### Links
+
+The city's twelve Family 4 pages still do not exist, so every service card and
+every FAQ link points at the Ontario jurisdiction page, as the 2026-11-18
+decision set out. Verified live: **12 Ontario service links on each page, zero
+links to a `-markham/`, `-vaughan/` or `-hamilton/` page.**
+
+### Three bare prices in the generator's defaults
+
+The sweep found Rule 9 variances on **/toronto/**: "What the $300.00 fee
+covers and what it does not", the heading "What You Get for $300.00 in
+Toronto", and "the return is not a $300.00 nil filing". All three are
+`build_cityhub.py` defaults, and only Toronto still shows them because every
+other city's copy rewrote those slots. **The generator is fixed** so a city
+built from the defaults cannot inherit them again. Toronto's live page is left
+as it is: it is the family exemplar whose headings were signed off on
+2026-11-18, and rewording a heading there is Navneet's call, not a silent fix.
