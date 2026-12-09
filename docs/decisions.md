@@ -16197,3 +16197,130 @@ returns at Richmond Hill**, and it is worth settling with Sharad Gondaliya
 before that page rather than after.
 
 Nothing else changed: no meta description, no H1, no body copy, no slug.
+
+## 2026-12-09 — The eight remaining Service Areas hubs: BUILT and HELD at 6(k)
+
+Navneet asked for the pending Service Areas hub pages. The footer lists
+thirteen jurisdictions and five had a page: Ontario, Quebec, British Columbia,
+Alberta and Saskatchewan. **All eight of the others are now built, gate clean
+and not published**, for a reason that is a number rather than a preference.
+
+| jurisdiction | CRA T2 count, 2023 | built | published |
+|---|---|---|---|
+| Manitoba | 69,180 | yes | **no** |
+| Nova Scotia | 47,490 | yes | **no** |
+| New Brunswick | 34,960 | yes | **no** |
+| Newfoundland and Labrador | 17,800 | yes | **no** |
+| Prince Edward Island | 9,220 | yes | **no** |
+| Yukon | 2,430 | yes | **no** |
+| Northwest Territories | 1,590 | yes | **no** |
+| Nunavut | 630 | yes | **no** |
+
+### Why they are held
+
+Measured on the 6(k) page-similarity measure, visible text only, both
+directions, higher taken:
+
+| set | worst pair |
+|---|---|
+| the eight against each other | **0.959** (Yukon / Manitoba) |
+| Ontario against the eight | **0.628 to 0.642** |
+| the five already live, against each other | 0.929 (Quebec / Alberta) |
+
+The ceiling is 0.60. Two things follow and both matter.
+
+**The eight are 0.96 to each other, which is a name-swap page.** Plan line 1721
+is explicit about what that is: *"template city pages with no unique per-page
+data are what the March 2026 spam and core updates removed."* Publishing eight
+of them at once turns 6 page pairs into 66. That is not a call to make quietly,
+so it is not made here.
+
+**Ontario is the proof that the fix exists and what it is.** Ontario is the only
+hub carrying a full sourced annual-return block — the registry name, the filing
+name, the due date, the statute, whether it is filed online, and the
+non-filing dissolution timeline — plus the first-time-filer row. That block is
+worth roughly **0.30 on this measure**: it is the whole difference between
+Ontario at 0.63 and these eight at 0.96. Quebec and Alberta, which have a
+separate-return story but no registry block, sit at 0.929 to each other and
+demonstrate the same thing from the other side.
+
+### Why the block could not be filled here
+
+Every provincial and territorial registry was tried from this session and every
+one is refused at the agent proxy, with no connection at all:
+
+```
+companiesoffice.gov.mb.ca   beta.novascotia.ca        pnb-rpnb.snb.ca
+gov.nl.ca                   princeedwardisland.ca     yukon.ca
+justice.gov.nt.ca           nunavutlegalregistries.ca
+```
+
+`_guard()` refuses a half-filled annual-return block, so each page omits the
+subject rather than carrying a due date or a statute nobody read. That is the
+Saskatchewan precedent from 2026-11-16 and it is the right behaviour: omitting
+a subject asserts nothing, guessing at it asserts something false on a CPA
+firm's site. It also means the one lever that would take these pages to
+Ontario's 0.63 is the one lever this session cannot pull.
+
+### What the eight do carry, and all of it is sourced
+
+- **The separate-return answer.** Alberta and Quebec are the only two provinces
+  that administer their own corporate income tax, so in all eight the corporate
+  income tax is reported on the federal T2 and a nil T2 covers it. The Alberta
+  hub already states this from the other side.
+- **The CRA T2 count and its six-year series**, new in this batch: one row per
+  tax year from 2018 to 2023 with the year-on-year change, the peak year
+  highlighted, and a sentence reading the jurisdiction's own direction, size of
+  move and peak. Source is `docs/seo/cra-t2-jurisdiction-counts.json`, the CRA
+  T2 Corporate Statistical Tables Table 1, retrieved 2026-11-12, which already
+  carried all thirteen jurisdictions. It moved the measure from 0.973 to 0.959,
+  which is honest about how little a table of numbers does against a shared
+  template, and it is on the pages because it is true and useful rather than
+  because it moved a score.
+- **The right tax.** Nova Scotia, New Brunswick, Newfoundland and Labrador and
+  Prince Edward Island take the HST price string; Manitoba, Yukon, the
+  Northwest Territories and Nunavut take the applicable-sales-tax string.
+
+### Two defects fixed on the way
+
+1. **`services-cards.json` names HST, and it is the fallback grid for every
+   jurisdiction without its own card file.** British Columbia and Quebec never
+   hit it because they have their own; Manitoba was the first jurisdiction to
+   use the fallback *and* not charge HST, and `gate.py` caught it on four pages.
+   The generator now takes the card copy's fee string from the jurisdiction.
+2. **`gate.py`'s unsourced-count rule could not express a series** and was
+   quietly weaker than it looked: it matched a bare `<tr>` only, so every row
+   carrying a class escaped the check. The unit is now the table together with
+   the caption that follows it, which is stricter in both respects.
+
+### The decision this needs
+
+The footer's thirteen Service Areas labels are still plain text. Three ways
+forward, for Navneet and Sharad Gondaliya:
+
+1. **Supply the registry facts for the eight** — registry name, filing name,
+   due date, statute, online or not, dissolution timeline — and publish. The
+   block takes them to roughly Ontario's 0.63, which is where this page type
+   actually sits. This is the recommended route and it is the only one that
+   makes the pages genuinely different.
+2. **Publish as they are** and accept 0.96 across 66 pairs, logged. Fastest,
+   and the one the plan's own line 1721 argues against.
+3. **Leave the eight unpublished** and link only the five that exist, so the
+   footer has five working links instead of thirteen dead labels.
+
+Nothing is published and nothing in the footer changed. The build is in
+`build/jurisdictions/` and `jurisdictions-manifest.json` carries all twelve.
+
+### One piece of drift this batch introduces, deliberately and on the record
+
+The six-year series is generated for every jurisdiction, so the local builds of
+**Alberta, British Columbia, Quebec and Saskatchewan are now ahead of their
+live pages by exactly that block** — eleven added lines each, nothing removed.
+Ontario is untouched, because its page is built by `build_ontario.py` from the
+live page 516 rather than by this generator.
+
+That drift is not left to be discovered. It is the same block, from the same
+sourced file, and it should go live with whichever option above is chosen rather
+than as a separate edit. Until then the four local files are the newer version
+and live is the older one, which is the opposite of the usual direction and is
+why it is written down here.

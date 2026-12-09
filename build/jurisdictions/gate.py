@@ -87,12 +87,27 @@ for r in recs:
     # it also rejected a count that names its source in the same row, and so
     # banned the one local-data figure 6(k) requires these hubs to carry. A
     # count is allowed only where its own row attributes it.
+    # Relaxed a second time, 2026-12-09, and tightened in the same pass. The
+    # row-level rule could not express a six-year series: a table of one
+    # figure per tax year cannot repeat its source in every row, and the
+    # series is the only sourced content that differs jurisdiction by
+    # jurisdiction, which is what 6(k) asks these hubs for. So the unit is now
+    # the TABLE together with the caption that follows it, which is where this
+    # template puts its attribution. It is stricter than the old rule in two
+    # ways at once: the old pattern matched a bare <tr> only, so every row
+    # carrying a class escaped the check entirely, and a sourced row no longer
+    # licenses an unsourced table around it.
     SOURCED = ('Canada Revenue Agency', 'Corporations Canada')
-    for row in re.findall(r'<tr>.*?</tr>', c, re.S):
-        for m in re.finditer(r'<td>([\d]{1,3}(?:,\d{3})+)</td>', row):
-            if not any(src in row for src in SOURCED):
-                fail.append('%s: count "%s" in a data cell whose row names no '
-                            'source' % (s, m.group(1)))
+    for m in re.finditer(r'<table.*?</table>', c, re.S):
+        tbl = m.group(0)
+        counts = re.findall(r'<td>([\d]{1,3}(?:,\d{3})+)</td>', tbl)
+        if not counts:
+            continue
+        # the caption this template writes directly after the table
+        tail = c[m.end():m.end() + 600]
+        if not any(src in tbl or src in tail for src in SOURCED):
+            fail.append('%s: counts %s in a table that names no source'
+                        % (s, ', '.join('"%s"' % x for x in counts[:3])))
     # no internal references
     for pat in [r'\bthe plan\b', r'appendix a', r'6\([a-k]\)', r'line 1[0-9]{3}']:
         for m in re.finditer(pat, c, re.I):

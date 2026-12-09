@@ -128,6 +128,28 @@ def not_nil(j):
 #  2. The template gives T2 Short the glyph "icon icon-money". That glyph is
 #     ElementsKit's and is not reachable from here, and no page on the site
 #     renders it yet, so a document icon stands in. Swap it when available.
+# The CRA T2 Corporate Statistical Tables, Table 1, number of corporations by
+# jurisdiction, 2018 to 2023, retrieved 2026-11-12 and already in the
+# repository because Family 4 needed it. It carries all thirteen
+# jurisdictions, and it is the only per-jurisdiction series this site has that
+# is both sourced and genuinely different place by place -- the count, the
+# six-year direction, the size of the change and the peak year all differ.
+# That is what the trend block below is built from. Section 6(k) is the reason
+# it exists on the page at all: a hub whose only distinguishing content is its
+# own name is the page the plan's line 1721 says the March 2026 updates
+# removed.
+TREND = json.load(io.open(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                 '..', '..', 'docs', 'seo',
+                 'cra-t2-jurisdiction-counts.json'),
+    encoding='utf-8'))
+
+
+def trend(j):
+    """This jurisdiction's own six-year series, or None."""
+    return TREND['jurisdictions'].get(j['slug'])
+
+
 SERVICE_CARDS = json.load(io.open(
     os.path.join(os.path.dirname(os.path.abspath(__file__)), 'services-cards.json'),
     encoding='utf-8'))
@@ -475,7 +497,103 @@ SK = dict(
 )
 
 
-JURISDICTIONS = [BC, AB, QC, SK]
+# ---------------------------------------------------------------------------
+# THE EIGHT REMAINING JURISDICTIONS, 2026-12-09, on Navneet's instruction to
+# create the pending Service Areas hubs. The footer lists thirteen and five
+# had a page: Ontario, Alberta, British Columbia, Quebec and Saskatchewan.
+# These are the other eight.
+#
+# ALL EIGHT SHIP WITH THE ANNUAL-RETURN BLOCK UNVERIFIED, for the same reason
+# Saskatchewan did. Every provincial and territorial registry was tried from
+# this session and every one is refused at the agent proxy:
+#
+#   companiesoffice.gov.mb.ca  beta.novascotia.ca  pnb-rpnb.snb.ca
+#   gov.nl.ca  princeedwardisland.ca  yukon.ca  justice.gov.nt.ca
+#   nunavutlegalregistries.ca                        all 000, no connection
+#
+# _guard() refuses a half-filled block, so each hub omits the annual-return
+# subject rather than carrying a date or a statute nobody read. Omitting a
+# subject asserts nothing; guessing at it would assert something false on a
+# CPA firm's site. The block is added per jurisdiction when its registry can
+# actually be read.
+#
+# WHAT EACH PAGE DOES ASSERT, and where it comes from:
+#
+#   separate_return=None  Alberta and Quebec are the only two provinces that
+#                         administer their own corporate income tax, so in
+#                         all eight of these the corporate income tax is
+#                         reported on the federal T2 and a nil T2 covers it.
+#                         This is the same statement the Alberta hub makes
+#                         from the other side.
+#   t2_assessed           docs/seo/cra-t2-jurisdiction-counts.json, the CRA
+#                         T2 Corporate Statistical Tables, Table 1, number of
+#                         corporations by jurisdiction, 2023 column, retrieved
+#                         2026-11-12. The file already carried all thirteen
+#                         jurisdictions, so no new source was needed.
+#   quote_tax_total=False No rate and no tax-inclusive total on any of them.
+#                         Nova Scotia, New Brunswick, Newfoundland and
+#                         Labrador and Prince Edward Island are HST
+#                         jurisdictions and get the HST price string from
+#                         HST_JURISDICTIONS; Manitoba, Yukon, the Northwest
+#                         Territories and Nunavut get the applicable-sales-tax
+#                         string, because naming HST there states the wrong
+#                         tax (Navneet, 2026-11-12).
+#
+# No `cards` file either, so the services grid links the six live root service
+# pages. None of the eight has a single Family 4 child yet: every
+# /nil-t2-filing-<slug>/ in this set returns 404 today. The grid is replaced
+# by the real children per jurisdiction as they are built, which is how
+# British Columbia and Saskatchewan were handled.
+# ---------------------------------------------------------------------------
+_PENDING = [
+ ('manitoba', 'Manitoba', 'MB', '69,180',
+  'the nil T2 a Manitoba corporation files every year, why there is no '
+  'separate Manitoba corporate return, and what the fee covers'),
+ ('nova-scotia', 'Nova Scotia', 'NS', '47,490',
+  'the nil T2 a Nova Scotia corporation files every year, why there is no '
+  'separate Nova Scotia corporate return, and what the fee covers'),
+ ('new-brunswick', 'New Brunswick', 'NB', '34,960',
+  'the nil T2 a New Brunswick corporation files every year, why there is no '
+  'separate New Brunswick corporate return, and what the fee covers'),
+ ('newfoundland-and-labrador', 'Newfoundland and Labrador', 'NL', '17,800',
+  'the nil T2 a Newfoundland and Labrador corporation files every year, why '
+  'there is no separate provincial corporate return, and what the fee covers'),
+ ('prince-edward-island', 'Prince Edward Island', 'PE', '9,220',
+  'the nil T2 a Prince Edward Island corporation files every year, why there '
+  'is no separate provincial corporate return, and what the fee covers'),
+ ('yukon', 'Yukon', 'YT', '2,430',
+  'the nil T2 a Yukon corporation files every year, why there is no separate '
+  'Yukon corporate return, and what the fee covers'),
+ ('northwest-territories', 'Northwest Territories', 'NT', '1,590',
+  'the nil T2 a Northwest Territories corporation files every year, why there '
+  'is no separate territorial corporate return, and what the fee covers'),
+ ('nunavut', 'Nunavut', 'NU', '630',
+  'the nil T2 a Nunavut corporation files every year, why there is no '
+  'separate Nunavut corporate return, and what the fee covers'),
+]
+
+PENDING = [dict(
+ slug=slug,
+ name=name,
+ short=short,
+ title='Nil T2 Filing for %s Corporations' % name,
+ h1='Nil T2 Filing in %s' % name,
+ meta=(desc[0].upper() + desc[1:] + '.'),
+ separate_return=None,
+ t2_assessed=count,
+ registry=UNVERIFIED,
+ annual_filing=UNVERIFIED,
+ annual_due=UNVERIFIED,
+ annual_statute=UNVERIFIED,
+ annual_online=UNVERIFIED,
+ strike_after=UNVERIFIED,
+ quote_tax_total=False,
+ reviewed='December 9, 2026',
+ reviewed_iso='2026-12-09',
+) for slug, name, short, count, desc in _PENDING]
+
+
+JURISDICTIONS = [BC, AB, QC, SK] + PENDING
 
 
 def _guard(jurisdictions):
@@ -559,6 +677,55 @@ def build(j):
                  + '. The T2 '
                  'assessment count is refreshed when the Canada Revenue Agency '
                  'reissues its annual table.</p>')
+
+        # ---- the six-year series, which differs in every jurisdiction ------
+        t = trend(j)
+        if t:
+            yrs, cts = t['years'], t['counts']
+            b.append('<h2>How many ' + name + ' corporations filed, 2018 to '
+                     '2023</h2>')
+            b.append('<table class="cnf-tbl"><thead><tr>'
+                     '<th scope="col">Tax year</th>'
+                     '<th scope="col">Corporations assessed in ' + name
+                     + '</th><th scope="col">Change on the year before</th>'
+                     '</tr></thead><tbody>')
+            for n, (y, c) in enumerate(zip(yrs, cts)):
+                if n == 0:
+                    delta = '&mdash;'
+                else:
+                    d = c - cts[n - 1]
+                    delta = ('%+d' % d).replace('+', 'up ').replace('-', 'down ')
+                    delta = delta.replace('up ', 'up ').replace('down ', 'down ')
+                    delta = ('up {:,}'.format(d) if d > 0 else
+                             'down {:,}'.format(-d) if d < 0 else 'no change')
+                hl = ' class="cnf-hl"' if y == t['peak_year'] else ''
+                b.append('<tr%s><td>%d</td><td>%s</td><td>%s</td></tr>'
+                         % (hl, y, '{:,}'.format(c), delta))
+            b.append('</tbody></table>')
+            # One sentence of reading, and every figure in it is this
+            # jurisdiction's own: the direction, the size of the move, the
+            # peak year and where the latest year sits against the peak.
+            moved = abs(t['change_2018_2023'])
+            b.append('<p>The number of corporations assessed in ' + name
+                     + ' ' + t['direction'] + ' by '
+                     + '{:,}'.format(moved) + ' between 2018 and 2023, a '
+                     + ('rise' if t['direction'] == 'grew' else 'fall')
+                     + ' of ' + ('%.1f' % abs(t['pct_change'])).rstrip('0')
+                       .rstrip('.') + ' per cent, and the peak was '
+                     + '{:,}'.format(t['peak']) + ' in '
+                     + str(t['peak_year']) + '. Every one of those returns was '
+                     'filed by a corporation that existed through the tax year, '
+                     'and the count includes corporations that were inactive '
+                     'and corporations that were tax exempt. A corporation does '
+                     'not leave the count by going quiet: it leaves when it is '
+                     'dissolved.</p>')
+            b.append('<p class="cnf-cap">Source: Canada Revenue Agency T2 '
+                     'Corporate Statistical Tables, Table 1, number of '
+                     'corporations by jurisdiction, 2018 to 2023. Counts are '
+                     'rounded to the nearest ten, are presented on a tax-year '
+                     'basis and are as of June 30, 2025. Jurisdiction is '
+                     'taken from line 750 of the T2. Retrieved '
+                     + TREND['retrieved'] + '.</p>')
 
     # ---- the place data row: verifiable rules, not invented counts ----------
     sep = ('Yes, the ' + j['separate_return'] if j['separate_return']
@@ -650,9 +817,21 @@ def build(j):
     kids = j.get('children', {})
     for c in cards:
         href, title = kids.get(c['href'], (c['href'], c['title']))
+        # services-cards.json is the shared fallback grid and its card copy
+        # names HST, which is the wrong tax in eight of the thirteen
+        # jurisdictions. British Columbia and Quebec never hit it because they
+        # have their own card files; the first jurisdiction to use the
+        # fallback AND not charge HST was Manitoba, and gate.py caught it.
+        # The card text takes this jurisdiction's own fee string.
+        desc = c['desc']
+        if j['slug'] not in HST_JURISDICTIONS:
+            desc = desc.replace('$300.00 plus HST',
+                                '$300.00 plus applicable sales tax')
+            desc = desc.replace('$350.00 plus HST',
+                                '$350.00 plus applicable sales tax')
         b.append('<li class="cnf-box">%s<h3>%s</h3><p>%s</p>'
                  '<a class="cnf-more" href="%s%s">Learn more</a></li>'
-                 % (c['svg'], title, c['desc'], SITE, href))
+                 % (c['svg'], title, desc, SITE, href))
     b.append('</ul>')
 
     # ---- FAQ accordion ----------------------------------------------------
