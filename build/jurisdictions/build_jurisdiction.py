@@ -107,9 +107,9 @@ NOT_NIL = ('This service is for a corporation with no activity in the tax year. 
            'received is not nil. Other cases that are not nil include a corporation '
            'that is not a Canadian-controlled private corporation, an amalgamation, '
            'or a corporation already dissolved or struck. We route you to our sister '
-           'office at gondaliyacpa.ca at $350.00 plus HST per tax year before you '
+           'office at gondaliyacpa.ca at $350.00 plus HST per year before you '
            'pay. If we find it after you pay, we refund you in full.')
-NOT_NIL_NO_HST = NOT_NIL.replace('$350.00 plus HST per tax year',
+NOT_NIL_NO_HST = NOT_NIL.replace('$350.00 plus HST per year',
                                  '$350.00 plus applicable sales tax per year')
 
 
@@ -588,8 +588,12 @@ PENDING = [dict(
  annual_online=UNVERIFIED,
  strike_after=UNVERIFIED,
  quote_tax_total=False,
- reviewed='December 9, 2026',
- reviewed_iso='2026-12-09',
+ # The clock was checked against the site immediately before publishing, per
+ # the Family 6 batch 3 lesson: the build finished on December 9 and the
+ # publish ran on December 10, and the stamp is the date the text was last
+ # checked, which is the publish date because every gate was re-run on it.
+ reviewed='December 10, 2026',
+ reviewed_iso='2026-12-10',
 ) for slug, name, short, count, desc in _PENDING]
 
 
@@ -706,14 +710,25 @@ def build(j):
             # jurisdiction's own: the direction, the size of the move, the
             # peak year and where the latest year sits against the peak.
             moved = abs(t['change_2018_2023'])
-            b.append('<p>The number of corporations assessed in ' + name
-                     + ' ' + t['direction'] + ' by '
-                     + '{:,}'.format(moved) + ' between 2018 and 2023, a '
-                     + ('rise' if t['direction'] == 'grew' else 'fall')
-                     + ' of ' + ('%.1f' % abs(t['pct_change'])).rstrip('0')
-                       .rstrip('.') + ' per cent, and the peak was '
-                     + '{:,}'.format(t['peak']) + ' in '
-                     + str(t['peak_year']) + '. Every one of those returns was '
+            if moved == 0:
+                # A jurisdiction that ends where it started gets a sentence
+                # that says so. "held level by 0, a fall of 0 per cent" is
+                # not English, and a reader cannot check it.
+                lead = ('The number of corporations assessed in ' + name
+                        + ' was the same in 2023 as in 2018, at '
+                        + '{:,}'.format(cts[-1]) + ', and the peak was '
+                        + '{:,}'.format(t['peak']) + ' in '
+                        + str(t['peak_year']) + '.')
+            else:
+                lead = ('The number of corporations assessed in ' + name
+                        + ' ' + t['direction'] + ' by '
+                        + '{:,}'.format(moved) + ' between 2018 and 2023, a '
+                        + ('rise' if t['direction'] == 'grew' else 'fall')
+                        + ' of ' + ('%.1f' % abs(t['pct_change'])).rstrip('0')
+                          .rstrip('.') + ' per cent, and the peak was '
+                        + '{:,}'.format(t['peak']) + ' in '
+                        + str(t['peak_year']) + '.')
+            b.append('<p>' + lead + ' Every one of those returns was '
                      'filed by a corporation that existed through the tax year, '
                      'and the count includes corporations that were inactive '
                      'and corporations that were tax exempt. A corporation does '

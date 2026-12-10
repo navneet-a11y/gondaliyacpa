@@ -16324,3 +16324,128 @@ sourced file, and it should go live with whichever option above is chosen rather
 than as a separate edit. Until then the four local files are the newer version
 and live is the older one, which is the opposite of the usual direction and is
 why it is written down here.
+
+## 2026-12-10 — The eight hubs published: option 2 taken, the drift pushed, and three defects found on the way
+
+Navneet, on reading the 2026-12-09 entry above: "find, fill or remove that
+placehodler and publish." That is **option 2** of the three the entry put to
+Navneet and Sharad Gondaliya — publish as they are and accept the similarity,
+logged — so option 1 is not closed, it is deferred. The registry facts for the
+eight are still the thing that would make these pages genuinely different, and
+the recommendation stands.
+
+### The placeholder: nothing to fill, nothing to remove
+
+`UNVERIFIED = '<<UNVERIFIED: see the Alberta note in build_jurisdiction.py>>'`
+is an internal sentinel, not page copy. Every one of the twelve built pages was
+scanned for `UNVERIFIED`, `<<`, `[[`, `TBD`, `TODO`, `PLACEHOLDER`, `XXX`, `??`,
+for an empty `<td></td>`, and for the string `Alberta note`. All three scans
+came back empty. The guard works the way it was meant to: where the annual
+return facts are unsourced the whole block is **omitted**, and one honest row
+stands in its place — corporate annual return, a registry filing and not a tax
+return, required and not covered by the fee. So there was no placeholder in any
+output to find, fill or remove, and the instruction resolved to the publish.
+
+### What went live
+
+All eight at root level, published 2026-12-10, each `cnf_last_verified_et`
+`2026-12-10` and `cnf_child_count` 0:
+
+| Page | Slug | Corporations assessed, 2023 |
+|---|---|---|
+| 3316 | `/manitoba/` | 69,180 |
+| 3368 | `/nova-scotia/` | 47,490 |
+| 3350 | `/new-brunswick/` | 34,960 |
+| 3381 | `/newfoundland-and-labrador/` | 17,800 |
+| 3374 | `/prince-edward-island/` | 9,220 |
+| 3329 | `/yukon/` | 2,430 |
+| 3341 | `/northwest-territories/` | 1,590 |
+| 3335 | `/nunavut/` | 630 |
+
+All thirteen jurisdictions are now live. The footer's Service Areas column —
+text editor `185c9662` of footer template post 116 — is thirteen anchors
+instead of thirteen plain spans, every one verified 200, which closes the item
+the 2026-12-09 entry left open.
+
+### The drift is no longer drift
+
+The six-year series went live on all four generator-built hubs — Saskatchewan
+2474, British Columbia 996, Alberta 1548, Quebec 2290 — as the entry above said
+it should, with the batch rather than as a separate edit. Ontario 516 is still
+built by `build_ontario.py` and still has no series block; it has the full
+sourced annual-return block instead, which is what the series is standing in
+for elsewhere.
+
+`/locations/` (page 1191) was carrying five of thirteen province cards, so the
+place index contradicted the site the moment the eight went live. It now
+carries all thirteen and the jump nav lists thirteen. The eight new cards link
+their hub and promise nothing else: each passes `live=[]` to `province()`, which
+now omits the link grid entirely rather than rendering an empty `<ul>`, because
+none of the eight has a Family 4 service page yet. Their badge says only what
+the published page says — registry filing, separate from the T2 — since every
+provincial and territorial registry refused the agent proxy and the registry
+name, route and deadlines remain unsourced.
+
+### Three defects fixed on the way
+
+1. **Nunavut's reading sentence was not English.** Nunavut is the one
+   jurisdiction that ends the series where it started (630 in 2018, 630 in
+   2023), and the generator produced "held level by 0 between 2018 and 2023, a
+   fall of 0 per cent". A reader cannot check that, because it does not say
+   anything. The zero-change case now gets its own sentence: "was the same in
+   2023 as in 2018, at 630, and the peak was 660 in 2021."
+2. **Rule 9's overflow price read "per tax year" on every HST jurisdiction.**
+   `NOT_NIL` said `$350.00 plus HST per tax year`, and only the no-HST variant
+   carried the correct `per year`. The overflow to gondaliyacpa.ca is **$350.00
+   per year**, not per tax year. Fixed in `build_jurisdiction.py` and in
+   `build_ontario.py`, and the one live occurrence was corrected on Ontario 516.
+   Ontario had been carrying it since the page opened.
+3. **`/locations/` named HST on a national index.** `STEPS` and the second FAQ
+   answer both said `$300.00 plus HST per tax year` on a page covering all
+   thirteen jurisdictions, eight of which charge no HST — against Navneet's own
+   2026-11-12 instruction, which the file quotes four lines above the offending
+   string. The live page had already been corrected; the generator had not, so
+   the next rebuild would have put it back. Both now read from `PRICE`.
+
+### How the eight were published, and why it is worth writing down
+
+The content is about 37 KB a page and none of it could be typed twice safely.
+Each page was instead derived from a published sibling with
+`wp_replace_in_post`, along the cheapest chain measured between the eight:
+Saskatchewan 2474 to Manitoba in 11 edits, then Yukon, Nunavut, the Northwest
+Territories and New Brunswick from Manitoba, Nova Scotia and Prince Edward
+Island from New Brunswick, and Newfoundland and Labrador from Prince Edward
+Island — 49 edits for all eight.
+
+Every edit was generated by diffing the two local builds, anchored with enough
+surrounding context to be unique, and **verified locally to reproduce the target
+file byte for byte** before any of it was sent. Each call carried
+`expected_count`, so a changed anchor refuses the edit and writes nothing
+instead of corrupting a page. Two things this surfaced, for whoever does the
+next batch: `wp_replace_in_post` caps `search` at 500 characters, which is why
+the merge window is tuned down when a block exceeds it; and the live stored
+content is **not** what the page serves — `wptexturize` and `wpautop` add
+`&#8217;`, `<br />` and newlines at render, so a rendered page can never be
+byte-compared against a build. Compare normalized visible text instead, which
+is what the live check did: all eight match their build, and every page passes
+titles, og:title, h1, canonical, the six series rows, the pull date, Rule 1's
+EFILE wording, Rule 2, Rule 4 and both Rule 9 price forms.
+
+### Still open
+
+- **The registry facts for the eight** (option 1 above). Until they exist the
+  eight sit at 0.894–0.959 against each other, which is logged and accepted,
+  not fixed.
+- **`/service-areas/`.** Navneet's list asked for a Service Areas page as well
+  as the thirteen. The plan's Family 16 names `/service-areas/` (line 3614) and
+  the live place index is at `/locations/`, which is already in the off-plan
+  slug set waiting on sign-off. A second place index at the plan's slug would
+  compete with `/locations/` for the same query, so **nothing was built**: this
+  is one slug question, not a missing page, and it belongs with the rest of that
+  sign-off.
+- **`/locations/` has no city section** at all. It was written when zero Family
+  3 city hubs existed; seven are live now. That is a separate piece of work and
+  part of the 6(g) inbound-link debt.
+- **Rule 10.** The eight published pages are indexable, like every live page.
+  The site-wide noindex is still not set in Rank Math. Eight more pages now sit
+  inside that breach.

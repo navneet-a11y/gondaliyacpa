@@ -1,6 +1,6 @@
 {
  "_note": "Live slug manifest, pulled from the REST API with _fields=slug on 2026-11-11. build/check_links.py validates every internal href in build/**/*.html against this. Regenerate after any publish batch: a stale manifest makes the checker lie, which is the failure mode it exists to prevent.",
- "_pulled": "2026-11-16 (Saskatchewan opened: hub plus five of twelve service pages; the twelve Family 10 year pages published, so start now 26)",
+ "_pulled": "2026-12-10 (the eight remaining jurisdiction hubs opened, so all thirteen are live; each has its hub only, with no Family 4 service page yet)",
  "tools": [
   "53-week-first-tax-year-checker",
   "acquired-corporation-unfiled-years-checker",
@@ -327,6 +327,9 @@
   "inactive-holding-corporation-t2-filing-ontario",
   "inactive-holding-corporation-t2-filing-quebec",
   "locations",
+  "manitoba",
+  "new-brunswick",
+  "newfoundland-and-labrador",
   "nil-t2-filing",
   "nil-t2-filing-alberta",
   "nil-t2-filing-british-columbia",
@@ -349,13 +352,17 @@
   "no-activity-corporation-tax-return-british-columbia",
   "no-activity-corporation-tax-return-ontario",
   "no-activity-corporation-tax-return-quebec",
+  "northwest-territories",
+  "nova-scotia",
   "numbered-corporation-nil-filing-alberta",
   "numbered-corporation-nil-filing-british-columbia",
   "numbered-corporation-nil-filing-ontario",
   "numbered-corporation-nil-filing-quebec",
+  "nunavut",
   "ontario",
   "pay",
   "pricing",
+  "prince-edward-island",
   "privacy-policy",
   "quebec",
   "reviews",
@@ -375,6 +382,7 @@
   "unfiled-corporate-tax-returns-ontario",
   "unfiled-corporate-tax-returns-quebec",
   "vandana-goel-cpa",
-  "when-your-corporation-starts-operating"
+  "when-your-corporation-starts-operating",
+  "yukon"
  ]
 }

@@ -20,7 +20,7 @@ import io, json, os, re as _re
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = 'https://corpnilfilingfor300.ca'
 FORM = SITE + '/form/'
-TODAY, ISO = 'November 16, 2026', '2026-11-16'
+TODAY, ISO = 'December 10, 2026', '2026-12-10'
 # Navneet, 2026-11-12: "Plus hst where application dont write hst
 # where its not". This index covers all thirteen jurisdictions and
 # only five charge HST, so the national string cannot name it. The
@@ -100,6 +100,46 @@ PROVINCES = [
   'a separate registry filing and is not covered by the fee.',
   ['Nil T2 Filing', 'Catch-Up Nil T2 Filing', 'Dormant Corporation Filing',
    'Final T2 Before Dissolution', 'T2 Short Filing']),
+
+ # The eight hubs opened 2026-12-10. Each passes live=[] because none has a
+ # Family 4 service page yet, so the card links the hub and nothing else: the
+ # same rule Saskatchewan followed with five of twelve. The registry is not
+ # named for any of them. Every provincial and territorial registry refused the
+ # agent proxy, so the registry's name, route and deadlines are unsourced, and
+ # the badge says only what the published page says: the corporate annual
+ # return is a registry filing that sits beside the T2.
+ ('Manitoba', 'manitoba', 'manitoba',
+  'Registry filing: separate from the T2',
+  'Manitoba corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
+  []),
+ ('Nova Scotia', 'nova-scotia', 'nova-scotia',
+  'Registry filing: separate from the T2',
+  'Nova Scotia corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
+  []),
+ ('New Brunswick', 'new-brunswick', 'new-brunswick',
+  'Registry filing: separate from the T2',
+  'New Brunswick corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
+  []),
+ ('Newfoundland and Labrador', 'newfoundland-and-labrador', 'newfoundland-and-labrador',
+  'Registry filing: separate from the T2',
+  'Newfoundland and Labrador corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
+  []),
+ ('Prince Edward Island', 'prince-edward-island', 'prince-edward-island',
+  'Registry filing: separate from the T2',
+  'Prince Edward Island corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
+  []),
+ ('Yukon', 'yukon', 'yukon',
+  'Registry filing: separate from the T2',
+  'Yukon corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
+  []),
+ ('Northwest Territories', 'northwest-territories', 'northwest-territories',
+  'Registry filing: separate from the T2',
+  'Northwest Territories corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
+  []),
+ ('Nunavut', 'nunavut', 'nunavut',
+  'Registry filing: separate from the T2',
+  'Nunavut corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
+  []),
 ]
 
 ALSO = [
@@ -199,12 +239,16 @@ def province(name, hub_slug, suffix, badge, note, live=None):
     items = ''.join(
         '<li><a href="%s/%s/">%s in %s</a></li>'
         % (SITE, slug % suffix, label, name) for label, slug in rows)
+    # live=[] is a province whose hub is published and whose service pages are
+    # not. An empty <ul> would render as a stray rule under the note, so the
+    # grid is left out altogether and the heading carries the only link.
+    grid = ('<ul class="ei-pgrid">' + items + '</ul>\n') if rows else ''
     return ('<div class="ei-pcard" id="p-' + hub_slug + '">\n'
             '<h3><a href="' + SITE + '/' + hub_slug + '/">Nil T2 Filing in '
             + name + '</a></h3>\n'
             '<span class="ei-badge">' + badge + '</span>\n'
             '<p>' + note + '</p>\n'
-            '<ul class="ei-pgrid">' + items + '</ul>\n</div>')
+            + grid + '</div>')
 
 
 def jump():
@@ -222,7 +266,7 @@ def jump():
 STEPS_HEADING = 'How It Works, in Four Steps (Complete Within 10 Minutes)'
 STEPS = [
  ('Give basic details like your corporation name.', []),
- ('Pay $300.00 plus HST per tax year.', []),
+ ('Pay ' + PRICE + '.', []),
  ('Confirm your tax year dates, shareholder details and the rest of your '
   'filing information.', []),
  ('Sign your Form T183CORP.', []),
@@ -248,7 +292,7 @@ FAQ = [
   'provinces a separate provincial return. Each province page states which '
   'applies there.'),
  ('Is the provincial annual return included in the fee?',
-  'No. $300.00 plus HST per tax year covers the nil T2 return to '
+  'No. ' + PRICE + ' covers the nil T2 return to '
   'CRA. Provincial registry filings are filed separately and are not covered, '
   'including the Ontario annual return through the Ontario Business Registry '
   'and the British Columbia annual report through BC Registries and Online '

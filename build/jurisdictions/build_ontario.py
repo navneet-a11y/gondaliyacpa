@@ -50,7 +50,7 @@ QA = [
   'received is not nil. Other cases that are not nil include a corporation that '
   'is not a Canadian-controlled private corporation, an amalgamation, or a '
   'corporation already dissolved or struck. We route you to our sister office '
-  'at gondaliyacpa.ca at $350.00 plus HST per tax year before you pay. If we '
+  'at gondaliyacpa.ca at $350.00 plus HST per year before you pay. If we '
   'find it after you pay, we refund you in full.'),
 ]
 

@@ -43,7 +43,15 @@
 .cnf-faq details[open] summary::after{transform:rotate(45deg)}
 .cnf-faq .cnf-faq-a{padding:0 28px 24px}
 .cnf-faq .cnf-faq-a p{margin:0;line-height:1.7}
-@media(max-width:900px){.cnf-trust{grid-template-columns:1fr}}</style>
+@media(max-width:900px){.cnf-trust{grid-template-columns:1fr}}
+/* Astra's full-width container mode overrides the wrapper's own
+   max-width, so .cnf-w and .cnf-hero-in lose their centring and run
+   hard against the left edge. Navneet reported it on 2026-11-12; it
+   was fixed by hand on the three hubs live at the time and is carried
+   here so no later hub ships with the bug. */
+.cnf-w{max-width:1000px!important;margin-left:auto!important;margin-right:auto!important;float:none!important}
+.entry-content>.cnf-w,.ast-container>.cnf-w{max-width:1000px!important}
+.cnf-hero-in{max-width:1140px!important;margin-left:auto!important;margin-right:auto!important;float:none!important}</style>
 <div class="cnf-hero"><div class="cnf-hero-in"><h1>Nil T2 Filing in Ontario</h1><p class="cnf-hero-sub">$300.00 Plus HST Per Tax Year</p><p class="cnf-hero-lede">We are a registered EFILE electronic filer. Your return is transmitted to the Canada Revenue Agency electronically.</p><p><a class="cnf-hero-btn" href="https://corpnilfilingfor300.ca/form/">Start Nil T2 Filing NOW</a></p></div></div>
 <div class="cnf-w">
 <nav class="cnf-crumb" aria-label="Breadcrumb"><a href="https://corpnilfilingfor300.ca/">Nil T2 filing in Canada</a> &rsaquo; <span aria-current="page">Nil T2 filing in Ontario</span></nav>
@@ -80,7 +88,7 @@
 <details open><summary><h3>Is the Ontario annual return covered by the nil T2 fee?</h3></summary><div class="cnf-faq-a"><p>No. Since October 2021 the Ontario annual return is filed through the Ontario Business Registry. It is not covered by the $300.00 fee, and we tell you if you still owe it.</p></div></details>
 <details open><summary><h3>How much does nil T2 filing cost in Ontario?</h3></summary><div class="cnf-faq-a"><p>$300.00 plus HST per tax year. One price for every year and every province. No hourly billing and no add-on fees. With 13 per cent HST, that is $339.00 in total per tax year.</p></div></details>
 <details open><summary><h3>How is an Ontario nil T2 signed and filed?</h3></summary><div class="cnf-faq-a"><p>You sign Form T183CORP before we transmit. We are a registered EFILE electronic filer. Your return is transmitted to the Canada Revenue Agency electronically. Your CRA confirmation is emailed within 3 business days. Business days are Monday to Friday and exclude Ontario statutory holidays.</p></div></details>
-<details open><summary><h3>What if my Ontario corporation is not nil?</h3></summary><div class="cnf-faq-a"><p>This service is for a corporation with no activity in the tax year. A corporation with investment income, rental income, or dividends paid or received is not nil. Other cases that are not nil include a corporation that is not a Canadian-controlled private corporation, an amalgamation, or a corporation already dissolved or struck. We route you to our sister office at gondaliyacpa.ca at $350.00 plus HST per tax year before you pay. If we find it after you pay, we refund you in full.</p></div></details>
+<details open><summary><h3>What if my Ontario corporation is not nil?</h3></summary><div class="cnf-faq-a"><p>This service is for a corporation with no activity in the tax year. A corporation with investment income, rental income, or dividends paid or received is not nil. Other cases that are not nil include a corporation that is not a Canadian-controlled private corporation, an amalgamation, or a corporation already dissolved or struck. We route you to our sister office at gondaliyacpa.ca at $350.00 plus HST per year before you pay. If we find it after you pay, we refund you in full.</p></div></details>
 </div>
 <p>Start your <a href="https://corpnilfilingfor300.ca/form/">nil T2 filing in Ontario</a>, or go to <a href="https://corpnilfilingfor300.ca/">nil T2 filing in Canada</a>.</p>
 <p><a class="cnf-btn" href="https://corpnilfilingfor300.ca/form/">Start Nil T2 Filing NOW</a></p>
