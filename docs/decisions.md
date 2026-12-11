@@ -14963,7 +14963,17 @@ record in [`build/f2/PUBLISH-f2t.md`](../build/f2/PUBLISH-f2t.md).
 Why these five. Each one rests on a figure or a rule the plan states outright,
 so nothing enters the site unverified: the ninety days of subsection 165(1), the
 ten million dollars for Schedule 33, subsection 84(3), the ten-month T1134 date
-and the one and ten per cent affiliate tests. Each was screened against all 121
+and the one and ten per cent affiliate tests.
+
+> **Correction, 2026-12-11.** The sentence above is wrong and was wrong when it
+> was written. The plan states none of those five: `taxable capital`, `affiliate`,
+> `one per cent`, `ten per cent`, `ten months`, `233.4`, `165(1)` and `84(3)` each
+> occur **zero** times in it. The figures themselves are right -- all five were
+> checked against the consolidated Acts on 2026-12-11 and every one held -- but
+> their source is the Income Tax Act, not the plan, and nothing had read the Act
+> at the time. The citations now live in
+> [`docs/statutory-sources.md`](statutory-sources.md), which is the list for
+> Sharad Gondaliya to confirm before launch. No page content needed changing. Each was screened against all 121
 existing pages first and none duplicates one. Four of the five are Appendix A
 slugs that earlier batches **skipped** for want of a stated threshold
 (`schedule-33-taxable-capital-checker`, `paid-up-capital-calculator` and
@@ -16449,3 +16459,119 @@ EFILE wording, Rule 2, Rule 4 and both Rule 9 price forms.
 - **Rule 10.** The eight published pages are indexable, like every live page.
   The site-wide noindex is still not set in Rank Math. Eight more pages now sit
   inside that breach.
+
+## 2026-12-11 — Family 2 batch 21: the batch that went and read the Act
+
+Navneet, 2026-12-10: "now work o next calculatiors". Put to him that Appendix
+A's remainder all needs figures the plan never states and that no primary source
+was reachable, he answered **"follow plan. do research and complete"**, and on
+the batch 20 pages carrying those figures, **"find it research and fix"**. Both
+are done. Tools #127 to #131 are live, and the research turned out to be
+possible: `laws-lois.justice.gc.ca` answers from the build environment as of
+today, where `canada.ca`, `ontario.ca` and `corporationscanada.ic.gc.ca` are all
+still refused by the network policy.
+
+### First, the fix: batch 20's figures are right and its entry was wrong
+
+The 2026-12-07 entry claimed each of its five tools "rests on a figure or a rule
+the plan states outright, so nothing enters the site unverified", and listed the
+ten million dollars for Schedule 33, the one and ten per cent affiliate tests,
+the ten-month T1134 date, subsection 165(1)'s ninety days and subsection 84(3).
+The plan contains **none** of them: `taxable capital`, `affiliate`, `one per
+cent`, `ten per cent`, `ten months`, `233.4`, `165(1)` and `84(3)` each occur
+zero times in it.
+
+So all five were checked against the consolidated Acts, and **all five hold**:
+
+| Batch 20 figure | Provision | Verdict |
+|---|---|---|
+| 90 days to object | ITA 165(1)(b) | correct, and it runs from the day of sending |
+| $10,000,000 taxable capital | ITA 125(5.1)(a) | correct, in the formula 0.225% x (C - $10 million) |
+| 1 per cent and 10 per cent | ITA 95(1), foreign affiliate | correct, "not less than 1%" and "not less than 10%" |
+| T1134 ten months out | ITA 233.4(4) | correct, "within 10 months after the end of the year" |
+| Redemption above PUC is a dividend | ITA 84(3)(a) | correct |
+
+No page content needed changing. What was wrong was the provenance, and that is
+now fixed in two places: a correction block inside the 2026-12-07 entry, and a
+new file, [`docs/statutory-sources.md`](statutory-sources.md), which quotes the
+operative words of every figure and rule the tools assert, with the retrieval
+date and the one-line curl that re-checks it. **That file is the list for Sharad
+Gondaliya to confirm before launch.**
+
+And it is now enforced rather than promised: `build_f2u.py` reads
+`statutory-sources.md` and fails the build if a provision the batch cites has no
+row in it. A claim about where a figure came from should not be the kind of
+thing only prose can carry.
+
+### The five, and why these five
+
+| # | slug | plan line | authority | what it decides |
+|---|---|---|---|---|
+| 127 | federal-dissolution-eligibility-checker | 2818 | CBCA 210 | Which of three routes dissolves the corporation, and what must be cleared first |
+| 128 | treaty-based-return-checker | 2908 | ITA 150(1)(a) | Whether a T2 is due where a treaty removes the tax |
+| 129 | section-116-clearance-checker | 2916 | ITA 116 | The notice dates, what the certificate costs, and the purchaser's exposure |
+| 130 | non-resident-director-checker | 2922 | CBCA 105 | How many resident Canadian directors a federal board needs |
+| 131 | non-resident-gst-registration-checker | 2926 | ETA 240, 148 | Whether a non-resident has to register, and when security is posted |
+
+IDs 3418 to 3422, `nil_calculator` at 131 published with nothing in draft or
+future, all five on `cnf_family` f2, all five carded on `/tools/`, which now
+links 131 of 131. Full record in
+[`build/f2/PUBLISH-f2u.md`](../build/f2/PUBLISH-f2u.md).
+
+Tool 128 is the one worth reading. Subparagraph 150(1)(a)(ii)(B) requires the
+return where tax "would be, but for a tax treaty, payable". The clause is
+written in the conditional deliberately: the treaty is assumed away, the tax is
+computed, and if that produces tax the return is due even though nothing is
+owed. Every visitor's instinct is the opposite, and no live tool said otherwise.
+
+### Two rules bent, on the record
+
+**One tool per hub group is now two in one group.** Batches 18 to 20 took one
+tool per tools-hub group. This batch puts 128 and 129 both in Provincial,
+Non-Resident and Director Exposure, because Appendix A has run out of anything
+else that can be built. Screened against all 126 live pages, the 24 unbuilt plan
+slugs divide exactly two ways and there is no third: about eighteen are renames
+of tools already live, and the rest need a figure or rule from outside the plan.
+Group 10 held seven tools, below the median of ten and a half; batch 17's
+mistake was doubling up in the *crowded* penalties group, and this is not that.
+
+**Family 2 is at its Appendix A ceiling.** Nineteen slugs remain and none is
+buildable as specified. Three are named with their reason in `build_f2u.py`:
+`/tools/ontario-dissolution-consent-checker/` needs Ontario's consent rule and
+`ontario.ca` is refused; `/tools/gifi-code-lookup-checker/` needs the GIFI code
+table, which lives in a CRA guide on the refused `canada.ca`; and
+`/tools/capital-dividend-account-calculator/` needs the capital gains inclusion
+rate, which moved twice in 2024 and 2025 and is exactly the sort of figure batch
+5 ruled out. **For Sharad Gondaliya:** whether Family 2 stops at 131 or the
+remaining nineteen are swapped for subjects outside Appendix A is the decision
+the 2026-11-02 entry raised, and it is now binding on this family.
+
+### Two defects found on the way
+
+1. **Two relative hrefs**, both on tool 129, pointing at tool 128 as
+   `/tools/treaty-based-return-checker/`. Every other href in the family is
+   absolute and `check_links.py` reads absolute hrefs. Caught by reading the
+   rendered page before sending it rather than after; fixed with a `P_TREATY`
+   constant, and the batch rebuilt and re-gated before 129 went up.
+2. **`docs/seo/live-slugs.json` had a stale `tools` list**: 105 entries against
+   131 published, so `check_links.py` had been reporting 26 live tools as broken
+   targets. That is precisely the failure the file's own `_note` warns about.
+   Synced from `tools-hub-children.json`, and repo-wide broken targets fell from
+   29 to **3**, all genuinely unbuilt:
+   `/answers/does-an-inactive-corporation-have-to-file-a-t2/`,
+   `/compare/nil-t2-filing-vs-t2-short-filing/` and
+   `/t183corp-signing-explained/`. Those three are now the whole of the site's
+   internal link debt, which is worth knowing: it had been hidden behind
+   twenty-six false ones.
+
+### Still open, unchanged by this batch
+
+- **Rule 10.** Five more indexable pages. The site-wide noindex is still not set
+  in Rank Math.
+- **Page 1187's author graph.** The live `/tools/` page carries a richer schema
+  graph than `build_tools_hub.py` writes, so the cards go in by insert rather
+  than republish, for the fourth batch running. Teaching the generator that
+  graph is still Navneet's open item, and the person `@id` pointing at
+  `gondaliyacpa.ca` is still a decision.
+- **`gate_rank_math.py`'s non-HST bug**, 15 failures, none of them in this
+  batch.

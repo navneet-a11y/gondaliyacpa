@@ -1,0 +1,453 @@
+<!-- wp:html -->
+<style>
+.ei-wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.ei-btn-blue{background:rgba(32,135,201,1);color:#fff !important;padding:13px 26px;border-radius:6px;font-weight:700;font-size:0.95em;text-transform:uppercase;text-decoration:none !important;display:inline-block;line-height:1.4;text-align:center;min-width:120px}
+.ei-section{padding:26px 20px}
+.ei-section-alt{background:#f7f9fc;padding:26px 20px}
+.ei-art .ei-h2{font-weight:800;color:#1a2340;margin:0 0 10px;font-size:1.45em;line-height:1.3}
+.ei-art > *:last-child{margin-bottom:0}
+.ei-art p{color:#4a5568;line-height:1.8}
+.ei-art a{color:rgba(32,135,201,1)}
+.ei-art ul{color:#4a5568;line-height:1.8}
+.ei-info{background:#f0f7fd;border-left:4px solid rgba(32,135,201,1);border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-info p{margin:0;color:#1a2340;line-height:1.7}
+.ei-warn{background:#fffbf0;border-left:4px solid #f6ad1a;border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-warn p{margin:0;color:#7c5800;line-height:1.7}
+.ei-danger{background:#fff5f5;border-left:4px solid #e53e3e;border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-danger p{margin:0;color:#742a2a;line-height:1.7}
+.ei-hero{background:linear-gradient(135deg,#0f1624 0%,#1a2340 55%,#1e3a6e 100%);padding:40px 20px}
+.ei-hero-inner{max-width:860px;margin:0 auto;text-align:center}
+.ei-hero-eyebrow{display:inline-block;background:rgba(32,135,201,0.15);border:1px solid rgba(32,135,201,0.4);border-radius:50px;padding:5px 16px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:rgba(32,135,201,1);margin-bottom:16px;font-size:.8em}
+.ei-hero h1{color:#fff;font-weight:800;line-height:1.2;margin:0 0 14px;font-size:2.1em}
+.ei-hero h1 span{color:#f6ad1a}
+.ei-hero-sub{color:rgba(255,255,255,0.78);max-width:720px;margin:0 auto 10px;line-height:1.75}
+.ei-hero-by{color:rgba(255,255,255,0.6);max-width:720px;margin:0 auto 22px;line-height:1.6;font-size:.86em}
+.ei-hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.ei-tbl{width:100%;border-collapse:collapse;margin:18px 0;border:1px solid #d1d5db}
+.ei-tbl th{background:#1a2340;color:#fff;font-weight:700;padding:12px 14px;text-align:left;border:1px solid #374151}
+.ei-tbl td{padding:10px 14px;border:1px solid #d1d5db;color:#2d3748;line-height:1.5}
+.ei-tbl tr:nth-child(even){background:#f7f9fc}
+.ei-tbl tr:hover{background:#edf2f7}
+.ei-updated{color:#718096;font-size:.9em;margin:0 0 18px}
+.ei-toc{background:linear-gradient(180deg,#ffffff,#f7f9fc);border:1px solid #e2e8f0;border-radius:12px;padding:18px 22px;margin:0 0 10px;box-shadow:0 1px 2px rgba(26,35,64,.05)}
+.ei-toc h2{font-size:.76em;font-weight:800;color:#8795ab;margin:0 0 10px;text-transform:uppercase;letter-spacing:1.3px}
+.ei-toc ol{margin:0;padding:0;list-style:none;counter-reset:toc;columns:2;column-gap:30px}
+.ei-toc li{break-inside:avoid;counter-increment:toc;margin:0}
+.ei-toc a{display:flex;gap:10px;align-items:baseline;padding:6px 9px;border-radius:6px;color:#1a2340;text-decoration:none;line-height:1.45}
+.ei-toc a::before{content:counter(toc);color:rgba(32,135,201,1);font-weight:800;font-size:.82em;min-width:15px;flex-shrink:0}
+.ei-toc a:hover{background:#eaf3fb;color:rgba(32,135,201,1);text-decoration:none}
+.ei-cta-inline{background:#1a2340;border-radius:10px;padding:24px 28px;margin:28px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.ei-cta-inline h3{color:#fff;margin:0 0 4px;font-weight:700}
+.ei-cta-inline p{color:rgba(255,255,255,0.65);margin:0}
+.ei-cta-inline a,.ei-cta-inline a:visited,.ei-cta-inline a:hover,.ei-cta-bottom a,.ei-cta-bottom a:visited,.ei-cta-bottom a:hover,.ei-hero-btns a,.ei-hero-btns a:visited,.ei-hero-btns a:hover{color:#fff !important;text-decoration:none !important}
+.ei-faq{max-width:900px;margin:16px auto 0}
+.ei-faq details{border:1px solid #e2e8f0;border-radius:8px;margin-bottom:9px;background:#fff}
+.ei-faq summary{padding:14px 18px;font-weight:600;color:#1a2340;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;line-height:1.5}
+.ei-faq summary::-webkit-details-marker{display:none}
+.ei-faq summary::after{content:'+';color:rgba(32,135,201,1);font-weight:400;font-size:1.4em;line-height:1;flex-shrink:0;transition:transform .15s ease}
+.ei-faq details[open] summary{color:rgba(32,135,201,1)}
+.ei-faq details[open] summary::after{transform:rotate(45deg)}
+.ei-faq .ei-faq-a{padding:0 18px 15px}
+.ei-faq .ei-faq-a p{margin:0;color:#4a5568;line-height:1.75}
+.ei-art h3{font-weight:700;color:#1a2340;margin:26px 0 8px;font-size:1.15em}
+.ei-qlist{max-width:900px;margin:12px auto 0;padding:0;list-style:none}
+.ei-qlist li{border:1px solid #e2e8f0;border-radius:8px;margin-bottom:10px;background:#fff}
+.ei-qlist a{display:block;padding:16px 20px;font-weight:600;color:#1a2340 !important;text-decoration:none !important}
+.ei-qlist a:hover{background:#f7f9fc;color:rgba(32,135,201,1) !important}
+.ei-cta-bottom{background:linear-gradient(135deg,#0f1624,#1a2340);padding:40px 20px;text-align:center}
+.ei-cta-bottom h2{color:#fff;font-weight:800;margin:0 0 10px;font-size:1.5em}
+.ei-cta-bottom p{color:rgba(255,255,255,0.72);max-width:600px;margin:0 auto 22px;line-height:1.75}
+.entry-header{display:none!important}
+.ast-article-single,.ast-article-single .entry-content{margin-top:0;padding-top:0}
+@media(max-width:900px){.ei-cta-inline{flex-direction:column;text-align:center}.ei-hero h1{font-size:1.6em}.ei-art .ei-h2{font-size:1.3em}.ei-toc ol{columns:1}}
+
+/* Narrower than the guides' 1100px, at Navneet's request. 1000px is the
+   measure the Family 4 service pages already use, so this is a house value
+   rather than a new one. The hero band stays full-bleed: it is .ei-hero that
+   spans, and .ei-hero-inner caps its text at 860px, so neither is touched.
+
+   A service page has exactly one band that spans the viewport, the hero. The
+   guides alternate white and grey .ei-section bands, which span whatever the
+   window is and make the body read full width even with the text capped at
+   1000px. Dropping the grey leaves one continuous column, which is what a
+   service page looks like. The hero still spans. */
+.ei-wrap{max-width:1000px}
+.ei-section-alt{background:none}
+/* The FAQ and Read Next lists come from the guides capped at 900px and
+   centred with auto margins. In the guides' 1100px column that reads as a
+   deliberate inset; in this 1000px one it just leaves them narrower than,
+   and off-axis from, their own H2 and the body copy above. Run them the
+   full measure of the column instead. */
+.ei-faq,.ei-qlist{max-width:none;margin-left:0;margin-right:0}
+/* 1000px, the same measure as .cnf-w on the Family 4 service pages, which
+   Navneet confirmed read correctly.
+
+   !important, which is not decoration here. Measured against a service
+   page screenshot at the same window, the tool body was rendering around
+   1250px: wider than the 1100px base AND wider than the 1000px override,
+   so neither .ei-wrap rule was binding. Two successive specificity levels
+   (0,1,0 then 0,2,0) changed nothing on the front end. Whatever sets the
+   width wins on specificity or carries !important itself, so this does
+   too. The margins are forced with it so the column still centres if the
+   same rule also set a margin.
+
+   The hero is not in the selector and does not move. */
+.ei-wrap.ei-art,.ei-cta-bottom .ei-wrap{max-width:1000px!important;margin-left:auto!important;margin-right:auto!important}
+/* Dark navy calculator panel, after the gondaliyacpa.ca sample Navneet sent.
+
+   The panel is the only thing on the page that asks for input, and as a white
+   card on a white body it read as more body copy. Navy separates the thing you
+   do from the thing you read, which is the whole point of the sample's design.
+
+   Every selector below carries one class more than the base rule it replaces,
+   because the base rules sit earlier in this same stylesheet and some of them
+   (.ei-yn label) are already two-class. The result box is deliberately left
+   light: on navy it reads as the answer card, and its green and red variants
+   still carry the eligible / not eligible meaning. */
+.ei-art .ei-tool{background:#1a2340;border:0;border-radius:14px;
+  padding:28px 30px;box-shadow:0 10px 30px rgba(15,22,36,.18)}
+.ei-art .ei-tool legend{color:#f6ad1a;font-size:1.15em;padding:0 0 14px}
+.ei-art .ei-f label{color:rgba(255,255,255,.82)}
+.ei-art .ei-f input[type=date]{background:rgba(255,255,255,.09);
+  border:1.5px solid rgba(255,255,255,.28);color:#fff;font-weight:700;
+  color-scheme:dark;padding:11px 13px}
+.ei-art .ei-f input[type=date]:focus{border-color:rgba(32,135,201,1);
+  background:rgba(32,135,201,.2);outline:none}
+/* No filter here. color-scheme:dark above already makes Chrome draw the
+   picker glyph light; inverting it on top turned it black again, which is
+   what Navneet's screenshot showed. Opacity only. */
+.ei-art .ei-f input[type=date]::-webkit-calendar-picker-indicator{
+  opacity:.9;cursor:pointer}
+.ei-art .ei-yn{border:1.5px solid rgba(255,255,255,.28)}
+.ei-art .ei-yn label{background:transparent;color:rgba(255,255,255,.75)}
+/* #1a7ab5, not the #2087c9 the base rule uses. White on #2087c9 is 3.91:1,
+   under the 4.5 that bold text at this size needs, and it was already that
+   way on the white card. #1a7ab5 is 4.67:1 and is not a new colour, it is
+   the hover shade .ei-btn-blue already uses. */
+.ei-art .ei-yn input:checked+span{background:#1a7ab5;color:#fff}
+.ei-art .ei-yn label:focus-within span{outline:2px solid #fff;outline-offset:-2px}
+.ei-art .ei-tool .ei-err{color:#ffb4ab}
+.ei-art .ei-tool .ei-out{box-shadow:0 2px 10px rgba(15,22,36,.22)}
+
+/* Hero tags, summary stats and the two-column compare, all after the
+   gondaliyacpa.ca sample. */
+.ei-hero-tags{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;
+  margin:0 0 16px}
+.ei-hero-tag{background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.18);border-radius:50px;padding:5px 14px;
+  color:rgba(255,255,255,.78);font-size:.85em;line-height:1.5}
+/* Stat cards sit inside .ei-out, which stays light, so these are white cards
+   on a pale result box rather than on the navy panel. */
+.ei-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+  margin:0 0 14px}
+.ei-stat{background:#fff;border:1px solid #e2e8f0;border-radius:10px;
+  padding:13px 15px}
+.ei-stat-l{display:block;color:#718096;font-size:.8em;margin:0 0 5px;
+  line-height:1.4}
+.ei-stat-v{display:block;font-weight:800;color:#1a2340;font-size:1.12em;
+  line-height:1.3}
+.ei-cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.ei-cmp-col{border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;
+  background:#fff}
+.ei-cmp-col.a{border-top:3px solid rgba(32,135,201,1)}
+.ei-cmp-col.b{border-top:3px solid #f6ad1a}
+.ei-cmp-hdr{padding:14px 18px;font-weight:800;color:#1a2340}
+.ei-cmp-col.a .ei-cmp-hdr{background:rgba(32,135,201,.07)}
+.ei-cmp-col.b .ei-cmp-hdr{background:rgba(246,173,26,.07)}
+.ei-cmp-row{padding:11px 18px;border-top:1px solid #f0f0f0}
+.ei-cmp-l{display:block;color:#718096;font-size:.84em;margin:0 0 2px}
+.ei-cmp-v{display:block;color:#1a2340;line-height:1.55}
+@media(max-width:700px){.ei-stats{grid-template-columns:1fr}
+  .ei-cmp{grid-template-columns:1fr}}
+.ei-tool{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(26,35,64,.05)}
+.ei-tool legend{font-weight:800;color:#1a2340;font-size:1.05em;padding:0 0 6px}
+.ei-tool fieldset{border:0;margin:0;padding:0}
+.ei-f{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.ei-f label{font-weight:600;color:#1a2340;flex:1 1 320px;line-height:1.5}
+.ei-f input[type=date]{font:inherit;padding:9px 11px;border:1px solid #cbd5e0;border-radius:7px;color:#1a2340;background:#fff}
+.ei-yn{display:inline-flex;border:1px solid #cbd5e0;border-radius:7px;overflow:hidden;flex:0 0 auto}
+.ei-yn label{flex:0 0 auto;margin:0;padding:8px 16px;cursor:pointer;font-weight:700;color:#4a5568;background:#fff;line-height:1.2}
+.ei-yn input{position:absolute;opacity:0;width:0;height:0}
+.ei-yn input:checked+span{background:rgba(32,135,201,1);color:#fff}
+.ei-yn span{display:block;padding:8px 16px;margin:-8px -16px}
+.ei-yn label:focus-within span{outline:2px solid #1a2340;outline-offset:-2px}
+.ei-out{margin:16px 0 0;padding:16px 18px;border-radius:9px;border-left:5px solid #cbd5e0;background:#f7f9fc}
+.ei-out.ok{border-left-color:#2f855a;background:#f0fff4}
+.ei-out.no{border-left-color:#c53030;background:#fff5f5}
+.ei-out h3{margin:0 0 6px;font-size:1.1em;color:#1a2340}
+.ei-out p{margin:0 0 8px;color:#4a5568;line-height:1.7}
+.ei-out ul{margin:6px 0 8px 20px;color:#4a5568;line-height:1.7}
+.ei-out .ei-note{font-size:.88em;color:#718096;margin:10px 0 0}
+.ei-big{font-size:1.5em;font-weight:800;color:rgba(32,135,201,1);display:block;margin:2px 0 6px}
+.ei-tool .ei-err{color:#c53030;font-weight:600;margin:6px 0 0}
+</style>
+<div class="ei-hero"><div class="ei-hero-inner"><span class="ei-hero-eyebrow">GST/HST</span><h1>Non-Resident GST <span>Registration Checker</span></h1><p class="ei-hero-sub">Whether a non-resident corporation has to register for GST/HST, and when security has to be posted.</p><div class="ei-hero-tags"><span class="ei-hero-tag">Business in Canada decides it</span><span class="ei-hero-tag">Thirty thousand, worldwide</span><span class="ei-hero-tag">Security without an establishment</span><span class="ei-hero-tag">Separate from the T2</span></div><p class="ei-hero-by">Written and reviewed by Sharad Gondaliya, CPA (Ontario), CPA Ontario Membership 61040184.</p><div class="ei-hero-btns"><a class="ei-btn-blue" href="https://corpnilfilingfor300.ca/form/">Start Nil T2 Filing NOW</a></div></div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<p class="ei-updated">Last reviewed: December 11, 2026</p>
+<div class="ei-tool">
+<fieldset><legend>The corporation and its supplies</legend>
+<div class="ei-f"><label id="lnres">Is the corporation a non-resident of Canada?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lnres"><label><input type="radio" name="nres" value="y"><span>Yes</span></label><label><input type="radio" name="nres" value="n"><span>No</span></label></span></div>
+<div class="ei-f"><label id="lcob">Does it carry on any business in Canada?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lcob"><label><input type="radio" name="cob" value="y"><span>Yes</span></label><label><input type="radio" name="cob" value="n"><span>No</span></label></span></div>
+<div class="ei-f"><label id="lsupply">Does it make taxable supplies in Canada in the course of a commercial activity?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lsupply"><label><input type="radio" name="supply" value="y"><span>Yes</span></label><label><input type="radio" name="supply" value="n"><span>No</span></label></span></div>
+<div class="ei-f"><label for="rev">Worldwide taxable supplies over the last four calendar quarters, in dollars</label><input type="number" id="rev" min="0" max="999999999" step="1" placeholder="0" inputmode="numeric"></div>
+<div class="ei-f"><label id="lpe">Does it have a permanent establishment in Canada?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lpe"><label><input type="radio" name="pe" value="y"><span>Yes</span></label><label><input type="radio" name="pe" value="n"><span>No</span></label></span></div>
+</fieldset>
+<div class="ei-out" id="out" role="status" aria-live="polite"><p>Answer the four questions and enter the figure above.</p></div>
+</div>
+<div class="ei-info"><p>Gondaliya CPA Professional Corporation is a registered EFILE electronic filer. Returns are prepared and transmitted in Canada. Credentials are never shared and never used offshore.</p></div>
+</div></div>
+<div class="ei-section-alt" id="what-starts-it"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Registration Starts With a Supply, Not With a Presence</h2>
+<p>The requirement is narrower than it is usually read. Every person who makes a taxable supply in Canada in the course of a commercial activity engaged in by the person in Canada is required to be registered. Both halves matter: a taxable supply made in Canada, and a commercial activity carried on in Canada. A corporation that makes no supplies is not in the subsection at all, and nothing about owning something here puts it there.</p>
+<table class="ei-tbl"><thead><tr><th scope="col">The corporation</th><th scope="col">Where that leaves it</th><th scope="col">Authority</th></tr></thead><tbody>
+<tr><td>No taxable supply made in Canada in a commercial activity</td><td>Outside subsection 240(1) altogether</td><td>Subsection 240(1)</td></tr>
+<tr><td>A non-resident carrying on no business in Canada</td><td>Excepted from registering</td><td>Paragraph 240(1)(c)</td></tr>
+<tr><td>A small supplier</td><td>Excepted from registering</td><td>Paragraph 240(1)(a)</td></tr>
+<tr><td>Taxable supplies in Canada above the threshold</td><td>Required to be registered</td><td>Subsection 240(1)</td></tr>
+</tbody></table>
+<p>The third paragraph of the exceptions is the decisive one for a non-resident. A non-resident person who does not carry on any business in Canada is excepted outright, whatever the figures are. So the enquiry collapses into one question, and it is the question the <a href="https://corpnilfilingfor300.ca/tools/carrying-on-business-in-canada-checker/">carrying on business in Canada checker</a> exists for.</p>
+</div></div>
+<div class="ei-section" id="the-threshold-and-the-security"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">A Worldwide Threshold, and Security</h2>
+<p>The small supplier exception is measured in a way that catches people out. The threshold is $30,000 of consideration for taxable supplies over the four calendar quarters immediately preceding, and those supplies are counted whether they were made inside or outside Canada. It is a worldwide figure tested over a rolling four quarters, not Canadian revenue in a fiscal year. A public service body gets $50,000 instead.</p>
+<p>Where registration is required and the corporation is a non-resident without a permanent establishment in Canada, a further requirement arrives: it shall give and then maintain security that it will pay or remit everything payable, in an amount and a form satisfactory to the Minister. The Act sets no figure, so no figure is stated here. A permanent establishment in Canada takes the corporation out of that requirement, and whether it has one is the <a href="https://corpnilfilingfor300.ca/tools/permanent-establishment-checker/">permanent establishment checker</a>.</p>
+<p>Registration once made brings returns with it on a frequency the <a href="https://corpnilfilingfor300.ca/tools/gst-hst-filing-frequency-calculator/">GST/HST filing frequency calculator</a> works out, and a period with nothing in it still produces a return, which is the <a href="https://corpnilfilingfor300.ca/tools/gst-hst-nil-filing-checker/">GST/HST nil filing checker</a>. Closing the account rather than filing forever is the <a href="https://corpnilfilingfor300.ca/tools/gst-hst-account-closure-checker/">GST/HST account closure checker</a>.</p>
+</div></div>
+<div class="ei-section-alt" id="separate-from-the-return"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">The GST Account and the T2 Are Not Linked</h2>
+<p>These are two systems that share a business number and almost nothing else. A corporation can sit entirely outside the GST system &mdash; no supplies, no registration, no account &mdash; and still owe a corporate income tax return for every tax year until it is dissolved. The T2 obligation does not run on supplies, on registration or on revenue, and the <a href="https://corpnilfilingfor300.ca/tools/t2-filing-requirement-checker/">T2 filing requirement checker</a> runs the test it does turn on.</p>
+<p>The reverse trips people up more often. Closing a GST account is sometimes taken as closing the corporation&rsquo;s obligations, and it closes one account. The <a href="https://corpnilfilingfor300.ca/tools/gst-hst-registration-requirement-checker/">GST/HST registration requirement checker</a> runs the ordinary resident threshold, the <a href="https://corpnilfilingfor300.ca/tools/payroll-account-closure-checker/">payroll account closure checker</a> covers the other account a dormant corporation often still holds, and the <a href="https://corpnilfilingfor300.ca/guides/cra-accounts-on-a-dormant-corporation/">guide to CRA accounts on a dormant corporation</a> puts the set of them in order.</p>
+<p><a href="https://corpnilfilingfor300.ca/pricing/nil-t2-filing-cost/">Nil T2 filing at $300.00 plus applicable sales tax per tax year</a> covers the federal corporate income tax return for one quiet tax year. GST/HST returns, registration and any security the Minister requires are separate filings and sit outside that fee.</p>
+<p>Carrying on business in Canada is what decides registration, and a corporation can be outside the GST system entirely while still owing a T2 every year.</p>
+</div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Frequently Asked Questions</h2>
+<div class="ei-faq">
+<details><summary>Does a non-resident corporation have to register for GST/HST?</summary><div class="ei-faq-a"><p>Only where it makes a taxable supply in Canada in the course of a commercial activity carried on in Canada. A non-resident carrying on no business in Canada is excepted outright.</p></div></details>
+<details><summary>Which paragraph gives that exception?</summary><div class="ei-faq-a"><p>Paragraph 240(1)(c). It excepts a non-resident person who does not carry on any business in Canada, whatever the amounts involved.</p></div></details>
+<details><summary>What is the small supplier threshold?</summary><div class="ei-faq-a"><p>$30,000 of consideration for taxable supplies over the four calendar quarters immediately preceding. A public service body gets $50,000.</p></div></details>
+<details><summary>Is the threshold measured on Canadian sales only?</summary><div class="ei-faq-a"><p>No. It counts taxable supplies made inside or outside Canada, so it is a worldwide figure. That is the part most often got wrong.</p></div></details>
+<details><summary>Is it measured over a fiscal year?</summary><div class="ei-faq-a"><p>No. It runs over the four calendar quarters immediately preceding the quarter in question, so it moves every three months.</p></div></details>
+<details><summary>When does a non-resident have to post security?</summary><div class="ei-faq-a"><p>Where it is not resident in Canada, has no permanent establishment in Canada, and applies or is required to be registered. It has to give and then maintain that security.</p></div></details>
+<details><summary>How much security is required?</summary><div class="ei-faq-a"><p>An amount and a form satisfactory to the Minister. The Act states no figure, so neither does this tool.</p></div></details>
+<details><summary>Does a permanent establishment in Canada avoid the security?</summary><div class="ei-faq-a"><p>Yes. The requirement applies to a non-resident registrant without a permanent establishment in Canada.</p></div></details>
+<details><summary>Does being outside GST mean no T2 is due?</summary><div class="ei-faq-a"><p>No. The corporate income tax return does not run on supplies or registration. A corporation resident in Canada files every year until it is dissolved.</p></div></details>
+<details><summary>Does the nil T2 fee cover GST/HST returns?</summary><div class="ei-faq-a"><p>No. The fee covers the corporate income tax return for a tax year. GST/HST registration and returns are separate filings outside it.</p></div></details>
+</div>
+</div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Read Next</h2>
+<ul class="ei-qlist">
+<li><a href="https://corpnilfilingfor300.ca/tools/gst-hst-registration-requirement-checker/">GST/HST registration requirement checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/carrying-on-business-in-canada-checker/">Carrying on business in Canada checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/permanent-establishment-checker/">Permanent establishment checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/gst-hst-nil-filing-checker/">GST/HST nil filing checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/gst-hst-account-closure-checker/">GST/HST account closure checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/payroll-account-closure-checker/">Payroll account closure checker</a></li>
+</ul>
+</div></div>
+<div class="ei-cta-bottom"><div class="ei-wrap"><h2>Nil T2 Filing, $300.00 plus applicable sales tax per tax year</h2><p>Type your corporation name, pick your unfiled years, pay, and sign Form T183CORP on a secure screen. Your CRA confirmation is emailed within 3 business days.</p><a class="ei-btn-blue" href="https://corpnilfilingfor300.ca/form/">Start Nil T2 Filing NOW</a></div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://corpnilfilingfor300.ca/tools/non-resident-gst-registration-checker/#webpage", "url": "https://corpnilfilingfor300.ca/tools/non-resident-gst-registration-checker/", "name": "Non-Resident GST Registration Checker | Business in Canada", "description": "Whether a non-resident corporation has to register for GST/HST, and when security has to be posted.", "inLanguage": "en-CA", "dateModified": "2026-12-11", "author": {"@type": "Person", "name": "Sharad Gondaliya", "honorificSuffix": "CPA", "url": "https://corpnilfilingfor300.ca/sharad-gondaliya-cpa/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nil T2 filing in Canada", "item": "https://corpnilfilingfor300.ca/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://corpnilfilingfor300.ca/tools/"}, {"@type": "ListItem", "position": 3, "name": "Non-Resident GST Registration Checker", "item": "https://corpnilfilingfor300.ca/tools/non-resident-gst-registration-checker/"}]}]}</script>
+<script>
+(function(){
+var PRICE_JS="$300.00 plus applicable sales tax per tax year";
+var DISC_JS="This tool gives general information and is not a filed return.";
+var NOTNILJS="A holding corporation with investment income, a rental corporation and a corporation that paid or received a dividend are not nil. Those are handled by Gondaliya CPA Professional Corporation at gondaliyacpa.ca at $350.00 plus applicable sales tax per year.";var QUALJS="A true nil return carries no percentage late-filing penalty, because that penalty is a percentage of tax owing and the corporation owes $0.00. The unfiled year still stays open forever, invites a demand to file and an arbitrary assessment, blocks a clearance certificate and dissolution, and costs a non-resident-owned corporation $25.00 per day up to $2,500.00.";
+
+var MON=['January','February','March','April','May','June','July','August',
+         'September','October','November','December'];
+var DAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function u(y,m,d){return new Date(Date.UTC(y,m,d));}
+function lastDay(y,m){return new Date(Date.UTC(y,m+1,0)).getUTCDate();}
+function fmt(dt){return MON[dt.getUTCMonth()]+' '+dt.getUTCDate()+', '+dt.getUTCFullYear();}
+function nthMon(y,m,n){var d=u(y,m,1);return u(y,m,1+((1-d.getUTCDay()+7)%7)+7*(n-1));}
+function monOnOrBefore(y,m,day){var d=u(y,m,day);return u(y,m,day-((d.getUTCDay()+6)%7));}
+function easter(y){
+  var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,
+      f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,
+      i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,
+      m=Math.floor((a+11*h+22*l)/451),
+      mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;
+  return u(y,mo-1,da);
+}
+function holidays(y){
+  var e=easter(y),gf=new Date(e.getTime()-2*86400000);
+  return [u(y,0,1),nthMon(y,1,3),gf,monOnOrBefore(y,4,24),u(y,6,1),
+          nthMon(y,8,1),nthMon(y,9,2),u(y,11,25),u(y,11,26)];
+}
+var HCACHE={};
+function isHoliday(dt){
+  var y=dt.getUTCFullYear();
+  if(!HCACHE[y]){HCACHE[y]={};holidays(y).forEach(function(h){HCACHE[y][h.getTime()]=1;});}
+  return !!HCACHE[y][dt.getTime()];
+}
+function isBusiness(dt){
+  var w=dt.getUTCDay();
+  return w!==0&&w!==6&&!isHoliday(dt);
+}
+function nextBusiness(dt){
+  var d=new Date(dt.getTime());
+  while(!isBusiness(d)){d=new Date(d.getTime()+86400000);}
+  return d;
+}
+function businessBetween(from,to){
+  var n=0,d=new Date(from.getTime()+86400000),lim=to.getTime();
+  while(!(d.getTime() > lim)){if(isBusiness(d)){n++;}d=new Date(d.getTime()+86400000);}
+  return n;
+}
+function today(){var n=new Date();return u(n.getFullYear(),n.getMonth(),n.getDate());}
+function dueDate(ye){
+  var y=ye.getUTCFullYear(),m=ye.getUTCMonth(),d=ye.getUTCDate();
+  var endOfMonth=(d===lastDay(y,m));
+  var tm=m+6,ty=y+Math.floor(tm/12);tm=((tm%12)+12)%12;
+  if(endOfMonth){return u(ty,tm+1,0);}
+  return u(ty,tm,Math.min(d,lastDay(ty,tm)));
+}
+function addYear(dt,k){
+  var y=dt.getUTCFullYear(),m=dt.getUTCMonth(),d=dt.getUTCDate();
+  if(d===lastDay(y,m)){return u(y+k,m+1,0);}
+  return u(y+k,m,Math.min(d,lastDay(y+k,m)));
+}
+function addMonths(dt,n){
+  var y=dt.getUTCFullYear(),m=dt.getUTCMonth(),d=dt.getUTCDate();
+  var endOfMonth=(d===lastDay(y,m));
+  var tm=m+n,ty=y+Math.floor(tm/12);tm=((tm%12)+12)%12;
+  if(endOfMonth){return u(ty,tm+1,0);}
+  return u(ty,tm,Math.min(d,lastDay(ty,tm)));
+}
+function parse(id){var v=document.getElementById(id).value;
+  if(!v){return null;}var p=v.split('-');var d=u(+p[0],+p[1]-1,+p[2]);
+  return isNaN(d.getTime())?undefined:d;}
+function spanDays(a,b){
+  return Math.round((b.getTime()-a.getTime())/86400000)+1;
+}
+function filingDate(ye){return nextBusiness(dueDate(ye));}
+function dayAfter(dt){return new Date(dt.getTime()+86400000);}
+function dayBefore(dt){return new Date(dt.getTime()-86400000);}
+function plural(n,w){return n+' '+w+(n===1?'':'s');}
+function pick(n){var e=document.querySelector('input[name="'+n+'"]:checked');
+  return e?e.value:null;}
+function money(c){var s=(c/100).toFixed(2),p=s.split('.');
+  return '$'+p[0].replace(/\B(?=(\d{3})+(?!\d))/g,',')+'.'+p[1];}
+
+var SMALL=30000;
+var out=document.getElementById('out');
+function regTable(mark){
+  var ROWS=[
+   ['nosupply','No taxable supply made in Canada in a commercial activity',
+    'Outside subsection 240(1) altogether','Subsection 240(1)'],
+   ['nrnobus','A non-resident carrying on no business in Canada',
+    'Excepted from registering','Paragraph 240(1)(c)'],
+   ['small','A small supplier','Excepted from registering',
+    'Paragraph 240(1)(a)'],
+   ['must','Taxable supplies in Canada above the threshold',
+    'Required to be registered','Subsection 240(1)']];
+  var h='<table class="ei-tbl"><thead><tr>'
+   +'<th scope="col">The corporation</th><th scope="col">Where that leaves it</th>'
+   +'<th scope="col">Authority</th><th scope="col">Yours</th>'
+   +'</tr></thead><tbody>';
+  for(var i=0;i!==ROWS.length;i++){
+    h+='<tr><td>'+ROWS[i][1]+'</td><td>'+ROWS[i][2]+'</td><td>'+ROWS[i][3]
+     +'</td><td>'+(ROWS[i][0]===mark?'Yes':'')+'</td></tr>';
+  }
+  return h+'</tbody></table>';
+}
+function show(){
+  var nr=pick('nres'),cb=pick('cob'),su=pick('supply'),pe=pick('pe'),
+      rawV=document.getElementById('rev').value.trim(),wait=0;
+  if(nr===null){wait++;}
+  if(cb===null){wait++;}
+  if(su===null){wait++;}
+  if(pe===null){wait++;}
+  if(rawV===''){wait++;}
+  if(wait > 0){
+    out.innerHTML='<p>'+wait+' of the five answers '
+     +(wait===1?'is':'are')+' still to come.</p>';return;
+  }
+  var rev=parseFloat(rawV);
+  if(isNaN(rev)||0 > rev){
+    out.innerHTML='<p>Enter the worldwide taxable supplies as a figure of '
+     +'zero or more.</p>';return;
+  }
+  var band,h;
+  if(su==='n'){band='nosupply';}
+  else if(nr==='y'&&cb==='n'){band='nrnobus';}
+  else if(rev > SMALL){band='must';}
+  else{band='small';}
+  if(band==='nosupply'){
+    h='<h3>Subsection 240(1) is not engaged</h3>';
+    h+='<p>Registration follows from making a taxable supply in Canada in the '
+     +'course of a commercial activity carried on in Canada. On the answers '
+     +'given there is no such supply, so the requirement does not arise and '
+     +'the exceptions do not need to be reached. A corporation that holds '
+     +'something and sells nothing is in this position.</p>';
+  }else if(band==='nrnobus'){
+    h='<h3>Excepted: a non-resident carrying on no business in Canada</h3>';
+    h+='<p>Paragraph 240(1)(c) takes a non-resident person who does not carry '
+     +'on any business in Canada out of the requirement outright. The figure '
+     +'entered does not matter to this result and neither does the '
+     +'threshold: the exception is about the absence of business in Canada '
+     +'rather than about size.</p>';
+    h+='<p>Whether the corporation carries on business in Canada is therefore '
+     +'the whole question, and it is a question with its own answer rather '
+     +'than an obvious one. Holding a bank account, owning an asset and '
+     +'staying registered are not the same as carrying on business.</p>';
+  }else if(band==='small'){
+    h='<h3>Excepted as a small supplier</h3>';
+    h+='<p>Worldwide taxable supplies of '+money(Math.round(rev*100))+' over '
+     +'the four preceding calendar quarters do not exceed '+money(SMALL*100)
+     +', so paragraph 240(1)(a) applies and registration is not required. '
+     +'Note what is being measured: the threshold counts taxable supplies '
+     +'made inside or outside Canada, so it is a worldwide figure rather than '
+     +'a Canadian one, and it is tested over four quarters rather than over a '
+     +'fiscal year.</p>';
+    h+='<p>A public service body has a higher figure of '+money(50000*100)
+     +'. Most corporations this site serves are nowhere near either, because '
+     +'a dormant corporation makes no supplies at all.</p>';
+  }else{
+    h='<h3>Required to be registered</h3>';
+    h+='<p>There are taxable supplies in Canada in the course of a commercial '
+     +'activity, and worldwide taxable supplies of '
+     +money(Math.round(rev*100))+' over the four preceding calendar quarters '
+     +'exceed '+money(SMALL*100)+'. No exception in subsection 240(1) '
+     +'applies, so registration is required rather than optional.</p>';
+    if(nr==='y'&&pe==='n'){
+      h+='<h3>And security has to be posted</h3>';
+      h+='<p>Subsection 240(6) applies to a person who is not resident in '
+       +'Canada, does not have a permanent establishment in Canada, and '
+       +'applies or is required to be registered. Such a person shall give '
+       +'and then maintain security that they will pay or remit everything '
+       +'payable, in an amount and a form satisfactory to the Minister. The '
+       +'Act fixes no figure for it, so this tool states none: the amount is '
+       +'the Minister&rsquo;s to set. Failing to give or maintain it has '
+       +'consequences of its own under subsection 240(7).</p>';
+    }else if(nr==='y'){
+      h+='<p>A permanent establishment in Canada keeps the corporation out of '
+       +'the security requirement in subsection 240(6), which applies to a '
+       +'non-resident registrant without one.</p>';
+    }
+  }
+  h+=regTable(band);
+  h+='<p>None of this decides the corporate income tax return, and the two '
+   +'are often assumed to move together. A corporation can be outside the GST '
+   +'system entirely &mdash; no supplies, no registration, no account &mdash; '
+   +'and still owe a T2 for every tax year until it is dissolved. A quiet '
+   +'year is filed at '+PRICE_JS+'.</p>';
+  if(band==='must'){
+    h+='<p>Going the other way, a registered account brings its own returns '
+     +'on its own frequency, and those are due even for a period with nothing '
+     +'in it. A nil GST/HST return is still a return.</p>';
+  }
+  h+='<p>'+NOTNILJS+'</p>';
+  h+='<p class="ei-note">'+DISC_JS+'</p>';
+  out.innerHTML=h;
+}
+
+Array.prototype.forEach.call(
+  document.querySelectorAll('input[name="nres"],input[name="cob"],input[name="supply"],#rev,input[name="pe"]'),
+  function(el){el.addEventListener('change',show);el.addEventListener('input',show);});
+show();
+
+})();
+</script>
+<!-- /wp:html -->

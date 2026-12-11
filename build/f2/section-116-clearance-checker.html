@@ -1,0 +1,456 @@
+<!-- wp:html -->
+<style>
+.ei-wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.ei-btn-blue{background:rgba(32,135,201,1);color:#fff !important;padding:13px 26px;border-radius:6px;font-weight:700;font-size:0.95em;text-transform:uppercase;text-decoration:none !important;display:inline-block;line-height:1.4;text-align:center;min-width:120px}
+.ei-section{padding:26px 20px}
+.ei-section-alt{background:#f7f9fc;padding:26px 20px}
+.ei-art .ei-h2{font-weight:800;color:#1a2340;margin:0 0 10px;font-size:1.45em;line-height:1.3}
+.ei-art > *:last-child{margin-bottom:0}
+.ei-art p{color:#4a5568;line-height:1.8}
+.ei-art a{color:rgba(32,135,201,1)}
+.ei-art ul{color:#4a5568;line-height:1.8}
+.ei-info{background:#f0f7fd;border-left:4px solid rgba(32,135,201,1);border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-info p{margin:0;color:#1a2340;line-height:1.7}
+.ei-warn{background:#fffbf0;border-left:4px solid #f6ad1a;border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-warn p{margin:0;color:#7c5800;line-height:1.7}
+.ei-danger{background:#fff5f5;border-left:4px solid #e53e3e;border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-danger p{margin:0;color:#742a2a;line-height:1.7}
+.ei-hero{background:linear-gradient(135deg,#0f1624 0%,#1a2340 55%,#1e3a6e 100%);padding:40px 20px}
+.ei-hero-inner{max-width:860px;margin:0 auto;text-align:center}
+.ei-hero-eyebrow{display:inline-block;background:rgba(32,135,201,0.15);border:1px solid rgba(32,135,201,0.4);border-radius:50px;padding:5px 16px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:rgba(32,135,201,1);margin-bottom:16px;font-size:.8em}
+.ei-hero h1{color:#fff;font-weight:800;line-height:1.2;margin:0 0 14px;font-size:2.1em}
+.ei-hero h1 span{color:#f6ad1a}
+.ei-hero-sub{color:rgba(255,255,255,0.78);max-width:720px;margin:0 auto 10px;line-height:1.75}
+.ei-hero-by{color:rgba(255,255,255,0.6);max-width:720px;margin:0 auto 22px;line-height:1.6;font-size:.86em}
+.ei-hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.ei-tbl{width:100%;border-collapse:collapse;margin:18px 0;border:1px solid #d1d5db}
+.ei-tbl th{background:#1a2340;color:#fff;font-weight:700;padding:12px 14px;text-align:left;border:1px solid #374151}
+.ei-tbl td{padding:10px 14px;border:1px solid #d1d5db;color:#2d3748;line-height:1.5}
+.ei-tbl tr:nth-child(even){background:#f7f9fc}
+.ei-tbl tr:hover{background:#edf2f7}
+.ei-updated{color:#718096;font-size:.9em;margin:0 0 18px}
+.ei-toc{background:linear-gradient(180deg,#ffffff,#f7f9fc);border:1px solid #e2e8f0;border-radius:12px;padding:18px 22px;margin:0 0 10px;box-shadow:0 1px 2px rgba(26,35,64,.05)}
+.ei-toc h2{font-size:.76em;font-weight:800;color:#8795ab;margin:0 0 10px;text-transform:uppercase;letter-spacing:1.3px}
+.ei-toc ol{margin:0;padding:0;list-style:none;counter-reset:toc;columns:2;column-gap:30px}
+.ei-toc li{break-inside:avoid;counter-increment:toc;margin:0}
+.ei-toc a{display:flex;gap:10px;align-items:baseline;padding:6px 9px;border-radius:6px;color:#1a2340;text-decoration:none;line-height:1.45}
+.ei-toc a::before{content:counter(toc);color:rgba(32,135,201,1);font-weight:800;font-size:.82em;min-width:15px;flex-shrink:0}
+.ei-toc a:hover{background:#eaf3fb;color:rgba(32,135,201,1);text-decoration:none}
+.ei-cta-inline{background:#1a2340;border-radius:10px;padding:24px 28px;margin:28px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.ei-cta-inline h3{color:#fff;margin:0 0 4px;font-weight:700}
+.ei-cta-inline p{color:rgba(255,255,255,0.65);margin:0}
+.ei-cta-inline a,.ei-cta-inline a:visited,.ei-cta-inline a:hover,.ei-cta-bottom a,.ei-cta-bottom a:visited,.ei-cta-bottom a:hover,.ei-hero-btns a,.ei-hero-btns a:visited,.ei-hero-btns a:hover{color:#fff !important;text-decoration:none !important}
+.ei-faq{max-width:900px;margin:16px auto 0}
+.ei-faq details{border:1px solid #e2e8f0;border-radius:8px;margin-bottom:9px;background:#fff}
+.ei-faq summary{padding:14px 18px;font-weight:600;color:#1a2340;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;line-height:1.5}
+.ei-faq summary::-webkit-details-marker{display:none}
+.ei-faq summary::after{content:'+';color:rgba(32,135,201,1);font-weight:400;font-size:1.4em;line-height:1;flex-shrink:0;transition:transform .15s ease}
+.ei-faq details[open] summary{color:rgba(32,135,201,1)}
+.ei-faq details[open] summary::after{transform:rotate(45deg)}
+.ei-faq .ei-faq-a{padding:0 18px 15px}
+.ei-faq .ei-faq-a p{margin:0;color:#4a5568;line-height:1.75}
+.ei-art h3{font-weight:700;color:#1a2340;margin:26px 0 8px;font-size:1.15em}
+.ei-qlist{max-width:900px;margin:12px auto 0;padding:0;list-style:none}
+.ei-qlist li{border:1px solid #e2e8f0;border-radius:8px;margin-bottom:10px;background:#fff}
+.ei-qlist a{display:block;padding:16px 20px;font-weight:600;color:#1a2340 !important;text-decoration:none !important}
+.ei-qlist a:hover{background:#f7f9fc;color:rgba(32,135,201,1) !important}
+.ei-cta-bottom{background:linear-gradient(135deg,#0f1624,#1a2340);padding:40px 20px;text-align:center}
+.ei-cta-bottom h2{color:#fff;font-weight:800;margin:0 0 10px;font-size:1.5em}
+.ei-cta-bottom p{color:rgba(255,255,255,0.72);max-width:600px;margin:0 auto 22px;line-height:1.75}
+.entry-header{display:none!important}
+.ast-article-single,.ast-article-single .entry-content{margin-top:0;padding-top:0}
+@media(max-width:900px){.ei-cta-inline{flex-direction:column;text-align:center}.ei-hero h1{font-size:1.6em}.ei-art .ei-h2{font-size:1.3em}.ei-toc ol{columns:1}}
+
+/* Narrower than the guides' 1100px, at Navneet's request. 1000px is the
+   measure the Family 4 service pages already use, so this is a house value
+   rather than a new one. The hero band stays full-bleed: it is .ei-hero that
+   spans, and .ei-hero-inner caps its text at 860px, so neither is touched.
+
+   A service page has exactly one band that spans the viewport, the hero. The
+   guides alternate white and grey .ei-section bands, which span whatever the
+   window is and make the body read full width even with the text capped at
+   1000px. Dropping the grey leaves one continuous column, which is what a
+   service page looks like. The hero still spans. */
+.ei-wrap{max-width:1000px}
+.ei-section-alt{background:none}
+/* The FAQ and Read Next lists come from the guides capped at 900px and
+   centred with auto margins. In the guides' 1100px column that reads as a
+   deliberate inset; in this 1000px one it just leaves them narrower than,
+   and off-axis from, their own H2 and the body copy above. Run them the
+   full measure of the column instead. */
+.ei-faq,.ei-qlist{max-width:none;margin-left:0;margin-right:0}
+/* 1000px, the same measure as .cnf-w on the Family 4 service pages, which
+   Navneet confirmed read correctly.
+
+   !important, which is not decoration here. Measured against a service
+   page screenshot at the same window, the tool body was rendering around
+   1250px: wider than the 1100px base AND wider than the 1000px override,
+   so neither .ei-wrap rule was binding. Two successive specificity levels
+   (0,1,0 then 0,2,0) changed nothing on the front end. Whatever sets the
+   width wins on specificity or carries !important itself, so this does
+   too. The margins are forced with it so the column still centres if the
+   same rule also set a margin.
+
+   The hero is not in the selector and does not move. */
+.ei-wrap.ei-art,.ei-cta-bottom .ei-wrap{max-width:1000px!important;margin-left:auto!important;margin-right:auto!important}
+/* Dark navy calculator panel, after the gondaliyacpa.ca sample Navneet sent.
+
+   The panel is the only thing on the page that asks for input, and as a white
+   card on a white body it read as more body copy. Navy separates the thing you
+   do from the thing you read, which is the whole point of the sample's design.
+
+   Every selector below carries one class more than the base rule it replaces,
+   because the base rules sit earlier in this same stylesheet and some of them
+   (.ei-yn label) are already two-class. The result box is deliberately left
+   light: on navy it reads as the answer card, and its green and red variants
+   still carry the eligible / not eligible meaning. */
+.ei-art .ei-tool{background:#1a2340;border:0;border-radius:14px;
+  padding:28px 30px;box-shadow:0 10px 30px rgba(15,22,36,.18)}
+.ei-art .ei-tool legend{color:#f6ad1a;font-size:1.15em;padding:0 0 14px}
+.ei-art .ei-f label{color:rgba(255,255,255,.82)}
+.ei-art .ei-f input[type=date]{background:rgba(255,255,255,.09);
+  border:1.5px solid rgba(255,255,255,.28);color:#fff;font-weight:700;
+  color-scheme:dark;padding:11px 13px}
+.ei-art .ei-f input[type=date]:focus{border-color:rgba(32,135,201,1);
+  background:rgba(32,135,201,.2);outline:none}
+/* No filter here. color-scheme:dark above already makes Chrome draw the
+   picker glyph light; inverting it on top turned it black again, which is
+   what Navneet's screenshot showed. Opacity only. */
+.ei-art .ei-f input[type=date]::-webkit-calendar-picker-indicator{
+  opacity:.9;cursor:pointer}
+.ei-art .ei-yn{border:1.5px solid rgba(255,255,255,.28)}
+.ei-art .ei-yn label{background:transparent;color:rgba(255,255,255,.75)}
+/* #1a7ab5, not the #2087c9 the base rule uses. White on #2087c9 is 3.91:1,
+   under the 4.5 that bold text at this size needs, and it was already that
+   way on the white card. #1a7ab5 is 4.67:1 and is not a new colour, it is
+   the hover shade .ei-btn-blue already uses. */
+.ei-art .ei-yn input:checked+span{background:#1a7ab5;color:#fff}
+.ei-art .ei-yn label:focus-within span{outline:2px solid #fff;outline-offset:-2px}
+.ei-art .ei-tool .ei-err{color:#ffb4ab}
+.ei-art .ei-tool .ei-out{box-shadow:0 2px 10px rgba(15,22,36,.22)}
+
+/* Hero tags, summary stats and the two-column compare, all after the
+   gondaliyacpa.ca sample. */
+.ei-hero-tags{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;
+  margin:0 0 16px}
+.ei-hero-tag{background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.18);border-radius:50px;padding:5px 14px;
+  color:rgba(255,255,255,.78);font-size:.85em;line-height:1.5}
+/* Stat cards sit inside .ei-out, which stays light, so these are white cards
+   on a pale result box rather than on the navy panel. */
+.ei-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+  margin:0 0 14px}
+.ei-stat{background:#fff;border:1px solid #e2e8f0;border-radius:10px;
+  padding:13px 15px}
+.ei-stat-l{display:block;color:#718096;font-size:.8em;margin:0 0 5px;
+  line-height:1.4}
+.ei-stat-v{display:block;font-weight:800;color:#1a2340;font-size:1.12em;
+  line-height:1.3}
+.ei-cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.ei-cmp-col{border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;
+  background:#fff}
+.ei-cmp-col.a{border-top:3px solid rgba(32,135,201,1)}
+.ei-cmp-col.b{border-top:3px solid #f6ad1a}
+.ei-cmp-hdr{padding:14px 18px;font-weight:800;color:#1a2340}
+.ei-cmp-col.a .ei-cmp-hdr{background:rgba(32,135,201,.07)}
+.ei-cmp-col.b .ei-cmp-hdr{background:rgba(246,173,26,.07)}
+.ei-cmp-row{padding:11px 18px;border-top:1px solid #f0f0f0}
+.ei-cmp-l{display:block;color:#718096;font-size:.84em;margin:0 0 2px}
+.ei-cmp-v{display:block;color:#1a2340;line-height:1.55}
+@media(max-width:700px){.ei-stats{grid-template-columns:1fr}
+  .ei-cmp{grid-template-columns:1fr}}
+.ei-tool{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(26,35,64,.05)}
+.ei-tool legend{font-weight:800;color:#1a2340;font-size:1.05em;padding:0 0 6px}
+.ei-tool fieldset{border:0;margin:0;padding:0}
+.ei-f{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.ei-f label{font-weight:600;color:#1a2340;flex:1 1 320px;line-height:1.5}
+.ei-f input[type=date]{font:inherit;padding:9px 11px;border:1px solid #cbd5e0;border-radius:7px;color:#1a2340;background:#fff}
+.ei-yn{display:inline-flex;border:1px solid #cbd5e0;border-radius:7px;overflow:hidden;flex:0 0 auto}
+.ei-yn label{flex:0 0 auto;margin:0;padding:8px 16px;cursor:pointer;font-weight:700;color:#4a5568;background:#fff;line-height:1.2}
+.ei-yn input{position:absolute;opacity:0;width:0;height:0}
+.ei-yn input:checked+span{background:rgba(32,135,201,1);color:#fff}
+.ei-yn span{display:block;padding:8px 16px;margin:-8px -16px}
+.ei-yn label:focus-within span{outline:2px solid #1a2340;outline-offset:-2px}
+.ei-out{margin:16px 0 0;padding:16px 18px;border-radius:9px;border-left:5px solid #cbd5e0;background:#f7f9fc}
+.ei-out.ok{border-left-color:#2f855a;background:#f0fff4}
+.ei-out.no{border-left-color:#c53030;background:#fff5f5}
+.ei-out h3{margin:0 0 6px;font-size:1.1em;color:#1a2340}
+.ei-out p{margin:0 0 8px;color:#4a5568;line-height:1.7}
+.ei-out ul{margin:6px 0 8px 20px;color:#4a5568;line-height:1.7}
+.ei-out .ei-note{font-size:.88em;color:#718096;margin:10px 0 0}
+.ei-big{font-size:1.5em;font-weight:800;color:rgba(32,135,201,1);display:block;margin:2px 0 6px}
+.ei-tool .ei-err{color:#c53030;font-weight:600;margin:6px 0 0}
+</style>
+<div class="ei-hero"><div class="ei-hero-inner"><span class="ei-hero-eyebrow">Non-Resident</span><h1>Section 116 <span>Clearance Checker</span></h1><p class="ei-hero-sub">The section 116 notice dates, the amount that buys the certificate, and what the purchaser owes without one.</p><div class="ei-hero-tags"><span class="ei-hero-tag">Ten days to notify</span><span class="ei-hero-tag">Twenty-five per cent of the gain</span><span class="ei-hero-tag">The purchaser is liable</span><span class="ei-hero-tag">Not the same as a 159(2) clearance</span></div><p class="ei-hero-by">Written and reviewed by Sharad Gondaliya, CPA (Ontario), CPA Ontario Membership 61040184.</p><div class="ei-hero-btns"><a class="ei-btn-blue" href="https://corpnilfilingfor300.ca/form/">Start Nil T2 Filing NOW</a></div></div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<p class="ei-updated">Last reviewed: December 11, 2026</p>
+<div class="ei-tool">
+<fieldset><legend>The disposition</legend>
+<div class="ei-f"><label for="disp">Date of the disposition</label><input type="date" id="disp"></div>
+<div class="ei-f"><label for="proceeds">Proceeds of disposition, in dollars</label><input type="number" id="proceeds" min="0" max="999999999" step="1" placeholder="250000" inputmode="numeric"></div>
+<div class="ei-f"><label for="acb">Adjusted cost base immediately before, in dollars</label><input type="number" id="acb" min="0" max="999999999" step="1" placeholder="100000" inputmode="numeric"></div>
+<div class="ei-f"><label id="lnotice">Was a notice sent under subsection 116(1) before closing?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lnotice"><label><input type="radio" name="notice" value="y"><span>Yes</span></label><label><input type="radio" name="notice" value="n"><span>No</span></label></span></div>
+<div class="ei-f"><label id="lcert">Has a certificate under subsection 116(4) been issued?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lcert"><label><input type="radio" name="cert" value="y"><span>Yes</span></label><label><input type="radio" name="cert" value="n"><span>No</span></label></span></div>
+</fieldset>
+<div class="ei-out" id="out" role="status" aria-live="polite"><p>Enter the date, the two amounts and the two answers above.</p></div>
+</div>
+<div class="ei-info"><p>Gondaliya CPA Professional Corporation is a registered EFILE electronic filer. Returns are prepared and transmitted in Canada. Credentials are never shared and never used offshore.</p></div>
+</div></div>
+<div class="ei-section-alt" id="two-notices"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">One Notice Is Optional and One Is Not</h2>
+<p>Section 116 runs on two notices that are easy to mistake for each other. The first, under subsection 116(1), may be sent before the disposition: the vendor names the proposed purchaser, describes the property, estimates the proceeds and states the adjusted cost base. It is permissive, and the certificate it produces fixes a limit in advance so the parties know at closing what is held back.</p>
+<table class="ei-tbl"><thead><tr><th scope="col">Step</th><th scope="col">Authority</th><th scope="col">What it requires</th></tr></thead><tbody>
+<tr><td>The vendor may notify before closing</td><td>Subsection 116(1)</td><td>Optional</td></tr>
+<tr><td>The vendor must notify after disposing</td><td>Subsection 116(3)</td><td>Within 10 days, by registered mail</td></tr>
+<tr><td>The certificate follows payment or security</td><td>Subsections 116(2) and (4)</td><td>25 per cent of the gain, or security the Minister accepts</td></tr>
+<tr><td>Without a certificate the purchaser is liable</td><td>Subsection 116(5)</td><td>Remits within 30 days after the end of the month of acquisition</td></tr>
+</tbody></table>
+<p>The second notice is mandatory. A non-resident who disposes of taxable Canadian property shall send notice by registered mail not later than ten days after the disposition. Ten days is short, it is counted plainly rather than in business days, and it starts at the disposition rather than at closing paperwork catching up.</p>
+</div></div>
+<div class="ei-section" id="the-money"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">What the Certificate Costs, and Who Is Really Exposed</h2>
+<p>The certificate is issued once the vendor has paid twenty-five per cent of the amount by which the proceeds exceed the adjusted cost base, or has given the Minister acceptable security. The percentage applies to the gain rather than to the price, and the payment is on account of tax rather than the tax itself: what is actually owed is worked out on the return, and the amount paid is credited against it.</p>
+<p>The party with the real problem is the buyer. Where no certificate has been issued, subsection 116(5) makes the purchaser liable for the tax and requires remittance within thirty days after the end of the month in which the property was acquired. The purchaser is entitled to recover it from the vendor, and a vendor who has taken the sale proceeds out of the country is not an easy person to recover from.</p>
+<p>Two things take the purchaser out of it. One is a certificate under subsection 116(4). The other is reasonable inquiry: the subsection does not apply where, after reasonable inquiry, the purchaser had no reason to believe the vendor was not resident in Canada. That is a test about what was asked before closing, which is why the question gets asked at all.</p>
+</div></div>
+<div class="ei-section-alt" id="not-the-other-clearance"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Not the Clearance Certificate on a Wind-Up</h2>
+<p>Two different certificates on this site both get called clearance and they have nothing in common beyond the word. Section 116 is about a non-resident disposing of taxable Canadian property, it is triggered by a sale, and it protects the purchaser. The certificate under subsection 159(2) is about a representative distributing the property of a corporation, it is triggered by a wind-up, and it protects the person distributing. The <a href="https://corpnilfilingfor300.ca/tools/clearance-certificate-requirement-checker/">clearance certificate requirement checker</a> covers that one, and the <a href="https://corpnilfilingfor300.ca/tools/dissolution-readiness-checker/">dissolution readiness checker</a> covers the sequence it belongs to.</p>
+<p>A disposition of taxable Canadian property is also one of the four things that bring a corporate return from a non-resident corporation, which the <a href="https://corpnilfilingfor300.ca/tools/treaty-based-return-checker/">treaty-based return checker</a> works through, with the <a href="https://corpnilfilingfor300.ca/tools/non-resident-corporation-filing-checker/">non-resident corporation filing checker</a> on ownership and place of incorporation. Whether the corporation is carrying on business here is the <a href="https://corpnilfilingfor300.ca/tools/carrying-on-business-in-canada-checker/">carrying on business in Canada checker</a>, and the <a href="https://corpnilfilingfor300.ca/guides/non-resident-owned-corporation-nil-filing/">guide to non-resident-owned corporation nil filing</a> sets out what else follows.</p>
+<p><a href="https://corpnilfilingfor300.ca/pricing/nil-t2-filing-cost/">Nil T2 filing at $300.00 plus applicable sales tax per tax year</a> covers a quiet tax year. A year with a disposition of taxable Canadian property in it is not a quiet year, and the section 116 notices are separate filings on their own dates regardless.</p>
+<p>The person most exposed by a missing certificate is the buyer, who is liable for the tax and has to go looking for it from a vendor who has already left.</p>
+</div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Frequently Asked Questions</h2>
+<div class="ei-faq">
+<details><summary>How long does a non-resident have to notify after a sale?</summary><div class="ei-faq-a"><p>Not later than ten days after the disposition, by registered mail, under subsection 116(3). The ten days are counted plainly, not in business days.</p></div></details>
+<details><summary>Is the notice before closing required?</summary><div class="ei-faq-a"><p>No. Subsection 116(1) says the vendor may send it at any time before the disposition. It is optional, and it is the better route because the certificate limit is fixed before money changes hands.</p></div></details>
+<details><summary>What does the certificate cost?</summary><div class="ei-faq-a"><p>Twenty-five per cent of the amount by which the proceeds exceed the adjusted cost base, paid to the Receiver General, or security the Minister finds acceptable.</p></div></details>
+<details><summary>Is that twenty-five per cent the tax?</summary><div class="ei-faq-a"><p>No. It is an amount on account. The actual liability is computed on the return and the amount paid is credited against it.</p></div></details>
+<details><summary>What happens if the property sold at or below cost?</summary><div class="ei-faq-a"><p>There is no excess for the percentage to apply to, so nothing is payable for the certificate. The notice under subsection 116(3) is still required.</p></div></details>
+<details><summary>What is the purchaser liable for?</summary><div class="ei-faq-a"><p>Where no certificate has been issued, the purchaser is liable for the tax and remits it within thirty days after the end of the month in which the property was acquired.</p></div></details>
+<details><summary>Can the purchaser get out of that?</summary><div class="ei-faq-a"><p>Yes, two ways. A certificate under subsection 116(4), or reasonable inquiry leaving the purchaser with no reason to believe the vendor was not resident in Canada.</p></div></details>
+<details><summary>Can the purchaser recover it from the vendor?</summary><div class="ei-faq-a"><p>The subsection entitles the purchaser to deduct or withhold it, or otherwise recover it. Whether that works in practice depends on how much of the price is still in reach.</p></div></details>
+<details><summary>Is this the same as the clearance certificate on a dissolution?</summary><div class="ei-faq-a"><p>No. That one is under subsection 159(2), it is about distributing a corporation&rsquo;s property, and it protects the representative distributing it. Different trigger, different party.</p></div></details>
+<details><summary>Does a section 116 certificate replace the T2?</summary><div class="ei-faq-a"><p>No. A disposition of taxable Canadian property is one of the things that requires the return, and the return is due six months after the tax year end whatever the certificate did.</p></div></details>
+</div>
+</div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Read Next</h2>
+<ul class="ei-qlist">
+<li><a href="https://corpnilfilingfor300.ca/tools/clearance-certificate-requirement-checker/">Clearance certificate requirement checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/treaty-based-return-checker/">Treaty-based return checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/non-resident-corporation-filing-checker/">Non-resident corporation filing checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/carrying-on-business-in-canada-checker/">Carrying on business in Canada checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/permanent-establishment-checker/">Permanent establishment checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/dissolution-readiness-checker/">Dissolution readiness checker</a></li>
+</ul>
+</div></div>
+<div class="ei-cta-bottom"><div class="ei-wrap"><h2>Nil T2 Filing, $300.00 plus applicable sales tax per tax year</h2><p>Type your corporation name, pick your unfiled years, pay, and sign Form T183CORP on a secure screen. Your CRA confirmation is emailed within 3 business days.</p><a class="ei-btn-blue" href="https://corpnilfilingfor300.ca/form/">Start Nil T2 Filing NOW</a></div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://corpnilfilingfor300.ca/tools/section-116-clearance-checker/#webpage", "url": "https://corpnilfilingfor300.ca/tools/section-116-clearance-checker/", "name": "Section 116 Clearance Checker | Ten Days and the Certificate", "description": "The section 116 notice dates, the amount that buys the certificate, and what the purchaser owes without one.", "inLanguage": "en-CA", "dateModified": "2026-12-11", "author": {"@type": "Person", "name": "Sharad Gondaliya", "honorificSuffix": "CPA", "url": "https://corpnilfilingfor300.ca/sharad-gondaliya-cpa/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nil T2 filing in Canada", "item": "https://corpnilfilingfor300.ca/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://corpnilfilingfor300.ca/tools/"}, {"@type": "ListItem", "position": 3, "name": "Section 116 Clearance Checker", "item": "https://corpnilfilingfor300.ca/tools/section-116-clearance-checker/"}]}]}</script>
+<script>
+(function(){
+var PRICE_JS="$300.00 plus applicable sales tax per tax year";
+var DISC_JS="This tool gives general information and is not a filed return.";
+var NOTNILJS="A holding corporation with investment income, a rental corporation and a corporation that paid or received a dividend are not nil. Those are handled by Gondaliya CPA Professional Corporation at gondaliyacpa.ca at $350.00 plus applicable sales tax per year.";var QUALJS="A true nil return carries no percentage late-filing penalty, because that penalty is a percentage of tax owing and the corporation owes $0.00. The unfiled year still stays open forever, invites a demand to file and an arbitrary assessment, blocks a clearance certificate and dissolution, and costs a non-resident-owned corporation $25.00 per day up to $2,500.00.";
+
+var MON=['January','February','March','April','May','June','July','August',
+         'September','October','November','December'];
+var DAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function u(y,m,d){return new Date(Date.UTC(y,m,d));}
+function lastDay(y,m){return new Date(Date.UTC(y,m+1,0)).getUTCDate();}
+function fmt(dt){return MON[dt.getUTCMonth()]+' '+dt.getUTCDate()+', '+dt.getUTCFullYear();}
+function nthMon(y,m,n){var d=u(y,m,1);return u(y,m,1+((1-d.getUTCDay()+7)%7)+7*(n-1));}
+function monOnOrBefore(y,m,day){var d=u(y,m,day);return u(y,m,day-((d.getUTCDay()+6)%7));}
+function easter(y){
+  var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,
+      f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,
+      i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,
+      m=Math.floor((a+11*h+22*l)/451),
+      mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;
+  return u(y,mo-1,da);
+}
+function holidays(y){
+  var e=easter(y),gf=new Date(e.getTime()-2*86400000);
+  return [u(y,0,1),nthMon(y,1,3),gf,monOnOrBefore(y,4,24),u(y,6,1),
+          nthMon(y,8,1),nthMon(y,9,2),u(y,11,25),u(y,11,26)];
+}
+var HCACHE={};
+function isHoliday(dt){
+  var y=dt.getUTCFullYear();
+  if(!HCACHE[y]){HCACHE[y]={};holidays(y).forEach(function(h){HCACHE[y][h.getTime()]=1;});}
+  return !!HCACHE[y][dt.getTime()];
+}
+function isBusiness(dt){
+  var w=dt.getUTCDay();
+  return w!==0&&w!==6&&!isHoliday(dt);
+}
+function nextBusiness(dt){
+  var d=new Date(dt.getTime());
+  while(!isBusiness(d)){d=new Date(d.getTime()+86400000);}
+  return d;
+}
+function businessBetween(from,to){
+  var n=0,d=new Date(from.getTime()+86400000),lim=to.getTime();
+  while(!(d.getTime() > lim)){if(isBusiness(d)){n++;}d=new Date(d.getTime()+86400000);}
+  return n;
+}
+function today(){var n=new Date();return u(n.getFullYear(),n.getMonth(),n.getDate());}
+function dueDate(ye){
+  var y=ye.getUTCFullYear(),m=ye.getUTCMonth(),d=ye.getUTCDate();
+  var endOfMonth=(d===lastDay(y,m));
+  var tm=m+6,ty=y+Math.floor(tm/12);tm=((tm%12)+12)%12;
+  if(endOfMonth){return u(ty,tm+1,0);}
+  return u(ty,tm,Math.min(d,lastDay(ty,tm)));
+}
+function addYear(dt,k){
+  var y=dt.getUTCFullYear(),m=dt.getUTCMonth(),d=dt.getUTCDate();
+  if(d===lastDay(y,m)){return u(y+k,m+1,0);}
+  return u(y+k,m,Math.min(d,lastDay(y+k,m)));
+}
+function addMonths(dt,n){
+  var y=dt.getUTCFullYear(),m=dt.getUTCMonth(),d=dt.getUTCDate();
+  var endOfMonth=(d===lastDay(y,m));
+  var tm=m+n,ty=y+Math.floor(tm/12);tm=((tm%12)+12)%12;
+  if(endOfMonth){return u(ty,tm+1,0);}
+  return u(ty,tm,Math.min(d,lastDay(ty,tm)));
+}
+function parse(id){var v=document.getElementById(id).value;
+  if(!v){return null;}var p=v.split('-');var d=u(+p[0],+p[1]-1,+p[2]);
+  return isNaN(d.getTime())?undefined:d;}
+function spanDays(a,b){
+  return Math.round((b.getTime()-a.getTime())/86400000)+1;
+}
+function filingDate(ye){return nextBusiness(dueDate(ye));}
+function dayAfter(dt){return new Date(dt.getTime()+86400000);}
+function dayBefore(dt){return new Date(dt.getTime()-86400000);}
+function plural(n,w){return n+' '+w+(n===1?'':'s');}
+function pick(n){var e=document.querySelector('input[name="'+n+'"]:checked');
+  return e?e.value:null;}
+function money(c){var s=(c/100).toFixed(2),p=s.split('.');
+  return '$'+p[0].replace(/\B(?=(\d{3})+(?!\d))/g,',')+'.'+p[1];}
+
+var RATE=25,NOTIFY=10,REMIT=30;
+var out=document.getElementById('out');
+function stepTable(certIssued){
+  var ROWS=[
+   ['The vendor may notify before closing','Subsection 116(1)','Optional'],
+   ['The vendor must notify after disposing','Subsection 116(3)',
+    'Within 10 days'],
+   ['The certificate follows payment or security','Subsections 116(2) and (4)',
+    '25 per cent of the gain, or security'],
+   ['Without a certificate the purchaser is liable','Subsection 116(5)',
+    certIssued?'Not engaged: a certificate was issued'
+      :'Remits within 30 days after the month end']];
+  var h='<table class="ei-tbl"><thead><tr>'
+   +'<th scope="col">Step</th><th scope="col">Authority</th>'
+   +'<th scope="col">What it requires</th></tr></thead><tbody>';
+  for(var i=0;i!==ROWS.length;i++){
+    h+='<tr><td>'+ROWS[i][0]+'</td><td>'+ROWS[i][1]+'</td><td>'+ROWS[i][2]
+     +'</td></tr>';
+  }
+  return h+'</tbody></table>';
+}
+function show(){
+  var disp=parse('disp'),ce=pick('cert'),no=pick('notice'),
+      rawP=document.getElementById('proceeds').value.trim(),
+      rawA=document.getElementById('acb').value.trim(),wait=0;
+  if(disp===null){wait++;}
+  if(rawP===''){wait++;}
+  if(rawA===''){wait++;}
+  if(ce===null){wait++;}
+  if(no===null){wait++;}
+  if(wait > 0){
+    out.innerHTML='<p>'+wait+' of the five answers '
+     +(wait===1?'is':'are')+' still to come.</p>';return;
+  }
+  if(disp===undefined){
+    out.innerHTML='<p>Enter the date of the disposition as a date.</p>';return;
+  }
+  var pro=parseFloat(rawP),acb=parseFloat(rawA);
+  if(isNaN(pro)||isNaN(acb)||0 > pro||0 > acb){
+    out.innerHTML='<p>Enter the proceeds and the adjusted cost base as '
+     +'figures of zero or more.</p>';return;
+  }
+  var gain=pro-acb;
+  if(0 > gain){gain=0;}
+  var payCents=Math.round(gain*RATE);
+  var notifyBy=new Date(disp.getTime()+NOTIFY*86400000);
+  var eom=u(disp.getUTCFullYear(),disp.getUTCMonth()+1,0);
+  var remitBy=new Date(eom.getTime()+REMIT*86400000);
+  var h='<h3>Notify by '+fmt(notifyBy)+'</h3>';
+  h+='<p>Subsection 116(3) requires the vendor to send the Minister notice of '
+   +'the disposition by registered mail not later than ten days after it. '
+   +'From '+fmt(disp)+' that is '+fmt(notifyBy)+'. The ten days are counted '
+   +'plainly and are not moved for a weekend or a holiday, which is the '
+   +'difference between this deadline and a filing deadline.</p>';
+  if(no==='y'){
+    h+='<p>A notice under subsection 116(1) was sent before closing. That '
+     +'route is optional and it is the better one: it is sent before the '
+     +'disposition, it names the proposed purchaser and the estimated '
+     +'proceeds, and the certificate it produces fixes a certificate limit in '
+     +'advance so the purchaser knows at closing what has to be held back.</p>';
+  }else{
+    h+='<p>No notice was sent before closing. Subsection 116(1) allows one '
+     +'and does not require it, so nothing is wrong, but the certificate now '
+     +'has to be chased after the fact while the purchaser is already exposed '
+     +'under subsection 116(5).</p>';
+  }
+  if(gain > 0){
+    h+='<h3>'+money(payCents)+' buys the certificate</h3>';
+    h+='<p>Proceeds of '+money(Math.round(pro*100))+' against an adjusted '
+     +'cost base of '+money(Math.round(acb*100))+' is a gain of '
+     +money(Math.round(gain*100))+'. Subsections 116(2) and 116(4) issue the '
+     +'certificate once the vendor has paid '+RATE+' per cent of that excess '
+     +'to the Receiver General, which is '+money(payCents)+', or has given '
+     +'the Minister security the Minister finds acceptable. Paying is not the '
+     +'tax: it is an amount on account, and the actual liability is settled '
+     +'on the return.</p>';
+  }else{
+    h+='<h3>Nothing to pay for the certificate</h3>';
+    h+='<p>The adjusted cost base of '+money(Math.round(acb*100))+' is at '
+     +'least the proceeds of '+money(Math.round(pro*100))+', so there is no '
+     +'excess for the '+RATE+' per cent to apply to and the amount on account '
+     +'is $0.00. The notice under subsection 116(3) is still required, and a '
+     +'disposition at or below cost is still a disposition.</p>';
+  }
+  if(ce==='y'){
+    h+='<h3>The purchaser is covered</h3>';
+    h+='<p>A certificate under subsection 116(4) has been issued, which is '
+     +'one of the two things that takes the purchaser out of subsection '
+     +'116(5). No remittance arises from the purchaser and no deadline runs '
+     +'against them.</p>';
+  }else{
+    h+='<h3>The purchaser remits by '+fmt(remitBy)+'</h3>';
+    h+='<p>With no certificate issued, subsection 116(5) makes the purchaser '
+     +'liable for the tax and requires it to be remitted within thirty days '
+     +'after the end of the month in which the property was acquired. For a '
+     +'disposition on '+fmt(disp)+' the month ends '+fmt(eom)+' and the '
+     +'remittance is due '+fmt(remitBy)+'. The purchaser may then recover it '
+     +'from the vendor, which is a good deal easier to write down than to '
+     +'do.</p>';
+    h+='<p>The purchaser&rsquo;s other escape is reasonable inquiry: the '
+     +'subsection does not apply where, after reasonable inquiry, the '
+     +'purchaser had no reason to believe the vendor was not resident in '
+     +'Canada. That is a standard about what was asked at the time, not a '
+     +'presumption, and it is why a purchaser asks.</p>';
+  }
+  h+=stepTable(ce==='y');
+  h+='<p>None of this is the corporate income tax return. A disposition of '
+   +'taxable Canadian property is itself one of the things that requires a T2 '
+   +'from a non-resident corporation, and that return is due six months after '
+   +'the tax year end whatever the section 116 certificate did. The amount '
+   +'paid on account is credited there.</p>';
+  h+='<p>'+NOTNILJS+'</p>';
+  h+='<p class="ei-note">'+DISC_JS+'</p>';
+  out.innerHTML=h;
+}
+
+Array.prototype.forEach.call(
+  document.querySelectorAll('#disp,#proceeds,#acb,input[name="notice"],input[name="cert"]'),
+  function(el){el.addEventListener('change',show);el.addEventListener('input',show);});
+show();
+
+})();
+</script>
+<!-- /wp:html -->

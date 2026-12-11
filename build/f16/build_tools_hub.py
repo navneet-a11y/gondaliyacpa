@@ -433,6 +433,10 @@ GROUPS = [
    'GST/HST Nil Filing Penalty Calculator',
    'Section 280.1 is A plus B times C, and every term is a percentage of '
    'the amount owing. C stops at twelve complete months.'),
+  ('non-resident-gst-registration-checker',
+   'Non-Resident GST Registration Checker',
+   'A non-resident carrying on no business in Canada is excepted outright by '
+   'paragraph 240(1)(c), whatever the figures say.'),
  ]),
 
  ('Annual Returns and the Registry', [
@@ -487,6 +491,9 @@ GROUPS = [
   ('ontario-corporate-key-checker', 'Ontario Corporate Key Checker',
    'The registry takes no direct filing without a company key, and the key '
    'goes to the address on the record. Four positions, four next steps.'),
+  ('non-resident-director-checker', 'Non-Resident Director Checker',
+   'Twenty-five per cent of a federal board must be resident Canadians, and '
+   'at least one where there are fewer than four. None of it reaches the T2.'),
  ]),
 
  ('Winding Up and Dissolution', [
@@ -507,6 +514,10 @@ GROUPS = [
   ('post-dissolution-return-checker', 'Post-Dissolution Return Checker',
    'A dissolved corporation stops having tax years. Which periods are owed '
    'up to the dissolution date, and which never arise.'),
+  ('federal-dissolution-eligibility-checker',
+   'Federal Dissolution Eligibility Checker',
+   'Which of the three routes in section 210 dissolves the corporation, and '
+   'what has to be cleared before the articles go in.'),
  ]),
 
  ('Provincial, Non-Resident and Director Exposure', [
@@ -536,6 +547,12 @@ GROUPS = [
    'T1134 Filing Requirement Checker',
    'One per cent held by the corporation and ten across the related group '
    'make a foreign affiliate. The return is due ten months out.'),
+  ('treaty-based-return-checker', 'Treaty-Based Return Checker',
+   'A treaty can remove the Canadian tax and leave the T2 due. Subparagraph '
+   '150(1)(a)(ii)(B) asks what the tax would have been without it.'),
+  ('section-116-clearance-checker', 'Section 116 Clearance Checker',
+   'Ten days to notify after the disposition, twenty-five per cent of the '
+   'gain for the certificate, and the purchaser liable without one.'),
  ]),
  ('Signing, Transmission and What the Fee Covers', [
   ('t183corp-retention-expiry-calculator', 'T183CORP Retention Calculator',

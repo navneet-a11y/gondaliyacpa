@@ -1,6 +1,6 @@
 {
  "applied": "2026-11-09",
- "coverage": "261 items given meta: 31 pages, 30 questions, 36 service places, 23 deadlines, 20 calculators (tools 1-20), 17 guides (1-17), 1 cost page, the 10 guides 18-27 (IDs 1377-1395), the 3 guides 28-30 (IDs 1464-1468) that complete Family 9, the five Family 2 batches that take the family to eighty: calculators 31-40 (IDs 1413-1434), 41-50 (IDs 1444-1508), 51-60 (IDs 1510-1528), 61-70 (IDs 1562-1577) and 71-80 (IDs 1625-1653), and the two batches past that: calculators 81-85 (IDs 1757, 1761-1764) and 86-90 (IDs 1840-1844), plus calculators 91-95 (IDs 1888, 1898, 1903, 1908 and 1913), which take Family 2 to ninety-five. Counted from the sections in this file on 2026-11-02, when Alberta completed its twelve service places: the figure of 188 it replaced had been written before Alberta opened at all and was never updated. Calculators 21-30 (IDs 1285-1303) carry meta set at publish time by the build/f2 generator and are not repeated here. Added 2026-11-04: the first Family 7 comparison page (ID 1670), with pages 2 to 6 (IDs 1689, 1700, 1705, 1710 and 1715) the same day, taking the ledger to 227 items. Every published item on the site has a Rank Math title and description. Added 2026-11-09: calculators 96-100 (IDs 1975, 1980, 1985, 1990 and 1995), which take Family 2 to one hundred and the ledger to 257 items. Added 2026-11-09, second pass: the last four Family 7 brand pages (IDs 2015, 2021, 2026 and 2031), which take Family 7 to twenty live and the ledger to 261 items. Added 2026-12-10: the eight remaining jurisdiction hubs (IDs 3316, 3329, 3335, 3341, 3350, 3368, 3374 and 3381), so all thirteen jurisdictions are live and recorded, plus Quebec 2290 and Saskatchewan 2474, which were live but had never been written down here. The ledger now holds 412 items across every group, which is more than this note had been tracking: the running count above was last brought up to date on 2026-11-09 and the batches between then and now did not add to it.",
+ "coverage": "261 items given meta: 31 pages, 30 questions, 36 service places, 23 deadlines, 20 calculators (tools 1-20), 17 guides (1-17), 1 cost page, the 10 guides 18-27 (IDs 1377-1395), the 3 guides 28-30 (IDs 1464-1468) that complete Family 9, the five Family 2 batches that take the family to eighty: calculators 31-40 (IDs 1413-1434), 41-50 (IDs 1444-1508), 51-60 (IDs 1510-1528), 61-70 (IDs 1562-1577) and 71-80 (IDs 1625-1653), and the two batches past that: calculators 81-85 (IDs 1757, 1761-1764) and 86-90 (IDs 1840-1844), plus calculators 91-95 (IDs 1888, 1898, 1903, 1908 and 1913), which take Family 2 to ninety-five. Counted from the sections in this file on 2026-11-02, when Alberta completed its twelve service places: the figure of 188 it replaced had been written before Alberta opened at all and was never updated. Calculators 21-30 (IDs 1285-1303) carry meta set at publish time by the build/f2 generator and are not repeated here. Added 2026-11-04: the first Family 7 comparison page (ID 1670), with pages 2 to 6 (IDs 1689, 1700, 1705, 1710 and 1715) the same day, taking the ledger to 227 items. Every published item on the site has a Rank Math title and description. Added 2026-11-09: calculators 96-100 (IDs 1975, 1980, 1985, 1990 and 1995), which take Family 2 to one hundred and the ledger to 257 items. Added 2026-11-09, second pass: the last four Family 7 brand pages (IDs 2015, 2021, 2026 and 2031), which take Family 7 to twenty live and the ledger to 261 items. Added 2026-12-10: the eight remaining jurisdiction hubs (IDs 3316, 3329, 3335, 3341, 3350, 3368, 3374 and 3381), so all thirteen jurisdictions are live and recorded, plus Quebec 2290 and Saskatchewan 2474, which were live but had never been written down here. Added 2026-12-11: Family 2 batch 21 (IDs 3418 to 3422), which takes the family to 131 of the 150 Appendix A slugs. The ledger now holds 417 items across every group, which is more than this note had been tracking: the running count above was last brought up to date on 2026-11-09 and the batches between then and now did not add to it.",
  "nil_calculator_1_to_20": {
   "items": [
    {
@@ -2789,6 +2789,51 @@
     "kw": "t1134 filing requirement",
     "title": "T1134 Filing Requirement Checker",
     "desc": "A foreign affiliate needs one per cent held by the corporation and ten across the related group. Enter the percentages and the year end for the due date."
+   }
+  ]
+ },
+ "nil_calculator_batch21": {
+  "note": "Family 2 batch 21, Appendix A tools #127 to #131 (Navneet, 2026-12-10, \"follow plan. do research and complete\"; published 2026-12-11). IDs 3418 to 3422, all live, cnf_family f2 (term_taxonomy_id 15), nil_calculator at 131 published and nothing in draft or future. This is the batch where the figures were read out of the consolidated Acts rather than recalled: every one is cited in docs/statutory-sources.md, which also corrects the batch 20 entry's false claim that the plan carried its figures. Two tools fall in the non-resident hub group rather than one per group, because Appendix A has run out of anything else buildable: the 24 unbuilt plan slugs are either renames of live tools or need a figure from outside the plan. All five carded on /tools/ in the same pass by inserting rather than republishing, so page 1187 keeps the richer author graph batch 20 found on it; the hub now links 131 of 131. Every page verified live by fetching the URL and byte-diffing the rendered module, hero to closing script tag, against the local build: all five IDENTICAL, no entity substitution, stylesheet present.",
+  "items": [
+   {
+    "id": 3418,
+    "slug": "federal-dissolution-eligibility-checker",
+    "appendix_a_line": 2818,
+    "kw": "federal dissolution eligibility",
+    "title": "Federal Dissolution Eligibility Checker",
+    "desc": "Which of the three Canada Business Corporations Act routes dissolves your corporation, and what has to be cleared before the articles go in."
+   },
+   {
+    "id": 3419,
+    "slug": "treaty-based-return-checker",
+    "appendix_a_line": 2908,
+    "kw": "treaty-based return",
+    "title": "Treaty-Based Return Checker",
+    "desc": "A tax treaty can remove the Canadian tax and leave the T2 due. Check which clause of subsection 150(1) applies and the date it falls on."
+   },
+   {
+    "id": 3420,
+    "slug": "section-116-clearance-checker",
+    "appendix_a_line": 2916,
+    "kw": "section 116 clearance certificate",
+    "title": "Section 116 Clearance Checker",
+    "desc": "A non-resident disposing of taxable Canadian property notifies within ten days. Work out the dates and what the certificate costs."
+   },
+   {
+    "id": 3421,
+    "slug": "non-resident-director-checker",
+    "appendix_a_line": 2922,
+    "kw": "non-resident director",
+    "title": "Non-Resident Director Checker",
+    "desc": "The Canada Business Corporations Act wants a quarter of the board resident Canadian. Check your board against it, and what it means for the T2."
+   },
+   {
+    "id": 3422,
+    "slug": "non-resident-gst-registration-checker",
+    "appendix_a_line": 2926,
+    "kw": "non-resident gst registration",
+    "title": "Non-Resident GST Registration Checker",
+    "desc": "A non-resident carrying on no business in Canada is excepted outright. Check which paragraph of subsection 240(1) applies to your corporation."
    }
   ]
  },

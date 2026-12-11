@@ -1,0 +1,436 @@
+<!-- wp:html -->
+<style>
+.ei-wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.ei-btn-blue{background:rgba(32,135,201,1);color:#fff !important;padding:13px 26px;border-radius:6px;font-weight:700;font-size:0.95em;text-transform:uppercase;text-decoration:none !important;display:inline-block;line-height:1.4;text-align:center;min-width:120px}
+.ei-section{padding:26px 20px}
+.ei-section-alt{background:#f7f9fc;padding:26px 20px}
+.ei-art .ei-h2{font-weight:800;color:#1a2340;margin:0 0 10px;font-size:1.45em;line-height:1.3}
+.ei-art > *:last-child{margin-bottom:0}
+.ei-art p{color:#4a5568;line-height:1.8}
+.ei-art a{color:rgba(32,135,201,1)}
+.ei-art ul{color:#4a5568;line-height:1.8}
+.ei-info{background:#f0f7fd;border-left:4px solid rgba(32,135,201,1);border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-info p{margin:0;color:#1a2340;line-height:1.7}
+.ei-warn{background:#fffbf0;border-left:4px solid #f6ad1a;border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-warn p{margin:0;color:#7c5800;line-height:1.7}
+.ei-danger{background:#fff5f5;border-left:4px solid #e53e3e;border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
+.ei-danger p{margin:0;color:#742a2a;line-height:1.7}
+.ei-hero{background:linear-gradient(135deg,#0f1624 0%,#1a2340 55%,#1e3a6e 100%);padding:40px 20px}
+.ei-hero-inner{max-width:860px;margin:0 auto;text-align:center}
+.ei-hero-eyebrow{display:inline-block;background:rgba(32,135,201,0.15);border:1px solid rgba(32,135,201,0.4);border-radius:50px;padding:5px 16px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:rgba(32,135,201,1);margin-bottom:16px;font-size:.8em}
+.ei-hero h1{color:#fff;font-weight:800;line-height:1.2;margin:0 0 14px;font-size:2.1em}
+.ei-hero h1 span{color:#f6ad1a}
+.ei-hero-sub{color:rgba(255,255,255,0.78);max-width:720px;margin:0 auto 10px;line-height:1.75}
+.ei-hero-by{color:rgba(255,255,255,0.6);max-width:720px;margin:0 auto 22px;line-height:1.6;font-size:.86em}
+.ei-hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.ei-tbl{width:100%;border-collapse:collapse;margin:18px 0;border:1px solid #d1d5db}
+.ei-tbl th{background:#1a2340;color:#fff;font-weight:700;padding:12px 14px;text-align:left;border:1px solid #374151}
+.ei-tbl td{padding:10px 14px;border:1px solid #d1d5db;color:#2d3748;line-height:1.5}
+.ei-tbl tr:nth-child(even){background:#f7f9fc}
+.ei-tbl tr:hover{background:#edf2f7}
+.ei-updated{color:#718096;font-size:.9em;margin:0 0 18px}
+.ei-toc{background:linear-gradient(180deg,#ffffff,#f7f9fc);border:1px solid #e2e8f0;border-radius:12px;padding:18px 22px;margin:0 0 10px;box-shadow:0 1px 2px rgba(26,35,64,.05)}
+.ei-toc h2{font-size:.76em;font-weight:800;color:#8795ab;margin:0 0 10px;text-transform:uppercase;letter-spacing:1.3px}
+.ei-toc ol{margin:0;padding:0;list-style:none;counter-reset:toc;columns:2;column-gap:30px}
+.ei-toc li{break-inside:avoid;counter-increment:toc;margin:0}
+.ei-toc a{display:flex;gap:10px;align-items:baseline;padding:6px 9px;border-radius:6px;color:#1a2340;text-decoration:none;line-height:1.45}
+.ei-toc a::before{content:counter(toc);color:rgba(32,135,201,1);font-weight:800;font-size:.82em;min-width:15px;flex-shrink:0}
+.ei-toc a:hover{background:#eaf3fb;color:rgba(32,135,201,1);text-decoration:none}
+.ei-cta-inline{background:#1a2340;border-radius:10px;padding:24px 28px;margin:28px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
+.ei-cta-inline h3{color:#fff;margin:0 0 4px;font-weight:700}
+.ei-cta-inline p{color:rgba(255,255,255,0.65);margin:0}
+.ei-cta-inline a,.ei-cta-inline a:visited,.ei-cta-inline a:hover,.ei-cta-bottom a,.ei-cta-bottom a:visited,.ei-cta-bottom a:hover,.ei-hero-btns a,.ei-hero-btns a:visited,.ei-hero-btns a:hover{color:#fff !important;text-decoration:none !important}
+.ei-faq{max-width:900px;margin:16px auto 0}
+.ei-faq details{border:1px solid #e2e8f0;border-radius:8px;margin-bottom:9px;background:#fff}
+.ei-faq summary{padding:14px 18px;font-weight:600;color:#1a2340;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;line-height:1.5}
+.ei-faq summary::-webkit-details-marker{display:none}
+.ei-faq summary::after{content:'+';color:rgba(32,135,201,1);font-weight:400;font-size:1.4em;line-height:1;flex-shrink:0;transition:transform .15s ease}
+.ei-faq details[open] summary{color:rgba(32,135,201,1)}
+.ei-faq details[open] summary::after{transform:rotate(45deg)}
+.ei-faq .ei-faq-a{padding:0 18px 15px}
+.ei-faq .ei-faq-a p{margin:0;color:#4a5568;line-height:1.75}
+.ei-art h3{font-weight:700;color:#1a2340;margin:26px 0 8px;font-size:1.15em}
+.ei-qlist{max-width:900px;margin:12px auto 0;padding:0;list-style:none}
+.ei-qlist li{border:1px solid #e2e8f0;border-radius:8px;margin-bottom:10px;background:#fff}
+.ei-qlist a{display:block;padding:16px 20px;font-weight:600;color:#1a2340 !important;text-decoration:none !important}
+.ei-qlist a:hover{background:#f7f9fc;color:rgba(32,135,201,1) !important}
+.ei-cta-bottom{background:linear-gradient(135deg,#0f1624,#1a2340);padding:40px 20px;text-align:center}
+.ei-cta-bottom h2{color:#fff;font-weight:800;margin:0 0 10px;font-size:1.5em}
+.ei-cta-bottom p{color:rgba(255,255,255,0.72);max-width:600px;margin:0 auto 22px;line-height:1.75}
+.entry-header{display:none!important}
+.ast-article-single,.ast-article-single .entry-content{margin-top:0;padding-top:0}
+@media(max-width:900px){.ei-cta-inline{flex-direction:column;text-align:center}.ei-hero h1{font-size:1.6em}.ei-art .ei-h2{font-size:1.3em}.ei-toc ol{columns:1}}
+
+/* Narrower than the guides' 1100px, at Navneet's request. 1000px is the
+   measure the Family 4 service pages already use, so this is a house value
+   rather than a new one. The hero band stays full-bleed: it is .ei-hero that
+   spans, and .ei-hero-inner caps its text at 860px, so neither is touched.
+
+   A service page has exactly one band that spans the viewport, the hero. The
+   guides alternate white and grey .ei-section bands, which span whatever the
+   window is and make the body read full width even with the text capped at
+   1000px. Dropping the grey leaves one continuous column, which is what a
+   service page looks like. The hero still spans. */
+.ei-wrap{max-width:1000px}
+.ei-section-alt{background:none}
+/* The FAQ and Read Next lists come from the guides capped at 900px and
+   centred with auto margins. In the guides' 1100px column that reads as a
+   deliberate inset; in this 1000px one it just leaves them narrower than,
+   and off-axis from, their own H2 and the body copy above. Run them the
+   full measure of the column instead. */
+.ei-faq,.ei-qlist{max-width:none;margin-left:0;margin-right:0}
+/* 1000px, the same measure as .cnf-w on the Family 4 service pages, which
+   Navneet confirmed read correctly.
+
+   !important, which is not decoration here. Measured against a service
+   page screenshot at the same window, the tool body was rendering around
+   1250px: wider than the 1100px base AND wider than the 1000px override,
+   so neither .ei-wrap rule was binding. Two successive specificity levels
+   (0,1,0 then 0,2,0) changed nothing on the front end. Whatever sets the
+   width wins on specificity or carries !important itself, so this does
+   too. The margins are forced with it so the column still centres if the
+   same rule also set a margin.
+
+   The hero is not in the selector and does not move. */
+.ei-wrap.ei-art,.ei-cta-bottom .ei-wrap{max-width:1000px!important;margin-left:auto!important;margin-right:auto!important}
+/* Dark navy calculator panel, after the gondaliyacpa.ca sample Navneet sent.
+
+   The panel is the only thing on the page that asks for input, and as a white
+   card on a white body it read as more body copy. Navy separates the thing you
+   do from the thing you read, which is the whole point of the sample's design.
+
+   Every selector below carries one class more than the base rule it replaces,
+   because the base rules sit earlier in this same stylesheet and some of them
+   (.ei-yn label) are already two-class. The result box is deliberately left
+   light: on navy it reads as the answer card, and its green and red variants
+   still carry the eligible / not eligible meaning. */
+.ei-art .ei-tool{background:#1a2340;border:0;border-radius:14px;
+  padding:28px 30px;box-shadow:0 10px 30px rgba(15,22,36,.18)}
+.ei-art .ei-tool legend{color:#f6ad1a;font-size:1.15em;padding:0 0 14px}
+.ei-art .ei-f label{color:rgba(255,255,255,.82)}
+.ei-art .ei-f input[type=date]{background:rgba(255,255,255,.09);
+  border:1.5px solid rgba(255,255,255,.28);color:#fff;font-weight:700;
+  color-scheme:dark;padding:11px 13px}
+.ei-art .ei-f input[type=date]:focus{border-color:rgba(32,135,201,1);
+  background:rgba(32,135,201,.2);outline:none}
+/* No filter here. color-scheme:dark above already makes Chrome draw the
+   picker glyph light; inverting it on top turned it black again, which is
+   what Navneet's screenshot showed. Opacity only. */
+.ei-art .ei-f input[type=date]::-webkit-calendar-picker-indicator{
+  opacity:.9;cursor:pointer}
+.ei-art .ei-yn{border:1.5px solid rgba(255,255,255,.28)}
+.ei-art .ei-yn label{background:transparent;color:rgba(255,255,255,.75)}
+/* #1a7ab5, not the #2087c9 the base rule uses. White on #2087c9 is 3.91:1,
+   under the 4.5 that bold text at this size needs, and it was already that
+   way on the white card. #1a7ab5 is 4.67:1 and is not a new colour, it is
+   the hover shade .ei-btn-blue already uses. */
+.ei-art .ei-yn input:checked+span{background:#1a7ab5;color:#fff}
+.ei-art .ei-yn label:focus-within span{outline:2px solid #fff;outline-offset:-2px}
+.ei-art .ei-tool .ei-err{color:#ffb4ab}
+.ei-art .ei-tool .ei-out{box-shadow:0 2px 10px rgba(15,22,36,.22)}
+
+/* Hero tags, summary stats and the two-column compare, all after the
+   gondaliyacpa.ca sample. */
+.ei-hero-tags{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;
+  margin:0 0 16px}
+.ei-hero-tag{background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.18);border-radius:50px;padding:5px 14px;
+  color:rgba(255,255,255,.78);font-size:.85em;line-height:1.5}
+/* Stat cards sit inside .ei-out, which stays light, so these are white cards
+   on a pale result box rather than on the navy panel. */
+.ei-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;
+  margin:0 0 14px}
+.ei-stat{background:#fff;border:1px solid #e2e8f0;border-radius:10px;
+  padding:13px 15px}
+.ei-stat-l{display:block;color:#718096;font-size:.8em;margin:0 0 5px;
+  line-height:1.4}
+.ei-stat-v{display:block;font-weight:800;color:#1a2340;font-size:1.12em;
+  line-height:1.3}
+.ei-cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.ei-cmp-col{border:1px solid #e2e8f0;border-radius:12px;overflow:hidden;
+  background:#fff}
+.ei-cmp-col.a{border-top:3px solid rgba(32,135,201,1)}
+.ei-cmp-col.b{border-top:3px solid #f6ad1a}
+.ei-cmp-hdr{padding:14px 18px;font-weight:800;color:#1a2340}
+.ei-cmp-col.a .ei-cmp-hdr{background:rgba(32,135,201,.07)}
+.ei-cmp-col.b .ei-cmp-hdr{background:rgba(246,173,26,.07)}
+.ei-cmp-row{padding:11px 18px;border-top:1px solid #f0f0f0}
+.ei-cmp-l{display:block;color:#718096;font-size:.84em;margin:0 0 2px}
+.ei-cmp-v{display:block;color:#1a2340;line-height:1.55}
+@media(max-width:700px){.ei-stats{grid-template-columns:1fr}
+  .ei-cmp{grid-template-columns:1fr}}
+.ei-tool{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(26,35,64,.05)}
+.ei-tool legend{font-weight:800;color:#1a2340;font-size:1.05em;padding:0 0 6px}
+.ei-tool fieldset{border:0;margin:0;padding:0}
+.ei-f{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.ei-f label{font-weight:600;color:#1a2340;flex:1 1 320px;line-height:1.5}
+.ei-f input[type=date]{font:inherit;padding:9px 11px;border:1px solid #cbd5e0;border-radius:7px;color:#1a2340;background:#fff}
+.ei-yn{display:inline-flex;border:1px solid #cbd5e0;border-radius:7px;overflow:hidden;flex:0 0 auto}
+.ei-yn label{flex:0 0 auto;margin:0;padding:8px 16px;cursor:pointer;font-weight:700;color:#4a5568;background:#fff;line-height:1.2}
+.ei-yn input{position:absolute;opacity:0;width:0;height:0}
+.ei-yn input:checked+span{background:rgba(32,135,201,1);color:#fff}
+.ei-yn span{display:block;padding:8px 16px;margin:-8px -16px}
+.ei-yn label:focus-within span{outline:2px solid #1a2340;outline-offset:-2px}
+.ei-out{margin:16px 0 0;padding:16px 18px;border-radius:9px;border-left:5px solid #cbd5e0;background:#f7f9fc}
+.ei-out.ok{border-left-color:#2f855a;background:#f0fff4}
+.ei-out.no{border-left-color:#c53030;background:#fff5f5}
+.ei-out h3{margin:0 0 6px;font-size:1.1em;color:#1a2340}
+.ei-out p{margin:0 0 8px;color:#4a5568;line-height:1.7}
+.ei-out ul{margin:6px 0 8px 20px;color:#4a5568;line-height:1.7}
+.ei-out .ei-note{font-size:.88em;color:#718096;margin:10px 0 0}
+.ei-big{font-size:1.5em;font-weight:800;color:rgba(32,135,201,1);display:block;margin:2px 0 6px}
+.ei-tool .ei-err{color:#c53030;font-weight:600;margin:6px 0 0}
+</style>
+<div class="ei-hero"><div class="ei-hero-inner"><span class="ei-hero-eyebrow">Dissolution</span><h1>Federal Dissolution <span>Eligibility Checker</span></h1><p class="ei-hero-sub">Whether a federal corporation may be dissolved yet, and which of the three statutory routes it takes.</p><div class="ei-hero-tags"><span class="ei-hero-tag">Three routes, one applies</span><span class="ei-hero-tag">Shares issued or never</span><span class="ei-hero-tag">Property gone before the articles</span><span class="ei-hero-tag">The certificate date ends the year</span></div><p class="ei-hero-by">Written and reviewed by Sharad Gondaliya, CPA (Ontario), CPA Ontario Membership 61040184.</p><div class="ei-hero-btns"><a class="ei-btn-blue" href="https://corpnilfilingfor300.ca/form/">Start Nil T2 Filing NOW</a></div></div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<p class="ei-updated">Last reviewed: December 11, 2026</p>
+<div class="ei-tool">
+<fieldset><legend>The corporation</legend>
+<div class="ei-f"><label id="lshares">Has the corporation ever issued shares?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lshares"><label><input type="radio" name="shares" value="y"><span>Yes</span></label><label><input type="radio" name="shares" value="n"><span>No</span></label></span></div>
+<div class="ei-f"><label id="lprop">Does it still hold any property?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lprop"><label><input type="radio" name="prop" value="y"><span>Yes</span></label><label><input type="radio" name="prop" value="n"><span>No</span></label></span></div>
+<div class="ei-f"><label id="lliab">Does it still have any liabilities?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lliab"><label><input type="radio" name="liab" value="y"><span>Yes</span></label><label><input type="radio" name="liab" value="n"><span>No</span></label></span></div>
+<div class="ei-f"><label id="lclasses">Has it issued more than one class of shares?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lclasses"><label><input type="radio" name="classes" value="y"><span>Yes</span></label><label><input type="radio" name="classes" value="n"><span>No</span></label></span></div>
+<div class="ei-f"><label id="lreturns">Has a T2 been filed for every tax year up to and including the final one?</label><span class="ei-yn" role="radiogroup" aria-labelledby="lreturns"><label><input type="radio" name="returns" value="y"><span>Yes</span></label><label><input type="radio" name="returns" value="n"><span>No</span></label></span></div>
+</fieldset>
+<div class="ei-out" id="out" role="status" aria-live="polite"><p>Answer the five questions above and the route appears here.</p></div>
+</div>
+<div class="ei-info"><p>Gondaliya CPA Professional Corporation is a registered EFILE electronic filer. Returns are prepared and transmitted in Canada. Credentials are never shared and never used offshore.</p></div>
+</div></div>
+<div class="ei-section-alt" id="three-routes"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Three Routes, and the Facts That Choose Between Them</h2>
+<p>A federal corporation is not dissolved by deciding to be. The Canada Business Corporations Act gives three routes, and which one applies is settled by two facts: whether shares were ever issued, and whether anything is left on the balance sheet. The routes are not alternatives to choose between. Exactly one fits.</p>
+<table class="ei-tbl"><thead><tr><th scope="col">The corporation</th><th scope="col">What dissolves it</th><th scope="col">Authority</th></tr></thead><tbody>
+<tr><td>No shares have ever been issued</td><td>Resolution of all the directors</td><td>Subsection 210(1)</td></tr>
+<tr><td>Shares issued, and no property and no liabilities remain</td><td>Special resolution of the shareholders</td><td>Subsection 210(2)</td></tr>
+<tr><td>Shares issued, and property or liabilities remain</td><td>Special resolution authorising the directors, then property distributed and liabilities discharged before the articles go in</td><td>Subsection 210(3)</td></tr>
+</tbody></table>
+<p>The first route is the one people do not expect. A shelf company that was incorporated and then never used has issued nothing, so the directors can resolve to dissolve it between themselves. No shareholder meeting arises, because no shareholder does. A numbered company holding a single common share is in the second or third route instead, and the single share is the whole difference.</p>
+<p>More than one class of shares changes the vote rather than the route. Each class passes its own special resolution, whether or not that class is otherwise entitled to vote, so a non-voting class gets a vote on this and only this.</p>
+</div></div>
+<div class="ei-section" id="order-of-operations"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">The Third Route Runs in a Fixed Order</h2>
+<p>Subsection 210(3) is the route most corporations are actually in, and it is the only one with a sequence inside it. The shareholders authorise the directors to distribute the property and discharge the liabilities. The distributing and discharging then has to be complete before the articles of dissolution are sent. The order is in the subsection, and sending the articles while a bank account is still open is the ordinary way of getting it wrong.</p>
+<p>That ordering is also where the tax side attaches. Paying out what is left to a shareholder is a transaction with a tax character decided years earlier, which the <a href="https://corpnilfilingfor300.ca/tools/paid-up-capital-calculator/">paid-up capital calculator</a> sets out, and distributing property before a clearance certificate leaves the person who distributed it exposed. The <a href="https://corpnilfilingfor300.ca/tools/clearance-certificate-requirement-checker/">clearance certificate requirement checker</a> covers that certificate, and the <a href="https://corpnilfilingfor300.ca/tools/cra-account-closure-sequencer/">CRA account closure sequencer</a> covers the order the accounts come down in.</p>
+<p>The articles go to the Director, who issues a certificate of dissolution, and the corporation ceases to exist on the date shown on it. That date is not administrative: it closes the final tax year, which fixes the final filing deadline. The <a href="https://corpnilfilingfor300.ca/tools/final-t2-return-due-date-calculator/">final T2 return due date calculator</a> takes that date and returns the deadline.</p>
+</div></div>
+<div class="ei-section-alt" id="what-this-does-not-decide"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">What Eligibility Does Not Settle</h2>
+<p>Being eligible under the Act is not the same as being finished with the Canada Revenue Agency, and the two bodies ask different questions. Nothing in section 210 mentions a tax return. A corporation with four unfiled years and an empty balance sheet is eligible under subsection 210(2) and is nowhere near ready, because the unfiled years keep those tax years open indefinitely and block the clearance certificate that makes distributing safe.</p>
+<p>So this checker answers the corporate law half. The <a href="https://corpnilfilingfor300.ca/tools/dissolution-readiness-checker/">dissolution readiness checker</a> answers the Canada Revenue Agency half, the <a href="https://corpnilfilingfor300.ca/tools/outstanding-returns-count-checker/">outstanding returns count checker</a> counts what is missing, and the <a href="https://corpnilfilingfor300.ca/tools/dissolve-or-keep-filing-cost-calculator/">dissolve or keep filing cost calculator</a> prices dissolving against carrying on. Dissolving without filing does not retire the years: the <a href="https://corpnilfilingfor300.ca/tools/post-dissolution-return-checker/">post-dissolution return checker</a> and the <a href="https://corpnilfilingfor300.ca/tools/corporate-revival-requirement-checker/">corporate revival requirement checker</a> cover what happens when a return is owed by a corporation that no longer exists. Being struck instead of dissolving is the <a href="https://corpnilfilingfor300.ca/tools/involuntary-dissolution-risk-checker/">involuntary dissolution risk checker</a>, and the <a href="https://corpnilfilingfor300.ca/guides/final-t2-and-dissolution/">guide to the final T2 and dissolution</a> sets out the whole sequence.</p>
+<p><a href="https://corpnilfilingfor300.ca/pricing/nil-t2-filing-cost/">Nil T2 filing at $300.00 plus applicable sales tax per tax year</a> covers the federal corporate income tax return for one quiet tax year, and the final short year is one of those. Filing the articles, the registry fee and the legal steps sit outside it.</p>
+<p>Which of the three routes applies turns on two facts the corporation already knows, and the one that catches people is that property has to be gone before the articles go in rather than after.</p>
+</div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Frequently Asked Questions</h2>
+<div class="ei-faq">
+<details><summary>Can a corporation that never issued shares be dissolved by the directors?</summary><div class="ei-faq-a"><p>Yes. Subsection 210(1) allows a corporation that has not issued any shares to be dissolved at any time by resolution of all the directors. All of them, not a majority.</p></div></details>
+<details><summary>What if the corporation has no property and no liabilities?</summary><div class="ei-faq-a"><p>Subsection 210(2) applies and a special resolution of the shareholders dissolves it. Where more than one class of shares has been issued, each class passes its own special resolution.</p></div></details>
+<details><summary>What if property or liabilities are left?</summary><div class="ei-faq-a"><p>Subsection 210(3) applies. The shareholders authorise the directors to distribute the property and discharge the liabilities, and that has to be done before the articles of dissolution are sent.</p></div></details>
+<details><summary>Can the articles be sent first and the bank account closed after?</summary><div class="ei-faq-a"><p>No. The subsection requires the distribution and discharge to have happened before the articles go in. Doing it the other way round is the common error.</p></div></details>
+<details><summary>Do non-voting shares get a vote on dissolution?</summary><div class="ei-faq-a"><p>Yes. Where more than one class has been issued, the holders of each class pass a special resolution whether or not that class is otherwise entitled to vote.</p></div></details>
+<details><summary>When does the corporation actually stop existing?</summary><div class="ei-faq-a"><p>On the date shown in the certificate of dissolution issued by the Director. Not the date of the resolution and not the date the articles were sent.</p></div></details>
+<details><summary>Does the Act require the tax returns to be filed first?</summary><div class="ei-faq-a"><p>No. Section 210 does not mention tax returns. The Canada Revenue Agency side is separate, and an unfiled year keeps that tax year open whatever the registry has done.</p></div></details>
+<details><summary>Does dissolving clear unfiled years?</summary><div class="ei-faq-a"><p>No. The years remain outstanding, and a return can still be required from a corporation that has been dissolved. Reviving it is sometimes the only way to deal with them.</p></div></details>
+<details><summary>Is a clearance certificate the same as eligibility to dissolve?</summary><div class="ei-faq-a"><p>No. A clearance certificate is about distributing property safely and protects the person distributing it. Eligibility is about which route under the Act applies.</p></div></details>
+<details><summary>Does the nil T2 fee cover dissolving the corporation?</summary><div class="ei-faq-a"><p>No. The fee covers preparing and transmitting the corporate income tax return for a tax year, including the final short one. Articles of dissolution and registry fees are outside it.</p></div></details>
+</div>
+</div></div>
+<div class="ei-section"><div class="ei-wrap ei-art">
+<h2 class="ei-h2">Read Next</h2>
+<ul class="ei-qlist">
+<li><a href="https://corpnilfilingfor300.ca/tools/dissolution-readiness-checker/">Dissolution readiness checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/final-t2-return-due-date-calculator/">Final T2 return due date calculator</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/clearance-certificate-requirement-checker/">Clearance certificate requirement checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/cra-account-closure-sequencer/">CRA account closure sequencer</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/post-dissolution-return-checker/">Post-dissolution return checker</a></li>
+<li><a href="https://corpnilfilingfor300.ca/tools/dissolve-or-keep-filing-cost-calculator/">Dissolve or keep filing cost calculator</a></li>
+</ul>
+</div></div>
+<div class="ei-cta-bottom"><div class="ei-wrap"><h2>Nil T2 Filing, $300.00 plus applicable sales tax per tax year</h2><p>Type your corporation name, pick your unfiled years, pay, and sign Form T183CORP on a secure screen. Your CRA confirmation is emailed within 3 business days.</p><a class="ei-btn-blue" href="https://corpnilfilingfor300.ca/form/">Start Nil T2 Filing NOW</a></div></div>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://corpnilfilingfor300.ca/tools/federal-dissolution-eligibility-checker/#webpage", "url": "https://corpnilfilingfor300.ca/tools/federal-dissolution-eligibility-checker/", "name": "Federal Dissolution Eligibility Checker | Three Routes", "description": "Whether a federal corporation may be dissolved yet, and which of the three statutory routes it takes.", "inLanguage": "en-CA", "dateModified": "2026-12-11", "author": {"@type": "Person", "name": "Sharad Gondaliya", "honorificSuffix": "CPA", "url": "https://corpnilfilingfor300.ca/sharad-gondaliya-cpa/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Nil T2 filing in Canada", "item": "https://corpnilfilingfor300.ca/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://corpnilfilingfor300.ca/tools/"}, {"@type": "ListItem", "position": 3, "name": "Federal Dissolution Eligibility Checker", "item": "https://corpnilfilingfor300.ca/tools/federal-dissolution-eligibility-checker/"}]}]}</script>
+<script>
+(function(){
+var PRICE_JS="$300.00 plus applicable sales tax per tax year";
+var DISC_JS="This tool gives general information and is not a filed return.";
+var NOTNILJS="A holding corporation with investment income, a rental corporation and a corporation that paid or received a dividend are not nil. Those are handled by Gondaliya CPA Professional Corporation at gondaliyacpa.ca at $350.00 plus applicable sales tax per year.";var QUALJS="A true nil return carries no percentage late-filing penalty, because that penalty is a percentage of tax owing and the corporation owes $0.00. The unfiled year still stays open forever, invites a demand to file and an arbitrary assessment, blocks a clearance certificate and dissolution, and costs a non-resident-owned corporation $25.00 per day up to $2,500.00.";
+
+var MON=['January','February','March','April','May','June','July','August',
+         'September','October','November','December'];
+var DAY=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function u(y,m,d){return new Date(Date.UTC(y,m,d));}
+function lastDay(y,m){return new Date(Date.UTC(y,m+1,0)).getUTCDate();}
+function fmt(dt){return MON[dt.getUTCMonth()]+' '+dt.getUTCDate()+', '+dt.getUTCFullYear();}
+function nthMon(y,m,n){var d=u(y,m,1);return u(y,m,1+((1-d.getUTCDay()+7)%7)+7*(n-1));}
+function monOnOrBefore(y,m,day){var d=u(y,m,day);return u(y,m,day-((d.getUTCDay()+6)%7));}
+function easter(y){
+  var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,
+      f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,
+      i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,
+      m=Math.floor((a+11*h+22*l)/451),
+      mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;
+  return u(y,mo-1,da);
+}
+function holidays(y){
+  var e=easter(y),gf=new Date(e.getTime()-2*86400000);
+  return [u(y,0,1),nthMon(y,1,3),gf,monOnOrBefore(y,4,24),u(y,6,1),
+          nthMon(y,8,1),nthMon(y,9,2),u(y,11,25),u(y,11,26)];
+}
+var HCACHE={};
+function isHoliday(dt){
+  var y=dt.getUTCFullYear();
+  if(!HCACHE[y]){HCACHE[y]={};holidays(y).forEach(function(h){HCACHE[y][h.getTime()]=1;});}
+  return !!HCACHE[y][dt.getTime()];
+}
+function isBusiness(dt){
+  var w=dt.getUTCDay();
+  return w!==0&&w!==6&&!isHoliday(dt);
+}
+function nextBusiness(dt){
+  var d=new Date(dt.getTime());
+  while(!isBusiness(d)){d=new Date(d.getTime()+86400000);}
+  return d;
+}
+function businessBetween(from,to){
+  var n=0,d=new Date(from.getTime()+86400000),lim=to.getTime();
+  while(!(d.getTime() > lim)){if(isBusiness(d)){n++;}d=new Date(d.getTime()+86400000);}
+  return n;
+}
+function today(){var n=new Date();return u(n.getFullYear(),n.getMonth(),n.getDate());}
+function dueDate(ye){
+  var y=ye.getUTCFullYear(),m=ye.getUTCMonth(),d=ye.getUTCDate();
+  var endOfMonth=(d===lastDay(y,m));
+  var tm=m+6,ty=y+Math.floor(tm/12);tm=((tm%12)+12)%12;
+  if(endOfMonth){return u(ty,tm+1,0);}
+  return u(ty,tm,Math.min(d,lastDay(ty,tm)));
+}
+function addYear(dt,k){
+  var y=dt.getUTCFullYear(),m=dt.getUTCMonth(),d=dt.getUTCDate();
+  if(d===lastDay(y,m)){return u(y+k,m+1,0);}
+  return u(y+k,m,Math.min(d,lastDay(y+k,m)));
+}
+function addMonths(dt,n){
+  var y=dt.getUTCFullYear(),m=dt.getUTCMonth(),d=dt.getUTCDate();
+  var endOfMonth=(d===lastDay(y,m));
+  var tm=m+n,ty=y+Math.floor(tm/12);tm=((tm%12)+12)%12;
+  if(endOfMonth){return u(ty,tm+1,0);}
+  return u(ty,tm,Math.min(d,lastDay(ty,tm)));
+}
+function parse(id){var v=document.getElementById(id).value;
+  if(!v){return null;}var p=v.split('-');var d=u(+p[0],+p[1]-1,+p[2]);
+  return isNaN(d.getTime())?undefined:d;}
+function spanDays(a,b){
+  return Math.round((b.getTime()-a.getTime())/86400000)+1;
+}
+function filingDate(ye){return nextBusiness(dueDate(ye));}
+function dayAfter(dt){return new Date(dt.getTime()+86400000);}
+function dayBefore(dt){return new Date(dt.getTime()-86400000);}
+function plural(n,w){return n+' '+w+(n===1?'':'s');}
+function pick(n){var e=document.querySelector('input[name="'+n+'"]:checked');
+  return e?e.value:null;}
+
+var out=document.getElementById('out');
+function routeTable(mark){
+  var ROWS=[
+   ['r1','No shares have ever been issued',
+    'Resolution of all the directors','Subsection 210(1)'],
+   ['r2','Shares issued, and no property and no liabilities remain',
+    'Special resolution of the shareholders','Subsection 210(2)'],
+   ['r3','Shares issued, and property or liabilities remain',
+    'Special resolution authorising the directors, then property distributed '
+    +'and liabilities discharged before the articles go in',
+    'Subsection 210(3)']];
+  var h='<table class="ei-tbl"><thead><tr>'
+   +'<th scope="col">The corporation</th><th scope="col">What dissolves it</th>'
+   +'<th scope="col">Authority</th><th scope="col">Yours</th>'
+   +'</tr></thead><tbody>';
+  for(var i=0;i!==ROWS.length;i++){
+    h+='<tr><td>'+ROWS[i][1]+'</td><td>'+ROWS[i][2]+'</td><td>'+ROWS[i][3]
+     +'</td><td>'+(ROWS[i][0]===mark?'Yes':'')+'</td></tr>';
+  }
+  return h+'</tbody></table>';
+}
+function show(){
+  var sh=pick('shares'),pr=pick('prop'),li=pick('liab'),
+      cl=pick('classes'),rt=pick('returns'),wait=0;
+  if(sh===null){wait++;}
+  if(pr===null){wait++;}
+  if(li===null){wait++;}
+  if(cl===null){wait++;}
+  if(rt===null){wait++;}
+  if(wait > 0){
+    out.innerHTML='<p>'+wait+' of the five answers '
+     +(wait===1?'is':'are')+' still to come.</p>';return;
+  }
+  var route,h;
+  if(sh==='n'){route='r1';}
+  else if(pr==='n'&&li==='n'){route='r2';}
+  else{route='r3';}
+  var vote=(cl==='y')
+    ?'special resolutions of the holders of each class, whether or not that '
+     +'class is otherwise entitled to vote'
+    :'a special resolution of the shareholders';
+  if(route==='r1'){
+    h='<h3>Eligible now, by resolution of all the directors</h3>';
+    h+='<p>A corporation that has never issued a share is dissolved under '
+     +'subsection 210(1) by resolution of all the directors. No shareholder '
+     +'vote is involved, because there are no shareholders, and the property '
+     +'and liability questions do not gate this route.</p>';
+    if(pr==='y'||li==='y'){
+      h+='<p>Something is still recorded as property or as a liability. That '
+       +'does not block subsection 210(1), but whatever is there has to go '
+       +'somewhere, and a liability left behind outlives the corporation as a '
+       +'claim against those who received its property.</p>';
+    }
+  }else if(route==='r2'){
+    h='<h3>Eligible now, by special resolution</h3>';
+    h+='<p>Shares have been issued and nothing is left on either side of the '
+     +'balance sheet, which is the case subsection 210(2) is written for. It '
+     +'is dissolved by '+vote+'. Nothing has to be distributed or discharged '
+     +'first, because there is nothing to distribute or discharge.</p>';
+  }else{
+    h='<h3>Not eligible yet: clear the balance sheet first</h3>';
+    var what=(pr==='y'&&li==='y')?'property and liabilities'
+            :((pr==='y')?'property':'liabilities');
+    h+='<p>Shares have been issued and '+what+' remain, so subsection 210(3) '
+     +'applies and it runs in a fixed order. The shareholders pass '+vote
+     +' authorising the directors to distribute any property and discharge '
+     +'any liabilities. The distributing and discharging then has to be '
+     +'finished <em>before</em> the articles of dissolution are sent, not '
+     +'after. Sending them first is the ordinary mistake, and it is the one '
+     +'the subsection is worded to prevent.</p>';
+  }
+  h+=routeTable(route);
+  h+='<p>Whichever route applies, the articles of dissolution go to the '
+   +'Director, who issues a certificate of dissolution. The corporation '
+   +'ceases to exist on the date shown on that certificate, and that date is '
+   +'what ends its final tax year. Picking a date is therefore also picking a '
+   +'filing deadline.</p>';
+  if(rt==='n'){
+    h+='<p>On the answers given, at least one tax year is still unfiled. The '
+     +'Canada Business Corporations Act does not ask about tax returns, so '
+     +'this does not stop the corporate law steps. It stops the part that '
+     +'matters afterwards: an unfiled year keeps the tax year open, invites a '
+     +'demand to file and an arbitrary assessment, and stands in the way of a '
+     +'clearance certificate. Dissolving on top of unfiled years does not '
+     +'retire them.</p>';
+  }else{
+    h+='<p>Every year up to the final one has been filed, which is the state '
+     +'the clearance request and the account closures are meant to follow. '
+     +'The order that works is file, then clearance, then distribute, then '
+     +'the articles.</p>';
+  }
+  h+='<p>'+QUALJS+'</p>';
+  h+='<p>Each unfiled year is its own return at '+PRICE_JS+', the final '
+   +'short year included. '+NOTNILJS+'</p>';
+  h+='<p class="ei-note">'+DISC_JS+'</p>';
+  out.innerHTML=h;
+}
+
+Array.prototype.forEach.call(
+  document.querySelectorAll('input[name="shares"],input[name="prop"],input[name="liab"],input[name="classes"],input[name="returns"]'),
+  function(el){el.addEventListener('change',show);el.addEventListener('input',show);});
+show();
+
+})();
+</script>
+<!-- /wp:html -->
