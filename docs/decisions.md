@@ -16681,11 +16681,26 @@ year`, 55 characters of which 31 were the price.
 Google Search Console over 30 days: the homepage took **31 impressions, 0
 clicks, average position 10.8**, with one non-anonymised query attributed to
 it. A title that spends more than half its length on a price nobody searched
-for is not earning the impression it already has. The new title is
-`Nil T2 Filing Canada | Dormant Corporation Tax Returns` (54 characters) and
-the description now carries the price, where there is room for it. Focus
-keyword unchanged. Verified live: no price in the title, no "plus HST" anywhere
-in the head meta.
+for is not earning the impression it already has.
+
+It was changed twice on 2026-12-11. First to
+`Nil T2 Filing Canada | Dormant Corporation Tax Returns` (54 characters),
+which dropped the price but spent a word on "Canada" that no query in the
+Semrush data contains. Then, once Navneet sent those volumes, to the title now
+live:
+
+> **`Nil T2 Filing | Dormant and Inactive Corporation Tax Return`** (59 characters)
+
+"Inactive" at 40 searches a month is the highest-volume single word in the
+data, double "dormant", and the first title did not contain it. "Canada" was
+dropped to make room: Google infers geography from the domain and the user,
+and no measured query includes the word. The title now carries five of the
+terms that appear in the measured queries — nil T2, filing, dormant, inactive,
+corporation, tax return — rather than optimising for one.
+
+The price moved to the description, where there is room for it. Focus keyword
+unchanged at `nil t2 filing`. Verified live: 59 characters, no price in the
+title, description intact.
 
 **This is a deviation from the plan and is logged as one.** The price is not
 hidden; it moved to the description, to the H1's own section and to every price
