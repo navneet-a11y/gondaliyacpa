@@ -16713,12 +16713,17 @@ worth recording:
   site title, "Corporation Nil Filing for $300 Only", is 36 characters and
   carries a price, so it cannot be a title suffix. "Gondaliya CPA" is the
   brand string.
-- **"Inactive" returns zero GSC queries.** Semrush measures 40 a month and the
-  site has never surfaced for it, which is consistent with no page having
-  targeted it. Keeping it in the title is a bet on the Semrush figure rather
-  than a confirmation from the site's own data. Worth re-reading in 60 days:
-  if impressions for inactive queries do not appear, the word is not earning
-  its characters.
+- **"Inactive" does appear in GSC, and well.** `inactive company tax return`
+  takes 3 impressions at position **14.67**, and
+  `inactive corporation tax return canada` 1 at position 48.
+
+  **This corrects what was written here first.** The earlier entry said
+  "inactive returns zero GSC queries", which was wrong: the query list had
+  been read only to its first 30 rows, which are alphabetical, and both
+  "inactive" rows sit past row 30. The word is not a bet on Semrush after all.
+  It is a term the site already surfaces for, at the best position of any
+  commercial query it has, and that is an argument for keeping it in the
+  homepage title rather than against.
 - **The dormant cluster is in GSC and ranks badly.** "do dormant companies need
   to file tax returns" 12 impressions at position 38.25, "dormant company tax
   return" 8 at 41.6, "do you need to file tax return for dormant company" 6 at
@@ -16830,3 +16835,26 @@ form "Corp Nil Filing" is available and buys back nine characters.
 Service`, also contains "Gondaliya CPA", but it was not set in this session and
 the page is genuinely about the firm rather than about the site. Changing it is
 a judgement about what that page is for, which is Navneet's to make.
+
+**`/about/` and `/contact-us/` follow the same pattern** (Navneet, 2026-12-11).
+All three titles that carried "Gondaliya CPA" now carry the site's brand:
+
+| Page | Title | Chars |
+|---|---|---|
+| `/` (6) | `Nil T2 Filing, Dormant & Inactive \| Corp Nil Filing for $300` | 60 |
+| `/contact-us/` (190) | `Contact Us for Nil T2 Filing \| Corp Nil Filing for $300` | 55 |
+| `/about/` (319) | `About Our Nil T2 Filing Service \| Corp Nil Filing for $300` | 58 |
+
+`/about/` describes the service and the people who run it, under an H1 of
+"About Us", so the site's brand fits it better than the firm's. The firm is
+still named where it belongs: in the Organization schema, in the two CPA
+biography pages, and in that page's own body.
+
+**A mistake worth recording, because it was silent.** The `/about/` title was
+first written to post **445**, which is the site icon attachment, not the page
+— 445 had been read out of `wp_get_site_settings` as `site_icon` and used as
+though it were a page ID, without checking. The attachment had no Rank Math
+title before, so it now has one that does not belong to it. Caught on the
+verification pass, cleared back to empty, and the real page found by slug
+(319) and set. The lesson is narrow and worth keeping: a page ID comes from a
+page lookup, never from another field that happens to hold a number.
