@@ -16689,7 +16689,7 @@ which dropped the price but spent a word on "Canada" that no query in the
 Semrush data contains. Then, once Navneet sent those volumes, to the title now
 live:
 
-> **`Nil T2 Filing | Dormant and Inactive | Gondaliya CPA`** (52 characters)
+> **`Nil T2 Filing, Dormant & Inactive | Corp Nil Filing for $300`** (60 characters)
 
 "Inactive" at 40 searches a month is the highest-volume single word in the
 data, double "dormant", and the first title did not contain it. "Canada" was
@@ -16786,3 +16786,47 @@ confirms it. Three consequences for what gets built next:
    Every term Navneet sent is a question: "does", "do you need to", "how to
    file". Family 7 answers and the blog match that shape; Family 1 and 4 do
    not. Worth weighting the next batches accordingly, which is Navneet's call.
+
+**The brand is the site's own, not the firm's** (Navneet, correcting the
+above on 2026-12-11). Search Console measures which brand gets *searched* —
+"Gondaliya CPA", 9 impressions over 90 days — and that is what the earlier
+reasoning used. It is not the same question as which brand this site *is*.
+corpnilfilingfor300.ca trades as **Corp Nil Filing for $300**; Gondaliya CPA
+Professional Corporation is the firm standing behind it, named in the
+Organization schema, on `/about/` and on the two CPA biography pages. The
+title suffix is the site's brand.
+
+Two titles were changed, both verified live:
+
+| Page | Title | Chars |
+|---|---|---|
+| `/` (post 6) | `Nil T2 Filing, Dormant & Inactive \| Corp Nil Filing for $300` | 60 |
+| `/contact-us/` (post 190) | `Contact Us for Nil T2 Filing \| Corp Nil Filing for $300` | 55 |
+
+The homepage renders the ampersand as `&amp;` in the HTML, which is correct
+escaping and displays as "&" in a result. Sixty characters is exactly Rank
+Math's display cap, so "and" could not be used: it would be 62.
+
+**"Corporations" is gone from the homepage title and that was forced, not
+chosen.** "Corp Nil Filing for $300" plus its separator costs 27 of the 60
+characters. "Nil T2 Filing" takes another 13 and has to stay, being the focus
+keyword. That leaves 20 for the qualifiers, and "Dormant and Inactive
+Corporations" is 33. The noun went rather than either keyword, for the same
+reason recorded above: "Corporations" is in the H1, the slug and the schema of
+every page, while "dormant" and "inactive" are what the measured demand is
+made of.
+
+**One thing to be aware of, flagged rather than resolved.** The price figure is
+back in the homepage title. It was taken out earlier the same day because it
+spent 31 of 55 characters and had earned nothing, and it now returns inside the
+brand name. That is a different thing from a price claim and it is Navneet's
+brand to set, so it stands. But a searcher reads "$300" as the price, and in
+the title it carries none of hard rule 9's qualification: not the cents, not
+"plus HST", not "per tax year". Every price *statement* on the site still reads
+in full. If that ever needs to be true of the brand string too, the shorter
+form "Corp Nil Filing" is available and buys back nine characters.
+
+**`/about/` was left alone.** Its title, `About Gondaliya CPA | Nil T2 Filing
+Service`, also contains "Gondaliya CPA", but it was not set in this session and
+the page is genuinely about the firm rather than about the site. Changing it is
+a judgement about what that page is for, which is Navneet's to make.
