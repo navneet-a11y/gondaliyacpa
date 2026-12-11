@@ -16859,64 +16859,72 @@ verification pass, cleared back to empty, and the real page found by slug
 (319) and set. The lesson is narrow and worth keeping: a page ID comes from a
 page lookup, never from another field that happens to hold a number.
 
-### `/nil-t2-filing/` retargeted off the head term (2026-12-11)
+### `/nil-t2-filing/`: a retarget proposed, applied, and reverted the same day
 
-Navneet asked for a title for this page based on the keywords. Search Console
-says the page is not competing, it is losing: **3 impressions in 90 days, 0
-clicks, positions 52 and 72**, on the two queries "nil return" and "nil
-returns". It carries 4,343 words.
+**The change was wrong and was undone.** It is recorded in full because the
+mistake is instructive.
 
-The cause is not the title. **Five pages target "nil t2 filing":** `/`,
-`/nil-t2-filing/`, `/services/`, `/how-it-works/` and
-`/pricing/nil-t2-filing-cost/`. The homepage is at position 10.8 on it and
-this page is at 52, which is what competing with your own homepage looks like.
+Navneet asked for a keyword-led title for `/nil-t2-filing/`. Search Console
+showed the page losing rather than competing: 3 impressions in 90 days, 0
+clicks, positions 52 and 72, against 4,343 words of content. The cause looked
+like five pages sharing the "nil t2 filing" head term, with the homepage at
+10.8 and this page at 52.
 
-The demand sitting unclaimed is the dormant cluster, 90 days:
+The dormant cluster looked unclaimed: about 60 impressions across eleven
+queries, none on page one. So the page was retitled
+`Dormant or Inactive Company Tax Return | Nil T2 Filing`, its focus keyword
+moved to `dormant company tax return`, and its description rewritten.
 
-| Query | Impressions | Position |
+**Navneet then pointed at `/dormant-corporation-filing/` and asked whether its
+GSC had been checked. It had not been.** The query data had been read grouped
+by query alone, which shows what the site surfaces for but not which page
+surfaces. Grouped by page and query, it says something different:
+
+| Page | Dormant-cluster impressions | Best position |
 |---|---|---|
-| tax return for dormant company | 12 | 52.5 |
-| do dormant companies need to file tax returns | 12 | 38.25 |
-| tax filing for dormant company | 11 | 51.2 |
-| dormant company tax return | 8 | 41.6 |
-| do you need to file tax return for dormant company | 6 | 55.0 |
-| dormant company accounts filing | 3 | 87.3 |
-| how to file dormant company accounts | 2 | 68.0 |
-| dormant llc tax return | 2 | 46.5 |
-| dormant foreign corporation | 2 | 43.0 |
-| dormant company accounts | 1 | 98.0 |
-| dormant company status | 1 | 85.0 |
+| `/blog/dormant-company-tax-return/` | 17 | **10.0** |
+| `/dormant-corporation-filing/` | 34 | 41.3 |
+| `CorpNilFiling-Dormant-Company-Checklist.pdf` | 7 | 85.5 |
+| `/dormant-corporation-filing-alberta/` | 3 | 86.5 |
+| `/dormant-corporation-filing-british-columbia/` | 3 | 82.0 |
+| `/guides/dormant-and-inactive-corporations/` | 2 | 60.0 |
+| `/dormant-corporation-filing-ontario/` | 1 | 64.0 |
+| `/tools/dormant-corporation-obligation-checker/` | 1 | 53.0 |
 
-About 60 impressions, no clicks, and not one of them on page one. Note the
-vocabulary: searchers type **company**, not corporation, and **tax return**,
-not nil T2. The site says "corporation" everywhere, which is correct and stays
-correct in the body; the title is where the searcher's word belongs.
+The cluster is not unclaimed. It is split across **eight URLs and a PDF**,
+which is why nothing on it ranks — except the blog post, which holds position
+10 on "do dormant companies need to file tax returns" and "dormant company
+tax return", and position 14.67 on "inactive company tax return". That blog
+post is the single best commercial position the site has.
 
-Set, and verified live:
+Worse, the title that was set,
+`Dormant or Inactive Company Tax Return | Nil T2 Filing`, is near
+word-for-word `/dormant-corporation-filing/`'s existing
+`Dormant Company Tax Return | Nil T2 Filing in Canada`. The change moved a
+page out of one cannibalised cluster and into a worse one, as a ninth
+competitor, pointed at the term a page already ranking at position 10 is
+holding.
 
-| Field | Value |
-|---|---|
-| Title | `Dormant or Inactive Company Tax Return \| Nil T2 Filing` (54) |
-| Focus keyword | `dormant company tax return`, was `nil t2 filing services` |
-| Description | Leads with dormant and inactive; keeps the rule 9 price string in full (160 characters) |
+**Reverted the same day**, verified live back at
+`Nil T2 Filing Services | Corporate Tax Return`, focus keyword
+`nil t2 filing services`, original description.
 
-**The brand was deliberately left off this one.** "Corp Nil Filing for $300"
-costs 27 characters, and adding it would mean dropping either "inactive" or
-"nil t2 filing". A page at position 52 needs keyword space more than brand
-recall, and the brand is already carried by the three pages a searcher who
-knows the name would land on.
+**The method error, which is the part worth keeping.** Grouping GSC by query
+alone answers "what does the site surface for". It cannot answer "is this
+term already owned", because it hides which page earns the impression. Any
+retargeting decision has to be made on `dimensions: ["page", "query"]`. The
+same shortcut produced the "inactive returns zero queries" error corrected
+above: both came from reading a convenient slice instead of the whole table.
 
-**The description was changed too, which was one step past what was asked.**
-It was first rewritten to end "and the flat fee per tax year", which dropped
-the explicit `$300.00 plus HST per tax year` that hard rule 9 governs. No rule
-was broken, because no price was stated at all, but removing a compliant price
-string from a snippet is not an improvement and was not asked for. Restored to
-the full form in the same sitting.
+**What is actually true about `/nil-t2-filing/`, left for Navneet.** It is a
+4,343-word service page whose content duplicates `/services/`,
+`/how-it-works/` and `/pricing/nil-t2-filing-cost/`, and whose title competes
+with the homepage. No title fixes that. The decision is which of those four
+URLs is the service page and what happens to the other three, and it is a
+structural call, not a meta-tag edit.
 
-**Still open after this change.** Four pages continue to target "nil t2
-filing" between them, and this change only moved one of them off it.
-`/services/` ("Our Nil T2 Filing Services | What We File") and this page were
-near-duplicates of each other by title as well as by content. Deciding which
-of `/services/`, `/how-it-works/` and `/pricing/nil-t2-filing-cost/` keeps the
-head term, and whether any of them should merge, is a structural call for
-Navneet rather than a title edit.
+**And the dormant cluster has its own version of the same decision.** Eight
+URLs and a PDF compete on it while one blog post carries it at position 10.
+Consolidating behind that blog post, or deliberately splitting the cluster by
+intent and province, would plausibly do more than every title change made
+today put together.
