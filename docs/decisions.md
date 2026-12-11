@@ -16858,3 +16858,65 @@ title before, so it now has one that does not belong to it. Caught on the
 verification pass, cleared back to empty, and the real page found by slug
 (319) and set. The lesson is narrow and worth keeping: a page ID comes from a
 page lookup, never from another field that happens to hold a number.
+
+### `/nil-t2-filing/` retargeted off the head term (2026-12-11)
+
+Navneet asked for a title for this page based on the keywords. Search Console
+says the page is not competing, it is losing: **3 impressions in 90 days, 0
+clicks, positions 52 and 72**, on the two queries "nil return" and "nil
+returns". It carries 4,343 words.
+
+The cause is not the title. **Five pages target "nil t2 filing":** `/`,
+`/nil-t2-filing/`, `/services/`, `/how-it-works/` and
+`/pricing/nil-t2-filing-cost/`. The homepage is at position 10.8 on it and
+this page is at 52, which is what competing with your own homepage looks like.
+
+The demand sitting unclaimed is the dormant cluster, 90 days:
+
+| Query | Impressions | Position |
+|---|---|---|
+| tax return for dormant company | 12 | 52.5 |
+| do dormant companies need to file tax returns | 12 | 38.25 |
+| tax filing for dormant company | 11 | 51.2 |
+| dormant company tax return | 8 | 41.6 |
+| do you need to file tax return for dormant company | 6 | 55.0 |
+| dormant company accounts filing | 3 | 87.3 |
+| how to file dormant company accounts | 2 | 68.0 |
+| dormant llc tax return | 2 | 46.5 |
+| dormant foreign corporation | 2 | 43.0 |
+| dormant company accounts | 1 | 98.0 |
+| dormant company status | 1 | 85.0 |
+
+About 60 impressions, no clicks, and not one of them on page one. Note the
+vocabulary: searchers type **company**, not corporation, and **tax return**,
+not nil T2. The site says "corporation" everywhere, which is correct and stays
+correct in the body; the title is where the searcher's word belongs.
+
+Set, and verified live:
+
+| Field | Value |
+|---|---|
+| Title | `Dormant or Inactive Company Tax Return \| Nil T2 Filing` (54) |
+| Focus keyword | `dormant company tax return`, was `nil t2 filing services` |
+| Description | Leads with dormant and inactive; keeps the rule 9 price string in full (160 characters) |
+
+**The brand was deliberately left off this one.** "Corp Nil Filing for $300"
+costs 27 characters, and adding it would mean dropping either "inactive" or
+"nil t2 filing". A page at position 52 needs keyword space more than brand
+recall, and the brand is already carried by the three pages a searcher who
+knows the name would land on.
+
+**The description was changed too, which was one step past what was asked.**
+It was first rewritten to end "and the flat fee per tax year", which dropped
+the explicit `$300.00 plus HST per tax year` that hard rule 9 governs. No rule
+was broken, because no price was stated at all, but removing a compliant price
+string from a snippet is not an improvement and was not asked for. Restored to
+the full form in the same sitting.
+
+**Still open after this change.** Four pages continue to target "nil t2
+filing" between them, and this change only moved one of them off it.
+`/services/` ("Our Nil T2 Filing Services | What We File") and this page were
+near-duplicates of each other by title as well as by content. Deciding which
+of `/services/`, `/how-it-works/` and `/pricing/nil-t2-filing-cost/` keeps the
+head term, and whether any of them should merge, is a structural call for
+Navneet rather than a title edit.
