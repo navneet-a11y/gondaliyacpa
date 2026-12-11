@@ -16575,3 +16575,167 @@ the 2026-11-02 entry raised, and it is now binding on this family.
   `gondaliyacpa.ca` is still a decision.
 - **`gate_rank_math.py`'s non-HST bug**, 15 failures, none of them in this
   batch.
+
+## 2026-12-11 — Family 1 batch 17, and the homepage title stops selling on price
+
+Navneet asked for "next industry pages" and, in the same message, said the
+homepage title should lead with keywords rather than the price, because that is
+what worked on gondaliyacpa.ca. Both were done. He then sent Semrush volumes
+for the head terms, which changes what the next batches should chase; that is
+recorded at the end.
+
+### Five verticals, chosen in Appendix A's own order
+
+Sixty-one of Appendix A's 215 Family 1 tokens were live, plus eight off-plan
+pages the footer and service pages needed. Taking the uncovered tokens in plan
+order gives real-estate-numbered first, then food-truck, bakery, export,
+chiropractic and optometry. Tokens #2 to #6 are built: IDs 3427, 3428, 3429,
+3430 and 3431, all live, all five clear of `sweep_live.py`. Family 1 now stands
+at **74 live pages of the 215 planned**.
+
+**real-estate-numbered-corporations is deferred, not dropped.** Three live
+pages already answer it: real-estate-holding-, numbered-holding- and
+numbered-corporations. A fourth would be the same topic a third time, which is
+exactly the call made for medical- vs medicine-professional in batch 16. If it
+is built later it needs a hook none of the three has, and the obvious one is
+the bare-trustee arrangement, where a numbered company holds title for a
+beneficial owner. That is a real and distinct subject and it is not something
+to improvise without Sharad Gondaliya's sign-off, because a page that gets
+beneficial ownership wrong is worse than no page at all.
+
+### The gate rejected this batch twice, and was right both times
+
+Three of the five sit beside a live sibling: export/import,
+chiropractic/physiotherapy, optometry/pharmacy. The first build measured
+**0.691** on the Section 6(k) pairwise ceiling of 0.60, the second **0.618**,
+and only the third passed at **0.586**. Live sibling pairs top out at 0.581, so
+the third build is in family.
+
+What was wrong both times was not the facts but the shape. The first draft gave
+all five pages the same rhetorical frame with the nouns swapped: "Two things
+decide whether the year is nil", the same four `why` slots with the same
+connectives, the same `price_text` sentence, the same FAQ ordering, and the
+same closing answer. Measuring field by field showed `intro` at 0.6+ where live
+pages sit at 0.34. The fix was to give each page its own frame rather than to
+reword sentences: the truck page runs on the season, the bakery on the ledger
+and who owes whom, the export page on where the goods physically are, the
+chiropractic page on who got paid rather than who did the treating, and the
+optometry page on stock versus service.
+
+**The gate also found a defect it was not looking for.** Its FAQ check, run
+across all 74 pages rather than the batch, reported a 0.825 near-duplicate
+between `numbered-holding-corporations` #6 and `inactive-trucking-corporations`
+#6 — two pages that have been live for weeks and have nothing to do with this
+batch. Both answered an unfiled-years question with the same sentence. The
+trucking answer was rewritten (now 0.060 against it, 0.385 against all 73
+others) and pushed to live post 2706. Earlier batches ran the gate on a narrow
+glob and never saw it.
+
+### No new statutory claims
+
+Every figure and rule on these five pages is one the family already asserts:
+the schedules a T2 carries, the ten per cent Schedule 50 threshold, Schedule 24
+on a first return, and the six-month deadline implied in the prose. Nothing
+needed a new row in `docs/statutory-sources.md`. In particular the pages do
+**not** state how GST/HST treats baked goods, optical appliances or exported
+goods. Those rules are real and intricate, none of them decides whether a T2
+year is nil, and a page that reaches for them would be asserting tax law it
+does not need.
+
+### The fee string stays "plus HST", knowingly
+
+Batch 17 uses the family form, `$300.00 plus HST per tax year`. The 2026-11-26
+entry records that this names the wrong tax outside the five HST jurisdictions
+and reserves the change to Sharad Gondaliya. Changing it on five of
+seventy-four pages would put two prices on one site, so it was not changed
+here. The `fee` and `overflow` keys remain the mechanism that makes the
+migration a single edit for the whole family once it is approved.
+
+### A slug error, caught on the first page
+
+Page 3427 was first published at `/food-truck-corporations/`. The live family
+uses `/nil-t2-filing-for-<subject>-corporations/`, which is also what
+`build_vertical.py` writes into the Service and BreadcrumbList schema, so the
+schema would have pointed at a URL the page did not have. Corrected within the
+minute; the stray URL now returns 404 and the remaining four were published
+with the right slug first time.
+
+### live-slugs.json had never carried a single Family 1 slug
+
+The manifest's `root` list held 97 entries and none of them was an F1 vertical,
+although 69 were live before today. It went unnoticed because `check_links.py`
+only reads `build/**/*.html` and no HTML generator links to an F1 page yet, so
+nothing ever resolved against them. This is the same failure the file's own
+`_note` warns about and the same one that had 26 live tools reading as broken
+on 2026-12-11. All 74 are added, pulled from the REST API rather than from the
+repo and then checked against `vertical_copy.py` — the two agree exactly.
+`root` is now 171 entries, and repo-wide broken targets stay at 3, unchanged.
+
+### Homepage title: keyword-led, which is a deviation from the plan
+
+Plan line 1178's F1 exemplar for the home title is
+`Nil T2 Filing Online | $300.00 Incl HST Per Tax Year`. The live title had
+already drifted from it to `Nil T2 Filing in Canada | $300.00 plus HST per tax
+year`, 55 characters of which 31 were the price.
+
+Google Search Console over 30 days: the homepage took **31 impressions, 0
+clicks, average position 10.8**, with one non-anonymised query attributed to
+it. A title that spends more than half its length on a price nobody searched
+for is not earning the impression it already has. The new title is
+`Nil T2 Filing Canada | Dormant Corporation Tax Returns` (54 characters) and
+the description now carries the price, where there is room for it. Focus
+keyword unchanged. Verified live: no price in the title, no "plus HST" anywhere
+in the head meta.
+
+**This is a deviation from the plan and is logged as one.** The price is not
+hidden; it moved to the description, to the H1's own section and to every price
+block on the page. Hard rule 9 governs how a price is written, not whether a
+title must contain one.
+
+### Open, and unchanged by this batch
+
+- **Rule 10.** Five more indexable pages. The site-wide noindex is still not
+  set in Rank Math.
+- **The homepage emits two Open Graph blocks.** The first, which scrapers take,
+  has `og:title` of "Home", `og:url` of "/" and an `og:image` pointing at
+  **adp-logo.png**, a payroll vendor's logo. Rank Math's correct block comes
+  second. `_b2s_post_meta` is not on post 6, so this is not the city-hub cause;
+  it is a plugin emitting site-default social meta, most likely Blog2Social's
+  global Open Graph setting or ElementsKit. Not touched: it is a site-wide
+  plugin setting and that is Navneet's call, not a generator's.
+- **The homepage H1** still reads `Nil T2 Filing, $300.00 Plus HST Per Tax
+  Year`, so it carries the same "plus HST" wording on a national page.
+  Flagged, not changed, for the same reason the fee string was left alone.
+- **`gate_rank_math.py`'s non-HST bug**, 15 failures, none in this batch.
+
+### What the Semrush volumes mean for the next batches
+
+Navneet sent Canadian volumes mid-batch: "inactive company tax return" at 40 a
+month, and the dormant cluster — "does a dormant company need to file a tax
+return", "dormant company tax return", "how to file corporation tax for dormant
+company" — at 20 each, difficulty n/a on all of them.
+
+That is the whole head of this market, and it is worth recording what it
+implies rather than filing it away. The site already draws roughly 970
+impressions a month across all pages, which is several times the entire head
+cluster's search volume. The traffic is not coming from head terms and will not
+come from head terms. The top page is a blog post on the Ontario Business
+Registry annual return at 229 impressions, a query nobody would have picked
+from a volume tool.
+
+So the 968-URL long-tail structure is the right strategy and the GSC data
+confirms it. Three consequences for what gets built next:
+
+1. **Stop optimising a title for one phrase.** No phrase has enough volume to
+   be worth a whole title. Titles should carry two or three phrasings. The new
+   homepage title carries "nil T2 filing", "dormant corporation" and "tax
+   returns"; "inactive", at 40 a month, is the highest-volume single word in
+   the data and is still missing from it.
+2. **Industry verticals are long-tail by construction and should stay.**
+   Nobody searches "nil T2 for bakery corporations". The pages catch "do I have
+   to file a T2 if my bakery closed", which is where the impressions actually
+   come from.
+3. **Question-shaped pages are the volume engine, not product-shaped ones.**
+   Every term Navneet sent is a question: "does", "do you need to", "how to
+   file". Family 7 answers and the blog match that shape; Family 1 and 4 do
+   not. Worth weighting the next batches accordingly, which is Navneet's call.

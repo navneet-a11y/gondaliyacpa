@@ -867,10 +867,9 @@ VERTICALS = {
     'year rather than nil. If the premium was paid personally and never '
     'charged through, the year can still be nil.'),
    ('Can I file three parked years at once?',
-    'Yes. Each year is a separate T2 at $300.00 plus HST per tax year with '
-    'its own T183CORP, filed oldest first so the capital cost balance '
-    'carries forward '
-    'correctly.'),
+    'Yes. Three parked years mean three returns and three T183CORP forms, '
+    'prepared in date order, because the undepreciated cost of the truck at '
+    'one year end is the starting point for the next.'),
    ('I drove for a carrier as an employee instead. Does the corporation care?',
     'No. Personal employment income is yours, not the corporation’s. The '
     'corporation files its own nil return for the years it did nothing.'),
@@ -11220,6 +11219,9 @@ VERTICALS.update(BATCH15)
 
 from batch16_copy import BATCH16   # noqa: E402
 VERTICALS.update(BATCH16)
+
+from batch17_copy import BATCH17   # noqa: E402
+VERTICALS.update(BATCH17)
 
 # ---- Rank Math title: one pattern for the whole family --------------------
 # Until 2026-12-07 each entry carried its own hand-written SEO title with a
