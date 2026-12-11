@@ -16689,7 +16689,7 @@ which dropped the price but spent a word on "Canada" that no query in the
 Semrush data contains. Then, once Navneet sent those volumes, to the title now
 live:
 
-> **`Nil T2 Filing | Dormant and Inactive Corporation Tax Return`** (59 characters)
+> **`Nil T2 Filing | Dormant and Inactive | Gondaliya CPA`** (52 characters)
 
 "Inactive" at 40 searches a month is the highest-volume single word in the
 data, double "dormant", and the first title did not contain it. "Canada" was
@@ -16699,8 +16699,40 @@ terms that appear in the measured queries — nil T2, filing, dormant, inactive,
 corporation, tax return — rather than optimising for one.
 
 The price moved to the description, where there is room for it. Focus keyword
-unchanged at `nil t2 filing`. Verified live: 59 characters, no price in the
-title, description intact.
+unchanged at `nil t2 filing`. Verified live: 52 characters, brand last, no
+price in the title, description intact.
+
+**The third change, same day, added the brand and dropped "Corporation Tax
+Return"** (Navneet). Search Console was read first, and it says three things
+worth recording:
+
+- **The brand people search is "Gondaliya CPA", not the domain.** Over 90 days:
+  "gondaliya cpa" 4 impressions at position 29, "gondaliya cpa reviews" 1 at
+  position 8, "gondaliya cpa professional corporation" 1 at position 10,
+  "gondaliya cpa ottawa" 1, and `"gondaliya cpa" "l6r 2p9"` 2. The WordPress
+  site title, "Corporation Nil Filing for $300 Only", is 36 characters and
+  carries a price, so it cannot be a title suffix. "Gondaliya CPA" is the
+  brand string.
+- **"Inactive" returns zero GSC queries.** Semrush measures 40 a month and the
+  site has never surfaced for it, which is consistent with no page having
+  targeted it. Keeping it in the title is a bet on the Semrush figure rather
+  than a confirmation from the site's own data. Worth re-reading in 60 days:
+  if impressions for inactive queries do not appear, the word is not earning
+  its characters.
+- **The dormant cluster is in GSC and ranks badly.** "do dormant companies need
+  to file tax returns" 12 impressions at position 38.25, "dormant company tax
+  return" 8 at 41.6, "do you need to file tax return for dormant company" 6 at
+  55, plus smaller ones at 85 to 98. The demand is real, the site is nowhere
+  near it, and a title change alone will not move position 38 to page one.
+
+**The character arithmetic, because it forced the wording.** "Gondaliya CPA"
+plus its separator costs 16 of the 60 characters Rank Math shows, which leaves
+44. "Nil T2 Filing" takes 13 of those and has to stay, because it is the focus
+keyword. That leaves 28 for the qualifiers, and
+"Dormant and Inactive Corporations" is 33. Something had to go, and the noun
+went rather than either keyword: "Corporations" is the word the site already
+says in its H1, its slug and its schema on every page, while "dormant" and
+"inactive" are the two words the measured demand is actually made of.
 
 **This is a deviation from the plan and is logged as one.** The price is not
 hidden; it moved to the description, to the H1's own section and to every price
