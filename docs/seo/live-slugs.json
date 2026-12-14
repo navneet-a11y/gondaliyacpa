@@ -1,6 +1,6 @@
 {
  "_note": "Live slug manifest, pulled from the REST API with _fields=slug on 2026-11-11. build/check_links.py validates every internal href in build/**/*.html against this. Regenerate after any publish batch: a stale manifest makes the checker lie, which is the failure mode it exists to prevent.",
- "_pulled": "2026-12-11 (Family 1 batch 17 published: 74 live F1 verticals. The root list had never carried ANY Family 1 slug, because check_links.py only reads build/**/*.html and no HTML generator links to them yet; all 74 are added now so the manifest matches the site, which is what it exists to do. Family 2 unchanged at 131 of 150.)",
+ "_pulled": "2026-12-14 (Family 6 batch 8 published: 19 live listicles. Two gaps closed, both the same failure as the Family 1 one on 2026-12-11: the file carried NO \"best\" group at all although check_links.py maps that prefix, and \"compare\" was stale at 20 against 21 live, missing nil-t2-filing-vs-t2-short-filing, which every F6 page is required by 6(g) to link to and which had therefore been reading as broken.)",
  "tools": [
   "53-week-first-tax-year-checker",
   "acquired-corporation-unfiled-years-checker",
@@ -134,6 +134,27 @@
   "year-end-change-approval-checker",
   "year-end-change-impact-calculator"
  ],
+ "best": [
+  "nil-t2-filing-services-in-canada",
+  "order-to-file-six-unfiled-t2-years",
+  "way-to-avoid-late-filing-penalties-on-a-t2",
+  "way-to-bring-an-old-corporation-back-into-good-standing",
+  "way-to-file-a-nil-t2-after-a-cra-demand-letter",
+  "way-to-file-a-nil-t2-before-dissolving",
+  "way-to-file-a-nil-t2-every-year-on-time",
+  "way-to-file-a-nil-t2-for-a-federal-corporation",
+  "way-to-file-a-nil-t2-for-a-holding-company",
+  "way-to-file-a-nil-t2-for-a-second-corporation",
+  "way-to-file-a-nil-t2-for-a-short-first-tax-year",
+  "way-to-file-a-nil-t2-for-a-startup-with-no-revenue",
+  "way-to-file-a-nil-t2-for-an-alberta-corporation",
+  "way-to-file-a-nil-t2-for-an-ontario-corporation",
+  "way-to-file-a-nil-t2-for-multiple-back-years",
+  "way-to-file-a-nil-t2-online-in-canada",
+  "way-to-file-a-nil-t2-when-you-have-lost-your-records",
+  "way-to-file-a-nil-t2-when-you-live-outside-canada",
+  "way-to-file-a-nil-t2-with-a-fixed-fee"
+ ],
  "compare": [
   "corpnilfilingfor300-vs-bluepeak",
   "corpnilfilingfor300-vs-cloudtax",
@@ -147,6 +168,7 @@
   "federal-corporation-vs-ontario-corporation-nil-filing",
   "filing-one-year-vs-filing-all-unfiled-years",
   "nil-return-vs-final-return",
+  "nil-t2-filing-vs-t2-short-filing",
   "nil-t2-vs-loss-t2",
   "nil-t2-vs-nil-gst-hst-return",
   "nil-t2-vs-ontario-annual-return-vs-federal-annual-return",

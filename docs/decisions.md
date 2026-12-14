@@ -16928,3 +16928,133 @@ URLs and a PDF compete on it while one blog post carries it at position 10.
 Consolidating behind that blog post, or deliberately splitting the cluster by
 intent and province, would plausibly do more than every title change made
 today put together.
+
+## 2026-12-14 — Family 6 batch 8, and what the `cheapest-way-to-` half actually is
+
+Navneet: *"work on next Best and route listicles"*. The honest first finding is
+that the **best half is finished**. After batch 7 Appendix A's 19
+`best-way-to-` slugs are fully resolved: 14 built, 4 struck as duplicates in
+batch 6, British Columbia held with a positive reason. Three pages were built
+here instead, from the other half, and `nil_listicle` now stands at **19 of 38
+Appendix A slugs**.
+
+### The substantive finding: the other half is not 19 missing pages
+
+Batches 1, 2, 6 and 7 all declined to pre-empt the `cheapest` wording ruling,
+and left the 19 remaining slugs as one open question. Screening them on
+**subject** rather than on token, against the 16 live F6 pages and against
+`live-slugs.json`, gives a different shape to the problem:
+
+| | Count | |
+|---|---|---|
+| Built | 3 | nothing on the site covers them |
+| Held | 3 | a live page already owns the subject |
+| **Struck as duplicates** | **13** | the same subject the family already publishes |
+
+The thirteen, with what each one lands on:
+
+| Appendix A `cheapest-way-to-` slug | Already published as |
+|---|---|
+| `file-a-nil-t2-return-in-canada` | `way-to-file-a-nil-t2-online-in-canada` |
+| `file-five-years-of-nil-t2-returns` | `way-to-file-a-nil-t2-for-multiple-back-years` |
+| `catch-up-on-unfiled-corporate-tax-returns` | the same, and struck once already |
+| `file-back-taxes-for-an-inactive-corporation` | the same |
+| `dissolve-a-canadian-corporation` | `way-to-file-a-nil-t2-before-dissolving` |
+| `close-a-corporation-with-no-activity` | the same |
+| `file-a-final-t2-before-dissolution` | the same |
+| `handle-a-cra-demand-to-file-letter` | `way-to-file-a-nil-t2-after-a-cra-demand-letter` |
+| `file-corporate-taxes-for-a-holding-company` | `way-to-file-a-nil-t2-for-a-holding-company` |
+| `file-a-nil-t2-for-a-startup-with-no-income` | `way-to-file-a-nil-t2-for-a-startup-with-no-revenue` |
+| `file-a-nil-t2-without-a-monthly-accounting-plan` | `way-to-file-a-nil-t2-with-a-fixed-fee` |
+| `get-a-nil-t2-filed-by-a-cpa` | the pilot |
+| `file-a-t2-for-a-numbered-company` | struck in the best half |
+
+So the `cheapest-way-to-` half is **six subjects and thirteen restatements**,
+not nineteen pages waiting on a word. That reframes the ruling Sharad
+Gondaliya still owes: it decides at most six URLs, three of which are held on
+their own merits anyway.
+
+### The three held, and why each is held rather than queued
+
+- `maintain-a-shelf-corporation-in-canada` — `/guides/shelf-corporation-compliance/`
+  and `/nil-t2-filing-for-shelf-corporations/` are both live. A third page is
+  a third claim on one subject.
+- `keep-a-dormant-corporation-compliant` — the dormant cluster is already
+  split across **eight URLs and a PDF**, with one blog post carrying it at
+  position 10 and everything else between 41 and 98. This would be the ninth.
+- `file-corporate-taxes-with-no-bookkeeping` — the live lost-records page's own
+  second H2 is "A Quiet Year Needs Six Figures, Not a Filing Cabinet", which
+  is this subject. For a quiet year, never having kept books and having lost
+  them land in the same place.
+
+The third was held **after** it had been chosen for the batch, which is worth
+recording: the batch was planned as four and shipped as three because reading
+the live sibling's headings showed the overlap that the subject list did not.
+That is the check the `/nil-t2-filing/` retarget earlier the same day skipped.
+
+### The slug, which needed no new ruling
+
+Identical treatment to the half batch 2 logged: the Appendix A slug minus its
+leading superlative, with the CPT's `best` rewrite base supplying the only
+word in the URL. `cheapest` appears in **no slug, title, H1, H2 or line of body
+copy** on any of the three. Nothing ranks anything, no table is sorted by
+price, no provider is named. These three were also chosen so the ruling does
+not determine whether they should exist: each fills a gap no live page covers,
+whatever Sharad Gondaliya decides about the word.
+
+| ID | URL | Axis of its table |
+|---|---|---|
+| 3448 | `/best/way-to-avoid-late-filing-penalties-on-a-t2/` | each consequence of being late, and whether it reaches a year owing $0.00 |
+| 3450 | `/best/way-to-bring-an-old-corporation-back-into-good-standing/` | each authority that holds a record, and what each one calls out of standing |
+| 3451 | `/best/way-to-file-a-nil-t2-for-a-second-corporation/` | what two corporations you own share, and what they do not |
+
+All three carry a live calculator as their second hero button
+(`t2-late-filing-penalty-calculator`, `corporate-revival-requirement-checker`,
+`multiple-corporation-filing-cost-calculator`), which is the first time every
+page in an F6 batch had one already built.
+
+### No statutory figure was asserted, and today that mattered
+
+Fifteen of the 16 live F6 pages cite no provision; the family's convention is
+operational prose. These three keep it, and the penalties page in particular
+asserts no rate, percentage or dollar figure of its own — every number on it
+comes out of `PENALTY_BLOCK`, the plan's own approved wording, published
+whole.
+
+That was not only convention. `laws-lois.justice.gc.ca` answered on
+2026-12-11, when Family 2 batch 21 was sourced against it, and on 2026-12-14
+it returns **403 behind a bot challenge**. Had the penalties page been written
+around a late-filing rate, that rate could not have been verified, and
+asserting one from memory is exactly what Family 2 batch 20 had to be
+corrected for. The page was built so the question did not arise.
+
+### Gates
+
+`gate.py` clear on all three after four real failures were fixed: three
+literal "no penalty" phrases caught by rule 3 on the penalties page, two
+descriptions over the 160-character cap, and two pages missing the 6(g)
+mandatory `/guides/` link. `similarity.py` clear across all 19 pages and
+11,476 FAQ pairs. `decoys_batch2.py` extended to the three new slugs: **35
+decoys each, 35 caught, 0 missed**. All three rendered modules fetched and
+byte-compared against the local build: **21,376 / 21,700 / 21,160 bytes, all
+IDENTICAL**. Every outbound link on all three returns 200.
+
+### Two more manifest gaps, the same failure as 2026-12-11
+
+`live-slugs.json` carried **no `best` group at all**, although `check_links.py`
+maps that prefix, so all 19 F6 URLs were unresolvable. And `compare` was stale
+at 20 against 21 live, missing `nil-t2-filing-vs-t2-short-filing` — which every
+F6 page is required by 6(g) to link to, and which had therefore been counted
+as a broken target on all 19 of them. Both pulled from the REST API and fixed.
+Repo-wide broken targets fall from 3 to **2**:
+`/answers/does-an-inactive-corporation-have-to-file-a-t2/` and
+`/t183corp-signing-explained/`.
+
+### Open
+
+- **Two site-wide footer 404s**, on every page of the site rather than these
+  three: `/community-commitment/` and `/engagement-terms/`. They are footer
+  links, not page content, so no generator produces them and no family gate
+  looks at them.
+- **The `cheapest` ruling**, now worth six URLs rather than nineteen.
+- **Rule 10.** Three more indexable pages.
