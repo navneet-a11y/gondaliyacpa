@@ -83,6 +83,17 @@ for s in SERVICES:
         if m.group(1) not in ALLOWED_MONEY:
             bad('unexpected money figure $%s' % m.group(1))
     # 7.5 rule 3 byline
+    # Typographic apostrophes. Added 2026-12-15: Manitoba's first build put a
+    # plain ASCII apostrophe in prose on all twelve pages ("Manitoba's
+    # assessed count"), and nothing caught it -- the non-ascii check passes a
+    # straight quote by definition. Saskatchewan's twelve pages contain not
+    # one, so &rsquo; is the family's settled form. Measured on visible prose
+    # only: the stylesheet's url('...') and the JSON-LD are not prose.
+    _prose_only = re.sub(r'(?s)<style.*?</style>|<script.*?</script>', ' ', c)
+    _prose_only = re.sub(r'<[^>]+>', ' ', _prose_only)
+    for m in re.finditer(r"[A-Za-z]'[A-Za-z]", _prose_only):
+        bad('plain apostrophe in prose, use &rsquo;: %r' % m.group(0))
+
     if 'CPA Ontario Membership 61040184' not in c: bad('7.5 rule 3 byline missing')
     if 'Last reviewed:' not in c: bad('7.5 rule 1 review date missing')
     # structure

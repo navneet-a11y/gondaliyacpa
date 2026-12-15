@@ -128,7 +128,7 @@ SERVICES = [
            'is what keeps the corporation&rsquo;s record with the Canada '
            'Revenue Agency current.']),
          ('Still on the Rolls Is the Common Case Here',
-          ['Manitoba\'s assessed count has risen in every year the table '
+          ['Manitoba&rsquo;s assessed count has risen in every year the table '
            'covers and stands at its highest in the last of them, but its '
            'final step up is 50 corporations against more than 1,600 the year '
            'before. A population that stops growing without falling is one '
@@ -190,7 +190,7 @@ SERVICES = [
           ['Most dormant corporations did not become dormant deliberately. '
            'The work stopped, or the contract ended, or the owner took a job, '
            'and the company was left in place because closing it was never '
-           'urgent. That is the position Manitoba\'s flattened count '
+           'urgent. That is the position Manitoba&rsquo;s flattened count '
            'describes: corporations neither being added nor being wound up, '
            'simply continuing.',
            'A corporation can stay there for years. What it cannot do is stay '
@@ -249,7 +249,7 @@ SERVICES = [
         'differently.',
         ONE_RETURN],
   extra=[('Whether It Applies Is Checked, Not Assumed',
-          ['The conditions are the Agency\'s and they are tested against the '
+          ['The conditions are the Agency&rsquo;s and they are tested against the '
            'year before anything is prepared. A corporation that fails one of '
            'them files the full return instead, at the same figure, and is '
            'told which condition it was.',
@@ -325,7 +325,7 @@ SERVICES = [
         ONE_RETURN],
   extra=[('What the Gap Stops',
           ['A clearance certificate will not be issued while a year is '
-           'outstanding, which stops a dissolution. A buyer\'s or a lender\'s '
+           'outstanding, which stops a dissolution. A buyer&rsquo;s or a lender&rsquo;s '
            'due diligence asks for the filing history and finds the hole. And '
            'the Agency can write to demand the return, which replaces an '
            'indefinite problem with a dated one.',
@@ -347,7 +347,7 @@ SERVICES = [
   keyword='no activity corporation tax return manitoba',
   national=('/nil-t2-filing/', 'nil T2 filing'),
   lead_h2='Nothing Came In Is the Test',
-  lead=['What makes a Manitoba corporation\'s year a no-activity year is that '
+  lead=['What makes a Manitoba corporation&rsquo;s year a no-activity year is that '
         'nothing was received into it. Not that the company was idle, not '
         'that nobody worked, and not that it held nothing: a corporation can '
         'own a vehicle, a lease, tools and a bank account through a year with '
@@ -367,7 +367,7 @@ SERVICES = [
            'corporation can be placed into. Nothing is filed to declare it, '
            'nothing is approved, and nothing suspends the return. The year is '
            'simply reported as it was.'])],
-  excerpt='What makes a Manitoba corporation\'s year a no-activity year is '
+  excerpt='What makes a Manitoba corporation&rsquo;s year a no-activity year is '
           'that nothing was received into it. ' + FEE + '.'),
 
  dict(
@@ -450,14 +450,14 @@ SERVICES = [
   keyword='nil t2 filing deadline manitoba',
   national=('/deadlines/', 'nil T2 filing deadlines'),
   lead_h2='Your Year End Sets the Date, Not the Calendar',
-  lead=['The date a Manitoba corporation\'s T2 is due is six months after its '
+  lead=['The date a Manitoba corporation&rsquo;s T2 is due is six months after its '
         'own fiscal year-end, which for most corporations is not December. A '
         'May 31 year end is due on November 30; an October 31 year end is due '
         'on April 30. A quiet year carries the same date as a trading one and '
         'the same fee, ' + FEE + '.',
         ONE_RETURN],
   extra=[('The First Year Is Not Twelve Months',
-          ['A corporation\'s first tax year runs from the date of '
+          ['A corporation&rsquo;s first tax year runs from the date of '
            'incorporation to its first year end, so it is shorter than a full '
            'year, and its date is still measured six months from that year '
            'end. A short first year is one complete tax year for filing '
@@ -469,7 +469,7 @@ SERVICES = [
            'The Manitoba annual return is not this date. It is a registry '
            'filing on its own schedule, it carries no tax, and it is not '
            'covered by this fee.'])],
-  excerpt='A Manitoba T2 is due six months after the corporation\'s own '
+  excerpt='A Manitoba T2 is due six months after the corporation&rsquo;s own '
           'fiscal year-end, whatever month that is. ' + FEE + '.'),
 
  dict(
