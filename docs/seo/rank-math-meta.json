@@ -2569,6 +2569,20 @@
    }
   ]
  },
+ "nil_listicle_f6_batch9": {
+  "note": "Family 6 batch 9, the last F6 URL the plan names by hand (Navneet, 2026-12-15). ID 3453, live, cnf_family f6, nil_listicle at 20 published. Appendix A's 38 slugs were closed by batch 8 (17 built, 17 struck as restatements, 4 held); this URL is not in Appendix A at all. Plan line 1144 names three example F6 URLs and line 1167 gives this one a full spec row -- URL, SEO title, meta description, H1 and the instruction `No negative claim about any named provider` -- and it was never built. It is NOT the struck `cheapest-way-to-catch-up-on-unfiled-corporate-tax-returns/`: that Appendix A slug was struck as a restatement of multiple-back-years and the strike stands. The axis here is which ROUTE can still reach the oldest open year, which none of the four live catch-up pages holds (they take the count, the queue order, the two authorities, and where the figures come from) and which the pilot asks only of a single current return. The meta description deviates from line 1167 deliberately: that string promises `published prices and published features for each`, which would require competitor prices that hard rule 4 and CLAUDE.md's approvals section reserve to Sharad Gondaliya, and which no page in this family carries. Logged in docs/decisions.md. Verified byte-identical against the local build at 22,596 bytes.",
+  "items": [
+   {
+    "id": 3453,
+    "slug": "ways-to-catch-up-unfiled-corporate-tax-returns",
+    "appendix_a_slug": "not in Appendix A; plan line 1167 names the URL in full",
+    "title": "Best Ways to Catch Up Unfiled Corporate Tax Returns",
+    "description": "Six routes to catch up unfiled corporate tax returns in Canada, what each one needs, and which of them can still reach the oldest open year.",
+    "focus_keyword": "catch up unfiled corporate tax returns",
+    "breadcrumb_title": "Best Ways to Catch Up Unfiled Corporate Tax Returns"
+   }
+  ]
+ },
  "nil_listicle_f6_batch8": {
   "note": "Family 6 batch 8, the first three pages taken from Appendix A's `cheapest-way-to-` half (Navneet, 2026-12-14). IDs 3448, 3450 and 3451, all live, cnf_family f6, nil_listicle at 19 published. Subjects were screened rather than tokens taken: of the 19 `cheapest-way-to-` slugs, 13 are the same subjects the family already publishes asked with a price framing, 3 are held (shelf corporation has two live pages already; dormant compliance would be a ninth URL in a cluster split across eight; no-bookkeeping is the live lost-records page's own axis), and 3 were built. The slug treatment is identical to the `best-way-to-` half that batch 2 logged: the Appendix A slug minus its leading superlative, with the CPT's `best` rewrite base supplying the only word in the URL. The word `cheapest` appears in no slug, title, H1, H2 or body on any of the three. All three verified byte-identical against the local build.",
   "items": [

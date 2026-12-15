@@ -35,7 +35,9 @@ PAGES = ['way-to-file-a-nil-t2-online-in-canada',
          # strips its own.
          'way-to-avoid-late-filing-penalties-on-a-t2',
          'way-to-bring-an-old-corporation-back-into-good-standing',
-         'way-to-file-a-nil-t2-for-a-second-corporation']
+         'way-to-file-a-nil-t2-for-a-second-corporation',
+         # batch 9: the last F6 URL the plan names by hand (line 1167)
+         'ways-to-catch-up-unfiled-corporate-tax-returns']
 TMP = os.path.join(HERE, '_decoy2.html')
 FILER = 'registered EFILE electronic filer'
 STAMP = '<p class="si-rev">Last reviewed: '

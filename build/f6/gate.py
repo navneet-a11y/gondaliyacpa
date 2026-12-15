@@ -72,6 +72,40 @@ for w in ('our pick', 'top pick', "editor's choice", 'editors choice',
           'recommended choice', 'number one', 'ranked', 'rank 1',
           'winner', 'runner-up'):
     if w in _prose: bad('Rule 217 the listicle ranks an entry: "%s"' % w)
+# Bare superlatives on the PROMOTIONAL surfaces. Added 2026-12-15 after batch
+# 9 shipped the word "cheapest" past every gate: the phrase list above only
+# catches it in "cheapest in canada" and "we are the cheapest", so a negated
+# use in the quick answer ("not which route is cheapest") rendered clean.
+#
+# The first version of this check banned the word in all prose and
+# immediately failed a LIVE page, correctly refusing to distinguish a claim
+# from a description -- way-to-file-a-nil-t2-every-year-on-time says "the
+# cheapest filing on the list is the one that can end the corporation",
+# meaning a registry annual return is inexpensive and therefore underrated.
+# That is not a Rule 4 claim: it is a factual comparative about a third
+# party's fee, used as a warning, and it has been reviewed and is live.
+#
+# So the check is scoped to where a superlative would read as this service's
+# own claim -- the title, meta description, H1, every H2 and H3, the quick
+# answer and the closing call to action -- and leaves body prose to say that
+# someone else's filing is cheap. Hard rule 4 bans the CLAIM, and these are
+# the surfaces that make one.
+# These pages render as a body module, so there is no <title> or <meta> in
+# the file: the SEO title and description reach Rank Math separately and
+# appear here only inside the JSON-LD, which is where the length check below
+# reads them from too. Both are pulled in by the same pattern it uses.
+_promo = ' '.join(re.findall(
+    r'<h1[^>]*>.*?</h1>|<h2[^>]*>.*?</h2>|<h3[^>]*>.*?</h3>|'
+    r'<div class="si-answer">.*?</div>|<section class="si-cta".*?</section>',
+    c, flags=re.S))
+_sd = re.search(r'"name": "(.*?)", "description": "(.*?)", "inLanguage"', c)
+if _sd:
+    _promo += ' ' + _sd.group(1) + ' ' + _sd.group(2)
+_promo = re.sub(r'<[^>]+>', ' ', _promo)
+_promo = re.sub(r'&[a-z]+;|&#\d+;', ' ', _promo).lower()
+for w in ('cheapest', 'fastest', 'risk-free', 'risk free', 'best value'):
+    if w in _promo:
+        bad('rule 4 superlative on a promotional surface: "%s"' % w)
 if re.search(r'(^|[^\w])#\s?1($|[^\d])', _prose):
     bad('Rule 217 the listicle ranks an entry: "#1"')
 if re.search(r'review\s*(count|rating|score)|aggregaterating|\d+(\.\d)?\s*(out of|/)\s*5', low):

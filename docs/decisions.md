@@ -17185,3 +17185,131 @@ idempotent.
 link debt already logged (F6 is owed 48 inbound links under 6(g)), not a
 manifest fault. Counts in that column are links found in `build/**/*.html`
 only, so pages whose bodies live solely in WordPress do not contribute.
+
+---
+
+## 2026-12-15 — Family 6 batch 9: the last F6 URL the plan names by hand
+
+Appendix A's 38 F6 slugs were closed by batch 8: 17 built, 17 struck as
+restatements of subjects the family already publishes, 4 held. Every hold was
+taken with a positive reason and none has changed, so none was reopened:
+
+| Held subject | Why, still true |
+|---|---|
+| British Columbia | BC has neither a separate corporate income tax return (unlike Alberta) nor a registry change worth a page (unlike Ontario). The page would be the Ontario page with the interesting row removed. |
+| Shelf-corporation maintenance | `/guides/shelf-corporation-compliance/` and the F1 vertical are both live. |
+| Dormant-corporation upkeep | Would be a ninth URL in a cluster already split across eight URLs and a PDF. |
+| No bookkeeping | It is the live lost-records page's own second H2, "A Quiet Year Needs Six Figures, Not a Filing Cabinet". |
+
+### What was built instead, and why it was not in Appendix A
+
+`/best/ways-to-catch-up-unfiled-corporate-tax-returns/`, **id 3453**. Plan line
+1144 names three example F6 URLs and batch 7 noted at the time that only one of
+the three is in Appendix A. The pilot is live, batch 7 built the second, and
+this was the third and last — specified harder than any other URL in the
+family. **Plan line 1167 gives it a full spec row**: the URL, the SEO title,
+the meta description, the H1 and the instruction "No negative claim about any
+named provider". Line 1240's keyword list carries it too. It had never been
+built.
+
+It is **not** the struck `cheapest-way-to-catch-up-on-unfiled-corporate-tax-
+returns/`. Batch 8 struck that Appendix A slug as a restatement of
+multiple-back-years and that strike stands.
+
+### The axis, screened against the four live pages in the same neighbourhood
+
+The catch-up neighbourhood is the most crowded in the family, so the screen ran
+against it rather than against the family as a whole:
+
+| Live page | Its axis |
+|---|---|
+| multiple-back-years | how MANY years are open |
+| order-to-file-six | the ORDER the queue runs in |
+| back-into-good-standing | which AUTHORITY holds which record |
+| when-records-are-lost | WHERE the six figures come from |
+
+None asks which **route** does the work. The one live page that does ask that —
+the pilot, "The Channels, and What Each One Needs" — asks it of a single
+current return, and a backlog is a different question, because a route that
+files this year does not automatically reach a year eight years back. That is
+this page: six routes, and what has to be true of each before it can carry the
+**oldest** open year.
+
+### Two deliberate deviations, both logged rather than quietly taken
+
+**1. The meta description is not plan line 1167's string.** That string
+promises "published prices and published features for each", and line 1214
+requires a published price column per entry sourced from competitor price
+pages. Two things stop that: hard rule 4 and CLAUDE.md's approvals section
+reserve competitor pricing to Sharad Gondaliya's review, and no page in this
+family names a provider at all. So the page follows the pilot's own solution to
+exactly this problem — our published fee is the one price, and the other five
+rows say what the cost is made of — and the description describes the page that
+was actually built. Everything else from line 1167 is used verbatim.
+
+**2. No claim about any route's reach.** The honest version would name, per
+electronic route, the range of tax years it still transmits. `canada.ca`
+returned no response at all today and `laws-lois.justice.gc.ca` 403 behind a
+bot challenge, the same as on 2026-12-14. Family 2 batch 20 had to be corrected
+for asserting figures from memory, so the table states what to settle for the
+oldest year rather than what the answer is.
+
+### A gate gap found by hand, and the first version of the fix was wrong
+
+The word **"cheapest" shipped past every gate** into the quick answer, in a
+negated use ("not which route is cheapest"). `gate.py` only caught it inside
+"cheapest in canada" and "we are the cheapest", so the page rendered clean and
+a manual rule sweep caught it.
+
+The first fix banned the bare word in all prose and **immediately failed a live
+page** — `way-to-file-a-nil-t2-every-year-on-time` says "the cheapest filing on
+the list is the one that can end the corporation", meaning a registry annual
+return is inexpensive and therefore underrated. That is not a rule 4 claim: it
+is a factual comparative about a third party's fee, used as a warning, and it
+is reviewed and live. The blunt check was wrong, not the page.
+
+So the check is scoped to the surfaces where a superlative reads as this
+service's own claim — the SEO title, the meta description, the H1, every H2 and
+H3, the quick answer and the closing call to action — and leaves body prose free
+to say someone else's filing is cheap. Hard rule 4 bans the *claim*, and those
+are the surfaces that make one. Because these pages render as a body module,
+the title and description exist in the file only inside the JSON-LD, so the
+check reads them from the same pattern the length check already uses.
+Decoy-tested four ways (quick answer, an H2, the schema title, the schema
+description — all caught) with a body-prose control that is correctly allowed.
+
+### Gates and verification
+
+`gate.py` clear on all 20 render2 pages with the new check in place.
+`similarity.py` clear: 190 page pairs, 12,720 FAQ pairs. One real failure was
+fixed on the way — FAQ #5 came out at **0.839** against order-to-file-six #6,
+a near-paraphrase of it, and was rewritten to answer what this page's axis asks
+(whether an assessed year changes the route) rather than what an assessment is.
+`decoys.py` 22/22. `decoys_batch2.py` extended to the new slug: **35 decoys ×
+20 pages, 700 caught, 0 missed**. Live page **byte-identical** to the local
+build at 22,596 bytes. All 12 outbound links 200.
+
+### One defect caught only by comparing against a live sibling
+
+The published page rendered with **two `<h1>`** where every other F6 page has
+one. The cause was not the content: the other 19 carry a full Astra meta set
+and this one carried none, so the theme printed the post title as a second h1
+and the page took a different layout. `site-post-title: disabled` is the field
+that matters, alongside `site-content-layout: page-builder`,
+`ast-site-content-layout: full-width-container`, `site-sidebar-layout:
+no-sidebar`, `ast-breadcrumbs-content` and `ast-featured-img`, plus the
+family's own `cnf_comparison_disclaimer`, `cnf_last_verified_et` and
+`cnf_primary_keyword`. All set; the page now matches a live sibling exactly on
+h1 count, sidebar markup and entry-title count.
+
+**This is a publish-recipe gap, not a one-off.** Creating a CPT item through
+`wp_create_cpt_item` does not carry the theme meta, and nothing in the F6
+recipe said to set it. Any future F6 page created the same way will have the
+same two-h1 defect unless the meta is set in the same sitting.
+
+### Open
+
+- **Rule 10.** One more indexable page: the live page returns
+  `robots: follow, index`.
+- The `cheapest` wording ruling, still worth up to six URLs.
+- F6's inbound link debt under 6(g): `best` shows 1 linked against 20 live.

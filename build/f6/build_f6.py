@@ -407,6 +407,7 @@ import batch5
 import batch6
 import batch7
 import batch8
+import batch9
 
 def _cells(cells, ours):
     cls = ' class="si-hl"' if ours else ''
@@ -420,7 +421,7 @@ def _dates(r):
     adding a batch with a different date would have restamped the earlier one
     on the next build."""
     for mod in (batch2, batch3, batch4, batch5, batch6, batch7,
-                batch8):
+                batch8, batch9):
         if any(x is r for x in mod.PAGES):
             return mod.REVIEWED, mod.ISO
     raise KeyError(r.get('slug'))
@@ -600,7 +601,8 @@ if __name__ == '__main__':
 
     out = []
     for r in (batch2.PAGES + batch3.PAGES + batch4.PAGES + batch5.PAGES
-              + batch6.PAGES + batch7.PAGES + batch8.PAGES):
+              + batch6.PAGES + batch7.PAGES + batch8.PAGES
+              + batch9.PAGES):
         h = render2(r)
         io.open(os.path.join(HERE, r['slug'] + '.html'), 'w',
                 encoding='utf-8').write(h)
