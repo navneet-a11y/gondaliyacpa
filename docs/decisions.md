@@ -17058,3 +17058,66 @@ Repo-wide broken targets fall from 3 to **2**:
   looks at them.
 - **The `cheapest` ruling**, now worth six URLs rather than nineteen.
 - **Rule 10.** Three more indexable pages.
+
+---
+
+## 2026-12-15 — The two site-wide footer 404s removed from the footer
+
+`/community-commitment/` and `/engagement-terms/` have been logged as open
+since 2026-12-11 and re-logged on each batch since. They were never page
+content: both are anchors in one Elementor element, so they appeared in the
+footer of **every page on the site**, which is why no generator produced them
+and no family gate ever looked at them.
+
+### Where they live
+
+Elementor Header/Footer post **116** (`elementor-hf`, titled "Footer"),
+element **`46c09faf`** (type `copyright`), setting `shortcode`. That one
+setting held all eight legal links as a single pipe-separated row. Checked
+before editing:
+
+| URL | Status |
+|---|---|
+| `/terms-and-conditions/` | 200 |
+| `/engagement-terms/` | **404** |
+| `/privacy-policy/` | 200 |
+| `/refund-policy/` | 200 |
+| `/disclaimer/` | 200 |
+| `/community-commitment/` | **404** |
+| `/accessibility-statement/` | 200 |
+| `/html-sitemap/` | 200 |
+
+### Why the pages were not built instead
+
+Both are real Appendix A URLs, not stray links: plan line **3578**
+(`/community-commitment/`) and line **3598** (`/engagement-terms/`), both
+inside Family 15, Trust, legal and utility; `/engagement-terms/` also appears
+in the Family 15 table at plan line 1153. But plan line 24 puts their text
+out of scope in as many words: "Not in this document: the filing form build,
+legal page text (privacy, terms, refund and engagement terms, which Sharad
+Gondaliya supplies and Navneet publishes as supplied)". Writing either page
+here would be inventing legal and commitment wording that is Sharad
+Gondaliya's to supply. A stub page would be the same thing in a thinner form,
+and would also trade a 404 for a thin indexable page under Rule 10.
+
+Repointing was considered and rejected. `Engagement Terms` →
+`/terms-and-conditions/` would put two links to one destination in the same
+row, and `Community Commitment` has no live equivalent to point at.
+
+### What was done
+
+One `wp_update_page_layout` call on post 116 rewrote the `shortcode` setting
+with the two dead anchors and their trailing separators removed. Revision
+**3452**; layout version `bb13be44bd4be224` → `d262de524f53314a`. The row now
+reads: Terms and Conditions | Privacy Policy | Refund Policy | Disclaimer |
+Accessibility | Sitemap. Nothing else in the element changed — not the
+copyright line, not the typography, not the six surviving hrefs.
+
+Site cache cleared, then five page types re-fetched (homepage, an F6 listicle,
+an F1 vertical, a comparison page, a blog post). Neither dead URL appears in
+any of them; all six surviving links are present on all five.
+
+**This is a removal, not a fix of the underlying gap.** Family 15 still owes
+both pages. Restoring each link is a one-line edit to this same element once
+Sharad Gondaliya supplies the text, and both must go back when those pages
+publish.
