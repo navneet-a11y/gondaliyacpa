@@ -693,7 +693,7 @@
     "title": "corpnilfilingfor300.ca and BluePeak Compared"
    }
   ],
-  "note": "Published November 4, 2026 as ID 1670, the first Family 7 page, at /compare/t2-short-vs-full-t2/ (the permalink base was unconfirmed until this publish and resolved as the plan says). Values taken from build/f7/f7-manifest.json, not retyped. cnf_primary_keyword is not registered with show_in_rest for nil_comparison and was dropped by the REST API; the focus keyword is carried by rank_math_focus_keyword alone on this post type. Page 2, ID 1689, published the same day from build/f7/build_f7b.py: /compare/nil-return-vs-final-return/, fifteen FAQ items by Navneet\u2019s standard. cnf_primary_keyword is still unregistered for this post type and was not sent for 1689. Page 3, ID 1700, the same day from build/f7/build_f7c.py: /compare/filing-one-year-vs-filing-all-unfiled-years/, fifteen FAQ items. Page 4, ID 1705, the same day from build/f7/build_f7d.py: /compare/t2-short-vs-t2-short-plus-gifi/, fifteen FAQ items. Its five triggers are the checker\u2019s own wording verbatim. Page 5, ID 1710, the same day from build/f7/build_f7e.py: /compare/december-31-year-end-vs-a-non-calendar-year-end/, fifteen FAQ items, every factual claim taken from the two live year-end guides. Page 6, ID 1715, the same day from build/f7/build_f7f.py: /compare/federal-corporation-vs-ontario-corporation-nil-filing/. The Corporations Canada annual return fee is deliberately not stated on it: gate.py allows only $300.00 and $350.00 on an F7 page, so the page names the registry and links to the guide that carries the figure. Pages 7 and 8 published November 5, 2026 as IDs 1788 and 1789, from build/f7/f7g-manifest.json and f7h-manifest.json. They are the last two F7 URLs buildable without a dated competitor price or a ruling on the second price column; the remaining twelve wait on one or the other. cnf_primary_keyword is still not registered for nil_comparison and is reported as meta_ignored on every page in this section. Page 9 published the same day as ID 1802: the first page built on Navneet\u2019s November 5 ruling that a price cell for a route this service does not sell carries a statement and never a figure. Page 10, /compare/diy-vs-cpa-nil-t2/, published the same day as ID 1809. It is the page in this family most exposed to Rule 217, so two of its ten rows deliberately read the same on both sides: the rules do not require a CPA, and electronic filing is mandatory either way. Page 11, /compare/nil-t2-vs-loss-t2/, published the same day as ID 1816. It needs no decline cell: a loss year is not nil and the plan already publishes where it goes and at what price. Page 12, /compare/nil-t2-vs-nil-gst-hst-return/, published the same day as ID 1823. Its GST/HST price cell declines rather than carrying $350.00, which is the overflow fee for a T2 year that is not nil and would be the wrong figure here. Page 13, /compare/dissolving-vs-filing-nil-every-year/, published the same day as ID 1830. It is the last F7 concept page buildable from published material: the remaining seven are six brand pages awaiting dated competitor prices and /voluntary-disclosure-vs-plain-late-filing/, which has no published position to build on. Page 14 added November 6, 2026 as ID 1953: the three-way Appendix A comparison, and the first F7 page with a third column. Plan line 1215 fixes the family at two price columns, so the third is a logged deviation and Sharad Gondaliya's sign-off on it is outstanding. Pages 15 and 16 added November 9, 2026 as IDs 1964 and 1970: the first two brand pages. Each carries the date ITS prices were checked, which is not the build date -- CloudTax November 6, 2026 from its own site, BluePeak September 20, 2026 from plan line 1568. Both still need Sharad Gondaliya's Rule 217 review under plan line 1215.",
+  "note": "Published November 4, 2026 as ID 1670, the first Family 7 page, at /compare/t2-short-vs-full-t2/ (the permalink base was unconfirmed until this publish and resolved as the plan says). Values taken from build/f7/f7-manifest.json, not retyped. cnf_primary_keyword is not registered with show_in_rest for nil_comparison and was dropped by the REST API; the focus keyword is carried by rank_math_focus_keyword alone on this post type. Page 2, ID 1689, published the same day from build/f7/build_f7b.py: /compare/nil-return-vs-final-return/, fifteen FAQ items by Navneet’s standard. cnf_primary_keyword is still unregistered for this post type and was not sent for 1689. Page 3, ID 1700, the same day from build/f7/build_f7c.py: /compare/filing-one-year-vs-filing-all-unfiled-years/, fifteen FAQ items. Page 4, ID 1705, the same day from build/f7/build_f7d.py: /compare/t2-short-vs-t2-short-plus-gifi/, fifteen FAQ items. Its five triggers are the checker’s own wording verbatim. Page 5, ID 1710, the same day from build/f7/build_f7e.py: /compare/december-31-year-end-vs-a-non-calendar-year-end/, fifteen FAQ items, every factual claim taken from the two live year-end guides. Page 6, ID 1715, the same day from build/f7/build_f7f.py: /compare/federal-corporation-vs-ontario-corporation-nil-filing/. The Corporations Canada annual return fee is deliberately not stated on it: gate.py allows only $300.00 and $350.00 on an F7 page, so the page names the registry and links to the guide that carries the figure. Pages 7 and 8 published November 5, 2026 as IDs 1788 and 1789, from build/f7/f7g-manifest.json and f7h-manifest.json. They are the last two F7 URLs buildable without a dated competitor price or a ruling on the second price column; the remaining twelve wait on one or the other. cnf_primary_keyword is still not registered for nil_comparison and is reported as meta_ignored on every page in this section. Page 9 published the same day as ID 1802: the first page built on Navneet’s November 5 ruling that a price cell for a route this service does not sell carries a statement and never a figure. Page 10, /compare/diy-vs-cpa-nil-t2/, published the same day as ID 1809. It is the page in this family most exposed to Rule 217, so two of its ten rows deliberately read the same on both sides: the rules do not require a CPA, and electronic filing is mandatory either way. Page 11, /compare/nil-t2-vs-loss-t2/, published the same day as ID 1816. It needs no decline cell: a loss year is not nil and the plan already publishes where it goes and at what price. Page 12, /compare/nil-t2-vs-nil-gst-hst-return/, published the same day as ID 1823. Its GST/HST price cell declines rather than carrying $350.00, which is the overflow fee for a T2 year that is not nil and would be the wrong figure here. Page 13, /compare/dissolving-vs-filing-nil-every-year/, published the same day as ID 1830. It is the last F7 concept page buildable from published material: the remaining seven are six brand pages awaiting dated competitor prices and /voluntary-disclosure-vs-plain-late-filing/, which has no published position to build on. Page 14 added November 6, 2026 as ID 1953: the three-way Appendix A comparison, and the first F7 page with a third column. Plan line 1215 fixes the family at two price columns, so the third is a logged deviation and Sharad Gondaliya's sign-off on it is outstanding. Pages 15 and 16 added November 9, 2026 as IDs 1964 and 1970: the first two brand pages. Each carries the date ITS prices were checked, which is not the build date -- CloudTax November 6, 2026 from its own site, BluePeak September 20, 2026 from plan line 1568. Both still need Sharad Gondaliya's Rule 217 review under plan line 1215.",
   "rest_base": "nil_comparison"
  },
  "nil_comparison_brand_pages_17_to_20": {
@@ -723,7 +723,7 @@
     "title": "corpnilfilingfor300.ca and H&R Block Compared"
    }
   ],
-  "note": "Published November 9, 2026 as IDs 2015, 2021, 2026 and 2031, the last four brand pages, which complete Appendix A\u2019s Family 7 roster except for /compare/voluntary-disclosure-vs-plain-late-filing/. All four carry the plan line 1568 figures with its own \"Prices checked September 20, 2026\" stamp, per Navneet\u2019s instruction to use what the plan holds: TurboTax $175.00, T2inc $199.00 and $299.00, TaxDeep $200.00, H&R Block $449.00. Slugs follow Appendix A; the focus keywords follow line 1242, which is why the TurboTax keyword says \"turbotax business\" and the H&R Block one says \"h and r block\". cnf_competitor terms turbotax (86), t2inc (87), taxdeep (88) and hrblock (89) were created for these, completing plan line 314\u2019s six. Each page inherited the bluepeak term from the duplicate and had it replaced. Rule 217 review with Sharad Gondaliya is outstanding on all four, as it is on pages 15 and 16."
+  "note": "Published November 9, 2026 as IDs 2015, 2021, 2026 and 2031, the last four brand pages, which complete Appendix A’s Family 7 roster except for /compare/voluntary-disclosure-vs-plain-late-filing/. All four carry the plan line 1568 figures with its own \"Prices checked September 20, 2026\" stamp, per Navneet’s instruction to use what the plan holds: TurboTax $175.00, T2inc $199.00 and $299.00, TaxDeep $200.00, H&R Block $449.00. Slugs follow Appendix A; the focus keywords follow line 1242, which is why the TurboTax keyword says \"turbotax business\" and the H&R Block one says \"h and r block\". cnf_competitor terms turbotax (86), t2inc (87), taxdeep (88) and hrblock (89) were created for these, completing plan line 314’s six. Each page inherited the bluepeak term from the duplicate and had it replaced. Rule 217 review with Sharad Gondaliya is outstanding on all four, as it is on pages 15 and 16."
  },
  "nil_cost": {
   "items": [
@@ -1120,7 +1120,7 @@
     "title": "Quebec CO-17 and Alberta AT1 | Complete Guide"
    }
   ],
-  "note": "Family 9 guides 28 to 30, published 2026-10-29, completing the family at the plan\u2019s 30. Meta set at publish time and recorded here so the gate covers it.",
+  "note": "Family 9 guides 28 to 30, published 2026-10-29, completing the family at the plan’s 30. Meta set at publish time and recorded here so the gate covers it.",
   "rest_base": "nil_guide"
  },
  "nil_question": {
@@ -2099,7 +2099,7 @@
   ]
  },
  "nil_vertical_f1_batch6": {
-  "note": "Family 1 batch 6, the next four pending verticals (Navneet, 2026-11-20). First batch chosen from the Appendix A list of 215 vertical tokens, found this session at plan line 2292 and now kept in docs/seo/f1-appendix-a-verticals.txt. Line 1230\u2019s fourteen keywords are exhausted, so the order is Appendix A\u2019s, skipping tokens a live page already covers topically. URL pattern follows 6(a) line 1139, not Appendix A\u2019s /nil-t2-return-for-/: eighth conflict, resolved as the other seven. IDs 2847, 2850, 2854 and 2859, all live, cnf_family f1, sitemap at 15 of 15.",
+  "note": "Family 1 batch 6, the next four pending verticals (Navneet, 2026-11-20). First batch chosen from the Appendix A list of 215 vertical tokens, found this session at plan line 2292 and now kept in docs/seo/f1-appendix-a-verticals.txt. Line 1230’s fourteen keywords are exhausted, so the order is Appendix A’s, skipping tokens a live page already covers topically. URL pattern follows 6(a) line 1139, not Appendix A’s /nil-t2-return-for-/: eighth conflict, resolved as the other seven. IDs 2847, 2850, 2854 and 2859, all live, cnf_family f1, sitemap at 15 of 15.",
   "items": [
    {
     "id": 2847,
@@ -2572,23 +2572,105 @@
  "nil_service_place_f4_saskatchewan_7": {
   "note": "Family 4: Saskatchewan completed at 12 of 12 (Navneet, 2026-12-15), the fifth jurisdiction after Ontario, Quebec, British Columbia and Alberta. IDs 3471-3477, all live, cnf_family f4, cnf_place saskatchewan, nil_service_place 53 -> 60. Published on Navneet's explicit instruction after the 6(k) position was put to him: similarity.py already exits 1 on the existing corpus, 588 pairs at or above the 0.60 threshold with the worst at 0.81 among pages live for weeks, and these seven measure better than the corpus on both max (0.72) and mean (0.59 vs 0.63). The cause is that the measure includes the shared template the province builders import on purpose, not drift in the copy. Saskatchewan conventions: no separate provincial return, so every page carries the canonical sentence that provincial corporate income tax is collected through the federal T2, asserted by the builder; the fee reads `plus applicable sales tax` because the province charges GST and PST; and the registry facts stay withheld because the ISC and saskatchewan.ca hosts are denied by the network policy. The `plus HST` string on each live page is the site-wide logo alt text, present on the existing Saskatchewan pages too, and is the known debt reserved to Sharad Gondaliya.",
   "items": [
-   {"id": 3471, "slug": "nil-t2-filing-cost-in-saskatchewan", "service": "nil-t2-filing-cost", "title": "Nil T2 Filing Cost in Saskatchewan", "focus_keyword": "nil t2 filing cost saskatchewan"},
-   {"id": 3472, "slug": "unfiled-corporate-tax-returns-saskatchewan", "service": "unfiled-corporate-tax-returns", "title": "Unfiled Corporate Tax Returns in Saskatchewan", "focus_keyword": "unfiled corporate tax returns saskatchewan"},
-   {"id": 3473, "slug": "no-activity-corporation-tax-return-saskatchewan", "service": "no-activity-corporation-tax-return", "title": "No Activity Corporation Tax Return in Saskatchewan", "focus_keyword": "no activity corporation tax return saskatchewan"},
-   {"id": 3474, "slug": "numbered-corporation-nil-filing-saskatchewan", "service": "numbered-corporation-nil-filing", "title": "Numbered Corporation Nil Filing in Saskatchewan", "focus_keyword": "numbered corporation nil filing saskatchewan"},
-   {"id": 3475, "slug": "inactive-holding-corporation-t2-filing-saskatchewan", "service": "inactive-holding-corporation-t2-filing", "title": "Inactive Holding Corporation T2 Filing in Saskatchewan", "focus_keyword": "inactive holding corporation t2 filing saskatchewan"},
-   {"id": 3476, "slug": "nil-t2-filing-deadline-saskatchewan", "service": "nil-t2-filing-deadline", "title": "Nil T2 Filing Deadline in Saskatchewan", "focus_keyword": "nil t2 filing deadline saskatchewan"},
-   {"id": 3477, "slug": "nil-t2-filing-for-non-resident-owned-corporations-saskatchewan", "service": "nil-t2-filing-for-non-resident-owned-corporations", "title": "Nil T2 Filing for Non-Resident-Owned Corporations in Saskatchewan", "focus_keyword": "non-resident owned corporation nil t2 saskatchewan"}
+   {
+    "id": 3471,
+    "slug": "nil-t2-filing-cost-in-saskatchewan",
+    "service": "nil-t2-filing-cost",
+    "title": "Nil T2 Filing Cost in Saskatchewan",
+    "focus_keyword": "nil t2 filing cost saskatchewan"
+   },
+   {
+    "id": 3472,
+    "slug": "unfiled-corporate-tax-returns-saskatchewan",
+    "service": "unfiled-corporate-tax-returns",
+    "title": "Unfiled Corporate Tax Returns in Saskatchewan",
+    "focus_keyword": "unfiled corporate tax returns saskatchewan"
+   },
+   {
+    "id": 3473,
+    "slug": "no-activity-corporation-tax-return-saskatchewan",
+    "service": "no-activity-corporation-tax-return",
+    "title": "No Activity Corporation Tax Return in Saskatchewan",
+    "focus_keyword": "no activity corporation tax return saskatchewan"
+   },
+   {
+    "id": 3474,
+    "slug": "numbered-corporation-nil-filing-saskatchewan",
+    "service": "numbered-corporation-nil-filing",
+    "title": "Numbered Corporation Nil Filing in Saskatchewan",
+    "focus_keyword": "numbered corporation nil filing saskatchewan"
+   },
+   {
+    "id": 3475,
+    "slug": "inactive-holding-corporation-t2-filing-saskatchewan",
+    "service": "inactive-holding-corporation-t2-filing",
+    "title": "Inactive Holding Corporation T2 Filing in Saskatchewan",
+    "focus_keyword": "inactive holding corporation t2 filing saskatchewan"
+   },
+   {
+    "id": 3476,
+    "slug": "nil-t2-filing-deadline-saskatchewan",
+    "service": "nil-t2-filing-deadline",
+    "title": "Nil T2 Filing Deadline in Saskatchewan",
+    "focus_keyword": "nil t2 filing deadline saskatchewan"
+   },
+   {
+    "id": 3477,
+    "slug": "nil-t2-filing-for-non-resident-owned-corporations-saskatchewan",
+    "service": "nil-t2-filing-for-non-resident-owned-corporations",
+    "title": "Nil T2 Filing for Non-Resident-Owned Corporations in Saskatchewan",
+    "focus_keyword": "non-resident owned corporation nil t2 saskatchewan"
+   }
   ]
  },
  "nil_city_hub_f3_batch2": {
   "note": "Family 3, the five remaining Ontario city hubs (Navneet, 2026-12-15). IDs 3455, 3458, 3461, 3464, 3467, all live, cnf_family f3, nil_city_hub at 12 published. THE FAMILY'S REAL SET IS NOW COMPLETE: Appendix A lists 15 cities, and Scarborough, Etobicoke and North York are deliberately not built because pull_corp_counts.py counts all three into Toronto -- a registered office in Scarborough is a registered office in Toronto, /toronto/ already covers them, and none could carry its own local data value under plan line 1211. Each hub has its own filing situation rather than a name swap: Richmond Hill a company incorporated and never used, Oakville one kept on purpose rather than closed, Oshawa one that changed hands with years already open, Guelph a year end that is not December including a short first year, Windsor an owner outside Canada. Corporation counts pulled 2026-12-15 from Corporations Canada open data (646,256 active CBCA rows); each city was probed for former-municipality rows and every probe returned zero, so none carries an `including` clause. Appendix A writes this family as /nil-corporate-tax-filing-<city>/ but plan line 1142 writes it as /<city>/, and all seven live hubs follow line 1142, so these five do too.",
   "items": [
-   {"id": 3455, "slug": "richmond-hill", "count": "10,091", "title": "Nil T2 Filing in Richmond Hill | $300.00 plus HST per tax year", "focus_keyword": "nil t2 filing richmond hill", "breadcrumb_title": "Richmond Hill", "angle": "incorporated and never used"},
-   {"id": 3458, "slug": "oakville", "count": "10,080", "title": "Nil T2 Filing in Oakville | $300.00 plus HST per tax year", "focus_keyword": "nil t2 filing oakville", "breadcrumb_title": "Oakville", "angle": "kept on purpose rather than closed"},
-   {"id": 3461, "slug": "oshawa", "count": "4,935", "title": "Nil T2 Filing in Oshawa | $300.00 plus HST per tax year", "focus_keyword": "nil t2 filing oshawa", "breadcrumb_title": "Oshawa", "angle": "changed hands with years open"},
-   {"id": 3464, "slug": "guelph", "count": "2,511", "title": "Nil T2 Filing in Guelph | $300.00 plus HST per tax year", "focus_keyword": "nil t2 filing guelph", "breadcrumb_title": "Guelph", "angle": "year end is not December"},
-   {"id": 3467, "slug": "windsor", "count": "4,705", "title": "Nil T2 Filing in Windsor | $300.00 plus HST per tax year", "focus_keyword": "nil t2 filing windsor", "breadcrumb_title": "Windsor", "angle": "owner outside Canada"}
+   {
+    "id": 3455,
+    "slug": "richmond-hill",
+    "count": "10,091",
+    "title": "Nil T2 Filing in Richmond Hill | $300.00 plus HST per tax year",
+    "focus_keyword": "nil t2 filing richmond hill",
+    "breadcrumb_title": "Richmond Hill",
+    "angle": "incorporated and never used"
+   },
+   {
+    "id": 3458,
+    "slug": "oakville",
+    "count": "10,080",
+    "title": "Nil T2 Filing in Oakville | $300.00 plus HST per tax year",
+    "focus_keyword": "nil t2 filing oakville",
+    "breadcrumb_title": "Oakville",
+    "angle": "kept on purpose rather than closed"
+   },
+   {
+    "id": 3461,
+    "slug": "oshawa",
+    "count": "4,935",
+    "title": "Nil T2 Filing in Oshawa | $300.00 plus HST per tax year",
+    "focus_keyword": "nil t2 filing oshawa",
+    "breadcrumb_title": "Oshawa",
+    "angle": "changed hands with years open"
+   },
+   {
+    "id": 3464,
+    "slug": "guelph",
+    "count": "2,511",
+    "title": "Nil T2 Filing in Guelph | $300.00 plus HST per tax year",
+    "focus_keyword": "nil t2 filing guelph",
+    "breadcrumb_title": "Guelph",
+    "angle": "year end is not December"
+   },
+   {
+    "id": 3467,
+    "slug": "windsor",
+    "count": "4,705",
+    "title": "Nil T2 Filing in Windsor | $300.00 plus HST per tax year",
+    "focus_keyword": "nil t2 filing windsor",
+    "breadcrumb_title": "Windsor",
+    "angle": "owner outside Canada"
+   }
   ]
  },
  "nil_listicle_f6_batch9": {
@@ -2608,9 +2690,33 @@
  "nil_listicle_f6_batch8": {
   "note": "Family 6 batch 8, the first three pages taken from Appendix A's `cheapest-way-to-` half (Navneet, 2026-12-14). IDs 3448, 3450 and 3451, all live, cnf_family f6, nil_listicle at 19 published. Subjects were screened rather than tokens taken: of the 19 `cheapest-way-to-` slugs, 13 are the same subjects the family already publishes asked with a price framing, 3 are held (shelf corporation has two live pages already; dormant compliance would be a ninth URL in a cluster split across eight; no-bookkeeping is the live lost-records page's own axis), and 3 were built. The slug treatment is identical to the `best-way-to-` half that batch 2 logged: the Appendix A slug minus its leading superlative, with the CPT's `best` rewrite base supplying the only word in the URL. The word `cheapest` appears in no slug, title, H1, H2 or body on any of the three. All three verified byte-identical against the local build.",
   "items": [
-   {"id": 3448, "slug": "way-to-avoid-late-filing-penalties-on-a-t2", "appendix_a_slug": "/cheapest-way-to-avoid-late-filing-penalties-on-a-t2/", "title": "What Being Late With a T2 Actually Costs", "description": "The consequences of a late T2 are not all percentages, and the ones that reach a corporation owing nothing are the ones nobody warns about.", "focus_keyword": "t2 late filing penalty", "breadcrumb_title": "What Being Late With a T2 Actually Costs"},
-   {"id": 3450, "slug": "way-to-bring-an-old-corporation-back-into-good-standing", "appendix_a_slug": "/cheapest-way-to-bring-an-old-corporation-back-into-good-standing/", "title": "Bringing an Old Corporation Back Into Good Standing", "description": "Good standing is not one status. CRA and the incorporating registry keep separate records, and satisfying one does nothing for the other.", "focus_keyword": "bring a corporation back into good standing", "breadcrumb_title": "Bringing an Old Corporation Back Into Good Standing"},
-   {"id": 3451, "slug": "way-to-file-a-nil-t2-for-a-second-corporation", "appendix_a_slug": "/cheapest-way-to-file-a-nil-t2-for-a-second-corporation/", "title": "Filing for a Second Corporation You Own", "description": "Owning two corporations does not produce one return. What the second one shares with the first, what it does not, and what a quiet year in it costs.", "focus_keyword": "nil t2 for a second corporation", "breadcrumb_title": "Filing for a Second Corporation You Own"}
+   {
+    "id": 3448,
+    "slug": "way-to-avoid-late-filing-penalties-on-a-t2",
+    "appendix_a_slug": "/cheapest-way-to-avoid-late-filing-penalties-on-a-t2/",
+    "title": "What Being Late With a T2 Actually Costs",
+    "description": "The consequences of a late T2 are not all percentages, and the ones that reach a corporation owing nothing are the ones nobody warns about.",
+    "focus_keyword": "t2 late filing penalty",
+    "breadcrumb_title": "What Being Late With a T2 Actually Costs"
+   },
+   {
+    "id": 3450,
+    "slug": "way-to-bring-an-old-corporation-back-into-good-standing",
+    "appendix_a_slug": "/cheapest-way-to-bring-an-old-corporation-back-into-good-standing/",
+    "title": "Bringing an Old Corporation Back Into Good Standing",
+    "description": "Good standing is not one status. CRA and the incorporating registry keep separate records, and satisfying one does nothing for the other.",
+    "focus_keyword": "bring a corporation back into good standing",
+    "breadcrumb_title": "Bringing an Old Corporation Back Into Good Standing"
+   },
+   {
+    "id": 3451,
+    "slug": "way-to-file-a-nil-t2-for-a-second-corporation",
+    "appendix_a_slug": "/cheapest-way-to-file-a-nil-t2-for-a-second-corporation/",
+    "title": "Filing for a Second Corporation You Own",
+    "description": "Owning two corporations does not produce one return. What the second one shares with the first, what it does not, and what a quiet year in it costs.",
+    "focus_keyword": "nil t2 for a second corporation",
+    "breadcrumb_title": "Filing for a Second Corporation You Own"
+   }
   ]
  },
  "nil_listicle_f6": {
@@ -2696,7 +2802,7 @@
     "appendix_a_slug": "/best-way-to-file-a-nil-t2-when-you-live-outside-canada/",
     "kw": "file a nil t2 from outside canada",
     "title": "Filing a Nil T2 From Outside Canada",
-    "desc": "Where the directors live does not change a Canadian corporation\u2019s filing obligation. It changes the signing, the residence question and the exposure.",
+    "desc": "Where the directors live does not change a Canadian corporation’s filing obligation. It changes the signing, the residence question and the exposure.",
     "breadcrumb_title": "Filing a Nil T2 From Outside Canada",
     "list_axis": "where the corporation and its directors are, four situations",
     "rule_3": "carries the full plan line 1590 qualification block; the $25.00 daily charge inside it is this page own subject"
@@ -3035,11 +3141,46 @@
  "nil_vertical_f1_batch17": {
   "note": "Family 1 batch 17, the next five uncovered Appendix A industry tokens in the plan's own order (Navneet, 2026-12-11): food truck, bakery, export, chiropractic and optometry. IDs 3427, 3428, 3429, 3430 and 3431, all live, cnf_family f1 inherited from template 2682, nil_vertical at 74 published. Token #1 of the uncovered set, real-estate-numbered-corporations, was deferred rather than built: real-estate-holding-, numbered-holding- and numbered-corporations are all live and already answer it, and a fourth page would be the same topic a third time. Three of the five sit next to a live sibling (export/import, chiropractic/physiotherapy, optometry/pharmacy), so the 6(k) gate failed twice before this batch passed: 0.691, then 0.618, then 0.586 against a 0.60 ceiling. The gate's FAQ check also surfaced a PRE-EXISTING 0.825 duplicate between two already-live pages, numbered-holding #6 and inactive-trucking #6, which was rewritten in the repo and pushed to live post 2706 (now 0.060).",
   "items": [
-   {"id": 3427, "slug": "nil-t2-filing-for-food-truck-corporations", "title": "Nil T2 Filing for Food Truck Corporations", "description": "A truck can stay plated, insured and financed through a season it never worked. Why an appearance fee ends a nil year, and what a parked one costs.", "focus_keyword": "food truck corporation nil t2", "breadcrumb_title": "Food Truck Corporations"},
-   {"id": 3428, "slug": "nil-t2-filing-for-bakery-corporations", "title": "Nil T2 Filing for Bakery Corporations", "description": "Wholesale accounts settle weeks behind delivery and order deposits become revenue when they are forfeited. What a year with cold ovens costs.", "focus_keyword": "bakery corporation nil t2", "breadcrumb_title": "Bakery Corporations"},
-   {"id": 3429, "slug": "nil-t2-filing-for-export-corporations", "title": "Nil T2 Filing for Export Corporations", "description": "An exporter can hold a distribution agreement and stock with an agent abroad and sell nothing all year. What a year with no shipments costs.", "focus_keyword": "export corporation nil t2", "breadcrumb_title": "Export Corporations"},
-   {"id": 3430, "slug": "nil-t2-filing-for-chiropractic-corporations", "title": "Nil T2 Filing for Chiropractic Corporations", "description": "An associate\u2019s percentage or a sublet treatment room can end a nil year with the owner adjusting nobody. What a year without patients costs.", "focus_keyword": "chiropractic corporation nil t2", "breadcrumb_title": "Chiropractic Corporations"},
-   {"id": 3431, "slug": "nil-t2-filing-for-optometry-corporations", "title": "Nil T2 Filing for Optometry Corporations", "description": "Frames on a shelf are stock, not a sale, and a provincial plan pays behind the exam. What a year with nobody in the chair costs.", "focus_keyword": "optometry corporation nil t2", "breadcrumb_title": "Optometry Corporations"}
+   {
+    "id": 3427,
+    "slug": "nil-t2-filing-for-food-truck-corporations",
+    "title": "Nil T2 Filing for Food Truck Corporations",
+    "description": "A truck can stay plated, insured and financed through a season it never worked. Why an appearance fee ends a nil year, and what a parked one costs.",
+    "focus_keyword": "food truck corporation nil t2",
+    "breadcrumb_title": "Food Truck Corporations"
+   },
+   {
+    "id": 3428,
+    "slug": "nil-t2-filing-for-bakery-corporations",
+    "title": "Nil T2 Filing for Bakery Corporations",
+    "description": "Wholesale accounts settle weeks behind delivery and order deposits become revenue when they are forfeited. What a year with cold ovens costs.",
+    "focus_keyword": "bakery corporation nil t2",
+    "breadcrumb_title": "Bakery Corporations"
+   },
+   {
+    "id": 3429,
+    "slug": "nil-t2-filing-for-export-corporations",
+    "title": "Nil T2 Filing for Export Corporations",
+    "description": "An exporter can hold a distribution agreement and stock with an agent abroad and sell nothing all year. What a year with no shipments costs.",
+    "focus_keyword": "export corporation nil t2",
+    "breadcrumb_title": "Export Corporations"
+   },
+   {
+    "id": 3430,
+    "slug": "nil-t2-filing-for-chiropractic-corporations",
+    "title": "Nil T2 Filing for Chiropractic Corporations",
+    "description": "An associate’s percentage or a sublet treatment room can end a nil year with the owner adjusting nobody. What a year without patients costs.",
+    "focus_keyword": "chiropractic corporation nil t2",
+    "breadcrumb_title": "Chiropractic Corporations"
+   },
+   {
+    "id": 3431,
+    "slug": "nil-t2-filing-for-optometry-corporations",
+    "title": "Nil T2 Filing for Optometry Corporations",
+    "description": "Frames on a shelf are stock, not a sale, and a provincial plan pays behind the exam. What a year with nobody in the chair costs.",
+    "focus_keyword": "optometry corporation nil t2",
+    "breadcrumb_title": "Optometry Corporations"
+   }
   ]
  },
  "nil_vertical_f1_batch16": {
@@ -3081,6 +3222,131 @@
     "title": "Nil T2 Filing for Trucking Corporations",
     "desc": "A trucking corporation can own a truck for a year before its first load. Why one carrier settlement ends a nil year, and what a year before the road costs.",
     "breadcrumb_title": "Trucking Corporations"
+   }
+  ]
+ },
+ "nil_service_place_f4_manitoba_12": {
+  "note": "Family 4: Manitoba, the sixth jurisdiction, built and published complete at 12 of 12 (Navneet, 2026-12-15). IDs 3478-3489, all live, cnf_family f4, cnf_place manitoba (term 49), nil_service_place 60 -> 72. Selected by the family's own rule, next by corporate population: 69,180 on the T2 rolls for 2023 against Nova Scotia's 47,490. Angle: British Columbia is the opening end and Saskatchewan the closing end, so Manitoba is the middle, the corporation still on the rolls that nobody has decided anything about. That reading comes from the series [62320, 63630, 65110, 67500, 69130, 69180]: growth flattened at the peak without reversing, the final step being 50 against more than 1,600 the year before. The builder's _recheck_place_claims() asserts every figure the copy leans on, including that Manitoba and Quebec are the pair that had not come off their peak by the end of the series - the first draft claimed Manitoba alone and was wrong. No separate provincial corporate income tax return, so every page carries the canonical sentence that the tax is collected through the federal T2, asserted by the builder and verified on all twelve live. Manitoba charges GST plus a provincial retail sales tax rather than a single harmonised tax, so no page says HST outside GST/HST and the fee reads '$300.00 plus applicable sales tax per tax year' throughout. Multi-year figures are two, three and five years ($600.00, $900.00, $1,500.00) to stay on the family's money allowlist. Two gate rules were added while building this: a plain-apostrophe check on visible prose (&rsquo; is the settled form; the non-ASCII check passes a straight quote by definition) and the apostrophes on all twelve were corrected in source before publishing. cnf_price and cnf_overflow_price are still not REST-registered for nil_service_place and were omitted; cnf_unique_data_block_json IS registered and is set on all twelve (it was missed on 3478 at create and patched immediately after). SEO title is the page H1 verbatim and the description is the post excerpt, as for every F4 jurisdiction.",
+  "items": [
+   {
+    "post_id": 3478,
+    "post_type": "nil_service_place",
+    "slug": "nil-t2-filing-manitoba",
+    "url": "https://corpnilfilingfor300.ca/nil-t2-filing-manitoba/",
+    "rank_math_title": "Nil T2 Filing in Manitoba",
+    "rank_math_description": "Nil T2 filing for a Manitoba corporation that existed through the tax year and did nothing in it. $300.00 plus applicable sales tax per tax year.",
+    "rank_math_focus_keyword": "nil t2 filing manitoba",
+    "set_on": "2026-12-15"
+   },
+   {
+    "post_id": 3479,
+    "post_type": "nil_service_place",
+    "slug": "catch-up-nil-t2-filing-manitoba",
+    "url": "https://corpnilfilingfor300.ca/catch-up-nil-t2-filing-manitoba/",
+    "rank_math_title": "Catch-Up Nil T2 Filing in Manitoba",
+    "rank_math_description": "Several quiet years on a Manitoba corporation, filed earliest year first so the figures carry. $300.00 plus applicable sales tax per tax year.",
+    "rank_math_focus_keyword": "catch-up nil t2 filing manitoba",
+    "set_on": "2026-12-15"
+   },
+   {
+    "post_id": 3480,
+    "post_type": "nil_service_place",
+    "slug": "dormant-corporation-filing-manitoba",
+    "url": "https://corpnilfilingfor300.ca/dormant-corporation-filing-manitoba/",
+    "rank_math_title": "Dormant Corporation Filing in Manitoba",
+    "rank_math_description": "A dormant Manitoba corporation files a T2 for every year it stays dormant. $300.00 plus applicable sales tax per tax year.",
+    "rank_math_focus_keyword": "dormant corporation filing manitoba",
+    "set_on": "2026-12-15"
+   },
+   {
+    "post_id": 3481,
+    "post_type": "nil_service_place",
+    "slug": "final-t2-before-dissolution-manitoba",
+    "url": "https://corpnilfilingfor300.ca/final-t2-before-dissolution-manitoba/",
+    "rank_math_title": "Final T2 Before Dissolution in Manitoba",
+    "rank_math_description": "The quiet years first, the closing return last, so a Manitoba dissolution is not held up by a skipped year.",
+    "rank_math_focus_keyword": "final t2 before dissolution manitoba",
+    "set_on": "2026-12-15"
+   },
+   {
+    "post_id": 3482,
+    "post_type": "nil_service_place",
+    "slug": "t2-short-filing-manitoba",
+    "url": "https://corpnilfilingfor300.ca/t2-short-filing-manitoba/",
+    "rank_math_title": "T2 Short Filing in Manitoba",
+    "rank_math_description": "The T2 Short for a qualifying Manitoba corporation, at the same fee and the same date as the full return. $300.00 plus applicable sales tax per tax year.",
+    "rank_math_focus_keyword": "t2 short filing manitoba",
+    "set_on": "2026-12-15"
+   },
+   {
+    "post_id": 3483,
+    "post_type": "nil_service_place",
+    "slug": "nil-t2-filing-cost-in-manitoba",
+    "url": "https://corpnilfilingfor300.ca/nil-t2-filing-cost-in-manitoba/",
+    "rank_math_title": "Nil T2 Filing Cost in Manitoba",
+    "rank_math_description": "What a nil T2 costs a Manitoba corporation, counted per tax year, with no second provincial return behind it.",
+    "rank_math_focus_keyword": "nil t2 filing cost manitoba",
+    "set_on": "2026-12-15"
+   },
+   {
+    "post_id": 3484,
+    "post_type": "nil_service_place",
+    "slug": "unfiled-corporate-tax-returns-manitoba",
+    "url": "https://corpnilfilingfor300.ca/unfiled-corporate-tax-returns-manitoba/",
+    "rank_math_title": "Unfiled Corporate Tax Returns in Manitoba",
+    "rank_math_description": "Unfiled years on a Manitoba corporation are a gap in the record rather than a bill. What that gap stops.",
+    "rank_math_focus_keyword": "unfiled corporate tax returns manitoba",
+    "set_on": "2026-12-15"
+   },
+   {
+    "post_id": 3485,
+    "post_type": "nil_service_place",
+    "slug": "no-activity-corporation-tax-return-manitoba",
+    "url": "https://corpnilfilingfor300.ca/no-activity-corporation-tax-return-manitoba/",
+    "rank_math_title": "No Activity Corporation Tax Return in Manitoba",
+    "rank_math_description": "What makes a Manitoba corporation’s year a no-activity year is that nothing was received into it. $300.00 plus applicable sales tax per tax year.",
+    "rank_math_focus_keyword": "no activity corporation tax return manitoba",
+    "set_on": "2026-12-15"
+   },
+   {
+    "post_id": 3486,
+    "post_type": "nil_service_place",
+    "slug": "numbered-corporation-nil-filing-manitoba",
+    "url": "https://corpnilfilingfor300.ca/numbered-corporation-nil-filing-manitoba/",
+    "rank_math_title": "Numbered Corporation Nil Filing in Manitoba",
+    "rank_math_description": "A number instead of a name changes nothing a Manitoba corporation files. $300.00 plus applicable sales tax per tax year.",
+    "rank_math_focus_keyword": "numbered corporation nil filing manitoba",
+    "set_on": "2026-12-15"
+   },
+   {
+    "post_id": 3487,
+    "post_type": "nil_service_place",
+    "slug": "inactive-holding-corporation-t2-filing-manitoba",
+    "url": "https://corpnilfilingfor300.ca/inactive-holding-corporation-t2-filing-manitoba/",
+    "rank_math_title": "Inactive Holding Corporation T2 Filing in Manitoba",
+    "rank_math_description": "A Manitoba holding corporation taking in rent, interest or dividends is not a nil filer. The narrow case where it is.",
+    "rank_math_focus_keyword": "inactive holding corporation t2 filing manitoba",
+    "set_on": "2026-12-15"
+   },
+   {
+    "post_id": 3488,
+    "post_type": "nil_service_place",
+    "slug": "nil-t2-filing-deadline-manitoba",
+    "url": "https://corpnilfilingfor300.ca/nil-t2-filing-deadline-manitoba/",
+    "rank_math_title": "Nil T2 Filing Deadline in Manitoba",
+    "rank_math_description": "A Manitoba T2 is due six months after the corporation’s own fiscal year-end, whatever month that is. $300.00 plus applicable sales tax per tax year.",
+    "rank_math_focus_keyword": "nil t2 filing deadline manitoba",
+    "set_on": "2026-12-15"
+   },
+   {
+    "post_id": 3489,
+    "post_type": "nil_service_place",
+    "slug": "nil-t2-filing-for-non-resident-owned-corporations-manitoba",
+    "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-non-resident-owned-corporations-manitoba/",
+    "rank_math_title": "Nil T2 Filing for Non-Resident-Owned Corporations in Manitoba",
+    "rank_math_description": "Nil T2 filing for a non-resident-owned Manitoba corporation, and the $25.00 a day exposure. $300.00 plus applicable sales tax per tax year.",
+    "rank_math_focus_keyword": "non-resident owned corporation nil t2 manitoba",
+    "set_on": "2026-12-15"
    }
   ]
  }

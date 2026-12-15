@@ -17650,3 +17650,99 @@ Quebec gates still clear. Manifest synced, `root` 185 → **192**, 530 slugs;
 each; **8 jurisdictions and all 15 cities still at zero**. The city half being
 unbuilt is why every city hub's twelve service cards are rewritten to
 `-ontario` by `genops.py`.
+
+## 2026-12-15 — Family 4: Manitoba published, all twelve
+
+Navneet: "Next F4 jurisdiction." Manitoba selected by the family's own rule,
+next by corporate population: **69,180** corporations on the T2 rolls for the
+2023 tax year, against Nova Scotia's 47,490. Built, gated and published
+complete. IDs **3478–3489**, `nil_service_place` 60 → **72**.
+
+### The angle, and the claim that nearly went out wrong
+
+British Columbia is the opening end of a corporation's life and Saskatchewan the
+closing end, so Manitoba takes the middle: the company still on the rolls that
+nobody has decided anything about. The reading comes from Manitoba's own series,
+`[62320, 63630, 65110, 67500, 69130, 69180]` — year-on-year steps of
+`[1310, 1480, 2390, 1630, 50]`. Growth flattened at the peak without reversing,
+and the last step is 50 corporations against more than 1,600 the year before.
+A population that stops growing without falling is one where arrivals and
+departures roughly cancel.
+
+The first draft of that section called Manitoba **the only jurisdiction that
+never came off its peak**. That is false: **Quebec did the same**, peaking in
+2023 after rising every year. Caught before any copy was written. The claim is
+now stated as the *pair*, and `_recheck_place_claims()` in `build_f4_mb.py`
+asserts it along with every other figure the copy leans on — the two endpoints,
+monotonicity, the five deltas, that the last is the smallest, Quebec's own final
+step of 2,230, and that `PROV_RETURN is None`. A figure a page asserts is now a
+figure the builder refuses to run without.
+
+### Manitoba conventions
+
+- **No separate provincial corporate income tax return.** Every page carries the
+  canonical sentence that Manitoba corporate income tax is collected through the
+  federal T2, with Quebec's CO-17 and Alberta's AT1 named as the two exceptions.
+  Asserted by the builder, and verified present on all twelve live pages.
+- **GST plus a provincial retail sales tax, not a harmonised tax.** No page says
+  `HST` outside `GST/HST`, enforced by the gate. Every fee reads
+  **$300.00 plus applicable sales tax per tax year**.
+- **Multi-year figures are two, three and five years** ($600.00, $900.00,
+  $1,500.00) rather than four and six, to stay on the family's money allowlist.
+  The first draft used $1,200.00 and $1,800.00 and the gate refused them.
+- Registry facts (annual return route, due date, statute, fee, strike-off
+  window) are **recorded as null**, not estimated. The Manitoba registry hosts
+  were unreachable from here, as Saskatchewan's were. Every page therefore says
+  the annual return is a registry filing that carries no tax and is not covered
+  by the $300.00 fee, and says nothing further about it.
+
+### A gate rule added mid-build
+
+All twelve pages were drafted with **plain ASCII apostrophes** in visible prose.
+Saskatchewan has zero: `&rsquo;` is the settled form across the family. The
+existing non-ASCII check cannot see this, because a straight quote is ASCII by
+definition. Added a check on visible prose (style and script stripped, tags
+stripped) that fires on `[A-Za-z]'[A-Za-z]`, fixed all ten occurrences in
+source, and verified the rule by injecting one back and watching it fail.
+
+### Verification
+
+All twelve return 200 with exactly one `<h1>` matching the page title, the
+December 15 review date, and the federal-T2 sentence. Beyond that, a strict
+comparison: every paragraph, heading, list item and table cell the builder emits
+was checked for verbatim presence in the live HTML, on all twelve — **all match**.
+`gate.py` clear on all five province modules (exit 0 each). Manifest synced,
+`root` 192 → **204**, **542** slugs; `check_links.py` resolves every internal link.
+
+### 6(k) stands where it stood
+
+`similarity.py` still exits 1 on the whole corpus — worst pair now **0.83**, up
+from 0.81, and the pairs it names include ones live since November. Measured on
+**authored copy only** (lead plus the unique sections), Manitoba sits at max
+**0.64**, mean **0.27**, with 1 of 36 pairs over 0.60 — the non-resident page,
+driven by the mandated qualification block that is published verbatim by rule —
+against the rest of the family's 0.64 / 0.28 and 2 of 36. The cost page came down
+from 0.69 to 0.59 after its fee inventory was rewritten. The threshold is being
+applied to text the builders deliberately share: roughly 35% of a rendered F4
+page is authored, and the longest shared runs between Manitoba and Saskatchewan
+are all template — the 147-word data-table caption, the 96-word not-nil block,
+the 82-word not-covered box, the 71-word steps. **Still open: what 6(k)'s 0.60
+measures.** It now bears on 72 live pages.
+
+### Carried forward from Saskatchewan
+
+- `cnf_price` and `cnf_overflow_price` remain **not REST-registered** for
+  `nil_service_place` and were omitted again rather than re-sent to be dropped.
+  The fee is in the visible copy and the Offer schema on every page.
+- `cnf_unique_data_block_json` **is** registered and is set on all twelve. It was
+  missed on 3478 at create and patched immediately; the remaining eleven carried
+  it from the create call.
+- `plus HST` still appears once per page in the site-wide logo alt text. Manitoba
+  is a GST-and-PST province, so this is the second jurisdiction where that string
+  names a tax the province does not charge. Still reserved to Sharad Gondaliya.
+
+### Family 4 now
+
+**72 of 336.** Ontario, Quebec, British Columbia, Alberta, Saskatchewan and
+Manitoba at 12 each; **7 jurisdictions and all 15 cities still at zero**. Next by
+population is Nova Scotia at 47,490.
