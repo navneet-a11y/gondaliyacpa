@@ -17589,3 +17589,64 @@ template) rather than to rewrite 54 live pages. Held for that decision.
   measurement first.
 - F4 is 53 of 336. The 15 city places are unbuilt, and every city hub's service
   cards are being rewritten to `-ontario` to compensate.
+
+---
+
+## 2026-12-15 — Saskatchewan published: Family 4's fifth complete jurisdiction
+
+Navneet's instruction, after the 6(k) position in the entry above was put to
+him: "Publish the seven". Done. IDs **3471 to 3477**, all live, `cnf_family`
+f4, `cnf_place` saskatchewan. `nil_service_place` goes **53 to 60**, and
+Saskatchewan joins Ontario, Quebec, British Columbia and Alberta at 12 of 12.
+
+| ID | URL |
+|---|---|
+| 3471 | `/nil-t2-filing-cost-in-saskatchewan/` |
+| 3472 | `/unfiled-corporate-tax-returns-saskatchewan/` |
+| 3473 | `/no-activity-corporation-tax-return-saskatchewan/` |
+| 3474 | `/numbered-corporation-nil-filing-saskatchewan/` |
+| 3475 | `/inactive-holding-corporation-t2-filing-saskatchewan/` |
+| 3476 | `/nil-t2-filing-deadline-saskatchewan/` |
+| 3477 | `/nil-t2-filing-for-non-resident-owned-corporations-saskatchewan/` |
+
+**The 6(k) question stands open and is not closed by this publish.** The
+decision was to ship these seven, not to accept the threshold as met: 588
+pairs across the corpus remain at or above 0.60, the worst being
+Alberta ↔ British Columbia at 0.81 on pages live for weeks. What that measure
+should cover — whole rendered pages, or the written copy without the shared
+template — is still Navneet's and Sharad Gondaliya's to settle, and it now
+bears on 60 live pages rather than 53.
+
+### Verification
+
+All seven: HTTP 200, exactly one `<h1>`, "Last reviewed: December 15, 2026",
+and the canonical federal-T2 sentence present on every one. `gate.py build_f4_sk`
+clear on all 12 Saskatchewan pages, and the Alberta, British Columbia and
+Quebec gates still clear. Manifest synced, `root` 185 → **192**, 530 slugs;
+`check_links.py` resolves every internal link.
+
+### Two things noted at publish time
+
+- **`cnf_price` and `cnf_overflow_price` are not REST-registered** for
+  `nil_service_place`, so WordPress silently dropped them on the first create
+  and the tool reported it. The builder emits both. The live pages carry the
+  fee in their visible copy and in their Offer schema regardless, so nothing is
+  missing to a reader; what is missing is the structured field. Same family of
+  gap as `cnf_price_incl_hst`, which the builder already leaves empty with a
+  note that the schema question is open with Sharad Gondaliya. The remaining
+  six were published without those two keys rather than re-sending them to be
+  dropped again.
+- **`plus HST` appears once on every Saskatchewan page**, in the site-wide logo
+  alt text. It is on the five Saskatchewan pages that have been live since
+  November too, so it is not from this batch; it is the known alt-text and
+  Organization-schema debt already reserved to Sharad Gondaliya. Worth
+  restating because Saskatchewan is a GST-and-PST province, so this is the one
+  place on the site where that string is not merely imprecise but names a tax
+  the province does not charge.
+
+### Family 4 now
+
+60 of 336. Ontario, Quebec, British Columbia, Alberta and Saskatchewan at 12
+each; **8 jurisdictions and all 15 cities still at zero**. The city half being
+unbuilt is why every city hub's twelve service cards are rewritten to
+`-ontario` by `genops.py`.
