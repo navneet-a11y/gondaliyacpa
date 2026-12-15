@@ -295,6 +295,277 @@ SERVICES = [
   excerpt='The T2 Short for a qualifying Saskatchewan corporation, at the '
           'same fee as the full return. ' + FEE + '.'),
 
+ # ---- the remaining seven, added 2026-12-15 -----------------------------
+ # These complete Saskatchewan as the fifth jurisdiction at 12 of 12. The
+ # opening five were written from the closing end of a corporation's life,
+ # because Saskatchewan's count peaked at 73,770 in 2022 and gave back 660 in
+ # 2023, and a count that turns down is dissolutions completing. That reading
+ # carries these seven too, which is what keeps them off the British Columbia
+ # pages: British Columbia is the other large province with no separate
+ # provincial return, so a placename swap would collapse straight into 6(k).
+ #
+ # Nothing new is sourced here. www.saskatchewan.ca, corporateregistry.isc.ca
+ # and www.isc.ca remain denied by the network policy, so the annual return's
+ # date, fee, statutory authority and dissolution timetable still appear
+ # nowhere. The $25.00 a day figure on the non-resident page is the plan's own
+ # approved qualification wording, published whole, and is not a new claim.
+
+ dict(
+  slug='nil-t2-filing-cost-in-saskatchewan',
+  reviewed='December 15, 2026', reviewed_iso='2026-12-15',
+  cost_h2='What You Pay in Saskatchewan',
+  service='nil-t2-filing-cost',
+  title='Nil T2 Filing Cost in Saskatchewan',
+  keyword='nil t2 filing cost saskatchewan',
+  national=('/pricing/nil-t2-filing-cost/', 'nil T2 filing cost'),
+  lead_h2='What a Nil T2 Return Costs a Saskatchewan Corporation',
+  lead=[FEE[0].upper() + FEE[1:] + '. Two years is $600.00, three is $900.00 '
+        'and five is $1,500.00, each before tax, because every tax year is a '
+        'separate return carrying its own preparation and its own CPA review. '
+        'Filing several years in one sitting does not reduce the figure for '
+        'any of them.',
+        'Saskatchewan is one of the provinces that charges GST and PST rather '
+        'than a single harmonised tax, which is why the fee is quoted before '
+        'tax and the tax is added at checkout against the province your '
+        'corporation is resident in. What a Saskatchewan corporation does not '
+        'face is a second filing fee behind the first: provincial corporate '
+        'income tax rides on the federal T2 here, so there is no CO-17 and no '
+        'AT1 to pay for as well.'],
+  extra=[('What the Fee Includes',
+          ['One nil T2 for one corporation for one tax year, including the T2 '
+           'Short where the corporation qualifies, GIFI Schedules 100, 125 '
+           'and 141 where they are required, Schedule 24 on a first return, '
+           'Schedule 50 for every shareholder at 10 per cent or more, '
+           'Schedule 8 and loss continuity, your Form T183CORP package with '
+           'single-use secure e-signing, CPA review, electronic transmission '
+           'by a registered EFILE electronic filer, one corrected '
+           'transmission if the Agency rejects the first one, and your CRA '
+           'confirmation emailed within 3 business days.',
+           'The figure does not move with the age of the year, the size of '
+           'the corporation or the number of shareholders.']),
+         ('What Sits Outside It',
+          ['A year that was not nil. If a year turns out to have activity in '
+           'it, that year is identified before anything further is charged '
+           'and is handled at gondaliyacpa.ca at ' + OVERFLOW + '.',
+           'The Saskatchewan annual return. That is a registry filing rather '
+           'than a tax return, it carries no tax, and it is not covered by '
+           'this fee.',
+           ONE_RETURN])],
+  excerpt='What a nil T2 return costs a Saskatchewan corporation, with no '
+          'second provincial return behind it. ' + FEE + '.'),
+
+ dict(
+  slug='unfiled-corporate-tax-returns-saskatchewan',
+  reviewed='December 15, 2026', reviewed_iso='2026-12-15',
+  service='unfiled-corporate-tax-returns',
+  title='Unfiled Corporate Tax Returns in Saskatchewan',
+  keyword='unfiled corporate tax returns saskatchewan',
+  # There is no national /unfiled-corporate-tax-returns/ page; British
+  # Columbia, Alberta and Quebec all point this service at the catch-up
+  # pillar, and check_links caught the invented target.
+  national=('/catch-up-nil-t2-filing/', 'catch-up nil T2 filing'),
+  lead_h2='What an Open Year Actually Blocks',
+  lead=['An unfiled corporate tax year does not expire. It stays open until a '
+        'return is transmitted for it, and the practical consequence is not '
+        'usually a bill. It is that the corporation cannot finish anything. '
+        'A clearance certificate is not issued while a year is outstanding, '
+        'and without the certificate a dissolution cannot complete. Each '
+        'outstanding year is ' + FEE + ', prepared from the earliest forward.',
+        ONE_RETURN],
+  extra=[('Why This Shows Up in Saskatchewan',
+          ['Saskatchewan is the clearest case in the country of a corporate '
+           'population that has started to shrink: it peaked at 73,770 '
+           'assessed corporations in 2022 and came back to 73,110 in 2023. '
+           'A falling count is dissolutions reaching completion, and every '
+           'one of those had to clear its outstanding years first. The '
+           'corporations still carrying open years are the ones at the front '
+           'of that queue.',
+           'That is why the order matters more here than the count does. The '
+           'years go in earliest first, because each return opens with the '
+           'closing balance sheet of the year before it.']),
+         ('What Follows an Open Year',
+          [QUAL,
+           'The Agency can write to demand a return, and if none is produced '
+           'it can assess the corporation on figures it works out itself. An '
+           'assessment raised that way for a quiet year is not obliged to '
+           'arrive at nil, and replacing it means filing the real return for '
+           'the year it was raised for.'])],
+  excerpt='Unfiled corporate tax years on a Saskatchewan corporation, what '
+          'they block, and the order they go in. ' + FEE + '.'),
+
+ dict(
+  slug='no-activity-corporation-tax-return-saskatchewan',
+  reviewed='December 15, 2026', reviewed_iso='2026-12-15',
+  service='no-activity-corporation-tax-return',
+  title='No Activity Corporation Tax Return in Saskatchewan',
+  keyword='no activity corporation tax return saskatchewan',
+  national=('/nil-t2-filing/', 'nil T2 filing'),
+  lead_h2='What No Activity Means, and What It Does Not',
+  lead=['A Saskatchewan corporation that did nothing in a tax year still '
+        'files a T2 for it. No activity is a description of the year rather '
+        'than a status the corporation can be put into: there is nothing to '
+        'register, nothing to elect, and nothing that suspends the return. '
+        'The year is reported with no income and no expenses, at ' + FEE +
+        ', and the obligation runs on into the next year unchanged.',
+        ONE_RETURN],
+  extra=[('The Test Is What Reached the Corporation',
+          ['No activity means no money came in. It does not mean nothing '
+           'exists. A corporation can hold a bank account, a vehicle, tools '
+           'or a lease through a year with no activity in it, because owning '
+           'something is not the same as earning from it. The balance sheet '
+           'can be busy while the revenue line reads nil.',
+           'What ends it is receipts rather than possessions. Anything '
+           'invoiced, any rent collected, any interest credited to an '
+           'account, any asset sold: each of those makes the year an '
+           'ordinary T2 rather than a nil one.']),
+         ('Nothing Prompts the Filing',
+          ['A quiet year produces no invoice, no payroll run and no bank '
+           'activity, so nothing in the ordinary course of the year reminds '
+           'anyone a return is due. That is the single commonest way a '
+           'Saskatchewan corporation falls behind, and it is why the first '
+           'year missed is rarely the only one by the time it is noticed.'])],
+  excerpt='A Saskatchewan corporation with no activity in the tax year still '
+          'files a T2 for it. ' + FEE + '.'),
+
+ dict(
+  slug='numbered-corporation-nil-filing-saskatchewan',
+  reviewed='December 15, 2026', reviewed_iso='2026-12-15',
+  service='numbered-corporation-nil-filing',
+  title='Numbered Corporation Nil Filing in Saskatchewan',
+  keyword='numbered corporation nil filing saskatchewan',
+  national=('/nil-t2-filing-for-numbered-corporations/',
+            'nil T2 filing for numbered corporations'),
+  lead_h2='A Number Is Not a Different Obligation',
+  lead=['A numbered Saskatchewan corporation files exactly what a named one '
+        'files. Having no business name does not reduce the return, change '
+        'its date or make it optional, and a numbered company with no '
+        'activity in a tax year owes a nil T2 for that year at ' + FEE + '. '
+        'The number identifies the corporation; it says nothing about what '
+        'the corporation has to do.',
+        ONE_RETURN],
+  extra=[('Why Numbered Companies Go Quiet More Often',
+          ['A numbered corporation is frequently set up to hold something or '
+           'to be ready for something rather than to trade under its own '
+           'name: a vehicle for one contract, a company incorporated ahead of '
+           'a plan that changed, or an entity kept behind an operating '
+           'business. Those are the circumstances in which a year passes with '
+           'nothing in it, which is why numbered companies account for a '
+           'disproportionate share of the quiet years we file.',
+           'Being set up for a purpose that never arrived is not an '
+           'exemption. The first tax year begins when the corporation does, '
+           'not when it first earns.']),
+         ('Nobody Writes to Remind You',
+          ['A numbered company with no trade generates no correspondence of '
+           'its own, so the years accumulate silently. Working out how many '
+           'are open is the first piece of work rather than the last, and it '
+           'is settled before anything is prepared or charged for.'])],
+  excerpt='A numbered Saskatchewan corporation files the same nil T2 as a '
+          'named one. ' + FEE + '.'),
+
+ dict(
+  slug='inactive-holding-corporation-t2-filing-saskatchewan',
+  reviewed='December 15, 2026', reviewed_iso='2026-12-15',
+  service='inactive-holding-corporation-t2-filing',
+  title='Inactive Holding Corporation T2 Filing in Saskatchewan',
+  keyword='inactive holding corporation t2 filing saskatchewan',
+  national=('/nil-t2-filing-for-holding-corporations/',
+            'nil T2 filing for holding corporations'),
+  lead_h2='A Holding Corporation Is Not a Nil Filer',
+  lead=['This is the page that says no. A Saskatchewan holding corporation '
+        'that receives rent, interest or dividends is <strong>not</strong> '
+        'filing a nil return, however little it received and however quiet '
+        'the year felt. Investment income is income, so the year is an '
+        'ordinary T2 and it is not filed at ' + FEE + '. It is handled at '
+        'gondaliyacpa.ca at ' + OVERFLOW + ', and it is identified before '
+        'anything is charged.',
+        'The word inactive is what misleads here. A holding corporation can '
+        'be inactive in every ordinary sense, with no staff, no premises and '
+        'no trade, and still be earning. What decides the return is whether '
+        'anything was received, not whether anyone was working.'],
+  extra=[('When a Holding Corporation Genuinely Is Nil',
+          ['It happens, and it is narrower than owners expect. A holding '
+           'corporation whose only asset produced nothing at all in the year '
+           '-- shares that paid no dividend, a property that stood empty and '
+           'unrented, a loan on which no interest was charged or credited -- '
+           'can have a tax year with no income in it. That year is a nil '
+           'return and is filed at ' + FEE + '.',
+           'A single interest credit on a savings account is enough to end '
+           'it. The amount does not matter; the receipt does.']),
+         ('Why It Is Checked First Rather Than Later',
+          ['Every year is tested before it is prepared, which is the step '
+           'that keeps a holding corporation out of the wrong fee. An owner '
+           'who has been told a quiet holding year is nil has been told '
+           'something that is true only sometimes, and the test is what '
+           'establishes which case this is.',
+           ONE_RETURN])],
+  excerpt='A Saskatchewan holding corporation receiving rent, interest or '
+          'dividends is not nil. When it genuinely is, and what each costs.'),
+
+ dict(
+  slug='nil-t2-filing-deadline-saskatchewan',
+  reviewed='December 15, 2026', reviewed_iso='2026-12-15',
+  service='nil-t2-filing-deadline',
+  title='Nil T2 Filing Deadline in Saskatchewan',
+  keyword='nil t2 filing deadline saskatchewan',
+  national=('/deadlines/', 'nil T2 filing deadlines'),
+  lead_h2='Six Months After Your Own Year End',
+  lead=['A Saskatchewan corporation files its T2 within six months of its '
+        'fiscal year-end, and that is true of a nil year exactly as it is of '
+        'a trading one. The date follows the corporation&rsquo;s own year end '
+        'rather than the calendar, so a company with a June 30 year end is '
+        'due on December 31 and one with a September 30 year end is due on '
+        'March 31. The fee is ' + FEE + ' whichever month it falls in.',
+        ONE_RETURN],
+  extra=[('The First Year Is Shorter Than Twelve Months',
+          ['A corporation&rsquo;s first tax year runs from the date it was '
+           'incorporated to its first year end, which makes it shorter than a '
+           'full year, and its filing date is measured from that year end '
+           'like any other. A short first year is a complete tax year for '
+           'filing purposes and carries one return at one fee, not a part '
+           'charge.']),
+         ('What the Date Does Not Depend On',
+          ['It does not move because the year was quiet, because the '
+           'corporation is numbered, or because its owner lives outside '
+           'Canada. It is the same six months in each case.',
+           'The Saskatchewan annual return runs on its own schedule and is '
+           'not this date. That is a registry filing rather than a tax '
+           'return, it carries no tax, and it is not covered by this fee.'])],
+  excerpt='When a Saskatchewan nil T2 is due: six months after the '
+          'corporation&rsquo;s own fiscal year-end. ' + FEE + '.'),
+
+ dict(
+  slug='nil-t2-filing-for-non-resident-owned-corporations-saskatchewan',
+  reviewed='December 15, 2026', reviewed_iso='2026-12-15',
+  service='nil-t2-filing-for-non-resident-owned-corporations',
+  title='Nil T2 Filing for Non-Resident-Owned Corporations in Saskatchewan',
+  keyword='non-resident owned corporation nil t2 saskatchewan',
+  national=('/nil-t2-filing/', 'nil T2 filing'),
+  lead_h2='Where the Owner Lives Does Not Move the Corporation',
+  lead=['A Saskatchewan corporation owned from outside Canada files a T2 on '
+        'the same timetable as any other: within six months of its fiscal '
+        'year-end, every year, until it is formally dissolved. The fee is '
+        + FEE + ' and the whole process is completed online, with nothing to '
+        'post and no requirement to be in the country.',
+        ONE_RETURN],
+  extra=[('The Exposure That Days Build Rather Than Tax',
+          [QUAL,
+           'That daily charge is the reason a non-resident-owned corporation '
+           'cannot treat a quiet year as a year that can wait. It is counted '
+           'in days rather than in tax owing, so a nil year accumulates it at '
+           'the same rate a trading year does, and it is the largest single '
+           'exposure a dormant non-resident-owned corporation carries.']),
+         ('Signing From Outside Canada',
+          ['Form T183CORP is signed by an authorized signing officer before '
+           'the return is transmitted, and it is signed through an '
+           'access-controlled secure portal. There is no requirement to be in '
+           'Canada and no meeting at any point, which is the same for a first '
+           'return as for six years of them.',
+           'Who may hold the office of director or signing officer is a '
+           'question for the statute the corporation was incorporated under '
+           'rather than for the return.'])],
+  excerpt='Nil T2 filing for a non-resident-owned Saskatchewan corporation, '
+          'and the $25.00 a day exposure. ' + FEE + '.'),
+
 ]
 
 
@@ -471,9 +742,13 @@ def _recheck_place_claims():
 
 
 if __name__ == '__main__':
-    N = 5
+    # 2026-12-15: Saskatchewan completed. It opened with the five every
+    # province opens with and now carries all twelve of line 304's services,
+    # making it the fifth jurisdiction at 12 of 12 after Ontario, Quebec,
+    # British Columbia and Alberta.
+    N = 12
     _recheck_place_claims()
-    assert len(SERVICES) == N, 'Saskatchewan opens with five, as every province has'
+    assert len(SERVICES) == N, 'Saskatchewan is complete at twelve of twelve'
     assert len({s['slug'] for s in SERVICES}) == N
     assert len({s['service'] for s in SERVICES}) == N, 'one page per cnf_service'
     assert len({s['keyword'] for s in SERVICES}) == N, 'line 1717: distinct keywords'

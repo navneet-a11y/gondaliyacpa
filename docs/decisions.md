@@ -17489,3 +17489,103 @@ anywhere. `sweep_live.py` **clear on all five**, 86 copy strings each.
   They are from an earlier batch, not this one, and were not touched here.
 - Family 3's Appendix A slug form is still unreconciled with plan line 1142;
   the live form is the bare city.
+
+---
+
+## 2026-12-15 — Family 4: Saskatchewan's remaining seven built and gated, NOT
+## published, pending a decision on 6(k)
+
+`build_f4_sk.py` goes from 5 pages to 12, completing Saskatchewan's service
+set in the builder. The seven are `nil-t2-filing-cost-in`,
+`unfiled-corporate-tax-returns`, `no-activity-corporation-tax-return`,
+`numbered-corporation-nil-filing`,
+`inactive-holding-corporation-t2-filing`, `nil-t2-filing-deadline` and
+`nil-t2-filing-for-non-resident-owned-corporations`. They are built, gate
+clear, and **held unpublished** for the reason in the last section.
+
+### Where Family 4 stands
+
+| Place | Of 12 |
+|---|---|
+| Ontario, Quebec, British Columbia, Alberta | 12 each |
+| Saskatchewan | 5 live, 7 built here |
+| The other 8 jurisdictions and all 15 cities | 0 |
+
+So F4 is 53 of 336 live. The 15 city places are entirely unbuilt, which is why
+every city hub's twelve service cards point at the `-ontario` pages:
+`genops.py` rewrites `-<city>/` to `-ontario/` at op-generation time.
+
+### Saskatchewan's conventions, kept
+
+No separate provincial return (only Quebec and Alberta run their own), so each
+page carries the canonical sentence that provincial corporate income tax is
+collected through the federal T2 — the converse of hard rule 8, which the
+builder asserts on every page. The fee reads "$300.00 plus applicable sales
+tax per tax year" because Saskatchewan charges GST and PST rather than HST,
+and the builder refuses any page containing "HST" outside the account name
+"GST/HST". The registry facts remain withheld: `www.saskatchewan.ca`,
+`corporateregistry.isc.ca` and `www.isc.ca` are still denied by the network
+policy, so the annual return's date, fee, statutory authority and dissolution
+timetable appear nowhere. The pages say only that it exists, is a registry
+filing, carries no tax and is outside the fee.
+
+The seven are written from the closing end of a corporation's life, as the
+opening five were, because Saskatchewan's count peaked at 73,770 in 2022 and
+came back to 73,110 in 2023. Every figure was re-asserted against
+`docs/seo/cra-t2-jurisdiction-counts.json` by the builder's own
+`_recheck_place_claims()`.
+
+### Four defects caught by the gates, all mine
+
+1. **The builder asserted exactly five pages** (`N = 5`, "Saskatchewan opens
+   with five"). Updated to 12 with a note on why.
+2. **The cost page lacked the canonical federal-T2 sentence** and failed the
+   rule-8 converse assertion. It made the point in its own words but not in
+   the words the gate requires; `ONE_RETURN` added.
+3. **Non-ASCII.** I wrote `’` escapes, which render as a literal
+   apostrophe; the family requires `&rsquo;`. Caught by `gate.py`.
+4. **An invented national link.** The unfiled page pointed at
+   `/unfiled-corporate-tax-returns/`, which does not exist. British Columbia,
+   Alberta and Quebec all point that service at `/catch-up-nil-t2-filing/`.
+   Caught by `check_links.py`.
+
+Also corrected before publish: the seven inherited `TODAY = 'November 16,
+2026'`, the opening five's build date, so they would have gone live claiming a
+review date three weeks before they were written. Each now carries
+`reviewed='December 15, 2026'`; the original five keep November 16, which is
+when they were reviewed.
+
+### Why they are not published: 6(k) is already breached family-wide
+
+`similarity.py` **exits 1 on the existing corpus, before this batch**. Across
+the 54 pages on disk it reports **588 pairs at or above 6(k)'s 0.60 rewrite
+threshold**, and the worst are all pages that have been live for weeks:
+
+| Group | n | max | mean | at or above 0.60 |
+|---|---|---|---|---|
+| same-service across place, involving Saskatchewan | 42 | **0.72** | 0.60 | 23 |
+| same-service across place, no Saskatchewan | 54 | **0.81** | 0.63 | 31 |
+| the seven new pages only | 27 | 0.72 | 0.59 | 15 |
+
+The new seven are measurably **better** than the live corpus on both max and
+mean, so they are not the problem. The cause is structural: `text()` measures
+all visible copy, and that includes the deliberately shared template — the
+hero, the breadcrumb, the jurisdiction data table, the "Who This Is For"
+block, the "How it Works" steps, the filings-not-covered box and the footer —
+which the province builders import from one another on purpose so that "the
+provinces cannot drift apart". A family whose design system is identical
+across places cannot meet a 0.60 whole-page threshold.
+
+**What changed today is the stakes.** Rule 10 was lifted this morning, so
+anything published now is indexed immediately. Publishing seven more pages at
+0.68 to 0.72 against pages that are themselves indexed is a duplicate-content
+decision for Navneet as the SEO owner, not a build decision, and the remedy
+may well be to change what 6(k) measures (copy only, excluding the shared
+template) rather than to rewrite 54 live pages. Held for that decision.
+
+### Open
+
+- The decision above: publish the seven as they stand, or re-scope the 6(k)
+  measurement first.
+- F4 is 53 of 336. The 15 city places are unbuilt, and every city hub's service
+  cards are being rewritten to `-ontario` to compensate.
