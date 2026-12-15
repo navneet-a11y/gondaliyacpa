@@ -17121,3 +17121,67 @@ any of them; all six surviving links are present on all five.
 both pages. Restoring each link is a one-line edit to this same element once
 Sharad Gondaliya supplies the text, and both must go back when those pages
 publish.
+
+---
+
+## 2026-12-15 — The two "broken targets" were live all along; manifest sync automated
+
+Navneet asked for the two remaining `check_links.py` broken targets to be
+built if the plan called for them. Both are in the plan:
+
+- `/answers/does-an-inactive-corporation-have-to-file-a-t2/` — Family 5, plan
+  line 1166, with the keyword table at line 1270 putting it at **480/mo** and
+  marking it the "top AI Overviews candidate". Plan line 1584 uses this exact
+  page to demonstrate the copy-paste answer block.
+- `/t183corp-signing-explained/` — Family 15, plan line 1176, keyword table
+  line 1280 at **590/mo**.
+
+**Both were already live, HTTP 200.** The statement in the previous session
+that these were "page-content links to unbuilt pages" was wrong. Nothing
+needed building. `check_links.py` was reporting live URLs as broken because
+`docs/seo/live-slugs.json` did not list them.
+
+### The real finding: three stale groups, not two missing slugs
+
+Pulling every group from REST showed the manifest was under-reporting far more
+than the two URLs:
+
+| Group | In manifest | Live | Missing |
+|---|---|---|---|
+| `answers` | 46 | **47** | the 480/mo inactive-corporation page |
+| `blog` | 7 | **23** | 16 live posts, never added |
+| `root` | 171 | **180** | all 7 `nil_city_hub` slugs, plus `refund-policy` and `t183corp-signing-explained` |
+
+Nothing in the manifest was dead, so every one of these was the dangerous
+direction of the error: live pages reading as broken. The seven city hubs had
+never been added at all — the same omission as the 69 Family 1 slugs on
+2026-12-11 and the absent `best` group on 2026-12-14. `refund-policy` was
+missing although it is one of the six surviving footer links checked earlier
+today.
+
+### Why a script rather than a fourth hand-fix
+
+This is the third recurrence in five days, and each previous fix patched only
+the group that happened to be noticed. The hand-assembly was the bug.
+`build/sync_live_slugs.py` now pulls all twelve groups from the REST API, so
+no group can be forgotten and no count can drift:
+
+    python3 build/sync_live_slugs.py --check   # exit 1 if stale, lists drift
+    python3 build/sync_live_slugs.py           # rewrite (needs PULLED_NOTE)
+
+Group-to-post-type mapping is explicit in `GROUPS`, and the writer reproduces
+the file's established format (one-space top-level indent, two inside arrays,
+sorted) so diffs stay readable. `--check` belongs before a publish batch and
+the rewrite after one.
+
+Manifest now 12 groups, **517 slugs**. `check_links.py`: 368 files, 364
+distinct targets, **every internal link resolves — 0 broken, down from 2**.
+Re-running `--check` straight after the rewrite reports current, so the sync is
+idempotent.
+
+### Still open
+
+`best` shows 1 linked against 19 live and `blog` 2 against 23 — the inbound
+link debt already logged (F6 is owed 48 inbound links under 6(g)), not a
+manifest fault. Counts in that column are links found in `build/**/*.html`
+only, so pages whose bodies live solely in WordPress do not contribute.
