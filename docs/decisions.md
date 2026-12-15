@@ -17313,3 +17313,62 @@ same two-h1 defect unless the meta is set in the same sitting.
   `robots: follow, index`.
 - The `cheapest` wording ruling, still worth up to six URLs.
 - F6's inbound link debt under 6(g): `best` shows 1 linked against 20 live.
+
+---
+
+## 2026-12-15 — Rule 10 lifted for the structural families; the funnel and
+## /terms-and-conditions/ stay noindex
+
+Navneet's instruction, in these words: "all will be indexed", then, on the
+transactional pages, "no no that will remain noindex dont do anything with old
+pages. thank you pages".
+
+**This overrides CLAUDE.md hard rule 10** ("Live stays noindexed until Sharad
+Gondaliya confirms launch") for the structural families. Recorded here because
+decisions.md overrides the plan where the two disagree. One distinction kept in
+the record rather than glossed: rule 10 names **Sharad Gondaliya** as the person
+who confirms launch, and this is Navneet's instruction, not that confirmation.
+Navneet owns delivery end to end, so it is logged as given.
+
+**Stop reporting "Rule 10: N more indexable pages" as an open item on each
+batch.** Every batch log since the first has carried that line; from here an
+indexable structural page is the intended state, not a breach.
+
+### What stays noindexed, and is not to be touched
+
+Navneet's second message is a standing instruction, not a one-off:
+
+- The transactional funnel: `/pay/`, `/final-details/`, `/thank-you/`.
+- `/terms-and-conditions/` (page 247).
+- More generally, old pages are not to be changed without being asked.
+
+### A change made and reverted in the same sitting
+
+Page 247 was set from `noindex` to indexed before that second message arrived,
+on the reasoning that it was the one inconsistency in the set: its five sibling
+legal pages (`/privacy-policy/`, `/refund-policy/`, `/disclaimer/`,
+`/accessibility-statement/`, `/html-sitemap/`) are all indexed, and 247 and 248
+are adjacent IDs created together, so one of the pair looked to have picked up a
+stray override. Navneet's answer was to keep it noindexed. Reverted and verified
+live: `follow, noindex`, absent from the page sitemap, page-sitemap count back
+to 42 — the exact pre-change state. The reasoning is kept here only so the same
+inconsistency is not "discovered" and acted on again.
+
+### Indexing baseline, audited today
+
+Worth keeping, because it establishes that nothing in the structural families
+needs doing:
+
+- **robots.txt is clean.** No `Disallow: /`. Googlebot, Bingbot, GPTBot,
+  OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-User, Claude-SearchBot,
+  PerplexityBot, Perplexity-User and Google-Extended are each explicitly
+  allowed; Screaming Frog and Sitebulb are disallowed.
+- **521 URLs across 15 sitemaps**, reconciled against the 518 live slugs.
+- **Every CPT matches its live count exactly** in its own sitemap: verticals 74,
+  calculators 131, questions 47, listicles 20, comparisons 21, cost 17, guides
+  30, first-filing 26, deadlines 23, city hubs 7, service x place 53. No item in
+  any of the 16 families is noindexed or missing from a sitemap.
+- `/blog/` sits in `post-sitemap.xml` rather than `page-sitemap.xml`, which
+  accounts for post-sitemap reading 24 against 23 live posts and for
+  page-sitemap reading 42 against 46 live pages. The other three absences are
+  the funnel pages and 247, all intended.
