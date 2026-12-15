@@ -17372,3 +17372,120 @@ needs doing:
   accounts for post-sitemap reading 24 against 23 live posts and for
   page-sitemap reading 42 against 46 live pages. The other three absences are
   the funnel pages and 247, all intended.
+
+---
+
+## 2026-12-15 — Family 3 completed: the five remaining Ontario city hubs
+
+`nil_city_hub` goes from 7 to **12**, and the family's real set is now closed.
+
+### The screen: 15 Appendix A cities, 12 buildable
+
+Appendix A lists fifteen. Seven were live. Of the eight remaining, **three are
+not buildable and never were**, for a reason the family's own data pipeline
+already states: `pull_corp_counts.py` counts Scarborough, North York and
+Etobicoke **into Toronto** — "a registered office in Scarborough is a
+registered office in Toronto" — and Toronto's live figure of 106,120 is the
+six-municipality total. So those three cannot carry their own local data
+value, which plan line 1211 makes a hard publish gate, and `/toronto/` already
+covers them. Striking them is the same kind of positive reason batch 6 used for
+British Columbia.
+
+That leaves five, all built and published:
+
+| City | ID | Corporations | Its own filing situation |
+|---|---|---|---|
+| Richmond Hill | 3455 | 10,091 | a company incorporated and never used |
+| Oakville | 3458 | 10,080 | one kept on purpose rather than closed |
+| Oshawa | 3461 | 4,935 | one that changed hands with years open |
+| Guelph | 3464 | 2,511 | a year end that is not December |
+| Windsor | 3467 | 4,705 | an owner outside Canada |
+
+Each is a filing situation rather than a name swap, screened against the seven
+live angles (Toronto generic, Mississauga dormant/numbered, Brampton missed
+years, Ottawa no activity, Hamilton winding up, Markham owner on a payroll,
+Vaughan equipment on the books). Windsor's is the only one that is also a fact
+about the city, and it is a filing distinction rather than a claim: a
+non-resident-owned corporation sits on a different rule. **No figure is stated
+for that rule** — the family carries no penalty language on any hub, and the
+daily amount could not be sourced today, with canada.ca returning nothing and
+laws-lois 403 behind a bot challenge, as on 2026-12-14.
+
+### The slug contradiction in the plan itself
+
+Appendix A writes this family as `/nil-corporate-tax-filing-<city>/` (line
+3026 onward). Plan line 1142 writes it as `/<city>/` with bare examples
+(`/toronto/`, `/mississauga/`). All seven live hubs follow line 1142, so these
+five do too. Noted because the two readings cannot both be satisfied and the
+live precedent settles it.
+
+### Local data: the source was reachable, unlike the others
+
+`open.canada.ca` returned **200** today, so the figures are real rather than
+deferred. 646,256 active CBCA rows, counted on registered-office city with
+province ON and country CA. Each of the five was then probed for
+former-municipality rows the way Brampton and Mississauga were — Richmond Hill
+for Oak Ridges and Langstaff, Oakville for Bronte, Palermo and Trafalgar,
+Oshawa for Cedar Dale and Harmony, Windsor for Walkerville, Sandwich, Ojibway
+and Riverside. **Every probe returned zero**, so each literal city value stands
+alone and none takes an "including" clause.
+
+### Three gates had to be fixed before they could pass anything
+
+1. **`city_from_sibling.py` hardcoded a pull date.** The guard asserted
+   `'Pulled December 9, 2026' in must` — it tested the date rather than the
+   presence of one, so it passed the three cities built that day and refused
+   every city pulled on any other date. Now a regex requires a well-formed
+   pull date, whatever the date is, and checks it reached the output.
+2. **`faq_gate.py` takes a glob, not a slug.** Run per city it reported "0
+   answers ... PASS" five times, measuring nothing. Run correctly it found
+   **25 real collisions** across two rounds: first the formulaic deadline
+   answers I had copied from Vaughan (0.947, 0.895, 0.850, 0.800) plus a
+   rent/interest pair at 0.950, then the boilerplate T183CORP, Ontario annual
+   return and catch-up-fee answers at **1.000** — reused verbatim across all
+   five. Every one was mine. Each city's version was rewritten into its own
+   frame. Final: 120 answers across 12 hubs, worst pair **0.778**, PASS.
+3. **`sweep_live.py` hardcodes PLACES and COUNTS** and had no entry for the new
+   cities, so it crashed with a KeyError. Extended.
+
+`audit_visible.py` then caught a real Section 7.4 breach: the word "just" in
+Richmond Hill's FAQ and twice more. Removed. And `sweep_live.py` caught a
+**Rule 9 breach on Oshawa** that nothing else saw — "$300.00 plus HST each"
+instead of the full price form — fixed on the live page.
+
+### A publish-recipe gap, found only by diffing against a live sibling
+
+Richmond Hill went live with **two defects the sibling guard cannot see**,
+because both live outside the Elementor JSON:
+
+- the **post excerpt** was Hamilton's, and it reaches Rank Math and the page's
+  own JSON-LD. The page served "A Hamilton corporation being wound up has to
+  clear..." under a Richmond Hill H1.
+- the **`cnf_place` taxonomy term** was Hamilton's, so the body class read
+  `cnf_place-hamilton`.
+
+`wp_duplicate_post` copies both. Fixed on all five, and the gap is now written
+into `city_from_sibling.py` so the next city is not published the same way. The
+recipe is: duplicate, apply genops ops, then set slug + status + excerpt +
+tax_input + `cnf_place_*` meta, then Rank Math, then fetch the live page and
+grep for the sibling's name in the body class and in `"excerpt"`.
+
+Checked and clean: the Blog2Social `_b2s_post_meta` leak that hit the previous
+batch did **not** recur — all five serve their own og:title. Two og:title tags
+per page is pre-existing, Hamilton has it too.
+
+### Verification
+
+All five: HTTP 200, one `<h1>`, correct `cnf_place` body class, local data
+sentence with its 2026-12-15 pull date, 10 FAQ items, no Hamilton data token
+anywhere. `sweep_live.py` **clear on all five**, 86 copy strings each.
+`audit_visible.py` clear on all 12 hubs. `faq_gate.py` clear. Manifest synced,
+`root` 180 → 185, 523 slugs; `check_links.py` still resolves every link.
+
+### Open
+
+- **Toronto carries three pre-existing price-form findings** that `sweep_live`
+  reports ("$300.00 fee covers", "$300.00 in Toronto", "$300.00 nil filing").
+  They are from an earlier batch, not this one, and were not touched here.
+- Family 3's Appendix A slug form is still unreconciled with plan line 1142;
+  the live form is the bare city.

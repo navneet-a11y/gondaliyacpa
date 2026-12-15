@@ -38,7 +38,11 @@ SITE = 'https://corpnilfilingfor300.ca'
 # Every place that has a hub, so a page is checked against all the others.
 PLACES = {'toronto': 'Toronto', 'mississauga': 'Mississauga',
           'brampton': 'Brampton', 'ottawa': 'Ottawa', 'markham': 'Markham',
-          'vaughan': 'Vaughan', 'hamilton': 'Hamilton'}
+          'vaughan': 'Vaughan', 'hamilton': 'Hamilton',
+          # 2026-12-15: the five remaining Ontario cities. None has
+          # amalgamated communities, so none appears in COMMUNITIES below.
+          'richmond-hill': 'Richmond Hill', 'oakville': 'Oakville',
+          'oshawa': 'Oshawa', 'guelph': 'Guelph', 'windsor': 'Windsor'}
 COMMUNITIES = {
  'toronto': ['Scarborough', 'North York', 'Etobicoke', 'East York'],
  'ottawa': ['Nepean', 'Kanata', 'Gloucester', 'Orleans', 'Stittsville'],
@@ -49,7 +53,9 @@ COMMUNITIES = {
 }
 COUNTS = {'toronto': '106,', 'mississauga': '36,4', 'brampton': '67,7',
           'ottawa': '42,1', 'markham': '13,687', 'vaughan': '11,886',
-          'hamilton': '10,182'}
+          'hamilton': '10,182', 'richmond-hill': '10,091',
+          'oakville': '10,080', 'oshawa': '4,935', 'guelph': '2,511',
+          'windsor': '4,705'}
 
 
 def norm(s):

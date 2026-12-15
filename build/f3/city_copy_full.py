@@ -554,8 +554,834 @@ HAMILTON = {
  ],
 }
 
+
+
+# Figures for the five cities added 2026-12-15. Same dataset and method as
+# SRC, pulled six days later, so the date differs and nothing else does.
+SRC15 = ('Source: Corporations Canada open data, active CBCA corporations '
+         'file, registered-office city and province fields. Pulled '
+         'December 15, 2026.')
+
+# Each of the five was probed for former-municipality rows and every probe
+# returned zero (see CITY_DATA in build_cityhub.py), so none of the five
+# sentences carries an "including" clause and none needs a split note.
+
+# --------------------------------------------------------- RICHMOND HILL ---
+# Angle: the incorporation that was never used. None of the seven live hubs
+# takes the company that never traded at all -- Hamilton is winding up,
+# Markham is an owner on a payroll, Vaughan has assets, Brampton is missed
+# years. Here the first year began at incorporation and nothing ever
+# followed it, which is the one case where owners are most certain no return
+# is owed.
+RICHMOND_HILL = {
+ 'name': 'Richmond Hill',
+ 'head[0]': 'Nil T2 Filing in Richmond Hill',
+ 'te[0]': P('A company that never traded still owes a return for every year '
+            'it has existed. Each one at a single flat fee.'),
+
+ 'ekh[0].title': 'Nil T2 Filing in Richmond Hill for a Company That Never Started',
+ 'ekh[0].extra': P(
+   'A great many Richmond Hill corporations were set up for something that '
+   'did not happen. The name was registered, the minute book was prepared, '
+   'perhaps a bank account was opened, and then the plan changed. No invoice '
+   'was ever issued and no money ever moved.',
+   'The return is owed anyway, and that is the part owners do not expect. A '
+   'corporation’s first tax year begins when the corporation begins, not '
+   'when it first earns, so a company incorporated three years ago and never '
+   'used has three tax years behind it and a return outstanding for each.'),
+
+ 'head[1]': 'The Clock Starts at Incorporation',
+ 'te[2]': P('The first tax year opens the day the corporation exists, not the '
+            'day it first takes money.'),
+ 'head[2]': 'Never Trading Is Still a Year',
+ 'te[3]': P('A year with nothing in it is a return all the same, and there is '
+            'one for every year since.'),
+ 'head[3]': 'Closing It Does Not Erase Them',
+ 'te[4]': P('A company that never traded still files the years it existed '
+            'through before it can be dissolved.'),
+
+ 'head[4]': 'Federal Corporations Registered in Richmond Hill',
+ 'te[5]': P('Richmond Hill is the registered office of 10,091 active federal '
+            'business corporations.', SRC15),
+
+ 'ekh[1]': 'What We File for Richmond Hill Corporations',
+ 'eicon': [
+  ('Nil T2 Filing in Richmond Hill',
+   'A year the company existed through and did nothing in.'),
+  ('Catch-Up Nil T2 Filing in Richmond Hill',
+   'Every year since incorporation, prepared in order.'),
+  ('Dormant Corporation Filing in Richmond Hill',
+   'Never started is not the same as never due.'),
+  ('Final T2 Before Dissolution in Richmond Hill',
+   'The closing return, six months from the dissolution date.'),
+  ('T2 Short Filing in Richmond Hill',
+   'The short form, where the CRA conditions for using it are all met.'),
+  ('Nil T2 Filing Cost in Richmond Hill',
+   'One figure per year, including the year nothing happened.'),
+  ('Unfiled Corporate Tax Returns in Richmond Hill',
+   'Years already past their date on a company that never traded.'),
+  ('No Activity Corporation Tax Return in Richmond Hill',
+   'No sales, no payroll, no bank movement, and a return due regardless.'),
+  ('Numbered Corporation Nil Filing in Richmond Hill',
+   'A numbered company registered and then left alone.'),
+  ('Inactive Holding Corporation T2 Filing in Richmond Hill',
+   'Interest, rent or dividends take a year out of nil.'),
+  ('Nil T2 Filing Deadline in Richmond Hill',
+   'Six months after a year end the company may not have noticed.'),
+  ('Non-Resident Owned Corporations in Richmond Hill',
+   'Where the owners are outside Canada.'),
+ ],
+
+ 'ekh[2]': 'Inside the Fee',
+ 'eib': [
+  ('The Years Are Established First',
+   'A CPA Ontario registered firm, Firm Registration 61330051, works out how '
+   'many years are actually open before anything is prepared.'),
+  ('Filed Electronically',
+   'As a registered EFILE electronic filer we transmit straight to the CRA.'),
+  ('A Flat Figure Per Year',
+   '$300.00 plus HST per tax year, settled at the start, with no hourly '
+   'billing.'),
+  ('One T183CORP Per Year',
+   'You sign it on screen, and nothing has to be printed or posted.'),
+  ('CRA Confirmation Emailed',
+   'Within 3 business days of the return being transmitted.'),
+  ('A Year That Did Trade Is Flagged',
+   'If anything did move in a year, it is not nil, and you are told before '
+   'any further charge.'),
+ ],
+
+ 'te[6]': P('The sequence'),
+ 'head[5]': 'How a Company That Never Traded Is Brought Up to Date',
+ 'te[7]': P('Four steps. The first one is the whole job here, because what '
+            'has to be established is how many years the company has quietly '
+            'accumulated.'),
+ 'ib': [
+  ('Tell Us the Company',
+   'Corporation number, the date it was incorporated, and the year end.'),
+  ('The Open Years Are Counted',
+   'From incorporation forward, and each one tested for nil.'),
+  ('You Authorise Each Year',
+   'A T183CORP per tax year, signed on screen.'),
+  ('They Reach the CRA',
+   'Transmitted electronically, confirmation emailed within 3 business days.'),
+ ],
+
+ 'te[8]': P('The fee'),
+ 'head[6]': 'What Each Year Costs in Richmond Hill',
+ 'te[9]': P('$300.00 plus HST per tax year, counted per year rather than per '
+            'catch-up. The fee covers the nil test, the preparation and the '
+            'CPA review, the T183CORP, and transmission to the Canada Revenue '
+            'Agency. A year in which the company did trade is not nil and is '
+            'not filed under it.'),
+
+ 'head[8]': 'File the years on your Richmond Hill corporation',
+ 'head[9]': 'Questions From Richmond Hill Owners',
+ 'faq': [
+  ('We incorporated and never used it. Is a return really owed?',
+   'Yes, for every tax year since incorporation. The obligation follows the '
+   'corporation existing, not the corporation trading. '
+   '<a href="https://corpnilfilingfor300.ca/no-activity-corporation-tax-return-richmond-hill/">'
+   'What no activity means</a>.'),
+  ('The company has never had a bank account. Does that change anything?',
+   'No. A corporation with no bank account can still have had tax years, and '
+   'each of them is a return.'),
+  ('How many years are open on a company incorporated in 2022?',
+   'That depends on its year end rather than on the calendar, and working it '
+   'out is the first step. '
+   '<a href="https://corpnilfilingfor300.ca/tools/unfiled-years-checker/">'
+   'Check the open years</a>.'),
+  ('Nobody ever told us a year end. Do we have one?',
+   'Yes. A year end was set for the corporation whether or not anyone chose '
+   'it deliberately, and every return is prepared against it.'),
+  ('Can we dissolve it instead of filing the years?',
+   'The outstanding years are filed first. A clearance certificate is not '
+   'issued while a year is open, and the dissolution waits on the '
+   'certificate. '
+   '<a href="https://corpnilfilingfor300.ca/final-t2-before-dissolution-richmond-hill/">'
+   'Final T2 before dissolution</a>.'),
+  ('Three years never used. Is that three fees?',
+   'Yes, $300.00 plus HST per tax year, prepared earliest year first so each '
+   'closing position opens the next. '
+   '<a href="https://corpnilfilingfor300.ca/catch-up-nil-t2-filing-richmond-hill/">'
+   'Catch-up filing</a>.'),
+  ('We put $100 of share capital in at the start. Is the year still nil?',
+   'Share capital issued is not revenue. It is reported on the balance sheet '
+   'and the year can still be nil.'),
+  ('What is the date when the year end is June 30?',
+   'December 31, and it falls six months after the year end rather than six '
+   'months after anything the company did. A corporation that never traded '
+   'has exactly the same date as one that traded all year. '
+   '<a href="https://corpnilfilingfor300.ca/nil-t2-filing-deadline-richmond-hill/">'
+   'Work out your date</a>.'),
+  ('How is the return authorised?',
+   'By a T183CORP for that tax year. A year in which the company did nothing at all still needs its own, signed on screen. '
+   '<a href="https://corpnilfilingfor300.ca/guides/t183corp-signing-and-transmission/">'
+   'How signing works</a>.'),
+  ('Is the Ontario annual return covered?',
+   'No. That is a Registry filing rather than a tax one, and a company that never traded owes it all the same. '
+   '<a href="https://corpnilfilingfor300.ca/tools/ontario-annual-return-due-date-calculator/">'
+   'Check your date</a>.'),
+ ],
+}
+
+
+# ---------------------------------------------------------------- OAKVILLE ---
+# Angle: the corporation kept on purpose. Hamilton's owners are closing theirs;
+# these are the opposite and the distinction matters, because a company held
+# deliberately for a future use has an annual cost that owners discover late.
+# Nothing here repeats Hamilton's wind-up framing or Richmond Hill's
+# never-started one: this company may well trade again.
+OAKVILLE = {
+ 'name': 'Oakville',
+ 'head[0]': 'Nil T2 Filing in Oakville',
+ 'te[0]': P('Keeping a company for later has an annual cost, and the return '
+            'is most of it. One flat fee per quiet year.'),
+
+ 'ekh[0].title': 'Nil T2 Filing in Oakville for a Corporation You Are Keeping',
+ 'ekh[0].extra': P(
+   'Not every quiet corporation is on its way out. A number of Oakville '
+   'companies are being held on purpose, because the consulting work may come '
+   'back, because the name is worth keeping, or because dissolving and '
+   'reincorporating later costs more than standing still.',
+   'That is a reasonable decision, and it has a price that is easy to '
+   'underestimate. A company kept alive files a return for every year it is '
+   'kept, whether or not it does anything, and the years accumulate silently '
+   'until something needs the company to be in good standing.'),
+
+ 'head[1]': 'Kept Means Filed',
+ 'te[2]': P('A corporation held for a future use still files for each year it '
+            'is held.'),
+ 'head[2]': 'The Cost Is Annual, Not One-Off',
+ 'te[3]': P('One return per year is the standing cost of keeping the company '
+            'rather than closing it.'),
+ 'head[3]': 'Good Standing Is Needed Later',
+ 'te[4]': P('When the company is used again, the years behind it are what a '
+            'bank or a buyer asks for first.'),
+
+ 'head[4]': 'Federal Corporations Registered in Oakville',
+ 'te[5]': P('Oakville is the registered office of 10,080 active federal '
+            'business corporations.', SRC15),
+
+ 'ekh[1]': 'What We File for Oakville Corporations',
+ 'eicon': [
+  ('Nil T2 Filing in Oakville',
+   'The annual return on a company being kept rather than used.'),
+  ('Catch-Up Nil T2 Filing in Oakville',
+   'The quiet years that accumulated while the company waited.'),
+  ('Dormant Corporation Filing in Oakville',
+   'Dormant on purpose is still dormant to the CRA.'),
+  ('Final T2 Before Dissolution in Oakville',
+   'If keeping it stops making sense, the closing return.'),
+  ('T2 Short Filing in Oakville',
+   'The short form, where the CRA conditions for using it are all met.'),
+  ('Nil T2 Filing Cost in Oakville',
+   'One figure per year, which is the cost of keeping it.'),
+  ('Unfiled Corporate Tax Returns in Oakville',
+   'Years that slipped by while nothing was happening.'),
+  ('No Activity Corporation Tax Return in Oakville',
+   'No clients, no payroll, and a return due all the same.'),
+  ('Numbered Corporation Nil Filing in Oakville',
+   'A numbered company held between pieces of work.'),
+  ('Inactive Holding Corporation T2 Filing in Oakville',
+   'Interest, rent or dividends take the year out of nil.'),
+  ('Nil T2 Filing Deadline in Oakville',
+   'Six months after the year end, every year it is kept.'),
+  ('Non-Resident Owned Corporations in Oakville',
+   'Where the owners are outside Canada.'),
+ ],
+
+ 'ekh[2]': 'Inside the Fee',
+ 'eib': [
+  ('Each Year Tested',
+   'A CPA Ontario registered firm, Firm Registration 61330051, confirms every '
+   'year qualifies as nil before it is prepared.'),
+  ('Filed Electronically',
+   'As a registered EFILE electronic filer we transmit straight to the CRA.'),
+  ('A Flat Figure Per Year',
+   '$300.00 plus HST per tax year, settled at the start, with no hourly '
+   'billing.'),
+  ('One T183CORP Per Year',
+   'You sign it on screen, and nothing has to be printed or posted.'),
+  ('CRA Confirmation Emailed',
+   'Within 3 business days of the return being transmitted.'),
+  ('A Year That Woke Up Is Flagged',
+   'Any work invoiced in a year makes it not nil, and you are told before any '
+   'further charge.'),
+ ],
+
+ 'te[6]': P('The sequence'),
+ 'head[5]': 'How a Year on a Kept Company Is Filed',
+ 'te[7]': P('Four steps, and for a company being kept deliberately the useful '
+            'part is that it becomes the same four steps every year.'),
+ 'ib': [
+  ('Tell Us the Year',
+   'Corporation number, year end, and the last year that was filed.'),
+  ('The Year Is Tested',
+   'Checked as nil, and the balance sheet carried forward.'),
+  ('You Authorise It',
+   'A T183CORP for that year, signed on screen.'),
+  ('It Reaches the CRA',
+   'Transmitted electronically, confirmation emailed within 3 business days.'),
+ ],
+
+ 'te[8]': P('The fee'),
+ 'head[6]': 'What a Kept Year Costs in Oakville',
+ 'te[9]': P('$300.00 plus HST per tax year, which is the annual cost of '
+            'keeping the company rather than closing it. The fee covers the '
+            'nil test, the preparation and the CPA review, the T183CORP, and '
+            'transmission to the Canada Revenue Agency. A year in which the '
+            'company traded again is not nil and is not filed under it.'),
+
+ 'head[8]': 'File this year on the Oakville company you are keeping',
+ 'head[9]': 'Questions From Oakville Owners',
+ 'faq': [
+  ('We are keeping the company in case the work returns. Do we file?',
+   'Yes, for every year it is kept. Keeping a corporation and using one carry '
+   'the same annual filing obligation. '
+   '<a href="https://corpnilfilingfor300.ca/dormant-corporation-filing-oakville/">'
+   'Dormant corporation filing</a>.'),
+  ('Is it cheaper to dissolve and incorporate again later?',
+   'That is a judgement about your own plans rather than a tax answer, and it '
+   'turns on incorporation costs, the name, and how long the gap is likely to '
+   'be. What we can say is what each kept year costs to file.'),
+  ('Nothing has happened for five years. Is that five returns?',
+   'Yes, $300.00 plus HST per tax year, prepared earliest year first. '
+   '<a href="https://corpnilfilingfor300.ca/catch-up-nil-t2-filing-oakville/">'
+   'Catch-up filing</a>.'),
+  ('The company holds a savings account that pays interest. Still nil?',
+   'No, and the amount makes no difference: interest credited to the account '
+   'is income, and a corporation earning any takes the year out of nil '
+   'entirely. '
+   '<a href="https://corpnilfilingfor300.ca/inactive-holding-corporation-t2-filing-oakville/">'
+   'Holding corporations</a>.'),
+  ('We invoiced one small job in a year we thought was quiet. What then?',
+   'That year is not nil. It is identified before anything is charged for it '
+   'and handled as an ordinary return.'),
+  ('Does filing every year keep the company in good standing?',
+   'It keeps the CRA side current. The incorporating registry keeps its own '
+   'record and has its own annual filing, which is separate.'),
+  ('What is the date when the year end is March 31?',
+   'September 30, and then that same date in every year the company is kept. '
+   'The recurrence is the part worth putting in a diary, because a dormant '
+   'company generates nothing that will remind you. '
+   '<a href="https://corpnilfilingfor300.ca/nil-t2-filing-deadline-oakville/">'
+   'Work out your date</a>.'),
+  ('Can we file several quiet years at once and then keep going annually?',
+   'Yes, and that is the usual pattern: the backlog goes in oldest first, '
+   'then one return a year after that.'),
+  ('How is the return authorised?',
+   'By a T183CORP for the year, one for each year the company is kept, signed on screen before anything can be transmitted. '
+   '<a href="https://corpnilfilingfor300.ca/guides/t183corp-signing-and-transmission/">'
+   'How signing works</a>.'),
+  ('Is the Ontario annual return covered?',
+   'No. The Registry keeps its own annual filing, so keeping a company alive means keeping two records current and not one. '
+   '<a href="https://corpnilfilingfor300.ca/tools/ontario-annual-return-due-date-calculator/">'
+   'Check your date</a>.'),
+ ],
+}
+
+
+# ------------------------------------------------------------------ OSHAWA ---
+# Angle: the corporation that changed hands. A company bought, inherited or
+# taken over arrives with a filing history the new owner did not create and
+# cannot see, which is a different problem from every live hub: the years are
+# someone else's and the obligation is now yours.
+OSHAWA = {
+ 'name': 'Oshawa',
+ 'head[0]': 'Nil T2 Filing in Oshawa',
+ 'te[0]': P('A company that changed hands brings its unfiled years with it. '
+            'Each of them at one flat fee.'),
+
+ 'ekh[0].title': 'Nil T2 Filing in Oshawa for a Corporation That Changed Hands',
+ 'ekh[0].extra': P(
+   'Some Oshawa corporations reach us with a new owner and an old problem. '
+   'The company was bought, inherited or taken over from a family '
+   'member who had stopped running it, and the quiet years in between were '
+   'nobody’s priority at the time.',
+   'The obligation does not change hands with the shares, because it never '
+   'belonged to the shareholder. It belongs to the corporation, which is the '
+   'same corporation it was before the sale, with the same corporation number '
+   'and the same open years. Establishing which years those are is the first '
+   'piece of work rather than the last.'),
+
+ 'head[1]': 'The Corporation Is the Same One',
+ 'te[2]': P('New shareholders do not create a new corporation, and the open '
+            'years stay open.'),
+ 'head[2]': 'The Years Have to Be Found',
+ 'te[3]': P('What was filed before the change is often unknown, so the '
+            'position is established before anything is prepared.'),
+ 'head[3]': 'Each Year Opens From the Last',
+ 'te[4]': P('A return opens with the closing figures of the year before it, '
+            'including years filed by somebody else.'),
+
+ 'head[4]': 'Federal Corporations Registered in Oshawa',
+ 'te[5]': P('Oshawa is the registered office of 4,935 active federal business '
+            'corporations.', SRC15),
+
+ 'ekh[1]': 'What We File for Oshawa Corporations',
+ 'eicon': [
+  ('Nil T2 Filing in Oshawa',
+   'A quiet year on a company that has a new owner.'),
+  ('Catch-Up Nil T2 Filing in Oshawa',
+   'The years that were open when the company changed hands.'),
+  ('Dormant Corporation Filing in Oshawa',
+   'Inherited and idle is still a filing obligation.'),
+  ('Final T2 Before Dissolution in Oshawa',
+   'The closing return, six months from the dissolution date.'),
+  ('T2 Short Filing in Oshawa',
+   'The short form, where the CRA conditions for using it are all met.'),
+  ('Nil T2 Filing Cost in Oshawa',
+   'One figure per year, including the years you did not cause.'),
+  ('Unfiled Corporate Tax Returns in Oshawa',
+   'Years left open by a previous owner and still outstanding.'),
+  ('No Activity Corporation Tax Return in Oshawa',
+   'Nothing trading, nothing invoiced, and a return due regardless.'),
+  ('Numbered Corporation Nil Filing in Oshawa',
+   'A numbered company taken over and left idle.'),
+  ('Inactive Holding Corporation T2 Filing in Oshawa',
+   'Rent, interest or dividends take the year out of nil.'),
+  ('Nil T2 Filing Deadline in Oshawa',
+   'Six months after a year end set before you arrived.'),
+  ('Non-Resident Owned Corporations in Oshawa',
+   'Where the owners are outside Canada.'),
+ ],
+
+ 'ekh[2]': 'Inside the Fee',
+ 'eib': [
+  ('The Position Is Established First',
+   'A CPA Ontario registered firm, Firm Registration 61330051, works out what '
+   'is actually outstanding before anything is prepared.'),
+  ('Filed Electronically',
+   'As a registered EFILE electronic filer we transmit straight to the CRA.'),
+  ('A Flat Figure Per Year',
+   '$300.00 plus HST per tax year, settled at the start, with no hourly '
+   'billing.'),
+  ('One T183CORP Per Year',
+   'An officer of the corporation signs for each year, on screen.'),
+  ('CRA Confirmation Emailed',
+   'Within 3 business days of the return being transmitted.'),
+  ('A Year With Trading in It Is Flagged',
+   'Any year the previous owner did trade in is not nil, and you are told '
+   'before any further charge.'),
+ ],
+
+ 'te[6]': P('The sequence'),
+ 'head[5]': 'How an Inherited Backlog Is Worked Through',
+ 'te[7]': P('Four steps. The first two matter more here than anywhere, '
+            'because what was filed before the company changed hands is '
+            'usually the unknown.'),
+ 'ib': [
+  ('Tell Us the Company',
+   'Corporation number, year end, and what you know of the filing history.'),
+  ('The Open Years Are Established',
+   'What is outstanding is confirmed, then each year tested for nil.'),
+  ('You Authorise Each Year',
+   'A T183CORP per tax year, signed on screen by an officer.'),
+  ('They Reach the CRA',
+   'Transmitted electronically, confirmation emailed within 3 business days.'),
+ ],
+
+ 'te[8]': P('The fee'),
+ 'head[6]': 'What Each Outstanding Year Costs in Oshawa',
+ 'te[9]': P('$300.00 plus HST per tax year, counted per year rather than per '
+            'catch-up, and the same figure whoever owned the company when the '
+            'year went unfiled. The fee covers the nil test, the preparation '
+            'and the CPA review, the T183CORP, and transmission to the Canada '
+            'Revenue Agency. A year with trading in it is not nil and is not '
+            'filed under it.'),
+
+ 'head[8]': 'Clear the inherited years on your Oshawa corporation',
+ 'head[9]': 'Questions From Oshawa Owners',
+ 'faq': [
+  ('We bought the shares. Are the old unfiled years ours?',
+   'They are the corporation’s, and you now control the corporation. The '
+   'returns are filed in its name regardless of who held the shares when the '
+   'years went by. '
+   '<a href="https://corpnilfilingfor300.ca/unfiled-corporate-tax-returns-oshawa/">'
+   'Unfiled corporate tax returns</a>.'),
+  ('We do not know what the previous owner filed. Where does that start?',
+   'With establishing the position. Which years are outstanding is confirmed '
+   'before anything is prepared. '
+   '<a href="https://corpnilfilingfor300.ca/tools/unfiled-years-checker/">'
+   'Check the open years</a>.'),
+  ('The company was left to us when a relative died. Same answer?',
+   'The same for the corporation’s own returns, yes. The estate’s own '
+   'filings are separate from the corporation’s and are not these returns.'),
+  ('Can we make the previous owner file them?',
+   'That is a question about your purchase agreement rather than about the '
+   'return. The corporation’s years stay outstanding until somebody files '
+   'them.'),
+  ('Six years were open when we took over. Six fees?',
+   'Yes. The fee is counted per tax year rather than per backlog, at $300.00 '
+   'plus HST per tax year, and it does not matter which owner was in place '
+   'when a year went unfiled. '
+   '<a href="https://corpnilfilingfor300.ca/catch-up-nil-t2-filing-oshawa/">'
+   'Catch-up filing</a>.'),
+  ('Who signs the T183CORP for a year before we owned it?',
+   'An authorised signing officer of the corporation as it is now. The form '
+   'authorises the transmission, and it is signed by whoever holds that '
+   'office today.'),
+  ('CRA has written to the company about a year we did not cause. Now what?',
+   'The demand is answered by filing the year it asks for, and its date is '
+   'the one that matters. '
+   '<a href="https://corpnilfilingfor300.ca/tools/cra-demand-to-file-deadline-calculator/">'
+   'Work out the date</a>.'),
+  ('What is the date when the year end is September 30?',
+   'March 31. The year end arrived with the corporation rather than being '
+   'chosen by you, so the date is read off the company’s own record and is '
+   'not something the change of ownership reset. '
+   '<a href="https://corpnilfilingfor300.ca/nil-t2-filing-deadline-oshawa/">'
+   'Work out your date</a>.'),
+  ('Can the year end be changed now that we own it?',
+   'Changing a year end is its own request to the CRA and is not part of '
+   'filing the outstanding years. The open years are filed against the year '
+   'end as it stood.'),
+  ('Is the Ontario annual return covered?',
+   'No, and it is worth checking: the Registry filing is separate and may have lapsed under the previous owner too. '
+   '<a href="https://corpnilfilingfor300.ca/tools/ontario-annual-return-due-date-calculator/">'
+   'Check your date</a>.'),
+ ],
+}
+
+
+# ------------------------------------------------------------------ GUELPH ---
+# Angle: the year end that is not the calendar year. Every other hub assumes
+# the owner knows when the year ended; this one is for the companies where
+# that is the actual problem -- a first year shorter than twelve months, or a
+# year end nobody chose on purpose. It is the one hub about the DATE rather
+# than about the activity, which is why it does not collide with Brampton's
+# missed years.
+GUELPH = {
+ 'name': 'Guelph',
+ 'head[0]': 'Nil T2 Filing in Guelph',
+ 'te[0]': P('A tax year is not always twelve months and rarely ends in '
+            'December. The quiet one is filed at a single flat fee.'),
+
+ 'ekh[0].title': 'Nil T2 Filing in Guelph When the Year End Is Not December',
+ 'ekh[0].extra': P(
+   'A good number of the Guelph corporations that reach us have missed a '
+   'return for a reason that has nothing to do with being inactive. They were '
+   'waiting for the end of December, and their tax year had ended in August.',
+   'A corporation’s tax year is its own. The first one runs from the date '
+   'of incorporation to whatever year end was set, which makes it shorter '
+   'than twelve months, and every year after it runs twelve months from '
+   'there. The filing date follows that year end and not the calendar, so a '
+   'company can be six months late while believing it has four months left.'),
+
+ 'head[1]': 'The First Year Is Short',
+ 'te[2]': P('It runs from incorporation to the first year end, which is '
+            'usually less than twelve months.'),
+ 'head[2]': 'The Date Follows the Year End',
+ 'te[3]': P('Six months after the corporation’s own year end, in whatever '
+            'month that falls.'),
+ 'head[3]': 'A Short Year Is Still a Year',
+ 'te[4]': P('Four months of existence is a full tax year for filing purposes '
+            'and needs its own return.'),
+
+ 'head[4]': 'Federal Corporations Registered in Guelph',
+ 'te[5]': P('Guelph is the registered office of 2,511 active federal business '
+            'corporations.', SRC15),
+
+ 'ekh[1]': 'What We File for Guelph Corporations',
+ 'eicon': [
+  ('Nil T2 Filing in Guelph',
+   'A quiet year, measured from your year end rather than December.'),
+  ('Catch-Up Nil T2 Filing in Guelph',
+   'Years that went past while the wrong date was in mind.'),
+  ('Dormant Corporation Filing in Guelph',
+   'Idle, and still due six months after its own year end.'),
+  ('Final T2 Before Dissolution in Guelph',
+   'The closing return, which runs to the dissolution date.'),
+  ('T2 Short Filing in Guelph',
+   'The short form, where the CRA conditions for using it are all met.'),
+  ('Nil T2 Filing Cost in Guelph',
+   'One figure per tax year, including a short first one.'),
+  ('Unfiled Corporate Tax Returns in Guelph',
+   'Years already past a date that was not the one expected.'),
+  ('No Activity Corporation Tax Return in Guelph',
+   'Nothing invoiced, nothing on payroll, and a return still due.'),
+  ('Numbered Corporation Nil Filing in Guelph',
+   'A numbered company with a year end nobody picked.'),
+  ('Inactive Holding Corporation T2 Filing in Guelph',
+   'Interest, rent or dividends take the year out of nil.'),
+  ('Nil T2 Filing Deadline in Guelph',
+   'Worked out from your year end, which is the whole question here.'),
+  ('Non-Resident Owned Corporations in Guelph',
+   'Where the owners are outside Canada.'),
+ ],
+
+ 'ekh[2]': 'Inside the Fee',
+ 'eib': [
+  ('The Year End Is Confirmed First',
+   'A CPA Ontario registered firm, Firm Registration 61330051, establishes '
+   'the year end and the dates before anything is prepared.'),
+  ('Filed Electronically',
+   'As a registered EFILE electronic filer we transmit straight to the CRA.'),
+  ('A Flat Figure Per Year',
+   '$300.00 plus HST per tax year, settled at the start, with no hourly '
+   'billing.'),
+  ('A Short Year Counts as a Year',
+   'A first year of a few months is one tax year and one fee, not a part '
+   'charge.'),
+  ('One T183CORP Per Year',
+   'You sign it on screen, and nothing has to be printed or posted.'),
+  ('CRA Confirmation Emailed',
+   'Within 3 business days of the return being transmitted.'),
+ ],
+
+ 'te[6]': P('The sequence'),
+ 'head[5]': 'How the Dates Are Worked Out and the Year Filed',
+ 'te[7]': P('Four steps, and the first is the one that resolves most of the '
+            'confusion, because everything else is measured from it.'),
+ 'ib': [
+  ('Tell Us the Dates',
+   'Corporation number, the date of incorporation, and the year end.'),
+  ('The Years Are Mapped',
+   'The short first year and each full year after it, with their own dates.'),
+  ('You Authorise Each Year',
+   'A T183CORP per tax year, signed on screen.'),
+  ('It Reaches the CRA',
+   'Transmitted electronically, confirmation emailed within 3 business days.'),
+ ],
+
+ 'te[8]': P('The fee'),
+ 'head[6]': 'What a Quiet Year Costs in Guelph',
+ 'te[9]': P('$300.00 plus HST per tax year, and a short first year is one tax '
+            'year at one fee rather than a part of one. The fee covers the '
+            'nil test, the preparation and the CPA review, the T183CORP, and '
+            'transmission to the Canada Revenue Agency. A year with activity '
+            'in it is not nil and is not filed under it.'),
+
+ 'head[8]': 'File the quiet year on your Guelph corporation',
+ 'head[9]': 'Questions From Guelph Owners',
+ 'faq': [
+  ('Our year end is August 31, not December. When is the return due?',
+   'February 28 or 29. Six months after the corporation’s own year end, in '
+   'whatever month it falls. '
+   '<a href="https://corpnilfilingfor300.ca/nil-t2-filing-deadline-guelph/">'
+   'Work out your date</a>.'),
+  ('We incorporated in October. Is our first year three months?',
+   'It runs from incorporation to your first year end, so it can be. A short '
+   'first year is a complete tax year for filing purposes.'),
+  ('Does a three-month first year cost less to file?',
+   'No. It is one tax year and one return, at $300.00 plus HST per tax year, '
+   'the same as a twelve-month one.'),
+  ('Nobody told us what our year end is. How do we find it?',
+   'It was set for the corporation and is on record. Establishing it is the '
+   'first step, because every date follows from it. '
+   '<a href="https://corpnilfilingfor300.ca/tools/unfiled-years-checker/">'
+   'Check the open years</a>.'),
+  ('We were waiting for December and the date has passed. What now?',
+   'The year is filed late rather than not at all, and filing it is what '
+   'closes it. '
+   '<a href="https://corpnilfilingfor300.ca/catch-up-nil-t2-filing-guelph/">'
+   'Catch-up filing</a>.'),
+  ('Can we move the year end to December to make this simpler?',
+   'Changing a year end is its own request to the CRA and is separate from '
+   'filing. Any years already open are filed against the year end as it '
+   'stood.'),
+  ('Is the first year end whatever we want it to be?',
+   'It is set when the corporation is set up, within the limits the CRA '
+   'applies to a first year, and after that each year runs twelve months '
+   'from it.'),
+  ('Three quiet years with an August year end. How many returns?',
+   'Three, each prepared earliest year first so one closing position opens '
+   'the next.'),
+  ('How is the return authorised?',
+   'By a T183CORP covering that tax year, a short first year included, signed on screen. '
+   '<a href="https://corpnilfilingfor300.ca/guides/t183corp-signing-and-transmission/">'
+   'How signing works</a>.'),
+  ('Is the Ontario annual return covered?',
+   'No. It goes to the Ontario Business Registry separately, and its own date '
+   'is worked out differently again. '
+   '<a href="https://corpnilfilingfor300.ca/tools/ontario-annual-return-due-date-calculator/">'
+   'Check your date</a>.'),
+ ],
+}
+
+
+# ----------------------------------------------------------------- WINDSOR ---
+# Angle: the owner outside Canada. Windsor is the one city on this list where
+# that is an ordinary situation rather than an edge case, and it is a genuine
+# filing distinction rather than a claim about the city: a non-resident-owned
+# corporation sits on a different rule from the percentage one.
+#
+# NO FIGURE IS STATED for that rule. The family carries no penalty language on
+# any of the seven live hubs, and the non-resident daily amount could not be
+# sourced today -- canada.ca returned no response and laws-lois.justice.gc.ca
+# 403 behind a bot challenge, as on 2026-12-14. The page says the rule is
+# different and points to the service page; it does not say what the amount is.
+WINDSOR = {
+ 'name': 'Windsor',
+ 'head[0]': 'Nil T2 Filing in Windsor',
+ 'te[0]': P('A Canadian corporation files wherever its owner lives. The quiet '
+            'year goes in at one flat fee.'),
+
+ 'ekh[0].title': 'Nil T2 Filing in Windsor With the Owner Outside Canada',
+ 'ekh[0].extra': P(
+   'Windsor corporations are more often owned from somewhere else than most, '
+   'and the somewhere else is frequently a short drive away. The company was '
+   'incorporated in Canada, the owner lives in the United States, and the '
+   'work that justified it has paused.',
+   'Where the owner lives does not move the corporation. A corporation '
+   'incorporated in Canada files a Canadian return for every tax year, quiet '
+   'or not, and being administered from outside the country changes neither '
+   'the return nor its date. It does put the corporation on a different rule '
+   'for a late one, which is worth knowing before a year is left.'),
+
+ 'head[1]': 'The Corporation Is Canadian',
+ 'te[2]': P('It files here for every tax year, wherever its shareholders '
+            'live.'),
+ 'head[2]': 'Distance Does Not Change the Date',
+ 'te[3]': P('Six months after the year end, the same as for an owner down the '
+            'road.'),
+ 'head[3]': 'A Late Year Is on Another Rule',
+ 'te[4]': P('A non-resident-owned corporation is treated differently from the '
+            'ordinary case when a return is late.'),
+
+ 'head[4]': 'Federal Corporations Registered in Windsor',
+ 'te[5]': P('Windsor is the registered office of 4,705 active federal '
+            'business corporations.', SRC15),
+
+ 'ekh[1]': 'What We File for Windsor Corporations',
+ 'eicon': [
+  ('Nil T2 Filing in Windsor',
+   'A quiet year on a Canadian company run from elsewhere.'),
+  ('Catch-Up Nil T2 Filing in Windsor',
+   'Years that went by at a distance, prepared in order.'),
+  ('Dormant Corporation Filing in Windsor',
+   'Paused from abroad is still paused here.'),
+  ('Final T2 Before Dissolution in Windsor',
+   'The closing return, six months from the dissolution date.'),
+  ('T2 Short Filing in Windsor',
+   'The short form, where the CRA conditions for using it are all met.'),
+  ('Nil T2 Filing Cost in Windsor',
+   'One figure per year, in Canadian dollars.'),
+  ('Unfiled Corporate Tax Returns in Windsor',
+   'Years already past their date on a company owned abroad.'),
+  ('No Activity Corporation Tax Return in Windsor',
+   'No sales, no payroll, and a Canadian return due all the same.'),
+  ('Numbered Corporation Nil Filing in Windsor',
+   'A numbered company held from outside the country.'),
+  ('Inactive Holding Corporation T2 Filing in Windsor',
+   'Rent, interest or dividends take the year out of nil.'),
+  ('Nil T2 Filing Deadline in Windsor',
+   'Six months after the year end, whatever the time zone.'),
+  ('Non-Resident Owned Corporations in Windsor',
+   'The rule that applies when the owners are outside Canada.'),
+ ],
+
+ 'ekh[2]': 'Inside the Fee',
+ 'eib': [
+  ('Each Year Tested',
+   'A CPA Ontario registered firm, Firm Registration 61330051, confirms every '
+   'year qualifies as nil before it is prepared.'),
+  ('Filed Electronically',
+   'As a registered EFILE electronic filer we transmit straight to the CRA, '
+   'with nothing to post from abroad.'),
+  ('A Flat Figure Per Year',
+   '$300.00 plus HST per tax year, settled at the start, with no hourly '
+   'billing.'),
+  ('Signed From Anywhere',
+   'The T183CORP is signed on screen, so an owner outside Canada signs it the '
+   'same way as one here.'),
+  ('CRA Confirmation Emailed',
+   'Within 3 business days of the return being transmitted.'),
+  ('The Non-Resident Position Is Raised Early',
+   'If the corporation is non-resident-owned, that is established at the '
+   'start rather than discovered later.'),
+ ],
+
+ 'te[6]': P('The sequence'),
+ 'head[5]': 'How a Quiet Year Is Filed From Outside Canada',
+ 'te[7]': P('Four steps, none of which needs anyone to be in the country, '
+            'because the authorisation and the transmission are both '
+            'electronic.'),
+ 'ib': [
+  ('Tell Us the Year',
+   'Corporation number, year end, and where the owners are resident.'),
+  ('The Year Is Tested',
+   'Checked as nil, with the non-resident position established.'),
+  ('You Authorise It',
+   'A T183CORP for that year, signed on screen from wherever you are.'),
+  ('It Reaches the CRA',
+   'Transmitted electronically, confirmation emailed within 3 business days.'),
+ ],
+
+ 'te[8]': P('The fee'),
+ 'head[6]': 'What a Quiet Year Costs in Windsor',
+ 'te[9]': P('$300.00 plus HST per tax year, in Canadian dollars, wherever the '
+            'owner is resident. The fee covers the nil test, the preparation '
+            'and the CPA review, the T183CORP, and transmission to the Canada '
+            'Revenue Agency. A year with activity in it is not nil and is not '
+            'filed under it.'),
+
+ 'head[8]': 'File the quiet year on your Windsor corporation',
+ 'head[9]': 'Questions From Windsor Owners',
+ 'faq': [
+  ('The owner lives in Michigan. Does the company still file in Canada?',
+   'Yes, for every tax year. A corporation incorporated in Canada files here '
+   'regardless of where its shareholders live. '
+   '<a href="https://corpnilfilingfor300.ca/nil-t2-filing-for-non-resident-owned-corporations-windsor/">'
+   'Non-resident owned corporations</a>.'),
+  ('Can the T183CORP be signed from outside Canada?',
+   'Yes. It is signed on screen by an authorised signing officer, and nothing '
+   'has to be printed, posted or witnessed in person. '
+   '<a href="https://corpnilfilingfor300.ca/guides/t183corp-signing-and-transmission/">'
+   'How signing works</a>.'),
+  ('Is the deadline different because we are abroad?',
+   'No. Six months after the corporation’s own year end, the same date as '
+   'for any other Canadian corporation. '
+   '<a href="https://corpnilfilingfor300.ca/nil-t2-filing-deadline-windsor/">'
+   'Work out your date</a>.'),
+  ('We were told a late return costs a non-resident company more. Is that so?',
+   'A non-resident-owned corporation is on a different rule from the ordinary '
+   'percentage one when a return is late, and it is worth reading before a '
+   'year is left outstanding. The service page sets out what applies. '
+   '<a href="https://corpnilfilingfor300.ca/nil-t2-filing-for-non-resident-owned-corporations-windsor/">'
+   'Non-resident owned corporations</a>.'),
+  ('Does the fee change if we pay from a US account?',
+   'No. It is $300.00 plus HST per tax year in Canadian dollars whatever '
+   'account it is paid from.'),
+  ('Four quiet years while the owner was out of the country. Four fees?',
+   'Yes, $300.00 plus HST per tax year. Being abroad for them changes '
+   'nothing about the count or the figure. '
+   '<a href="https://corpnilfilingfor300.ca/catch-up-nil-t2-filing-windsor/">'
+   'Catch-up filing</a>.'),
+  ('The company owns a unit here that is rented out. Is the year nil?',
+   'No. That is Canadian rental income, which makes the corporation a '
+   'property-earning one rather than a nil filer, and it reports a full '
+   'return for the year wherever the owner lives. '
+   '<a href="https://corpnilfilingfor300.ca/inactive-holding-corporation-t2-filing-windsor/">'
+   'Holding corporations</a>.'),
+  ('There is no Canadian director any more. Can the return still be filed?',
+   'The return is filed by the corporation through an authorised signing '
+   'officer, wherever that officer is resident. Who may hold that office is a '
+   'matter for the incorporating statute rather than for the return.'),
+  ('Is the Ontario annual return covered?',
+   'No. That one goes to the Ontario Business Registry on its own schedule, and a Canadian company owes it whoever holds the shares. '
+   '<a href="https://corpnilfilingfor300.ca/tools/ontario-annual-return-due-date-calculator/">'
+   'Check your date</a>.'),
+  ('We want to close it and stop dealing with Canadian filings. Which order?',
+   'The outstanding years go in first and the closing return last, because a '
+   'clearance certificate is not issued while a year is open. '
+   '<a href="https://corpnilfilingfor300.ca/final-t2-before-dissolution-windsor/">'
+   'Final T2 before dissolution</a>.'),
+ ],
+}
+
 FULL = {
  'markham':  MARKHAM,
  'vaughan':  VAUGHAN,
  'hamilton': HAMILTON,
+ # 2026-12-15: the five remaining Ontario cities, completing Family 3's real
+ # set. Scarborough, Etobicoke and North York are NOT here: the open-data
+ # pipeline counts all three into Toronto, so they cannot carry their own
+ # local data value and /toronto/ already covers them.
+ 'richmond-hill': RICHMOND_HILL,
+ 'oakville':      OAKVILLE,
+ 'oshawa':        OSHAWA,
+ 'guelph':        GUELPH,
+ 'windsor':       WINDSOR,
 }

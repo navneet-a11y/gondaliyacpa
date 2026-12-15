@@ -98,6 +98,40 @@ CITY_DATA = {
    'includes': '',
    'pulled':   'November 18, 2026',
  },
+ # ---- batch added 2026-12-15, the five remaining Ontario city hubs -------
+ # All five were probed for former-municipality rows the way Brampton and
+ # Mississauga were (pull_corp_counts.py's CITIES lists one literal name for
+ # each). Richmond Hill was probed for Oak Ridges and Langstaff, Oakville for
+ # Bronte, Palermo and Trafalgar, Oshawa for Cedar Dale and Harmony, Windsor
+ # for Walkerville, Sandwich, Ojibway and Riverside. Every probe returned
+ # ZERO rows, so each literal city value stands alone and none takes an
+ # "including" clause. Figures pulled 2026-12-15 from the same Corporations
+ # Canada open-data file (646,256 active CBCA rows).
+ 'richmond-hill': {
+   'count':    '10,091',
+   'includes': '',
+   'pulled':   'December 15, 2026',
+ },
+ 'oakville': {
+   'count':    '10,080',
+   'includes': '',
+   'pulled':   'December 15, 2026',
+ },
+ 'oshawa': {
+   'count':    '4,935',
+   'includes': '',
+   'pulled':   'December 15, 2026',
+ },
+ 'guelph': {
+   'count':    '2,511',
+   'includes': '',
+   'pulled':   'December 15, 2026',
+ },
+ 'windsor': {
+   'count':    '4,705',
+   'includes': '',
+   'pulled':   'December 15, 2026',
+ },
  'toronto': {
    'count':    '106,120',
    'includes': 'including the former municipalities of Scarborough, '

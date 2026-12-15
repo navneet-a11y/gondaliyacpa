@@ -180,11 +180,39 @@ flat = json.dumps(src, ensure_ascii=False)
 survived = [t for t in SIB_TOKENS if t in flat]
 if survived:
     raise SystemExit(f'{CITY}: sibling text survived: {survived}')
-for must in (C['te[5]'],):
-    assert 'Pulled December 9, 2026' in must, 'the caption has no pull date'
+# Plan line 1211 requires the data value to carry ITS pull date in the visible
+# caption. The first version of this guard hardcoded 'Pulled December 9, 2026',
+# which passed the three cities built that day and refused every city pulled on
+# any other date -- it tested the date rather than the presence of one. It now
+# requires a well-formed pull date, whatever the date is.
+PULLED = re.compile(r'Pulled (?:January|February|March|April|May|June|July|'
+                    r'August|September|October|November|December) '
+                    r'\d{1,2}, 20\d\d\.')
+_m = PULLED.search(C['te[5]'])
+assert _m, f'{CITY}: the caption carries no pull date'
+assert _m.group(0).split('Pulled ')[1].rstrip('.') in flat, (
+    f'{CITY}: the pull date did not reach the output')
 count = re.search(r'([\d,]{5,7}) active federal', C['te[5]'])
 assert count, 'the local-data sentence carries no corporation count'
 assert count.group(1) in flat, 'the count did not reach the output'
+
+# WHAT THIS SCRIPT CANNOT CHECK, AND WHICH BIT THE PUBLISHER MUST DO BY HAND.
+# Added 2026-12-15 after the Richmond Hill publish. Every guard above reads the
+# Elementor JSON, and two things that carry the sibling's place do not live in
+# it:
+#
+#   * the post EXCERPT. wp_duplicate_post copies it, Rank Math and the page's
+#     own JSON-LD both serve it, and Richmond Hill went live reading "A
+#     Hamilton corporation being wound up has to clear...". Set it with
+#     wp_update_cpt_item in the same sitting as the slug.
+#   * the cnf_place TAXONOMY term. It is copied too, so the body class read
+#     `cnf_place-hamilton` on a Richmond Hill page. Set it with tax_input.
+#
+# Both are invisible to this script and to audit_visible.py, and neither shows
+# up in a body-copy diff. The publish recipe is therefore: duplicate, apply
+# genops ops, then set slug + status + excerpt + tax_input + the cnf_place_*
+# meta, then the Rank Math fields. Verify by fetching the live page and
+# grepping for the sibling's name in the body class and in "excerpt".
 
 out = os.path.join(HERE, f'corpnil-cityhub-{CITY}.json')
 json.dump(src, open(out, 'w'), ensure_ascii=False, separators=(',', ':'))

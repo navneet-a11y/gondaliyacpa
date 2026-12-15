@@ -1,6 +1,6 @@
 {
  "_note": "Live slug manifest, pulled from the REST API with _fields=slug on 2026-11-11. build/check_links.py validates every internal href in build/**/*.html against this. Regenerate after any publish batch: a stale manifest makes the checker lie, which is the failure mode it exists to prevent.",
- "_pulled": "2026-12-15 (Family 6 batch 9 published: /best/ways-to-catch-up-unfiled-corporate-tax-returns/, id 3453, nil_listicle at 20. Pulled with build/sync_live_slugs.py.)",
+ "_pulled": "2026-12-15 (Family 3 batch: the five remaining Ontario city hubs published -- richmond-hill, oakville, oshawa, guelph, windsor -- taking nil_city_hub from 7 to 12. Scarborough, Etobicoke and North York are deliberately not built: the open-data pipeline counts all three into Toronto. Pulled with build/sync_live_slugs.py.)",
  "tools": [
   "53-week-first-tax-year-checker",
   "acquired-corporation-unfiled-years-checker",
@@ -393,6 +393,7 @@
   "final-t2-before-dissolution-quebec",
   "final-t2-before-dissolution-saskatchewan",
   "form",
+  "guelph",
   "guides",
   "hamilton",
   "home",
@@ -512,7 +513,9 @@
   "numbered-corporation-nil-filing-ontario",
   "numbered-corporation-nil-filing-quebec",
   "nunavut",
+  "oakville",
   "ontario",
+  "oshawa",
   "ottawa",
   "pay",
   "pricing",
@@ -521,6 +524,7 @@
   "quebec",
   "refund-policy",
   "reviews",
+  "richmond-hill",
   "saskatchewan",
   "services",
   "sharad-gondaliya-cpa",
@@ -541,6 +545,7 @@
   "vandana-goel-cpa",
   "vaughan",
   "when-your-corporation-starts-operating",
+  "windsor",
   "yukon"
  ]
 }
