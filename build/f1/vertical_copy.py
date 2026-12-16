@@ -11223,6 +11223,9 @@ VERTICALS.update(BATCH16)
 from batch17_copy import BATCH17   # noqa: E402
 VERTICALS.update(BATCH17)
 
+from batch18_copy import BATCH18   # noqa: E402
+VERTICALS.update(BATCH18)
+
 # ---- Rank Math title: one pattern for the whole family --------------------
 # Until 2026-12-07 each entry carried its own hand-written SEO title with a
 # hook after a pipe ("Cannabis Nil T2 | Licence Held, Nothing Sold"). Every
