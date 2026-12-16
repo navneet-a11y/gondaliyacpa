@@ -11255,14 +11255,28 @@ assert len({_v['title'] for _v in VERTICALS.values()}) == len(VERTICALS), \
     'two verticals would share one SEO title'
 
 # ---- Rank Math title and description lengths ------------------------------
-# Every vertical's 'title' and 'desc' go straight to rank_math_title and
-# rank_math_description, and 'desc' is also the Service schema description and
-# the post excerpt. build_f2.py has asserted 70 to 160 on a description since
-# Family 2 began; this family had none, and the franchise page went live at 167
-# characters, where Rank Math truncates the snippet. Asserted on import, so any
-# F1 build fails on a breach rather than a later gate_rank_math.py run finding
-# it after publication.
+# 'desc' goes straight to rank_math_description, and is also the Service schema
+# description and the post excerpt. build_f2.py has asserted 70 to 160 on a
+# description since Family 2 began; this family had none, and the franchise page
+# went live at 167 characters, where Rank Math truncates the snippet. Asserted on
+# import, so any F1 build fails on a breach rather than a later gate_rank_math.py
+# run finding it after publication.
+#
+# 'title' is NOT what ships as rank_math_title. It did once, and this comment
+# said so until batch 19, which is how batch 19 came to be published with five
+# SEO titles in the short '<Name> Nil T2' form while all 79 siblings read
+# 'Nil T2 Filing for <Name>'. The whole family was switched to that pattern in
+# the sweep logged in decisions.md; every F1 page since has shipped it, batch 18
+# included, whatever its entry's 'title' says. So the entry's 'title' now serves
+# only as the uniqueness key below, and the SEO title is derived from 'name' at
+# publish time. The assertion on the derived form is the one that matters,
+# because that string is what Rank Math truncates.
 for _slug, _v in VERTICALS.items():
+    # The title that actually ships. 18 characters of prefix, so name <= 42.
+    _shipped = 'Nil T2 Filing for %s' % _v['name']
+    assert len(_shipped) <= 60, (
+        '%s: the SEO title that ships is %d characters, over 60: %r. '
+        'Shorten name.' % (_slug, len(_shipped), _shipped))
     assert len(_v['title']) <= 60, (
         '%s: title is %d characters, over the 60 Rank Math shows'
         % (_slug, len(_v['title'])))

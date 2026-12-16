@@ -17847,3 +17847,95 @@ present, and the corrected breadcrumb. Manifest synced, `root` 204 → **209**,
 
 **79 of 215.** 69 on-plan tokens and 10 off-plan pages the footer and the
 service pages needed.
+
+---
+
+## 2026-12-16 — Family 1 batch 19 published: five verticals, and five SEO titles shipped wrong
+
+Five pages live, IDs 3511–3515, `nil_vertical` 79 → **84**:
+
+| Slug | Subject |
+|---|---|
+| `/nil-t2-filing-for-tattoo-studio-corporations/` | A studio keeping the lease and the fit-out after the artists leave |
+| `/nil-t2-filing-for-pet-grooming-corporations/` | A groomer still working privately while the company is dormant |
+| `/nil-t2-filing-for-snow-removal-corporations/` | A season straddling the year end, or a year with no season in it |
+| `/nil-t2-filing-for-forestry-corporations/` | A contractor's iron parked through a curtailment or a fire season |
+| `/nil-t2-filing-for-oil-and-gas-service-corporations/` | A service company between programs with no field tickets |
+
+### Three Appendix A tokens struck, not deferred
+
+Each because a live sibling already carries its argument, and the evidence is the
+sibling's own copy, not a judgement about the trade:
+
+- **barbering** — hair-salon already leads on chair rent and gift certificates.
+- **car-rental** — equipment-rental opens on the rental argument.
+- **janitorial** — the cleaning page's meta description names the janitorial
+  contract outright.
+
+Three strikes in seven consecutive tokens is worth noticing rather than just
+recording. Appendix A's F1 list will not yield 215 distinct pages. Family 2
+ceilinged at 131 of 150 and Family 6 struck 17 of 38 for the same reason, so this
+is the third family to run out of distinct subjects before it runs out of tokens.
+**Raise the real F1 ceiling with Sharad Gondaliya rather than letting it surface
+one batch at a time.**
+
+### The breadcrumb field, fixed properly this time
+
+Batch 18 shipped all five pages with Rank Math's BreadcrumbList reading
+"Numbered Holding Corporations", because `wp_duplicate_post` carries
+`rank_math_breadcrumb_title` over from post 2682. This batch set it in the same
+`wp_rm_update_post_seo` call as the title and description, which that tool
+accepts directly — batch 18's separate `wp_update_post_meta` step is not needed.
+`head_check.py`'s `bc-agree` check, written after batch 18 precisely for this,
+passed on all five. **That is the gate working on the defect it was built for.**
+
+### What went wrong: five SEO titles in the wrong pattern
+
+All five published reading the short form — "Tattoo Studio Corporation Nil T2" —
+while all 79 live siblings read "Nil T2 Filing for <Name>". The copy entry's own
+`title` field holds the short form, and `vertical_copy.py`'s comment above the
+title assertion still said that field went straight to `rank_math_title`. That
+stopped being true at the family-wide title sweep logged earlier in this file;
+every F1 batch since, batch 18 included, has derived the SEO title from `name` at
+publish time regardless of what its entry's `title` says. The comment was stale
+and I followed it.
+
+Caught by fetching the live `<title>` of these five alongside batch 18 and batch
+17 pages, not by any gate. Corrected on all five and re-verified: 39 to 50
+characters, all under the 60-character limit.
+
+Two durable changes, since a stale comment that contradicts live behaviour will
+mislead the next batch the same way:
+
+1. The comment now states plainly that `title` is **not** `rank_math_title`, that
+   it serves only as the uniqueness key, and why.
+2. A second assertion checks `'Nil T2 Filing for %s' % name` — the string that
+   actually ships and the one Rank Math truncates — so a long `name` fails on
+   import rather than after publication.
+
+Neither gate catches the pattern itself. `head_check.py` checks that titles are
+present and descriptions unique, not that they match a family convention. **A
+pattern check per family is the missing gate**, and it belongs next to
+`desc-unique`.
+
+### Content gates
+
+`strongcheck.py` all pass, `audit_visible.py` 0 failures, `mkout.py --verify`
+byte-identical. `similarity.py` after three rewriting passes: page **0.600**
+(ceiling 0.60) PASS, FAQ 0 new pairs over 0.80, 7 known PASS. The FAQ failures
+were batch 18's mistake in narrower form — six pairs over the ceiling, worst
+1.000, with snow #8 and forestry #10 identical and one Schedule 141 sentence
+repeated on four pages. Fixed by giving each answer different information rather
+than different wording.
+
+### Verification
+
+517 visible copy chunks checked across the five pages, **every one present
+verbatim** on the live HTML. `head_check.py` exits 0 on all five: one `<h1>`,
+correct canonical, breadcrumb labels agreeing and unique, descriptions unique, no
+banned phrasing. Manifest synced, `root` 209 → **214**, **552** slugs;
+`check_links.py` resolves every internal link.
+
+### Family 1 now
+
+**84 of 215**, against a ceiling that is almost certainly lower than 215.
