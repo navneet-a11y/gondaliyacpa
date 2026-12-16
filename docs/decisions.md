@@ -17746,3 +17746,104 @@ measures.** It now bears on 72 live pages.
 **72 of 336.** Ontario, Quebec, British Columbia, Alberta, Saskatchewan and
 Manitoba at 12 each; **7 jurisdictions and all 15 cities still at zero**. Next by
 population is Nova Scotia at 47,490.
+
+## 2026-12-16 — Family 1 batch 18 published: five Appendix A verticals
+
+Navneet: "continue next verticles." Appendix A tokens **#4 to #8** of the
+uncovered set, taken in the plan's own order. IDs **3490–3494**, `nil_vertical`
+74 → **79**.
+
+| Page | ID |
+|---|---|
+| `/nil-t2-filing-for-engineering-professional-corporations/` | 3490 |
+| `/nil-t2-filing-for-land-surveying-corporations/` | 3491 |
+| `/nil-t2-filing-for-insurance-brokerage-corporations/` | 3492 |
+| `/nil-t2-filing-for-music-recording-corporations/` | 3493 |
+| `/nil-t2-filing-for-esthetics-corporations/` | 3494 |
+
+### The three tokens above them, resolved rather than skipped
+
+- **#1 real-estate-numbered-corporations** stays **deferred** on batch 17's
+  reasoning. Three live pages answer it already, and the only hook that would
+  make a fourth distinct is the bare-trustee arrangement, which needs Sharad
+  Gondaliya's sign-off.
+- **#2 medical-professional-corporations** is **struck** as a duplicate of the
+  live `medicine-professional-corporations`. This matches the ruling already in
+  this log: it is a re-slug with a 301, not a build.
+- **#3 ecommerce-corporations** is **struck** as a spelling variant of the live
+  `e-commerce-corporations`. Nothing separates them but a hyphen. Worth a 301
+  from the unhyphenated form if anything ever links it.
+
+That leaves **146 Appendix A tokens uncovered** after this batch.
+
+### Each page needed a hook its live sibling cannot carry
+
+Four of the five sit next to something already published, so each was given a
+distinct subject rather than a renamed one:
+
+- **engineering-professional** takes the certificate of authorization and the
+  seal; `architecture-corporations` is a design practice in general.
+- **insurance-brokerage** takes the **premium trust account**, which neither
+  `mortgage-brokerage` nor `real-estate-brokerage` has. Six figures can pass
+  through a brokerage in a year it earned no commission, because that money was
+  never the corporation's. That is the most useful thing on any page in the batch.
+- **music-recording** inverts the family's usual test. A catalogue earns while
+  nobody works, so the question is not whether anyone recorded but whether a
+  royalty arrived.
+- **esthetics** takes financed equipment and prepaid packages; `hair-salon` is
+  the same storefront otherwise.
+- **land-surveying** needed no separation. Its own hook is that a surveyor's
+  records outlive the surveying, so the corporation is kept for the file.
+
+### What the gates caught, which was a lot
+
+**FAQ ceiling: 20 new pairs over 0.80, worst 1.000.** Every one was mine. I had
+written the same five structural answers across all five pages — the catch-up
+answer, the turnaround answer, the loss-year answer — and two of them were
+word-for-word identical. All nineteen rewritten to carry trade-specific
+substance instead of a reworded rule, which produced better copy than the
+originals: the esthetics loss-year answer now explains that only finance
+interest is an expense while the principal sits on the balance sheet.
+
+**Page ceiling: three pairs over 0.60, peaking at 0.623.** Two of the three were
+against `export-corporations`, because export was the model page I read before
+writing and its narrative skeleton came with me — the same "only outgoings:"
+sentence shape, the same "the problem announces itself" turn. Rewritten away
+from it in three passes, measured each time.
+
+Final: **page 0.599 PASS**, where the worst pair in the corpus is now
+pre-existing (`dormant-it-consulting` ↔ `dormant-construction`), and batch 18's
+own mean of **0.436** sits below the family's **0.451**. **FAQ PASS**, 0 new over
+the ceiling. `strongcheck` clean on all five, `audit_visible` clean,
+`mkout.py --verify` byte-identical.
+
+### A defect that shipped for twenty minutes
+
+All five published with Rank Math's own BreadcrumbList reading **"Numbered
+Holding Corporations"** at position 2. `wp_duplicate_post` copies
+`rank_math_breadcrumb_title` from post 2682 and nothing in the pipeline reset
+it. The builder's own BreadcrumbList, in element `52550d10`, was correct
+throughout, so each page briefly served one right breadcrumb graph and one wrong
+one.
+
+Caught by the live sweep, not by any gate, and only because the sweep greps for
+source-template strings on the rendered page. Fixed on all five and verified.
+The live siblings from batches 13 to 17 are all correct, so this is new to this
+batch, and the cause is that those batches set the field at some point while
+this one did not. **`genops.py` does not emit it and `mkout.py` cannot see it**,
+because it is post meta rather than Elementor JSON — the same blind spot that
+let Richmond Hill publish with Hamilton's excerpt in December. Recorded in
+`rank-math-meta.json` so the next F1 batch sets it, but the durable fix is a
+publish-time check on post meta, which does not exist yet for any family.
+
+### Verification
+
+All five return 200 with exactly one `<h1>` matching the page title, the fee
+string, the December 16 review date, no bare `T183`, all ten FAQ questions
+present, and the corrected breadcrumb. Manifest synced, `root` 204 → **209**,
+**547** slugs; `check_links.py` resolves every internal link.
+
+### Family 1 now
+
+**79 of 215.** 69 on-plan tokens and 10 off-plan pages the footer and the
+service pages needed.
