@@ -17939,3 +17939,116 @@ banned phrasing. Manifest synced, `root` 209 → **214**, **552** slugs;
 ### Family 1 now
 
 **84 of 215**, against a ceiling that is almost certainly lower than 215.
+
+---
+
+## 2026-12-17 — Family 4's seventh jurisdiction: Nova Scotia, complete at 12 of 12
+
+Twelve pages live, IDs 3531–3542, `nil_service_place` 72 → **84**, `cnf_family`
+f4 now 84. Selected by the family's own rule, next by corporate population:
+**47,490** on the T2 rolls for 2023 against New Brunswick's 34,960.
+
+| Slug | ID |
+|---|---|
+| `/nil-t2-filing-nova-scotia/` | 3531 |
+| `/catch-up-nil-t2-filing-nova-scotia/` | 3532 |
+| `/dormant-corporation-filing-nova-scotia/` | 3533 |
+| `/final-t2-before-dissolution-nova-scotia/` | 3534 |
+| `/t2-short-filing-nova-scotia/` | 3535 |
+| `/nil-t2-filing-cost-in-nova-scotia/` | 3536 |
+| `/unfiled-corporate-tax-returns-nova-scotia/` | 3537 |
+| `/no-activity-corporation-tax-return-nova-scotia/` | 3538 |
+| `/numbered-corporation-nil-filing-nova-scotia/` | 3539 |
+| `/inactive-holding-corporation-t2-filing-nova-scotia/` | 3540 |
+| `/nil-t2-filing-deadline-nova-scotia/` | 3541 |
+| `/nil-t2-filing-for-non-resident-owned-corporations-nova-scotia/` | 3542 |
+
+### The angle, and why it is none of the three before it
+
+British Columbia sits at the opening end of a corporation's life, Saskatchewan
+at the closing end, and Manitoba in the middle at a count that flattened without
+falling. Those are the other large provinces with no separate provincial return,
+so Nova Scotia had to be written away from all three or it would collapse into a
+placename swap. It is written about **the roll itself**: the difference between a
+company that exists and a company that is doing anything, which is the only
+distinction a register actually records.
+
+Two facts of Nova Scotia's own carry it, both re-asserted against the CRA table
+at build time by `_recheck_place_claims()`:
+
+1. It is the largest corporate population in Atlantic Canada, and larger than
+   Newfoundland and Labrador (17,800) and Prince Edward Island (9,220) combined.
+2. It rose in five consecutive years and then came off its peak by **190** in
+   2023 — the first net fall in the six the table covers.
+
+The CRA's own note that the counts "include tax-exempt and inactive
+corporations" is what makes the angle land: most of the quiet-year population
+these pages are written for is already inside that 47,490 rather than outside it.
+
+**What is not claimed.** A net fall of 190 is written as a net figure and nothing
+more. It is *not* said to be dissolutions outnumbering incorporations, because
+the table counts assessed returns by jurisdiction code and a corporation can
+leave the roll by ceasing to file or by reporting a different jurisdiction. The
+claim stops where the number does.
+
+### Nova Scotia is an HST province, which makes it the first of its kind here
+
+The four provinces before it charge GST plus a provincial tax, so their pages are
+forbidden the word HST. Nova Scotia charges HST, so these pages name it, and the
+build asserts `$300.00 plus HST` on every page while refusing both
+`including HST` and `applicable sales tax`. The shared not-nil paragraph imported
+from `build_f4_bc` names the sales-tax overflow price, so it is rewritten to
+`$350.00 plus HST per year` and the substitution is asserted to have actually
+applied rather than assumed.
+
+**No rate and no tax-inclusive total appears.** The provincial HST rate was not
+sourced in this pass, and the Ontario pages' "plus $39.00 HST at 13 per cent"
+arithmetic is the defect `build_f4_bc` was written away from, not a pattern to
+copy. `cnf_price_incl_hst` and `cnf_overflow_price_incl_hst` therefore stay empty
+as on the five provinces before it, and that schema gap is still open with
+Sharad Gondaliya.
+
+### Gates
+
+`gate.py build_f4_ns` clear on all twelve. `similarity.py` across the whole
+84-page family: Nova Scotia's worst pair is **0.81**, which **ties the family's
+existing maximum rather than exceeding it** — the same run shows pre-existing
+Alberta↔British Columbia and Manitoba↔Saskatchewan pairs at 0.81 and British
+Columbia's own same-place pair at 0.83. Nothing in Family 4 clears 6(k)'s 0.60
+threshold and nothing ever has: 1,389 pairs sit at or above it, because roughly
+half of each page is furniture the family shares on purpose (the hero, the
+how-it-works steps, the not-nil paragraphs, the filings-not-covered box, the data
+table caption). **That is a family-template question, not a Nova Scotia one, and
+it needs raising rather than quietly re-measuring each batch.**
+
+### Verification
+
+**567 visible copy chunks** checked across the twelve, every one present verbatim
+on the live HTML, exactly one `<h1>` each. `head_check.py` exits 0 on all twelve:
+canonical correct, breadcrumb labels agreeing and unique, descriptions unique, no
+banned phrasing. These pages were created fresh rather than duplicated, so no
+`rank_math_breadcrumb_title` was inherited and none was set; Rank Math defaults
+the label to the post title, which `bc-agree` confirms is right. Manifest synced,
+`root` 214 → **226**, **564** slugs; `check_links.py` resolves every internal link.
+
+### Two findings outside this batch
+
+1. **Ontario's and British Columbia's 24 F4 pages carry no `cnf_place` and no
+   `cnf_service` term.** `cnf_place` reads 14 for Quebec, Alberta, Manitoba and
+   Saskatchewan but **2** for Ontario and British Columbia, and every
+   `cnf_service` term reads 4 rather than 6. Plan line 311 requires both
+   taxonomies on this family. Nova Scotia's twelve were tagged on create, so the
+   gap is confined to those two older jurisdictions. Not fixed here: it is 24
+   live pages outside what was asked for.
+2. **No jurisdiction hub links its twelve children.** `/nova-scotia/` links none
+   of the new pages, and `/manitoba/` links none of its own either, so this is
+   not new to Nova Scotia. Plan line 1526 calls Family 4 "the largest orphan
+   risk" and line 2214 has the hub's child link block as a maintenance trigger.
+   The twelve are reachable from each other's hub link and from `/locations/`,
+   but not yet from the hub itself.
+
+### Family 4 now
+
+**84 of 336.** Seven jurisdictions complete, six pending (New Brunswick,
+Newfoundland and Labrador, Prince Edward Island, Yukon, Northwest Territories,
+Nunavut) at 72 pages, plus the 15-place city half at 180.
