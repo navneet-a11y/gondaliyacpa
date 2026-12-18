@@ -18052,3 +18052,123 @@ the label to the post title, which `bc-agree` confirms is right. Manifest synced
 **84 of 336.** Seven jurisdictions complete, six pending (New Brunswick,
 Newfoundland and Labrador, Prince Edward Island, Yukon, Northwest Territories,
 Nunavut) at 72 pages, plus the 15-place city half at 180.
+
+## 2026-12-18 — Family 4's eighth jurisdiction: New Brunswick, complete at 12 of 12
+
+Twelve `nil_service_place` pages published, IDs 3543–3554, `cnf_family` f4
+(term 17), `cnf_place` new-brunswick (term 52) and one `cnf_service` term each
+from 58–69 in plan line 304 order. `nil_service_place` 84 → **96**.
+
+| Slug | ID |
+|---|---|
+| `nil-t2-filing-new-brunswick` | 3543 |
+| `catch-up-nil-t2-filing-new-brunswick` | 3544 |
+| `dormant-corporation-filing-new-brunswick` | 3545 |
+| `final-t2-before-dissolution-new-brunswick` | 3546 |
+| `t2-short-filing-new-brunswick` | 3547 |
+| `nil-t2-filing-cost-in-new-brunswick` | 3548 |
+| `unfiled-corporate-tax-returns-new-brunswick` | 3549 |
+| `no-activity-corporation-tax-return-new-brunswick` | 3550 |
+| `numbered-corporation-nil-filing-new-brunswick` | 3551 |
+| `inactive-holding-corporation-t2-filing-new-brunswick` | 3552 |
+| `nil-t2-filing-deadline-new-brunswick` | 3553 |
+| `nil-t2-filing-for-non-resident-owned-corporations-new-brunswick` | 3554 |
+
+### Why New Brunswick
+
+The family's own rule, next by corporate population: **34,960** on the T2 rolls
+for 2023, after Nova Scotia's 47,490 and ahead of Newfoundland and Labrador's
+17,800. Source as before: `docs/seo/cra-t2-jurisdiction-counts.json`, the T2
+Corporate Statistical Tables, Table 1, Number of Corporations by Jurisdiction,
+2018 to 2023.
+
+### The angle
+
+British Columbia was written about the opening end of corporate life,
+Saskatchewan about the closing end, Manitoba about the flattened middle and
+Nova Scotia about the register itself. New Brunswick is written about the
+**sequence**: a filing record is read year by year and never as a balance.
+
+That comes from its own series, `[33050, 33400, 33930, 34880, 35370, 34960]`,
+which is the clearest case in the table of a gain that was real and then partly
+given back inside the same six years — **+2,320** to the 2022 peak, **−410** in
+2023, net **+1,910**. The net is the figure anyone would quote and the one that
+describes no year that actually happened, which is exactly the point these
+pages make about open years: they are listed, not netted. The 410 is written as
+a net movement in a count of assessed returns by jurisdiction code and never as
+corporations closing.
+
+`_recheck_place_claims()` in `build/f4/build_f4_nb.py` asserts the exact series,
+the 2022 peak, each of the three arithmetic claims, that the rise is monotonic
+to 2022 with exactly one negative delta in the whole series, that Nova Scotia's
+47,490 is above it and Newfoundland and Labrador's 17,800 below, and that every
+figure quoted in the paragraph appears in it.
+
+### HST and price
+
+New Brunswick is the second HST jurisdiction in this family, after Nova Scotia,
+so these pages name HST. The build asserts `$300.00 plus HST` on every page and
+refuses both `including HST` and `applicable sales tax`; the not-nil paragraph
+imported from `build_f4_bc` names the sales-tax overflow price, so it is
+rewritten to `$350.00 plus HST per year` with the substitution asserted to have
+applied. **No rate and no tax-inclusive total**: the rate was not sourced, so
+`cnf_price_incl_hst` and `cnf_overflow_price_incl_hst` stay empty as on the
+seven jurisdictions before it. That schema gap is still open.
+
+`cnf_price` and `cnf_overflow_price` were omitted again — still not registered
+with `show_in_rest` for `nil_service_place`, the same open item.
+
+### Three pages were rewritten before publication, because I copied Nova Scotia
+
+The first similarity run was a regression and the only one this family has had.
+Working from the Nova Scotia file, I carried sentences across with the placename
+swapped:
+
+| Pair | First run | Family's prior max |
+|---|---|---|
+| `numbered-corporation-nil-filing` NB ↔ NS | **0.84** | 0.81 same-service, 0.83 overall |
+| `nil-t2-filing-deadline` NB ↔ NS | 0.83 | |
+| `t2-short-filing` NB ↔ NS | 0.82 | |
+
+What had carried over, near-verbatim: the numbered page's whole lead plus both
+extras, the deadline page's first-year paragraph and annual-return sentence, and
+the T2 Short page's "Short Does Not Mean Approximate" paragraph. Three of the
+four offending pairs in the run were mine, and the 0.84 exceeded the family's
+worst pair overall, not just its same-service ceiling.
+
+Fixed by **rewriting all three with different information rather than different
+wording**: the numbered page became "Identical Returns, Told Apart Only by Their
+Dates" with extras on the year end as the only separator and on character-for-
+character name matching; the deadline page became "The First Year End Sets Every
+Date After It", about the recurrence of the chosen year end, with the registry
+sentence reworded; the T2 Short page's extra became "A Short Return Closes the
+Year Just as Firmly".
+
+After the rewrite **no New Brunswick pair reaches 0.80 at all** — better than
+Nova Scotia managed. Same-service max is back to 0.81, same-place 0.83,
+unrelated 0.69, worst overall 0.83, and every pair at those maxima is
+pre-existing. The lesson is procedural: building a jurisdiction by editing the
+previous jurisdiction's file is how this happened, and the gate caught it only
+because it runs across the whole family rather than within the batch.
+
+### Gates and verification
+
+`gate.py build_f4_nb` clear on all twelve. **574 visible copy chunks** checked,
+every one present verbatim on the live HTML, 0 missing, exactly one `<h1>` each,
+every live `<title>` correct. `head_check.py --slugs` exits 0 on all twelve:
+canonical correct, breadcrumb labels agreeing and unique, descriptions unique,
+no banned phrasing. These were created fresh rather than duplicated, so no
+`rank_math_breadcrumb_title` was set and Rank Math defaults the label to the
+post title, which `bc-agree` confirms is right. Manifest synced, `root`
+226 → **238**, **576** slugs; `check_links.py` resolves every internal link.
+
+The two findings logged under Nova Scotia are unchanged and still unfixed:
+Ontario's and British Columbia's 24 F4 pages carry no `cnf_place` or
+`cnf_service` term, and no jurisdiction hub links its twelve children.
+`/new-brunswick/` links none of these twelve either.
+
+### Family 4 now
+
+**96 of 336.** Eight jurisdictions complete, five pending (Newfoundland and
+Labrador, Prince Edward Island, Yukon, Northwest Territories, Nunavut) at 60
+pages, plus the 15-place city half at 180.
