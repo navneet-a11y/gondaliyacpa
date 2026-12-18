@@ -18172,3 +18172,140 @@ Ontario's and British Columbia's 24 F4 pages carry no `cnf_place` or
 **96 of 336.** Eight jurisdictions complete, five pending (Newfoundland and
 Labrador, Prince Edward Island, Yukon, Northwest Territories, Nunavut) at 60
 pages, plus the 15-place city half at 180.
+
+## 2026-12-18 — Family 1 batch 20: the last five bare-industry verticals, after a gate failure
+
+Five `nil_vertical` pages published, IDs 3555, 3559, 3563, 3567 and 3571, all
+carrying `cnf_family` f1 (term 14). `nil_vertical` 84 → **89**, no drafts left.
+
+| Slug | ID |
+|---|---|
+| `nil-t2-filing-for-greenhouse-corporations` | 3555 |
+| `nil-t2-filing-for-ev-charging-corporations` | 3559 |
+| `nil-t2-filing-for-drone-services-corporations` | 3563 |
+| `nil-t2-filing-for-rental-property-corporations` | 3567 |
+| `nil-t2-filing-for-investment-holding-corporations` | 3571 |
+
+### Why these five, and why this is the last batch of its kind
+
+Appendix A's own order. 141 tokens were uncovered after batch 19; tokens 1 to 6
+were already deferred or struck in batches 17, 18 and 19, so tokens 7 to 11 are
+these. They are also the **last five whose industry stem has no live page at
+all**. Every Appendix A token from 12 onward is a modifier applied to an industry
+already built — dormant-trucking beside trucking, paused-gym beside gym,
+wound-down-retail, post-sale-pharmacy, pre-revenue-cannabis, struck-off-ontario,
+single-director-consulting, spousal-ecommerce and so on for **136 slugs**.
+
+### Batch 19's prediction was wrong, and the numbers say so
+
+The 2026-12-16 entry recorded that three strikes in seven tokens probably meant
+Appendix A would not yield 215 distinct pages. That inference was too
+pessimistic. Those three strikes were all *same-trade* collisions (barbering
+against hair-salon, car-rental against equipment-rental, janitorial against
+cleaning) and very few of those remain. What remains is modifier compounds, and
+the five already live measure like this against the bare page they most
+resemble:
+
+| Pair | Similarity |
+|---|---|
+| consulting ↔ dormant-consulting | 0.456 |
+| it-consulting ↔ dormant-it-consulting | 0.463 |
+| trucking ↔ inactive-trucking | 0.466 |
+| restaurant ↔ closed-restaurant | 0.470 |
+| law-professional ↔ inactive-law-professional | 0.464 |
+
+All near 0.46, comfortably under 6(k)'s 0.60. A modifier page is not a
+near-duplicate of its bare sibling when it is written about the circumstance
+rather than the trade, and the family has five live proofs. The remaining 136 are
+workable; what they need is a circumstance spine each, not a different adjective.
+
+### This batch failed its own gate, and why
+
+The first build of greenhouse, ev-charging and drone-services carried **one spine
+between the three**: a capital asset sits, nobody works, and a deposit or a
+retainer is what ends the nil year. Each had been written carefully away from its
+*live sibling* and not one of them away from the other two.
+
+| Pair | First run | Ceiling |
+|---|---|---|
+| ev-charging ↔ drone-services | **0.666** | 0.60 |
+| greenhouse ↔ drone-services | 0.662 | |
+| greenhouse ↔ ev-charging | 0.659 | |
+| greenhouse ↔ tattoo-studio (batch 19) | 0.643 | |
+| drone-services ↔ tattoo-studio | 0.637 | |
+| ev-charging ↔ tattoo-studio | 0.629 | |
+
+Plus **eleven FAQ pairs over the 0.80 answer ceiling**, nine of them inside the
+batch: answers 9 and 10 were the first-return answer and the catch-up answer
+written five times over, which is exactly the defect batch 18 was failed for and
+which this batch's own docstring had claimed to avoid.
+
+**The three were rebuilt with a different subject each, not different nouns:**
+
+- **greenhouse → growing is not earning.** A part-grown crop is inventory, so a
+  house can be full at the year end and the year still be nil. That is a
+  balance-sheet page, and it is the one hook here an idle machine cannot have.
+- **ev-charging → a nil T2 year is not a nil sales-tax year.** The corporation
+  buys electricity and resells it, which is why it tends to be registered, and
+  registration keeps filing through the silence. The page says plainly that those
+  returns are a separate obligation this fee does not cover.
+- **drone-services → the flight and the invoice fall in different years.** A
+  revenue-timing page that inverts the batch's own premise: a busy season can end
+  nil and a grounded year can carry revenue.
+
+The four shared closing answers on rental-property and investment-holding were
+rewritten as well. After the rebuild **nothing involving the five reaches 0.60**:
+the worst is ev-charging against tattoo-studio at 0.5625, and the three former
+offenders sit at 0.525 to 0.529. The FAQ gate reports zero new pairs over 0.80.
+
+**This is the second time in three days.** Family 4's New Brunswick batch
+exceeded its ceiling on 2026-12-17 for the same reason. A batch written from one
+template differentiates against its neighbours and not against itself, and both
+were caught only because the gate measures across the whole family rather than
+within the batch. That is a process finding, not a copy finding.
+
+### Family 1 is now at its similarity ceiling
+
+Worth raising with Sharad Gondaliya rather than re-measuring each batch. Across
+the 84 pages that predate this batch, the worst pair is **0.5999** —
+esthetics against tattoo-studio — which passes 6(k) **by one ten-thousandth**.
+Ten more pairs sit between 0.595 and 0.600:
+
+```
+0.5999  esthetics              vs  tattoo-studio
+0.5987  dormant-construction   vs  dormant-it-consulting
+0.5981  export                 vs  insurance-brokerage
+0.5980  hvac                   vs  plumbing
+0.5969  export                 vs  music-recording
+0.5969  export                 vs  land-surveying
+0.5965  plumbing               vs  translation
+0.5965  closed-restaurant      vs  dormant-consulting
+0.5958  hvac                   vs  roofing
+0.5955  engineering-professional vs export
+```
+
+The family has no headroom left at the current template. Adding 136 more pages of
+the same furniture will breach 0.60 on arithmetic alone, however well each is
+written. **The question is whether the shared blocks come down or the threshold
+moves, and it needs answering before the modifier batches start.**
+
+### Gates and verification
+
+`strongcheck.py` all pass. `mkout.py --verify` IDENTICAL on the control page.
+`similarity.py` across all 89: page ceiling PASS, FAQ zero new pairs over 0.80.
+**488 visible copy chunks** checked across the five, every one present verbatim on
+the live HTML, exactly one `<h1>` each, every live `<title>` correct.
+`head_check.py` exits 0 on all five. Manifest synced to **581** slugs;
+`check_links.py` resolves every internal link.
+
+No rate, licence fee, registration cost, renewal interval, electricity price,
+sales-tax rate or registration threshold is quoted anywhere in the batch. Several
+were wanted and none was sourceable.
+
+### Family 1 now
+
+**89 of 215.** The bare-industry list is exhausted. 126 Appendix A tokens remain,
+all modifier compounds, plus the five already struck as same-trade duplicates
+(barbering, car-rental, janitorial, ecommerce, medical-professional), which is why
+215 distinct pages is still not reachable even though the modifier evidence is
+better than batch 19 assumed.

@@ -3719,5 +3719,65 @@
         "set_on": "2026-12-18"
       }
     ]
+  },
+  "nil_vertical_f1_batch20": {
+    "note": "Family 1 batch 20: the LAST five bare-industry tokens in Appendix A. IDs 3555, 3559, 3563, 3567, 3571, all live, cnf_family f1 (term 14), nil_vertical 84 -> 89 with zero drafts left. Selected by the plan's own order, tokens 7 to 11 of the 141 uncovered after batch 19. Tokens 1 to 6 were already deferred or struck in batches 17, 18 and 19. Every Appendix A token from 12 onward is a MODIFIER applied to an industry already built (dormant-trucking, paused-gym, wound-down-retail, post-sale-pharmacy, pre-revenue-cannabis, struck-off-ontario and so on for 136 slugs), so this is the last batch of its kind. BATCH 19'S PESSIMISM WAS WRONG AND IS CORRECTED HERE. Batch 19 read three strikes in seven tokens as the shape of the rest of Appendix A. Those three were same-trade collisions and the list has very few left. The five modifier pages already live measure 0.456 to 0.470 against their bare siblings (consulting/dormant-consulting, it-consulting/dormant-it-consulting, trucking/inactive-trucking, restaurant/closed-restaurant, law-professional/inactive-law-professional), comfortably under 6(k)'s 0.60. The remaining 136 are workable with a circumstance spine each. THIS BATCH FAILED ITS OWN GATE ONCE. The first build of greenhouse, ev-charging and drone-services shared one spine between the three: a capital asset sits, nobody works, a deposit or retainer ends the nil year. Each was written away from its live sibling and none was written away from the other two. The gate returned ev-charging vs drone-services 0.666, greenhouse vs drone-services 0.662, greenhouse vs ev-charging 0.659, and all three against batch 19's tattoo-studio at 0.629 to 0.643 - the page ceiling is 0.60 - plus eleven FAQ pairs over the 0.80 answer ceiling, nine of them inside this batch, because answers 9 and 10 were the first-return answer and the catch-up answer written five times over. That is the exact defect batch 18 was failed for. The three were rebuilt with a different subject each: greenhouse became GROWING IS NOT EARNING (a part-grown crop is inventory, so a full house can still be a nil year - a balance-sheet page an idle machine cannot have); ev-charging became A NIL T2 YEAR IS NOT A NIL SALES-TAX YEAR (a corporation that resells electricity stays registered and keeps filing through the silence, and this fee does not cover those returns); drone-services became THE FLIGHT AND THE INVOICE FALL IN DIFFERENT YEARS (revenue timing, which inverts the batch's own premise so a grounded year can carry revenue). The four shared closing answers on rental-property and investment-holding were rewritten too. After the rebuild nothing involving the five reaches 0.60: worst is ev-charging vs tattoo-studio at 0.5625, and the three former offenders sit at 0.525 to 0.529. FAQ: zero new pairs over 0.80. SECOND TIME IN A WEEK. Family 4's New Brunswick batch exceeded its ceiling three days earlier for the same reason: a batch written from one template differentiates against its neighbours and not against itself. Both were caught only because the gate measures across the whole family rather than within the batch. FAMILY 1 IS NOW AT ITS CEILING. The pre-existing worst pair across the 84 older pages is esthetics vs tattoo-studio at 0.5999, which passes 6(k) by one ten-thousandth, and ten pairs sit between 0.595 and 0.600 (dormant-construction/dormant-it-consulting, export/insurance-brokerage, hvac/plumbing, export/music-recording, export/land-surveying, plumbing/translation, closed-restaurant/dormant-consulting, hvac/roofing, engineering-professional/export). That is a family-template question for Sharad Gondaliya, not something to re-measure per batch. Gates: strongcheck all pass, mkout --verify IDENTICAL on the control page, 488 visible chunks verbatim live with one h1 each, every live title correct, head_check.py exit 0 on all five. No rate, licence fee, registration threshold or sales-tax rate is quoted anywhere in the batch; none was sourceable.",
+    "items": [
+      {
+        "post_id": 3555,
+        "post_type": "nil_vertical",
+        "slug": "nil-t2-filing-for-greenhouse-corporations",
+        "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-greenhouse-corporations/",
+        "rank_math_title": "Nil T2 Filing for Greenhouse Corporations",
+        "rank_math_description": "A house full of part-grown plants can still be a nil year, because a crop is inventory until it is sold. What that year costs to file.",
+        "rank_math_focus_keyword": "greenhouse corporation nil t2",
+        "rank_math_breadcrumb_title": "Nil T2 Filing for Greenhouse Corporations",
+        "set_on": "2026-12-18"
+      },
+      {
+        "post_id": 3559,
+        "post_type": "nil_vertical",
+        "slug": "nil-t2-filing-for-ev-charging-corporations",
+        "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-ev-charging-corporations/",
+        "rank_math_title": "Nil T2 Filing for EV Charging Corporations",
+        "rank_math_description": "A nil T2 year is not a nil sales-tax year. What a charging corporation still has to file through a year with no sessions, and what the T2 costs.",
+        "rank_math_focus_keyword": "ev charging corporation nil t2",
+        "rank_math_breadcrumb_title": "Nil T2 Filing for EV Charging Corporations",
+        "set_on": "2026-12-18"
+      },
+      {
+        "post_id": 3563,
+        "post_type": "nil_vertical",
+        "slug": "nil-t2-filing-for-drone-services-corporations",
+        "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-drone-services-corporations/",
+        "rank_math_title": "Nil T2 Filing for Drone Services Corporations",
+        "rank_math_description": "The flying and the invoice often fall in different tax years. Which of them decides whether a drone services corporation had a nil year, and what it costs.",
+        "rank_math_focus_keyword": "drone services corporation nil t2",
+        "rank_math_breadcrumb_title": "Nil T2 Filing for Drone Services Corporations",
+        "set_on": "2026-12-18"
+      },
+      {
+        "post_id": 3567,
+        "post_type": "nil_vertical",
+        "slug": "nil-t2-filing-for-rental-property-corporations",
+        "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-rental-property-corporations/",
+        "rank_math_title": "Nil T2 Filing for Rental Property Corporations",
+        "rank_math_description": "A corporation that collected rent is not nil. Why a forfeited deposit ends a vacant year too, and what a genuinely empty year costs to file.",
+        "rank_math_focus_keyword": "rental property corporation nil t2",
+        "rank_math_breadcrumb_title": "Nil T2 Filing for Rental Property Corporations",
+        "set_on": "2026-12-18"
+      },
+      {
+        "post_id": 3571,
+        "post_type": "nil_vertical",
+        "slug": "nil-t2-filing-for-investment-holding-corporations",
+        "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-investment-holding-corporations/",
+        "rank_math_title": "Nil T2 Filing for Investment Holding Corporations",
+        "rank_math_description": "A portfolio that paid a dividend, interest or a distribution is not nil. Why an unrealized gain is not income, and what a silent year costs to file.",
+        "rank_math_focus_keyword": "investment holding corporation nil t2",
+        "rank_math_breadcrumb_title": "Nil T2 Filing for Investment Holding Corporations",
+        "set_on": "2026-12-18"
+      }
+    ]
   }
 }
