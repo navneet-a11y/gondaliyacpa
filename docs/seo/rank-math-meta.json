@@ -3904,5 +3904,130 @@
         "set_on": "2026-12-21"
       }
     ]
+  },
+  "nil_service_place_f4_prince_edward_island_12": {
+    "note": "Family 4: Prince Edward Island, the tenth jurisdiction, built and published complete at 12 of 12. IDs 3594-3605, all live, cnf_family f4 (term 17), cnf_place prince-edward-island (term 54), cnf_service terms 58-69 one per page in plan line 304 order, nil_service_place 108 -> 120. Selected by the family's own rule: 9,220 on the T2 rolls for 2023, after Newfoundland and Labrador's 17,800, with only the three territories below it. THE STORED PARAGRAPH HELD UP FAR BETTER THAN NEWFOUNDLAND'S, AND ONE SENTENCE STILL NEEDED FIXING. Every figure verified: 9,220 for 2023, 8,140 for 2018, 9,240 for 2022, the 20 between the last two, smallest of the ten provinces, and 'one of the fastest growing in the country' true at second of thirteen behind Ontario. Two things were deliberately left unsharpened: PEI leads Quebec by 0.005 of a percentage point, which is not a robust ranking on counts rounded to the nearest ten, so the paragraph does not claim second place; and 'roughly one for every eight' understates one-per-7.54, which is the safe direction to round. What needed fixing was the closing sentence, which read that 'the 20-corporation fall from the 2022 figure of 9,240 is a handful of dissolutions'. Two overreaches in one clause: it treated a figure the table rounds to the nearest ten as exact, and it named a cause the table does not support, since the counts also move by amalgamation and by continuance out of the province. It now gives the range the rounding actually allows, eleven to twenty-nine, and says 'leaving the rolls' rather than naming how. A SECOND FIX CAME FROM THE GATE, NOT FROM READING. gate.py failed the batch on hard rule 4's banned word: the stored paragraph said 'the fastest growing in the country'. The word describes CRA data about a province and not our service, but rule 4 is absolute and the gate enforces it literally, so the phrase is now 'one of the steepest proportional increases in the country', which is the same fact with no superlative the rule bans. That word has been sitting unused in jur_data since the paragraphs were drafted. Angle: scale is not a category the return recognises. The 9,220 corporations here file the identical federal return on the identical six-month deadline as the 1,108,730 in Ontario. There is no small-jurisdiction variant of the T2, no threshold below which a corporation stops being a filer, and no lighter regime for a company whose whole balance sheet is one share and a bank account. What is small about a small corporation shows up as the figures on the return, not as fewer returns or easier rules. Distinct from British Columbia's opening end, Saskatchewan's closing end, Manitoba's plateau, Nova Scotia's register, New Brunswick's year-by-year reading and Newfoundland's record-follows-the-corporation. A STRUCTURAL FIX FOR NEWFOUNDLAND'S WORST DEFECT. That batch shipped with seven of twelve national link targets written by pattern from the service slug, five of which did not exist. Retyping them more carefully is not a fix, so this file derives NATIONAL from build_f4_nb's own SERVICES at import time and asserts both that it covers all twelve services and that every page's target came from that map. A target can now only be wrong here if it is wrong across the whole family. The cost page's cost_h2 is asserted present for the same reason, and every build asserts no doubled 'Cost Cost' in the derived heading. TWO DEFECTS OF MINE, BOTH CAUGHT BEFORE PUBLICATION. The no-activity page carried SCALE_NOTE but not ONE_RETURN, which my own rule-8 assertion caught: every page must state there is no separate provincial return. And the first build put dormant against no-activity at 0.84, a NEW family maximum above the existing 0.83, because SCALE_NOTE sat on both and their second extras were both about what an empty year reports. SCALE_NOTE came off the no-activity page and its extras were rewritten onto a subject dormant does not touch: what a non-capital loss on an empty year is worth. After that, same-service max 0.81, same-place 0.83, unrelated 0.69, worst overall 0.83, all identical to the family's pre-existing maxima, and this jurisdiction's own worst pair is 0.82. Fourth HST jurisdiction. No rate and no tax-inclusive total: cnf_price_incl_hst stays empty as on the nine before it. cnf_price and cnf_overflow_price omitted again, still not REST-registered. Verification: 441 visible chunks checked against the built files, 0 missing, one h1 each, every national href correct, head_check.py exit 0 on all twelve, manifest at 605 slugs, check_links clean.",
+    "items": [
+      {
+        "post_id": 3594,
+        "post_type": "nil_service_place",
+        "slug": "nil-t2-filing-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/nil-t2-filing-prince-edward-island/",
+        "rank_math_title": "Nil T2 Filing in Prince Edward Island",
+        "rank_math_description": "Nil T2 filing for a Prince Edward Island corporation that existed through the tax year and did nothing in it. $300.00 plus HST per tax year.",
+        "rank_math_focus_keyword": "nil t2 filing prince edward island",
+        "set_on": "2026-12-21"
+      },
+      {
+        "post_id": 3595,
+        "post_type": "nil_service_place",
+        "slug": "catch-up-nil-t2-filing-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/catch-up-nil-t2-filing-prince-edward-island/",
+        "rank_math_title": "Catch-Up Nil T2 Filing in Prince Edward Island",
+        "rank_math_description": "Several unfiled nil years for a Prince Edward Island corporation, filed oldest first. $300.00 plus HST per tax year for each year.",
+        "rank_math_focus_keyword": "catch-up nil t2 filing prince edward island",
+        "set_on": "2026-12-21"
+      },
+      {
+        "post_id": 3596,
+        "post_type": "nil_service_place",
+        "slug": "dormant-corporation-filing-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/dormant-corporation-filing-prince-edward-island/",
+        "rank_math_title": "Dormant Corporation Filing in Prince Edward Island",
+        "rank_math_description": "Dormant corporation T2 filing in Prince Edward Island, for a company that existed and did nothing. $300.00 plus HST per tax year.",
+        "rank_math_focus_keyword": "dormant corporation filing prince edward island",
+        "set_on": "2026-12-21"
+      },
+      {
+        "post_id": 3597,
+        "post_type": "nil_service_place",
+        "slug": "final-t2-before-dissolution-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/final-t2-before-dissolution-prince-edward-island/",
+        "rank_math_title": "Final T2 Before Dissolution in Prince Edward Island",
+        "rank_math_description": "The final T2 for a Prince Edward Island corporation being wound up, plus any nil years still open behind it. $300.00 plus HST per tax year.",
+        "rank_math_focus_keyword": "final t2 before dissolution prince edward island",
+        "set_on": "2026-12-21"
+      },
+      {
+        "post_id": 3598,
+        "post_type": "nil_service_place",
+        "slug": "t2-short-filing-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/t2-short-filing-prince-edward-island/",
+        "rank_math_title": "T2 Short Return Filing in Prince Edward Island",
+        "rank_math_description": "T2 Short return filing for a Prince Edward Island corporation whose quiet year qualifies for the two-page form. $300.00 plus HST per tax year.",
+        "rank_math_focus_keyword": "t2 short return prince edward island",
+        "set_on": "2026-12-21"
+      },
+      {
+        "post_id": 3599,
+        "post_type": "nil_service_place",
+        "slug": "nil-t2-filing-cost-in-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/nil-t2-filing-cost-in-prince-edward-island/",
+        "rank_math_title": "Nil T2 Filing Cost in Prince Edward Island",
+        "rank_math_description": "What nil T2 filing costs for a Prince Edward Island corporation: $300.00 plus HST per tax year, whatever the size of the company.",
+        "rank_math_focus_keyword": "nil t2 filing cost prince edward island",
+        "set_on": "2026-12-21"
+      },
+      {
+        "post_id": 3600,
+        "post_type": "nil_service_place",
+        "slug": "unfiled-corporate-tax-returns-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/unfiled-corporate-tax-returns-prince-edward-island/",
+        "rank_math_title": "Unfiled Corporate Tax Returns in Prince Edward Island",
+        "rank_math_description": "Unfiled T2 returns for a Prince Edward Island corporation, however small the company. $300.00 plus HST per tax year per nil year.",
+        "rank_math_focus_keyword": "unfiled corporate tax returns prince edward island",
+        "set_on": "2026-12-21"
+      },
+      {
+        "post_id": 3601,
+        "post_type": "nil_service_place",
+        "slug": "no-activity-corporation-tax-return-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/no-activity-corporation-tax-return-prince-edward-island/",
+        "rank_math_title": "No Activity Corporation Tax Return in Prince Edward Island",
+        "rank_math_description": "The T2 for a Prince Edward Island corporation with no activity at all in the tax year. $300.00 plus HST per tax year.",
+        "rank_math_focus_keyword": "no activity corporation tax return prince edward island",
+        "set_on": "2026-12-21"
+      },
+      {
+        "post_id": 3602,
+        "post_type": "nil_service_place",
+        "slug": "numbered-corporation-nil-filing-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/numbered-corporation-nil-filing-prince-edward-island/",
+        "rank_math_title": "Numbered Corporation Nil Filing in Prince Edward Island",
+        "rank_math_description": "Nil T2 filing for a numbered Prince Edward Island corporation. $300.00 plus HST per tax year.",
+        "rank_math_focus_keyword": "numbered corporation nil filing prince edward island",
+        "set_on": "2026-12-21"
+      },
+      {
+        "post_id": 3603,
+        "post_type": "nil_service_place",
+        "slug": "inactive-holding-corporation-t2-filing-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/inactive-holding-corporation-t2-filing-prince-edward-island/",
+        "rank_math_title": "Inactive Holding Corporation T2 Filing in Prince Edward Island",
+        "rank_math_description": "T2 filing for an inactive Prince Edward Island holding corporation whose holdings paid nothing. $300.00 plus HST per tax year.",
+        "rank_math_focus_keyword": "inactive holding corporation t2 filing prince edward island",
+        "set_on": "2026-12-21"
+      },
+      {
+        "post_id": 3604,
+        "post_type": "nil_service_place",
+        "slug": "nil-t2-filing-deadline-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/nil-t2-filing-deadline-prince-edward-island/",
+        "rank_math_title": "Nil T2 Filing Deadline in Prince Edward Island",
+        "rank_math_description": "When a nil T2 is due for a Prince Edward Island corporation: six months after the fiscal year-end. $300.00 plus HST per tax year.",
+        "rank_math_focus_keyword": "nil t2 filing deadline prince edward island",
+        "set_on": "2026-12-21"
+      },
+      {
+        "post_id": 3605,
+        "post_type": "nil_service_place",
+        "slug": "nil-t2-filing-for-non-resident-owned-corporations-prince-edward-island",
+        "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-non-resident-owned-corporations-prince-edward-island/",
+        "rank_math_title": "Nil T2 Filing for Non-Resident Owned Corporations in Prince Edward Island",
+        "rank_math_description": "Nil T2 filing for a non-resident owned Prince Edward Island corporation, where $25.00 per day applies. $300.00 plus HST per tax year.",
+        "rank_math_focus_keyword": "non-resident owned corporation nil t2 prince edward island",
+        "set_on": "2026-12-21"
+      }
+    ]
   }
 }

@@ -18431,3 +18431,122 @@ at 180. The two findings logged under Nova Scotia are unchanged: Ontario's and
 British Columbia's 24 pages still carry no `cnf_place` or `cnf_service` term, and
 no jurisdiction hub links its twelve children — `/newfoundland-and-labrador/`
 links none of these either.
+
+## 2026-12-21 — Family 4's tenth jurisdiction: Prince Edward Island, complete at 12 of 12
+
+Twelve `nil_service_place` pages published, IDs 3594–3605, `cnf_family` f4
+(term 17), `cnf_place` prince-edward-island (term 54) and one `cnf_service` term
+each from 58–69 in plan line 304 order. `nil_service_place` 108 → **120**.
+
+| Slug | ID |
+|---|---|
+| `nil-t2-filing-prince-edward-island` | 3594 |
+| `catch-up-nil-t2-filing-prince-edward-island` | 3595 |
+| `dormant-corporation-filing-prince-edward-island` | 3596 |
+| `final-t2-before-dissolution-prince-edward-island` | 3597 |
+| `t2-short-filing-prince-edward-island` | 3598 |
+| `nil-t2-filing-cost-in-prince-edward-island` | 3599 |
+| `unfiled-corporate-tax-returns-prince-edward-island` | 3600 |
+| `no-activity-corporation-tax-return-prince-edward-island` | 3601 |
+| `numbered-corporation-nil-filing-prince-edward-island` | 3602 |
+| `inactive-holding-corporation-t2-filing-prince-edward-island` | 3603 |
+| `nil-t2-filing-deadline-prince-edward-island` | 3604 |
+| `nil-t2-filing-for-non-resident-owned-corporations-prince-edward-island` | 3605 |
+
+Selected by the family's own rule: **9,220** on the T2 rolls for 2023, after
+Newfoundland and Labrador's 17,800, with only the three territories below it.
+
+### The stored paragraph was mostly sound, and two things in it still had to go
+
+Every figure verified against `docs/seo/cra-t2-jurisdiction-counts.json`: 9,220
+for 2023, 8,140 for 2018, 9,240 for 2022, the 20 between those two, smallest of
+the ten provinces, and the growth claim true at **second of thirteen** (+13.27%,
+behind Ontario's +15.36%).
+
+Two things were deliberately left *unsharpened*, which is worth recording
+because the temptation ran the other way:
+
+- PEI leads Quebec by **0.005 of a percentage point**. On counts rounded to the
+  nearest ten that ranking would not survive the rounding, so the paragraph says
+  "one of the steepest" and never "second".
+- "Roughly one for every eight" understates one-per-7.54. That is the safe
+  direction to round, so it stays.
+
+**Fix one, found by reading.** The closing sentence read that "the
+20-corporation fall from the 2022 figure of 9,240 is a handful of dissolutions".
+Two overreaches in one clause: it treated a figure the table rounds to the
+nearest ten as exact, and it named a cause the table does not support — the
+counts also move by amalgamation and by continuance out of the province. It now
+gives the range the rounding actually allows, **eleven to twenty-nine**, and says
+"leaving the rolls" rather than naming how.
+
+**Fix two, found by the gate.** `gate.py` failed the whole batch on hard rule 4:
+the paragraph contained the banned word **"fastest"**. The word describes CRA
+data about a province, not our service, but rule 4 is absolute and the gate
+enforces it literally — correctly, in my view. It now reads "one of the steepest
+proportional increases in the country", the same fact with no banned superlative.
+That word had been sitting unused in `jur_data.py` since the trajectory
+paragraphs were drafted and would have tripped the gate for whoever used it next.
+
+### The angle: scale is not a category the return recognises
+
+The 9,220 corporations here file the identical federal return, on the identical
+six-month deadline, as the 1,108,730 in Ontario. There is no small-jurisdiction
+variant of the T2, no threshold below which a corporation stops being a filer,
+and no lighter regime for a company whose whole balance sheet is one share and a
+bank account. What is small about a small corporation shows up as the figures on
+the return, not as fewer returns or easier rules — which is also the question the
+owner of a tiny company actually arrives with.
+
+Distinct from British Columbia's opening end, Saskatchewan's closing end,
+Manitoba's plateau, Nova Scotia's register, New Brunswick's year-by-year reading
+and Newfoundland's record-follows-the-corporation. "Lots of young corporations
+reaching a first year end" was available from the growth figure and was *not*
+used, because that is British Columbia's.
+
+### A structural fix for Newfoundland's worst defect
+
+That batch shipped with seven of twelve national link targets written by pattern
+from the service slug, five of which did not exist. **Retyping them more
+carefully is not a fix.** This file derives `NATIONAL` from `build_f4_nb`'s own
+`SERVICES` at import time and asserts both that it covers all twelve services and
+that every page's target came from that map. A target can now only be wrong here
+if it is wrong across the whole family. Two smaller guards went in beside it: the
+cost page's `cost_h2` is asserted present, and every page is checked for the
+doubled `Cost Cost` the derived heading produced on Newfoundland.
+
+### Two defects of mine, both caught before publication
+
+1. **The no-activity page carried `SCALE_NOTE` but not `ONE_RETURN`.** My own
+   rule-8 assertion caught it: every page in this family must state that there is
+   no separate provincial corporate income tax return.
+2. **The first build put dormant against no-activity at 0.84** — a *new* family
+   maximum, above the existing 0.83. `SCALE_NOTE` sat on both pages and their
+   second extras were both about what an empty year reports. `SCALE_NOTE` came
+   off the no-activity page and its extras were rewritten onto a subject the
+   dormant page does not touch: what a non-capital loss on an empty year is
+   worth, and the limit of what a nil return can say about whether it is usable.
+
+After the rewrite: same-service max **0.81**, same-place **0.83**, unrelated
+**0.69**, worst overall **0.83** — every one identical to the family's
+pre-existing maxima, with this jurisdiction's own worst pair at **0.82**.
+
+### Gates and verification
+
+`gate.py build_f4_pei` clear on all twelve after the rule-4 fix. **441 visible
+copy chunks** checked against the built files, 0 missing, one `<h1>` each, every
+national href correct. `head_check.py` exits 0 on all twelve. Manifest synced,
+**605** slugs; `check_links.py` resolves every internal link.
+
+Fourth HST jurisdiction in the family. No rate and no tax-inclusive total, so
+`cnf_price_incl_hst` stays empty as on the nine before it. No registry fee, due
+date, statutory authority or dissolution threshold appears anywhere; none was
+sourceable.
+
+### Family 4 now
+
+**120 of 336.** Ten jurisdictions complete, three pending (Yukon 2,430,
+Northwest Territories 1,590, Nunavut 630) at 36 pages, plus the 15-place city
+half at 180. The two findings logged under Nova Scotia are unchanged: Ontario's
+and British Columbia's 24 pages still carry no `cnf_place` or `cnf_service` term,
+and no jurisdiction hub links its twelve children.

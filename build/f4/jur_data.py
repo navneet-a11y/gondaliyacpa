@@ -165,11 +165,14 @@ PLACE_PARA = {
  'prince-edward-island':
    'The Canada Revenue Agency assessed returns from 9,220 Prince Edward Island '
    'corporations for the 2023 tax year, up from 8,140 in 2018. It is the '
-   'smallest corporate population of any province, but proportionally one of '
-   'the fastest growing in the country over the six years, adding roughly one '
-   'corporation for every eight that existed in 2018. On a base that small, '
-   'the 20-corporation fall from the 2022 figure of 9,240 is a handful of '
-   'dissolutions.',
+   'smallest corporate population of any province, and it recorded one of the '
+   'steepest proportional increases in the country over the six years, adding '
+   'roughly one '
+   'corporation for every eight that existed in 2018. The count edged down '
+   'from 9,240 in 2022. Both of those figures are rounded to the nearest ten, '
+   'so the fall is somewhere between eleven and twenty-nine corporations '
+   'leaving the rolls, which on a base this size is a change of a few '
+   'companies rather than a change of direction.',
 
  'yukon':
    'The Canada Revenue Agency assessed returns from 2,430 Yukon corporations '
