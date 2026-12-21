@@ -152,12 +152,15 @@ PLACE_PARA = {
 
  'newfoundland-and-labrador':
    'The Canada Revenue Agency assessed returns from 17,800 Newfoundland and '
-   'Labrador corporations for the 2023 tax year, down from 19,560 in 2018. '
-   'This is the only province in the country whose corporate population fell '
-   'in every year of the series, and the only one whose high point is 2018 '
-   'rather than 2022 or 2023. A corporation that stops trading without being '
-   'dissolved does not leave those rolls, which means the fall is dissolutions '
-   'rather than closures, and every one of them needed a final return first.',
+   'Labrador corporations for the 2023 tax year, down from 19,560 in 2018. It '
+   'is the only province whose count fell in every single year of the series; '
+   'the Northwest Territories is the one other jurisdiction that did, at an '
+   'eleventh of the size. The count is of returns sorted by the jurisdiction '
+   'code entered on the return, and it includes corporations the Agency '
+   'records as inactive, so a company that simply stopped trading stays in '
+   'the figure. Coming out of it means being dissolved, amalgamated, or '
+   'continued into another province, and each of those leaves a run of tax '
+   'years to be settled first.',
 
  'prince-edward-island':
    'The Canada Revenue Agency assessed returns from 9,220 Prince Edward Island '

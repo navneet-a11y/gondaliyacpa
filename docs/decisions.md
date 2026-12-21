@@ -18309,3 +18309,125 @@ all modifier compounds, plus the five already struck as same-trade duplicates
 (barbering, car-rental, janitorial, ecommerce, medical-professional), which is why
 215 distinct pages is still not reachable even though the modifier evidence is
 better than batch 19 assumed.
+
+## 2026-12-21 — Family 4's ninth jurisdiction: Newfoundland and Labrador, complete at 12 of 12
+
+Twelve `nil_service_place` pages published, IDs 3575–3586, `cnf_family` f4
+(term 17), `cnf_place` newfoundland-and-labrador (term 53) and one `cnf_service`
+term each from 58–69 in plan line 304 order. `nil_service_place` 96 → **108**.
+
+| Slug | ID |
+|---|---|
+| `nil-t2-filing-newfoundland-and-labrador` | 3575 |
+| `catch-up-nil-t2-filing-newfoundland-and-labrador` | 3576 |
+| `dormant-corporation-filing-newfoundland-and-labrador` | 3577 |
+| `final-t2-before-dissolution-newfoundland-and-labrador` | 3578 |
+| `t2-short-filing-newfoundland-and-labrador` | 3579 |
+| `nil-t2-filing-cost-in-newfoundland-and-labrador` | 3580 |
+| `unfiled-corporate-tax-returns-newfoundland-and-labrador` | 3581 |
+| `no-activity-corporation-tax-return-newfoundland-and-labrador` | 3582 |
+| `numbered-corporation-nil-filing-newfoundland-and-labrador` | 3583 |
+| `inactive-holding-corporation-t2-filing-newfoundland-and-labrador` | 3584 |
+| `nil-t2-filing-deadline-newfoundland-and-labrador` | 3585 |
+| `nil-t2-filing-for-non-resident-owned-corporations-newfoundland-and-labrador` | 3586 |
+
+Selected by the family's own rule: **17,800** on the T2 rolls for 2023, after
+New Brunswick's 34,960 and ahead of Prince Edward Island's 9,220.
+
+### Two claims in the stored paragraph were false, and were corrected first
+
+`jur_data.PLACE_PARA` has carried a hand-written paragraph for this province
+since the trajectory paragraphs were drafted. It read:
+
+> This is the only province in the country whose corporate population fell in
+> every year of the series, and the only one whose high point is 2018 rather
+> than 2022 or 2023.
+
+Checked against `docs/seo/cra-t2-jurisdiction-counts.json`, the first clause
+survives only on the province/territory distinction and the second is **simply
+false**: the Northwest Territories, `[1770, 1730, 1710, 1690, 1670, 1590]`, also
+falls in every year and also peaks in 2018.
+
+Leaning on the word "province" to carry a claim a reader would check against the
+territory pages is not a defence either, so the paragraph was rewritten in
+`jur_data.py` to name the Northwest Territories outright. A first draft of the
+replacement then said "a fifteenth of the size"; 17,800 over 1,590 is 11.19, so
+it reads "an eleventh". **This is the second time a pre-written comparative
+claim has failed this check** — `build_f4_sk`'s docstring records the first —
+which is the argument for `_recheck_place_claims()` rather than against it.
+
+### The angle: the record follows the corporation, not the address
+
+What is specific here comes straight from the table's own methodology notes:
+jurisdiction is determined by the code on line 750, and the counts **include
+corporations the Agency records as inactive**. So the only provincial count in
+Canada that fell in every year of the series is a count of *returns by code*,
+not of companies alive. A corporation that stopped trading is still in the
+17,800. One that continued into another province is not, and it did not close.
+
+The twelve are therefore written about what that means for a filer: **moving
+does not end the obligation**, and the years behind a move are still owed under
+whichever code applied when each of them ended. That is distinct from British
+Columbia's opening end, Saskatchewan's closing end, Manitoba's plateau, Nova
+Scotia's register and New Brunswick's year-by-year reading, and it is the honest
+reading of the number rather than the dramatic one.
+
+### Three defects of mine, two caught before publication and one after
+
+1. **The cost page rendered "Nil T2 Filing Cost Cost in Newfoundland and
+   Labrador".** `build()` derives that heading from the title unless `cost_h2`
+   is set, and this file omitted it — the only one of nine that did. Caught by
+   reading the built HTML before publishing. Fixed to "What a Year Costs,
+   Wherever It Was Filed From"; zero `Cost Cost` now appears across all 108
+   built files.
+2. **`cnf_unique_data_block_json` was dropped from the first page's meta** while
+   transcribing it by hand, and was patched onto 3575 separately.
+3. **Seven of the twelve national link targets were written by pattern from the
+   service slug rather than copied from the family's live-verified set, and five
+   of those URLs do not exist.** `check_links.py` caught them, but only **after
+   all twelve were already live**:
+
+   | Service | What I wrote | What the family uses |
+   |---|---|---|
+   | unfiled-corporate-tax-returns | `/unfiled-corporate-tax-returns/` ✗ | `/catch-up-nil-t2-filing/` |
+   | no-activity-corporation-tax-return | `/no-activity-corporation-tax-return/` ✗ | `/nil-t2-filing/` |
+   | numbered-corporation-nil-filing | `/numbered-corporation-nil-filing/` ✗ | `/nil-t2-filing-for-numbered-corporations/` |
+   | nil-t2-filing-deadline | `/deadlines/nil-t2-filing-deadline/` ✗ | `/deadlines/` |
+   | non-resident-owned | `/nil-t2-filing-for-non-resident-owned-corporations/` ✗ | `/nil-t2-filing/` |
+   | inactive-holding | resolved, wrong wording | `/nil-t2-filing-for-holding-corporations/` |
+   | t2-short-filing | resolved, wrong wording | "T2 Short filing" |
+
+   All seven were corrected in the builder and then on the live pages with
+   `wp_replace_in_post`, one targeted replacement each, and `check_links.py` is
+   clean again. **The lesson is that a target which merely looks like the
+   obvious one is not a target that was checked**, and the builder now carries
+   that note beside the list.
+
+### Gates and verification
+
+`gate.py build_f4_nl` clear on all twelve. `similarity.py` across all 108 pages:
+same-service max **0.81**, same-place max **0.83**, unrelated max **0.69**,
+worst overall **0.83** — every one of those identical to the family's
+pre-existing maxima, so this jurisdiction raised nothing. The numbered page
+first tied the 0.83 against four of its own siblings; it was extended with three
+paragraphs of its own substance (the name change part-way through a run, why
+numbered companies dominate quiet years, and the balance sheet a nameless
+company still has) and dropped out of the top pairs entirely, leaving this
+jurisdiction's own worst pair at **0.82**, below the family maximum.
+
+**446 visible copy chunks** checked against the rebuilt files, 0 missing, one
+`<h1>` each, every live `<title>` correct, every national href correct.
+`head_check.py` exits 0 on all twelve. Manifest synced, **593** slugs;
+`check_links.py` resolves every internal link.
+
+No rate, licence fee, registry due date, continuance cost or dissolution
+threshold appears anywhere; none was sourceable.
+
+### Family 4 now
+
+**108 of 336.** Nine jurisdictions complete, four pending (Prince Edward Island,
+Yukon, Northwest Territories, Nunavut) at 48 pages, plus the 15-place city half
+at 180. The two findings logged under Nova Scotia are unchanged: Ontario's and
+British Columbia's 24 pages still carry no `cnf_place` or `cnf_service` term, and
+no jurisdiction hub links its twelve children — `/newfoundland-and-labrador/`
+links none of these either.
