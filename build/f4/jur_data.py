@@ -179,7 +179,10 @@ PLACE_PARA = {
    'for the 2023 tax year, up from 2,270 in 2018. Yukon has the largest '
    'corporate population of the three territories, more than the Northwest '
    'Territories and Nunavut combined, and it is the only one of the three that '
-   'has more corporations than it had six years earlier. Territorial corporate '
+   'has more corporations than it had six years earlier. The count has edged '
+   'down from 2,460 in 2022, and because the table rounds to the nearest ten '
+   'that fall is somewhere between twenty-one and thirty-nine corporations '
+   'rather than the flat thirty the two figures suggest. Territorial corporate '
    'income tax is reported through the federal T2, so there is no separate '
    'territorial corporate income tax return to file.',
 
@@ -217,10 +220,16 @@ def prov_return(slug):
 def place_rows(slug, name):
     """The place data row plan line 1212 makes mandatory. Sourced rows only."""
     pr = prov_return(slug)
+    # Yukon, the Northwest Territories and Nunavut are territories, so the row
+    # label has to read "territorial" there. Derived from ptype, not hardcoded,
+    # so the remaining territories get it without a further edit. Ontario,
+    # British Columbia and Alberta predate BY_SLUG and are provinces.
+    adj = 'territorial' if BY_SLUG.get(slug, {}).get(
+        'ptype') == 'territory' else 'provincial'
     rows = [
       ('T2 filing deadline', 'Within six months of the fiscal year-end',
        'Income Tax Act'),
-      ('Separate provincial corporate income tax return',
+      ('Separate %s corporate income tax return' % adj,
        ('Yes, the ' + pr) if pr else
        'No. Corporate income tax is reported through the federal T2',
        'Plan line 1212' if pr else CRA_SOURCE),
@@ -266,7 +275,8 @@ def unique_block(slug, name, ptype):
       'annual_return_fee': None,
       'dissolution_after': None,
       'unsourced_note': ' '.join(filter(None, [
-        'Provincial registry facts were not sourceable when this page was '
+        ('Territorial' if ptype == 'territory' else 'Provincial')
+        + ' registry facts were not sourceable when this page was '
         'built and are recorded as null rather than estimated.',
         ('Revenu Quebec returns 403 to automated clients, so no CO-17 '
          'deadline, exemption or penalty is stated; the only CO-17 claim '

@@ -18550,3 +18550,105 @@ Northwest Territories 1,590, Nunavut 630) at 36 pages, plus the 15-place city
 half at 180. The two findings logged under Nova Scotia are unchanged: Ontario's
 and British Columbia's 24 pages still carry no `cnf_place` or `cnf_service` term,
 and no jurisdiction hub links its twelve children.
+
+## 2026-12-23 — Family 4 Yukon, the eleventh jurisdiction and the first territory
+
+Twelve `nil_service_place` pages published complete, IDs 3609–3620, tagged `cnf_family`
+f4 (17), `cnf_place` yukon (55) and `cnf_service` 58–69 one per page in plan line 304
+order. `nil_service_place` 120 → 132; `docs/seo/live-slugs.json` 605 → 617.
+Selected by the family's own rule: 2,430 on the T2 rolls for 2023, next after Prince
+Edward Island's 9,220, with only the Northwest Territories and Nunavut below it.
+
+### Three province assumptions in the shared code, each of which would have shipped wrong
+
+Everything in Family 4 so far assumed a province. Yukon is the first territory, and
+three places needed fixing — all derived from `ptype` rather than special-cased, so the
+Northwest Territories and Nunavut inherit the fix:
+
+1. **`jur_data.place_rows`** labelled its second row *"Separate provincial corporate
+   income tax return"* for every jurisdiction. Now derives the adjective from `ptype`.
+2. **The Service and Offer schema** named `areaServed` as `{"@type": "State"}`.
+   Schema.org defines `State` as *a state or province of a country*, which a Canadian
+   territory is not, so `AREA_TYPE` now yields `AdministrativeArea` for a territory.
+3. **Prose**: the place-data caption read *"does not vary by province"*, and the
+   excluded-filings list named a *"provincial registry"*. Both now read for a territory.
+
+A fourth, smaller one: the stored data block's `unsourced_note` said *"Provincial
+registry facts"*; `unique_block` already received `ptype`, so that is now correct too.
+
+Each of the first three is asserted in `build_f4_yt.py`'s `__main__` against the built
+HTML (`'territorial registry' in c`, `'by province or territory' in c`,
+`'"@type": "State"' not in c`), so a later territory cannot regress them.
+
+**The `cnf_provincial_return_name` meta key keeps its name.** Renaming it would orphan
+the 120 pages already live, so the key stays and only the value reads for a territory:
+*"None. Yukon territorial corporate income tax is assessed on the federal T2 return."*
+Same reasoning for the `provincial_corporate_return` keys inside the stored JSON block.
+
+### The stored paragraph was verified first, and one sentence was added
+
+All four claims in `jur_data`'s Yukon paragraph hold against
+`docs/seo/cra-t2-jurisdiction-counts.json`: 2,430 for 2023 and 2,270 for 2018 both
+exact; largest of the three territories (2,430 against 1,590 and 630); more than the
+other two combined (2,430 against 2,220); and the only one of the three with **more**
+corporations than six years earlier (Yukon +160, NWT −180, Nunavut flat at ±0).
+
+That last claim survives **only because it says "more"**. Nunavut did not shrink either,
+so a paragraph claiming Yukon was the only territory that did not decline would have
+been false. The wording was already right and was left alone; the build now pins both
+halves so a later rewrite cannot quietly strengthen it.
+
+What the paragraph did *not* say was that 2023's 2,430 is **down from 2,460 in 2022**,
+which on a six-point series reads as unbroken growth if it is left out. A sentence was
+added giving the fall and the range the rounding allows, **twenty-one to thirty-nine** —
+the same treatment PEI's closing sentence got on 2026-12-21. Both figures are rounded to
+the nearest ten, so the flat thirty the subtraction suggests is not a figure the table
+supports. That is three jurisdictions running in which checking the stored paragraph
+before writing has been worth doing.
+
+### Angle and price
+
+**"Territory" is a code on the return, not a different return.** The jurisdiction is a
+field on the T2 and the territorial tax is worked out on that same return, which is the
+arrangement eight of the ten provinces have. The line that divides the country runs
+between the two jurisdictions administering their own corporate income tax and everywhere
+else — and both of those two are provinces. Distinct from PEI's *scale is not a category*
+and the six angles before it.
+
+Yukon is **not** in `jur_data`'s HST set, so every page reads **$300.00 plus applicable
+sales tax per tax year** and the build refuses both *including HST* and any bare *plus
+HST*. Unlike the four HST jurisdictions nothing is substituted into the shared not-nil
+paragraph, which already names the sales-tax overflow price; the build asserts that
+rather than assuming it. `cnf_price_incl_hst` stays empty, as on the ten before it.
+
+### Two defects caught by my own assertions before anything was built
+
+- The **unfiled** and **holding** pages were missing the plan line 1212 statement that
+  there is no separate territorial return. Both now carry it, and the assertion covers
+  all twelve with no exemption, as PEI's does.
+- The shared territory note had been placed on **three** pages alongside `ONE_RETURN`,
+  giving those three two shared paragraphs each — which is exactly how PEI's first build
+  reached 0.84. It now sits on **one** page only.
+
+One further fix came from `gate.py`: the holding page's excerpt was 158 characters
+against a 155 limit, and was trimmed.
+
+### Checks
+
+`gate.py` clear on all 12. Similarity **governing maxima unchanged**: same-service 0.81,
+same-place 0.83, Yukon's own worst 0.82 — matching Newfoundland and PEI. The *unrelated*
+bucket rose 0.69 → 0.70 on one cross-jurisdiction pair (Yukon non-resident ↔ PEI
+unfiled); both pages carry the Section 7.4 qualification block verbatim, and that block
+was kept intact rather than paraphrased to shave 0.01 off a bucket already 0.13 below the
+family maximum. 579 visible chunks verbatim live, 0 missing. `h1=1` on each; every live
+`<title>`, canonical, meta description and national link target correct. `head_check.py`
+exit 0 on all 12. REST confirms all 12 tagged f4/55/58–69. `check_links.py` clean at 367
+targets.
+
+### Still open
+
+Two territories remain: the Northwest Territories (1,590) and Nunavut (630), 24 pages.
+The open items from earlier batches are unchanged — Ontario's and BC's 24 F4 pages carry
+no `cnf_place` or `cnf_service` term, no jurisdiction hub links its twelve children,
+`cnf_price`/`cnf_overflow_price` are not REST-registered for `nil_service_place`, and
+Family 1's modifier batches remain blocked on the 0.60 similarity ceiling.
