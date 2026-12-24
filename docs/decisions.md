@@ -18652,3 +18652,67 @@ The open items from earlier batches are unchanged — Ontario's and BC's 24 F4 p
 no `cnf_place` or `cnf_service` term, no jurisdiction hub links its twelve children,
 `cnf_price`/`cnf_overflow_price` are not REST-registered for `nil_service_place`, and
 Family 1's modifier batches remain blocked on the 0.60 similarity ceiling.
+
+## 2026-12-24 — Family 1 batch 21: five verticals live, 94 of 215
+
+Published `/nil-t2-filing-for-vending-machine-corporations/` (3645),
+`/nil-t2-filing-for-property-management-corporations/` (3648),
+`/nil-t2-filing-for-software-licensing-corporations/` (3651),
+`/nil-t2-filing-for-driving-school-corporations/` (3654) and
+`/nil-t2-filing-for-scrap-metal-corporations/` (3657). All five carry `cnf_family`
+f1 (term 14), the family-pattern Rank Math title and breadcrumb title, and no
+canonical. `nil_vertical` 89 → 94; the live-slug manifest 617 → 625 (the five, plus
+three items that were already live but had never been written down: two blog posts
+and `/data-security-and-privacy/`).
+
+Each vertical was picked for a fact pattern no live page already answers: a machine
+on premises the corporation does not own, money passing through that is not the
+corporation's, receipts arriving with nobody working, two registrations where
+surrendering one does nothing to the T2, and a full yard that is inventory rather
+than revenue.
+
+### Two defects caught after the first build, both mine
+
+**The closing FAQ answers were boilerplate.** Items 8 and 9 were written once and
+reused byte-identical across all five pages, which put 21 pairs at 1.000 against the
+0.80 FAQ ceiling; the "sold the fleet / sold the code" and "expenses do not make
+revenue" answers were close behind at 0.966 and 0.873. Twenty answers were rewritten
+so each carries its own page's facts, and the batch re-gated clean. **This is the same
+defect batch 20 was fixed for, and batch 20's own note here records the fix.** Reading
+that note did not stop me repeating it, so it is written down again, more plainly:
+the closing FAQ answers are the ones that go generic, and they are the ones to check
+first.
+
+**Every page carried template 2682's excerpt.** `wp_duplicate_post` copies the excerpt
+and the layout ops never touch it, so each new page described itself as "A numbered
+holding corporation files a T2 for every tax year it exists..." — a scrap metal
+corporation calling itself a numbered holding corporation. It is not in the visible
+body, which is why the build-side checks all passed, but WordPress renders it into the
+Elementor page config and it is what listings and share cards would use. Each excerpt
+is now the page's own meta description. **Setting the excerpt is now part of the F1
+publish sequence**: duplicate 2682, read version, two layout calls, publish with slug
+and term, set the excerpt, set Rank Math meta.
+
+`sweep_live.py` is what caught the excerpt, on the rendered HTML rather than the stored
+post. It also failed all five on a breadcrumb expectation that had gone stale — it
+wanted the short name, while task 22 moved every F1 page to the family pattern. Two
+batch 20 controls failed the same way, which is what proved the check wrong rather than
+the pages. It now accepts either form and still fails the template's own wording.
+
+### Checks
+
+`strongcheck.py` 5/5 pass, 0 source strings surviving and 0 own strings missing.
+Page similarity highest pair 0.600, which is tattoo-studio ↔ esthetics and predates
+this batch; batch 21's own highest is 0.564 (vending ↔ software licensing). FAQ
+answers 940 across 94 pages, highest pair 0.865, **0 new over 0.80 and 7 known**.
+`sweep_live.py` clear on all five plus the two batch 20 controls, 109 copy strings
+checked each. `head_check.py` exit 0. `check_links.py` clean at 367 targets.
+
+### Still open
+
+Family 1 stands at 94 of 215. The modifier batches remain blocked on the 0.60 page
+ceiling, and the constraint is the template's shared furniture rather than the copy
+written for each page — that decision is still Navneet's. The earlier open items are
+unchanged: Ontario's and BC's 24 F4 pages carry no `cnf_place` or `cnf_service` term,
+no jurisdiction hub links its twelve children, and `cnf_price`/`cnf_overflow_price`
+are not REST-registered for `nil_service_place`.

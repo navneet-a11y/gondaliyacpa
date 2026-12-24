@@ -4166,5 +4166,65 @@
     "set_on": "2026-12-23"
    }
   ]
+ },
+ "nil_vertical_f1_batch21": {
+  "note": "Family 1 batch 21: five verticals, IDs 3645-3657, all live, cnf_family f1 (term 14), nil_vertical 89 -> 94 of the family's 215. Each page is a duplicate of template 2682 rewritten by two wp_update_page_layout calls (36 ops then 35); the copy is published at its own slug, never with wp_republish_post, which would replace 2682 itself. rank_math_title and rank_math_breadcrumb_title both carry the family pattern 'Nil T2 Filing for <Name> Corporations', per task 22; no canonical is set. TWO DEFECTS WERE CAUGHT AFTER THE FIRST BUILD, BOTH MINE. (1) The closing FAQ answers were written as boilerplate, byte-identical across all five pages, which put 21 pairs at 1.000 against the 0.80 FAQ ceiling; 20 answers were rewritten to carry each page's own facts. This is the same defect batch 20 was fixed for. (2) Every page carried template 2682's excerpt ('A numbered holding corporation files a T2 for every tax year it exists...'), which renders into the Elementor page config, so a scrap metal page described itself as a numbered holding corporation. wp_duplicate_post copies the excerpt and the layout ops never touch it; each excerpt is now the page's own meta description, and sweep_live.py is what caught it. That sweep also failed every live F1 page on a stale breadcrumb expectation (it wanted the short name, not the family pattern); its check now accepts either and still fails the template's own wording. Gates after the fixes: strongcheck 5/5 pass; page similarity highest pair 0.600, which is tattoo-studio vs esthetics and pre-existing, batch 21's own highest being 0.564; FAQ highest pair 0.865 with 0 new over 0.80 and 7 known; sweep_live.py clear on all five plus two batch 20 controls; head_check.py exit 0; check_links.py clean at 367 targets.",
+  "items": [
+   {
+    "post_id": 3645,
+    "post_type": "nil_vertical",
+    "slug": "nil-t2-filing-for-vending-machine-corporations",
+    "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-vending-machine-corporations/",
+    "rank_math_title": "Nil T2 Filing for Vending Machine Corporations",
+    "rank_math_description": "A route can stop being serviced while every machine stays put. What decides whether a vending machine corporation had a nil year, and what the year costs.",
+    "rank_math_focus_keyword": "vending machine corporation nil t2",
+    "rank_math_breadcrumb_title": "Nil T2 Filing for Vending Machine Corporations",
+    "set_on": "2026-12-24"
+   },
+   {
+    "post_id": 3648,
+    "post_type": "nil_vertical",
+    "slug": "nil-t2-filing-for-property-management-corporations",
+    "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-property-management-corporations/",
+    "rank_math_title": "Nil T2 Filing for Property Management Corporations",
+    "rank_math_description": "Rent collected for owners is not revenue. What decides whether a property management corporation had a nil year, and what the year costs.",
+    "rank_math_focus_keyword": "property management corporation nil t2",
+    "rank_math_breadcrumb_title": "Nil T2 Filing for Property Management Corporations",
+    "set_on": "2026-12-24"
+   },
+   {
+    "post_id": 3651,
+    "post_type": "nil_vertical",
+    "slug": "nil-t2-filing-for-software-licensing-corporations",
+    "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-software-licensing-corporations/",
+    "rank_math_title": "Nil T2 Filing for Software Licensing Corporations",
+    "rank_math_description": "Development can stop while the licence revenue keeps arriving. What decides whether a software licensing corporation had a nil year, and what the year costs.",
+    "rank_math_focus_keyword": "software licensing corporation nil t2",
+    "rank_math_breadcrumb_title": "Nil T2 Filing for Software Licensing Corporations",
+    "set_on": "2026-12-24"
+   },
+   {
+    "post_id": 3654,
+    "post_type": "nil_vertical",
+    "slug": "nil-t2-filing-for-driving-school-corporations",
+    "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-driving-school-corporations/",
+    "rank_math_title": "Nil T2 Filing for Driving School Corporations",
+    "rank_math_description": "Handing back a driving school licence does nothing about the T2. What a driving school corporation still owes after it stops teaching, and what the year costs.",
+    "rank_math_focus_keyword": "driving school corporation nil t2",
+    "rank_math_breadcrumb_title": "Nil T2 Filing for Driving School Corporations",
+    "set_on": "2026-12-24"
+   },
+   {
+    "post_id": 3657,
+    "post_type": "nil_vertical",
+    "slug": "nil-t2-filing-for-scrap-metal-corporations",
+    "url": "https://corpnilfilingfor300.ca/nil-t2-filing-for-scrap-metal-corporations/",
+    "rank_math_title": "Nil T2 Filing for Scrap Metal Corporations",
+    "rank_math_description": "A yard full of material is stock, not revenue. What decides whether a scrap metal corporation had a nil year, and what the year costs.",
+    "rank_math_focus_keyword": "scrap metal corporation nil t2",
+    "rank_math_breadcrumb_title": "Nil T2 Filing for Scrap Metal Corporations",
+    "set_on": "2026-12-24"
+   }
+  ]
  }
 }

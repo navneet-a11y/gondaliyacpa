@@ -100,16 +100,20 @@ for slug in sys.argv[1:]:
     # graph above, takes its last crumb from rank_math_breadcrumb_title. A
     # duplicate of 2682 inherits that field, so a page published without it
     # being set names "Numbered Holding Corporations" as itself. Five pages
-    # did until 2026-12-08. The crumb is the SEO title without the family
-    # prefix, which is how every correct page reads.
+    # did until 2026-12-08. What the crumb has to do is name THIS page: since
+    # task 22 switched every F1 page to the family pattern, the live crumb
+    # reads "Nil T2 Filing for <Name> Corporations". The short form is still
+    # accepted, because older pages were written that way; anything else,
+    # and the template's own wording above all, is the defect this catches.
     crumb = re.search(r'"position":"2","item":\{"@id":"[^"]*","name":'
                       r'"([^"]*)"', html)
-    want_crumb = v['title'].replace('Nil T2 Filing for ', '')
+    short = v['title'].replace('Nil T2 Filing for ', '')
+    family = 'Nil T2 Filing for %s' % short
     if not crumb:
         probs.append('no Rank Math breadcrumb crumb 2 found')
-    elif norm(crumb.group(1)) != norm(want_crumb):
-        probs.append('breadcrumb names %r, expected %r'
-                     % (crumb.group(1), want_crumb))
+    elif norm(crumb.group(1)) not in (norm(short), norm(family)):
+        probs.append('breadcrumb names %r, expected %r or %r'
+                     % (crumb.group(1), family, short))
     n_ld = html.count('application/ld+json')
     if n_ld != 2:
         probs.append('%d JSON-LD blocks, expected 2' % n_ld)
