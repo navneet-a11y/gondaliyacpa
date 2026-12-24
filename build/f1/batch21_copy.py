@@ -237,27 +237,31 @@ BATCH21['vending-machine-corporations'] = {
     'and the share paid to the host building is an expense out of it. Both '
     'sides belong in the return.'),
    ('We sold the route to another operator. Is the year of the sale nil?',
-    'No. A sale of machines and site contracts puts a receipt in the year, so '
-    'that year has revenue in it and goes to gondaliyacpa.ca at $350.00 plus '
-    'HST per year.'),
+    'No. A sale of the machines and the site contracts puts proceeds in the '
+    'year the deal completed, so that year is not nil. It moves to '
+    'gondaliyacpa.ca at $350.00 plus HST per year, where the disposal of the '
+    'units and anything paid for the contracts themselves are dealt with '
+    'properly.'),
    ('Do we still file if every machine has been scrapped and the company does '
     'nothing?',
     'Yes. A corporation files a T2 every year until it is formally dissolved, '
     'and a final return is due within six months of dissolution. An empty '
     'company with no machines left still has years to file.'),
-   ('How many quiet years can we catch up at once?',
-    'All of them, filed oldest year first so each year&rsquo;s opening balances '
-    'line up with the year before. Each year is its own return at $300.00 plus '
-    'HST per tax year.'),
-   ('Who signs, and does anyone have to come in?',
-    'An authorized signing officer of the corporation signs one T183CORP for '
-    'each tax year, on screen, from anywhere. The return is transmitted by a '
-    'registered EFILE electronic filer and the CRA confirmation is emailed '
-    'within 3 business days.'),
+   ('We have no idea which of the last five years had collections in them. '
+    'Where does this start?',
+    'With the bank statements rather than with the machines. Each year is '
+    'settled by what was deposited and what the readers put through, and that '
+    'reconstruction is done once for the whole stretch. The years are then '
+    'transmitted oldest first, each at $300.00 plus HST per tax year.'),
+   ('Does the owner have to come into an office to sign anything?',
+    'No. An authorized signing officer signs one T183CORP for each tax year on '
+    'screen, wherever the route was run from. A registered EFILE electronic '
+    'filer transmits each year and the confirmation is emailed within 3 '
+    'business days.'),
    ('We also rent space to another operator&rsquo;s machines. Still nil?',
-    'No. Rent received is revenue, and a corporation receiving rent is not nil '
-    'for that year. That file goes to gondaliyacpa.ca at $350.00 plus HST per '
-    'year.')],
+    'No. Letting another operator place machines on space the corporation '
+    'controls is rent, and a year with rent in it falls outside this service. '
+    'It goes to gondaliyacpa.ca at $350.00 plus HST per year.')],
  'fee': FEE,
  'overflow': OVERFLOW,
 }
@@ -456,19 +460,22 @@ BATCH21['property-management-corporations'] = {
     'No. A trust or brokerage report to a provincial regulator is a separate '
     'obligation under separate rules. Filing one does nothing about the T2, and '
     'filing the T2 does nothing about the other.'),
-   ('How many quiet years can we catch up at once?',
-    'All of them, filed oldest year first so each year&rsquo;s opening balances '
-    'line up with the year before. Each year is its own return at $300.00 plus '
+   ('Four years went unfiled while the portfolio wound down. Can they all be '
+    'done now?',
+    'Yes. The work is separating the fee the corporation charged from the '
+    'owner money it was holding, year by year, and that is done once across '
+    'the whole period. The returns then go oldest first, each at $300.00 plus '
     'HST per tax year.'),
-   ('Who signs, and does anyone have to come in?',
-    'An authorized signing officer of the corporation signs one T183CORP for '
-    'each tax year, on screen, from anywhere. The return is transmitted by a '
-    'registered EFILE electronic filer and the CRA confirmation is emailed '
-    'within 3 business days.'),
+   ('Who signs for the corporation, and can it be the principal broker?',
+    'Whoever holds office as an authorized signing officer signs, which on a '
+    'brokerage is commonly the principal broker, and the signature goes on one '
+    'T183CORP for each tax year. A registered EFILE electronic filer transmits '
+    'it, with the confirmation emailed within 3 business days.'),
    ('We sold our management contracts. Is the year of the sale nil?',
-    'No. Proceeds from selling the contracts put a receipt in that year, so the '
-    'year has revenue in it and goes to gondaliyacpa.ca at $350.00 plus HST per '
-    'year.')],
+    'No. Consideration for the management contracts is a receipt, and a year '
+    'containing one is not nil. It goes to gondaliyacpa.ca at $350.00 plus HST '
+    'per year, which is also where any amount attributed to the book of '
+    'business itself belongs.')],
  'fee': FEE,
  'overflow': OVERFLOW,
 }
@@ -664,22 +671,26 @@ BATCH21['software-licensing-corporations'] = {
     'where nothing else happened, and it is the single most common reason a '
     'quiet year turns out not to be nil.'),
    ('We sold the source code to an acquirer. Is that year nil?',
-    'No. Proceeds from selling the code put a receipt in that year, so the year '
-    'has revenue in it and goes to gondaliyacpa.ca at $350.00 plus HST per '
+    'No. Consideration for the code is a receipt in the year the deal closed, '
+    'so that year is not nil. It moves to gondaliyacpa.ca at $350.00 plus HST '
+    'per year, where a disposal of the intellectual property is treated as '
+    'that rather than as ordinary licence income.'),
+   ('Can three back years be filed at the same time?',
+    'Yes, and the payout statements decide which of them had money in them, so '
+    'some may be nil years and some may not. Whatever the mix turns out to be, '
+    'they are transmitted oldest year first, each at $300.00 plus HST per tax '
     'year.'),
-   ('How many quiet years can we catch up at once?',
-    'All of them, filed oldest year first so each year&rsquo;s opening balances '
-    'line up with the year before. Each year is its own return at $300.00 plus '
-    'HST per tax year.'),
-   ('Who signs, and does anyone have to come in?',
-    'An authorized signing officer of the corporation signs one T183CORP for '
-    'each tax year, on screen, from anywhere. The return is transmitted by a '
-    'registered EFILE electronic filer and the CRA confirmation is emailed '
-    'within 3 business days.'),
+   ('Both founders live in different cities now. Does that complicate the '
+    'signing?',
+    'No. One authorized signing officer signs each year&rsquo;s T183CORP, not '
+    'every shareholder, and it is signed on screen from wherever that person '
+    'is. A registered EFILE electronic filer transmits the return and the '
+    'confirmation is emailed within 3 business days.'),
    ('The corporation now only holds the trademark and takes licence fees. Still '
     'nil?',
-    'No. A corporation receiving licence or royalty income is not nil for that '
-    'year. That file goes to gondaliyacpa.ca at $350.00 plus HST per year.')],
+    'No. Licence and royalty receipts are revenue whether they arise on '
+    'software or on a mark, so a year in which they arrived is not a nil year. '
+    'That file belongs with gondaliyacpa.ca at $350.00 plus HST per year.')],
  'fee': FEE,
  'overflow': OVERFLOW,
 }
@@ -867,27 +878,30 @@ BATCH21['driving-school-corporations'] = {
     'sheet.'),
    ('The cars are parked on a driveway and insured. Does insuring them make the '
     'year active?',
-    'No. Insurance and plate renewals are expenses. They do not create revenue, '
-    'and a year with costs and no receipts is still a year with no revenue in '
-    'it.'),
+    'No. Insurance and plate renewals are costs, and costs do not make revenue. '
+    'The year is reported with those amounts on the income statement against '
+    'nil revenue, which is the normal shape of a return for a school that has '
+    'stopped teaching.'),
    ('We want to reapply for a school licence in a few years. Does the old '
     'company matter?',
     'It can. A new application and a new corporation both tend to draw '
     'attention to what came before, which is a reason to have the earlier years '
     'filed rather than outstanding.'),
-   ('How many quiet years can we catch up at once?',
-    'All of them, filed oldest year first so each year&rsquo;s opening balances '
-    'line up with the year before. Each year is its own return at $300.00 plus '
+   ('The school shut six years ago and nothing was ever filed. Is it too '
+    'late?',
+    'No. An unfiled year does not expire, and six of them are caught up in one '
+    'engagement. They are prepared oldest first so the vehicle balances carry '
+    'forward correctly from one year to the next, each year at $300.00 plus '
     'HST per tax year.'),
-   ('Who signs, and does anyone have to come in?',
-    'An authorized signing officer of the corporation signs one T183CORP for '
-    'each tax year, on screen, from anywhere. The return is transmitted by a '
-    'registered EFILE electronic filer and the CRA confirmation is emailed '
-    'within 3 business days.'),
+   ('Does the former instructor sign, or does a shareholder?',
+    'Whoever holds office as an authorized signing officer of the corporation, '
+    'which is a corporate role rather than a teaching one. One T183CORP is '
+    'signed for each tax year and transmitted by a registered EFILE electronic '
+    'filer, with the confirmation emailed within 3 business days.'),
    ('We sold the fleet to another school. Is the year of the sale nil?',
-    'No. Proceeds from selling the vehicles put a receipt in that year, so the '
-    'year has revenue in it and goes to gondaliyacpa.ca at $350.00 plus HST per '
-    'year.')],
+    'No. Selling the cars is a disposal, and the proceeds measured against their '
+    'written-down value belong in that year&rsquo;s return. That makes the year '
+    'active, and it goes to gondaliyacpa.ca at $350.00 plus HST per year.')],
  'fee': FEE,
  'overflow': OVERFLOW,
 }
@@ -1068,26 +1082,30 @@ BATCH21['scrap-metal-corporations'] = {
     'It belongs to the year the corporation was paid. That is often what turns '
     'a year the owner remembers as quiet into a year with revenue in it.'),
    ('We sold the loader but no metal. Still nil?',
-    'No. Selling equipment puts a receipt in that year, so the year has revenue '
-    'in it and goes to gondaliyacpa.ca at $350.00 plus HST per year.'),
+    'No. Disposing of the loader is measured against its written-down value on '
+    'Schedule 8, so the year has something in it even though no metal moved. '
+    'It goes to gondaliyacpa.ca at $350.00 plus HST per year.'),
    ('The yard lease and insurance still get paid. Does that make the year '
     'active?',
-    'No. Those are expenses. They do not create revenue, and a year with site '
-    'costs and no sales is still a year with no revenue in it.'),
+    'No. Site costs are expenses and belong on the income statement. A year '
+    'showing a lease, insurance and no sales at all is a coherent return '
+    'rather than a problem, and it is still a nil year.'),
    ('We let someone store equipment on our site for a monthly amount. Still '
     'nil?',
-    'No. Rent received is revenue, and a corporation receiving rent is not nil '
-    'for that year. That file goes to gondaliyacpa.ca at $350.00 plus HST per '
+    'No. That is rental income, and it makes no difference that the metal never '
+    'moved: a corporation receiving rent sits outside what this service covers '
+    'for that year. The file goes to gondaliyacpa.ca at $350.00 plus HST per '
     'year.'),
-   ('How many quiet years can we catch up at once?',
-    'All of them, filed oldest year first so each year&rsquo;s opening balances '
-    'line up with the year before. Each year is its own return at $300.00 plus '
-    'HST per tax year.'),
-   ('Who signs, and does anyone have to come in?',
-    'An authorized signing officer of the corporation signs one T183CORP for '
-    'each tax year, on screen, from anywhere. The return is transmitted by a '
-    'registered EFILE electronic filer and the CRA confirmation is emailed '
-    'within 3 business days.'),
+   ('We held the yard four years without selling. Can those years be done '
+    'together?',
+    'Yes. The inventory figure has to be carried from each year end into the '
+    'next, which is why they are prepared oldest first rather than in any '
+    'order. Each year is its own return at $300.00 plus HST per tax year.'),
+   ('Can all of this be done without anyone leaving the yard?',
+    'Yes. One T183CORP per tax year is signed on screen by an authorized '
+    'signing officer of the corporation. A registered EFILE electronic filer '
+    'transmits each year and the confirmation is emailed within 3 business '
+    'days.'),
    ('If we clear the yard and wind the company up, is that the end of it?',
     'Close. A corporation files a T2 every year until it is formally dissolved, '
     'and a final return is due within six months of dissolution. The years '
