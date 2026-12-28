@@ -19116,3 +19116,83 @@ So "make the banner like Toronto" is a fork, not a tweak:
 Left for him to pick. The stock banner photo is also worth raising on its own account: the firm
 has its own photography, and the city hubs use it, while every jurisdiction hub uses a stock
 picture of unrelated people.
+
+## 2026-12-28 — the jurisdiction hub banner, rebuilt to the Toronto arrangement on all 13
+
+Navneet, looking at the extended `/ontario/`: "its not looking like toronto.. even banner is
+different photo missing at start". Both halves were right, and neither was what I first thought.
+
+**The photo at the start.** The live Toronto hub opens its lead section as a 50/50 block, text
+beside the firm's own office photo. No jurisdiction hub carried a content photo at all. Ontario
+now opens the same way. Done first, separately, because it was unambiguous.
+
+**The banner, and a reading that was wrong twice.** Asked how to change it, Navneet chose "all 13
+like Toronto". The option was described from a first reading of Toronto's markup that said its
+hero had no background at all, so the hubs were rebuilt with a clean white hero and published to
+Ontario. A screenshot showed that was wrong: Toronto's banner is dark with a photo. The markup
+read had looked for background rules on the section's own element IDs and found none, because the
+background is set ten levels up the tree. Measuring the rendered page in the browser settled it:
+
+- Toronto's banner photo is `business-executives-having-meeting_1098-18316-1.jpg`, a 2026/11
+  re-upload of the identical picture the hubs already used
+- its overlay is `rgb(11,26,51)` at opacity .82, which is exactly the hubs' own
+  `rgba(11,26,51,.82)` gradient
+
+So the photo and the wash were never the difference, and the white hero was further from Toronto,
+not closer. It was reverted within the same working session; the lesson is that a visual question
+is settled by rendering the page, not by reading its markup, and the first screenshot should have
+come before the first opinion.
+
+**What the difference actually is: the arrangement.** Toronto lays the hero out in two columns,
+the heading and lede left, the firm's standing right, then two buttons in the site's blue. The
+hubs stacked one column with a single navy button. All 13 now carry Toronto's arrangement:
+
+- two columns, collapsing to one under 900px
+- right-hand block: CPA Ontario Registered Firm, Firm Registration 61330051, and the registered
+  EFILE electronic filer sentence, which moved there from the lede so it is not said twice
+- the lede becomes "Nil T2 filing for <jurisdiction> corporations. One price for every tax year,
+  with no hourly billing and no add-on fees."
+- two buttons, Start Nil T2 Filing NOW and See the price, both `#2087c9` with a navy hover
+
+Each hub keeps its own price line, so Ontario and the four HST provinces read "$300.00 Plus HST
+Per Tax Year" and the other eight "$300.00 Plus Applicable Sales Tax Per Tax Year". The price line
+is kept in the banner although Toronto has none, because dropping the price from thirteen banners
+was not what was asked for.
+
+Applied as targeted edits, three per page, never by republishing whole files: a site-wide replace
+was ruled out after a dry run showed the hub stylesheet is shared by **901 posts**, so it would
+have restyled Family 1, 5 and 8 as well. All 13 verified live: two columns, the badge and two
+buttons on every one.
+
+### Drift found on British Columbia, Alberta and Quebec, reported rather than "fixed"
+
+Ten of the thirteen build files now match their live page byte for byte. Three do not, all from
+before today, and the hero edits did not touch any of it:
+
+- **The centring fix was missing from live on all three**, as it was on Ontario, 698 bytes of it.
+  The October note says it "was fixed by hand on the three hubs live at the time"; those three
+  are these three, and their stored content never received it. Applied now, so all 13 match on
+  that block.
+- **The builder is stale on two service-card descriptions.** Live British Columbia reads "the
+  $300.00 plus applicable sales tax fee" where the builder emits "the $300.00 fee". Live is the
+  fuller and more correct wording. **Regenerating these hubs from the builder would strip the tax
+  qualifier off those cards**, so the builder needs updating before anyone rebuilds them. Not
+  changed here, because it is not known how many of the twelve live pages were hand-corrected the
+  same way, and guessing would make the repo wrong in a new direction.
+- **One FAQ sentence differs in the other direction.** The builder says "The sales tax that
+  applies where your corporation is resident is added at checkout"; live British Columbia and
+  Alberta still say "Tax is added at the rate for your province". The newer sentence is in the
+  builder for those two only; New Brunswick, Nova Scotia, Prince Edward Island and Newfoundland
+  and Labrador still carry the older one in the builder **and** live, which is why the gate passes
+  them. This was briefly mistaken here for a breach of the 2026-10-21 ruling and is not one: the
+  ruling dropped a rate or a tax-inclusive total, and this sentence states no number. It is a
+  wording inconsistency across six hubs, for Navneet to settle, and nothing was edited on its
+  account.
+
+The rest of the gap on all three is the author block's JSON whitespace, compact on live and spaced
+in the builder, which parses identically.
+
+**What this keeps proving:** the gate reads build files, nothing reads the live page, and the two
+drift apart in both directions. Ontario yesterday had three fixes live that the generator lacked
+and one the generator had and live lacked. These three have the same in miniature. A gate that
+never reads production cannot see production.

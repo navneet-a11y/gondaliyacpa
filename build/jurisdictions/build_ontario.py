@@ -230,12 +230,26 @@ EXTRA_CSS = (
 
 def build():
     b = [CSS, EXTRA_CSS]
-    b.append('<div class="cnf-hero"><div class="cnf-hero-in"><h1>Nil T2 Filing in '
-             'Ontario</h1><p class="cnf-hero-sub">$300.00 Plus HST Per Tax Year</p>'
-             '<p class="cnf-hero-lede">We are a registered EFILE electronic filer. '
-             'Your return is transmitted to the Canada Revenue Agency '
-             'electronically.</p><p><a class="cnf-hero-btn" href="' + FORM + '">'
-             'Start Nil T2 Filing NOW</a></p></div></div>')
+    # Toronto's arrangement, matching build_jurisdiction.py: heading and lede
+    # left, the firm's standing right, then the two buttons. This module keeps
+    # its own copy of the hero because page 516 is built here, not there.
+    b.append('<div class="cnf-hero"><div class="cnf-hero-in">'
+             '<div class="cnf-hero-cols">'
+             '<div><h1>Nil T2 Filing in Ontario</h1>'
+             '<p class="cnf-hero-sub">$300.00 Plus HST Per Tax Year</p>'
+             '<p class="cnf-hero-lede">Nil T2 filing for Ontario corporations. '
+             'One price for every tax year, with no hourly billing and no '
+             'add-on fees.</p></div>'
+             '<div class="cnf-hero-badge">'
+             '<p class="cnf-hero-badge-t">CPA Ontario Registered Firm</p>'
+             '<p>Firm Registration 61330051</p>'
+             '<p>Registered EFILE electronic filer. Your CRA confirmation is '
+             'emailed within 3 business days.</p></div>'
+             '</div>'
+             '<p class="cnf-hero-btns">'
+             '<a class="cnf-hero-btn" href="' + FORM + '">Start Nil T2 Filing '
+             'NOW</a><a class="cnf-hero-btn" href="' + SITE + '/pricing/">'
+             'See the price</a></p></div></div>')
     b.append('<div class="cnf-w">')
     b.append('<nav class="cnf-crumb" aria-label="Breadcrumb">'
              + a(SITE + '/', 'Nil T2 filing in Canada') + ' &rsaquo; '

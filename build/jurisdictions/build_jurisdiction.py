@@ -99,8 +99,6 @@ def tax_line(j):
             if j['slug'] in HST_JURISDICTIONS else
             'The sales tax that applies where your corporation is '
             'resident is added at checkout.')
-HERO_IMG = (SITE + '/wp-content/uploads/2026/09/'
-            'business-executives-having-meeting_1098-18316.jpg')
 
 NOT_NIL = ('This service is for a corporation with no activity in the tax year. A '
            'corporation with investment income, rental income, or dividends paid or '
@@ -155,13 +153,27 @@ SERVICE_CARDS = json.load(io.open(
     encoding='utf-8'))
 
 
+# The banner photo and its wash are NOT what makes these hubs look unlike the
+# city hubs: the live Toronto hero uses this same picture under an overlay of
+# rgb(11,26,51) at .82, which is this exact gradient. Measured in the browser
+# on 2026-12-28 after a first reading of the markup got it wrong. What differs
+# is the arrangement, handled in the hero markup below.
+HERO_IMG = (SITE + '/wp-content/uploads/2026/09/'
+            'business-executives-having-meeting_1098-18316.jpg')
+
 CSS = """<style>.cnf-hero{background-image:linear-gradient(rgba(11,26,51,.82),rgba(11,26,51,.82)),url('""" + HERO_IMG + """');background-size:cover;background-position:center center;background-repeat:no-repeat;padding:40px 20px}
 .cnf-hero-in{max-width:1140px;margin:0 auto;text-align:left}
 .cnf-hero h1{color:#fff;font-family:Poppins,sans-serif;font-weight:700;font-size:40px;line-height:1.25;margin:0}
 .cnf-hero .cnf-hero-sub{color:#fff;font-family:Poppins,sans-serif;font-weight:600;font-size:25px;margin:10px 0 0}
 .cnf-hero .cnf-hero-lede{color:#fff;font-family:Lato,sans-serif;font-size:17px;line-height:1.6;margin:10px 0 0;max-width:860px}
-.cnf-hero .cnf-hero-btn{display:inline-block;background:#314d8a;color:#fff!important;padding:20px 50px;border-radius:35px;font-family:Poppins,sans-serif;font-weight:600;font-size:18px;text-decoration:none!important;margin:24px 0 0}
-.cnf-hero .cnf-hero-btn:hover,.cnf-hero .cnf-hero-btn:focus{background:#2087c9;color:#fff!important;text-decoration:none!important}
+.cnf-hero-cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.cnf-hero-badge{text-align:center;color:#fff;font-family:Lato,sans-serif;font-size:17px;line-height:1.6}
+.cnf-hero-badge p{margin:0 0 6px}
+.cnf-hero-badge .cnf-hero-badge-t{font-family:Poppins,sans-serif;font-weight:600;font-size:28px;margin:0 0 10px}
+.cnf-hero-btns{display:flex;gap:18px;flex-wrap:wrap;margin:24px 0 0}
+.cnf-hero .cnf-hero-btn{display:inline-block;background:#2087c9;color:#fff!important;padding:20px 50px;border-radius:35px;font-family:Poppins,sans-serif;font-weight:600;font-size:18px;text-decoration:none!important;margin:0}
+.cnf-hero .cnf-hero-btn:hover,.cnf-hero .cnf-hero-btn:focus{background:#314d8a;color:#fff!important;text-decoration:none!important}
+@media(max-width:900px){.cnf-hero-cols{grid-template-columns:1fr;gap:26px}.cnf-hero-badge{text-align:left}}
 @media(max-width:767px){.cnf-hero{padding:32px 16px}.cnf-hero h1{font-size:28px}.cnf-hero .cnf-hero-sub{font-size:20px}.cnf-hero .cnf-hero-btn{padding:16px 34px;font-size:16px}}
 .entry-header{display:none!important}
 .ast-article-single,.ast-article-single .entry-content{margin-top:0;padding-top:0}
@@ -632,11 +644,26 @@ def build(j):
     url = '%s/%s/' % (SITE, j['slug'])
     name, short = j['name'], j['short']
 
-    hero = ('<div class="cnf-hero"><div class="cnf-hero-in"><h1>' + j['h1'] + '</h1>'
+    # Laid out as the live Toronto hub lays its hero out: the heading and lede
+    # on the left, the firm's standing on the right, then the two buttons.
+    # The EFILE sentence moves into that right-hand block, which is where
+    # Toronto carries it, so it is not said twice.
+    hero = ('<div class="cnf-hero"><div class="cnf-hero-in">'
+            '<div class="cnf-hero-cols">'
+            '<div><h1>' + j['h1'] + '</h1>'
             '<p class="cnf-hero-sub">' + price_title(j) + '</p>'
-            '<p class="cnf-hero-lede">We are a registered EFILE electronic filer. Your '
-            'return is transmitted to the Canada Revenue Agency electronically.</p>'
-            '<p><a class="cnf-hero-btn" href="' + FORM + '">Start Nil T2 Filing NOW</a>'
+            '<p class="cnf-hero-lede">Nil T2 filing for ' + name + ' corporations. '
+            'One price for every tax year, with no hourly billing and no add-on '
+            'fees.</p></div>'
+            '<div class="cnf-hero-badge">'
+            '<p class="cnf-hero-badge-t">CPA Ontario Registered Firm</p>'
+            '<p>Firm Registration 61330051</p>'
+            '<p>Registered EFILE electronic filer. Your CRA confirmation is '
+            'emailed within 3 business days.</p></div>'
+            '</div>'
+            '<p class="cnf-hero-btns">'
+            '<a class="cnf-hero-btn" href="' + FORM + '">Start Nil T2 Filing NOW</a>'
+            '<a class="cnf-hero-btn" href="' + SITE + '/pricing/">See the price</a>'
             '</p></div></div>\n')
 
     b = ['<div class="cnf-w">']
