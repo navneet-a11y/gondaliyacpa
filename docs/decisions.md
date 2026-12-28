@@ -18904,3 +18904,77 @@ content rates that is worth a credentialed write path — `build/f14/publish.py`
 Ontario's and BC's 24 F4 pages carry no `cnf_place` or `cnf_service` term, no jurisdiction hub
 links its twelve children, and `cnf_price`/`cnf_overflow_price` are still not REST-registered
 for `nil_service_place`.
+
+## 2026-12-28 — `/locations/` had silently fallen 103 pages behind, and the gate kept passing
+
+Navneet asked where the twelve new Toronto service pages were linked from. The answer was
+nowhere: all twelve had zero inbound internal links, against plan line 1360 ("Orphan URLs
+allowed | 0 | 0 | 0 | 0 | Hard rule") and line 1526, which sets a five-inbound minimum for
+Family 4 and calls it "the largest orphan risk". He then asked whether they should be on the
+locations hub. They should, and the plan says so at line 1203: `/locations/` is the only place
+index, clustering F3 and F4, with "15 city hubs and 336 service-place URLs link up".
+
+Checking the live hub turned up something larger than the Toronto gap. `/locations/` was
+generated from a **2026-11-16 snapshot of 53 children while 156 were live**, so **103 Family 4
+pages were orphaned from the place index**, not twelve:
+
+- Saskatchewan named five of its twelve service pages, though all twelve were live.
+- Manitoba, Nova Scotia, New Brunswick, Newfoundland and Labrador, Prince Edward Island,
+  Yukon and Northwest Territories each carried `live=[]` while each had twelve live.
+- Nunavut genuinely has none yet, and still carries `live=[]` correctly.
+- No city hub was linked at all; the only "toronto" href on the page pointed at
+  `https://gondaliyacpa.ca/toronto/`, the sister domain.
+
+7 + (12 x 7) = 91, plus Toronto's 12, is 103, which is exactly 156 - 53.
+
+**The reason this went unnoticed is the shape of the gate, and that is the lesson.** The hub
+gate compares the rendered links against `build/f16/locations-hub-children.json`, and that file
+was itself the stale snapshot. The gate was checking the hub against its own past, so it
+reported clear every time while the hub drifted a hundred pages behind the site. A gate whose
+expectation comes from the artefact it is gating cannot detect staleness — it can only detect
+corruption. `locations-hub-children.json` now carries a note saying so, and saying to refresh it
+whenever an F4 batch ships. Its `note` field also originally claimed the list was "read from the
+live site", which was not true; it is composed from the twelve service templates across thirteen
+places and then checked slug by slug against `docs/seo/live-slugs.json` and the Toronto HTTP 200
+checks. The note now records that provenance instead.
+
+Navneet chose to regenerate all 156 rather than patch Toronto in alone.
+
+`build/f16/build_locations_hub.py` changed accordingly: every province's `live` list dropped so
+all twelve render (Nunavut excepted), a new twelve-entry `CITIES` list, a `city()` renderer and
+a `city_jump()`, and a new "Every City Page on This Site" section. Only Toronto has
+`built=True`, so only Toronto renders a child grid; the other eleven render as a heading link to
+their hub. The city cards carry **no per-card paragraph**: all twelve cities are in Ontario, so
+the Ontario/federal-T2 point and the Ontario annual return exclusion are stated once in the
+section lead rather than twelve times, which is the same reason the province cards each state
+their own registry filing but not the federal one. The lead also states once that a registered
+office in a former municipality of Toronto — Scarborough, North York, Etobicoke — is a
+registered office in Toronto. Those three failed the 6(k) screening test and have no hub of
+their own, and their corporations are inside Toronto's figure, so saying it here is what keeps
+the absence of a Scarborough page from reading as an oversight.
+
+The title moved from "Nil T2 Filing by Province in Canada" to "Nil T2 Filing by Province **and
+City** in Canada", in the page, the Rank Math title and the CollectionPage schema, since the
+page now indexes both. The hub keeps the national price string `$300.00 plus applicable sales
+tax per tax year` per the 2026-11-12 decision, because only five of thirteen jurisdictions
+charge HST.
+
+Verified live on page 1191: 156 service links present with none missing, 13 jurisdiction hubs,
+12 city hubs, 185 distinct internal links against the F16 cap of 400 (plan line 1538), the
+`[cnf_child_count type="nil_service_place"]` shortcode resolving to 156, and the hard-rule sweep
+clear. The rendered body was diffed against the built file and differs only by that resolved
+shortcode and the `decoding="async"` WordPress adds to the two reviewer images.
+
+One sweep result is worth recording so it is not re-investigated: the sweep flags "FAQPage" on
+this page, and it is a false positive. The match is the page's own CSS comment, `/* FAQ. Visual
+only: hard rule 6 forbids FAQPage schema. */`. There is no FAQPage schema; the FAQ is
+`<details>` markup only.
+
+Still open, and not fixed by this: Family 4's five-inbound minimum (line 1526). `/locations/`
+plus a city hub gives two, and footer and navigation links do not count toward it (line 1554).
+Plan line 1555 requires the Python pipeline to refuse to publish any URL whose payload lacks its
+family's minimum inbound count, and **no such publish-time orphan gate exists anywhere in
+`build/`** — the builders only mention orphan risk in comments. That gate needs writing before
+the remaining 168 city pages ship, or this recurs at scale. The Toronto hub (post 2533) also
+still needs its figure refreshed to 105,854 and its `cnf_child_service_ids_json` populated, and
+`wp_replace_in_post` refuses it as Elementor-built.

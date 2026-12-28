@@ -6,9 +6,12 @@ Family 3 city hubs and Family 4 service-place URLs, with the note "Only place
 index; no city sub-hubs". So this is the single place index and it links down
 to the jurisdiction hubs and to every service-place URL.
 
-What is live decides what it links: 24 Family 4 URLs across two provinces, and
-zero Family 3 city hubs, so no city section is rendered at all. A hub that
-links a family with nothing in it would be a promise the site cannot keep.
+What is live decides what it links. At 2026-12-28 that is 156 Family 4 URLs --
+twelve jurisdictions complete, Nunavut at zero, Toronto complete -- and all
+twelve Family 3 city hubs, so both a province section and a city section are
+rendered. A place with a hub but no service pages links the hub and nothing
+else: a hub that links a family with nothing in it would be a promise the site
+cannot keep.
 
 Carries the wp:html wrapper from the start, for the reason the tools hub had to
 be patched: without it wpautop inserts a stray close tag after the hero
@@ -20,19 +23,21 @@ import io, json, os, re as _re
 HERE = os.path.dirname(os.path.abspath(__file__))
 SITE = 'https://corpnilfilingfor300.ca'
 FORM = SITE + '/form/'
-TODAY, ISO = 'December 10, 2026', '2026-12-10'
+TODAY, ISO = 'December 28, 2026', '2026-12-28'
 # Navneet, 2026-11-12: "Plus hst where application dont write hst
 # where its not". This index covers all thirteen jurisdictions and
 # only five charge HST, so the national string cannot name it. The
 # per-province pages still say HST where HST is what is charged.
 PRICE = '$300.00 plus applicable sales tax per tax year'
 HUB = SITE + '/locations/'
-TITLE = 'Nil T2 Filing by Province'
-# No "and City" in the title: zero Family 3 city hubs are built, and a
-# title cannot promise a section the page does not have.
-PAGE_TITLE = 'Nil T2 Filing by Province in Canada'
+TITLE = 'Nil T2 Filing by Province and City'
+# "and City" was held back while zero Family 3 city hubs were built, on the
+# rule that a title cannot promise a section the page does not have. All
+# twelve city hubs are live now and the page carries a city section, so the
+# title says so.
+PAGE_TITLE = 'Nil T2 Filing by Province and City in Canada'
 META = ('Nil T2 filing wherever your corporation is registered. Every province '
-        'page and every service we file, at ' + PRICE + '.')
+        'and city page and every service we file, at ' + PRICE + '.')
 
 # The twelve Family 4 services, and the slug each province uses for them. Taken
 # from the live list rather than composed, because the cost slug carries an
@@ -90,56 +95,75 @@ PROVINCES = [
   'separate return filed with Revenu Quebec and is not covered by the fee. '
   'The Quebec annual filing with the provincial enterprise register is a '
   'separate registry filing again.'),
- # Saskatchewan, opened 2026-11-16 with five of twelve, so it passes live and
- # links only what exists. Corporate income tax is collected through the
- # federal T2, as it is everywhere except Quebec and Alberta.
+ # Saskatchewan, opened 2026-11-16 with five of twelve and completed since.
+ # All twelve are live, so it passes no live filter. Corporate income tax is
+ # collected through the federal T2, as it is everywhere except Quebec and
+ # Alberta.
  ('Saskatchewan', 'saskatchewan', 'saskatchewan',
   'Registry filing: Saskatchewan annual return',
   'Saskatchewan corporate income tax is collected through the federal T2, so '
   'the return we file settles both levels. The Saskatchewan annual return is '
-  'a separate registry filing and is not covered by the fee.',
-  ['Nil T2 Filing', 'Catch-Up Nil T2 Filing', 'Dormant Corporation Filing',
-   'Final T2 Before Dissolution', 'T2 Short Filing']),
+  'a separate registry filing and is not covered by the fee.'),
 
- # The eight hubs opened 2026-12-10. Each passes live=[] because none has a
- # Family 4 service page yet, so the card links the hub and nothing else: the
- # same rule Saskatchewan followed with five of twelve. The registry is not
+ # The eight hubs opened 2026-12-10. Seven have since had all twelve service
+ # pages published and pass no live filter. Nunavut alone still passes
+ # live=[], so its card links the hub and nothing else: the same rule
+ # Saskatchewan followed with five of twelve. The registry is not
  # named for any of them. Every provincial and territorial registry refused the
  # agent proxy, so the registry's name, route and deadlines are unsourced, and
  # the badge says only what the published page says: the corporate annual
  # return is a registry filing that sits beside the T2.
  ('Manitoba', 'manitoba', 'manitoba',
   'Registry filing: separate from the T2',
-  'Manitoba corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
-  []),
+  'Manitoba corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.'),
  ('Nova Scotia', 'nova-scotia', 'nova-scotia',
   'Registry filing: separate from the T2',
-  'Nova Scotia corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
-  []),
+  'Nova Scotia corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.'),
  ('New Brunswick', 'new-brunswick', 'new-brunswick',
   'Registry filing: separate from the T2',
-  'New Brunswick corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
-  []),
+  'New Brunswick corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.'),
  ('Newfoundland and Labrador', 'newfoundland-and-labrador', 'newfoundland-and-labrador',
   'Registry filing: separate from the T2',
-  'Newfoundland and Labrador corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
-  []),
+  'Newfoundland and Labrador corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.'),
  ('Prince Edward Island', 'prince-edward-island', 'prince-edward-island',
   'Registry filing: separate from the T2',
-  'Prince Edward Island corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
-  []),
+  'Prince Edward Island corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.'),
  ('Yukon', 'yukon', 'yukon',
   'Registry filing: separate from the T2',
-  'Yukon corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
-  []),
+  'Yukon corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.'),
  ('Northwest Territories', 'northwest-territories', 'northwest-territories',
   'Registry filing: separate from the T2',
-  'Northwest Territories corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
-  []),
+  'Northwest Territories corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.'),
  ('Nunavut', 'nunavut', 'nunavut',
   'Registry filing: separate from the T2',
   'Nunavut corporate income tax is collected through the federal T2, so the return we file settles both levels. The corporate annual return is a separate registry filing and is not covered by the fee.',
   []),
+]
+
+# Family 3 city hubs, all twelve live. Each is an Ontario city, so the
+# province-level facts are stated once in the section lead rather than
+# repeated twelve times in twelve cards. Only Toronto has its Family 4
+# service pages published (2026-12-28), so only Toronto renders a grid; the
+# other eleven cards link the hub and nothing else, the rule Saskatchewan
+# followed at five of twelve and Nunavut still follows at zero.
+#
+# The three cities that failed the 6(k) local-data test -- Scarborough,
+# Etobicoke and North York -- are NOT here and have no hub. They are former
+# municipalities of Toronto and their registered offices are counted in
+# Toronto's own figure.
+CITIES = [
+ ('Toronto',       'toronto',       'toronto',       True),
+ ('Mississauga',   'mississauga',   'mississauga',   False),
+ ('Brampton',      'brampton',      'brampton',      False),
+ ('Hamilton',      'hamilton',      'hamilton',      False),
+ ('Ottawa',        'ottawa',        'ottawa',        False),
+ ('Markham',       'markham',       'markham',       False),
+ ('Vaughan',       'vaughan',       'vaughan',       False),
+ ('Richmond Hill', 'richmond-hill', 'richmond-hill', False),
+ ('Oakville',      'oakville',      'oakville',      False),
+ ('Oshawa',        'oshawa',        'oshawa',        False),
+ ('Guelph',        'guelph',        'guelph',        False),
+ ('Windsor',       'windsor',       'windsor',       False),
 ]
 
 ALSO = [
@@ -249,6 +273,32 @@ def province(name, hub_slug, suffix, badge, note, live=None):
             '<span class="ei-badge">' + badge + '</span>\n'
             '<p>' + note + '</p>\n'
             + grid + '</div>')
+
+
+
+def city(name, hub_slug, suffix, built):
+    """One city as a card. No per-card paragraph: every city here is in
+    Ontario and the Ontario facts are stated once in the section lead, so a
+    note under each of twelve cards would be the same sentence twelve times.
+    """
+    if built:
+        items = ''.join(
+            '<li><a href="%s/%s/">%s in %s</a></li>'
+            % (SITE, slug % suffix, label, name) for label, slug in SERVICES)
+        grid = '<ul class="ei-pgrid">' + items + '</ul>\n'
+    else:
+        grid = ''
+    return ('<div class="ei-pcard" id="c-' + hub_slug + '">\n'
+            '<h3><a href="' + SITE + '/' + hub_slug + '/">Nil T2 Filing in '
+            + name + '</a></h3>\n'
+            + grid + '</div>')
+
+
+def city_jump():
+    return ('<ul class="ei-jump">'
+            + ''.join('<li><a href="#c-%s">%s</a></li>' % (q[1], q[0])
+                      for q in CITIES)
+            + '</ul>')
 
 
 def jump():
@@ -375,6 +425,19 @@ def render():
              'and its deadline.</p>\n'
              + jump() + '\n'
              + '\n'.join(province(*q) for q in PROVINCES)
+             + '\n</div></div>\n')
+
+    p.append('<div class="ei-section-alt"><div class="ei-wrap ei-art">\n'
+             '<h2 class="ei-h2">Every City Page on This Site</h2>\n'
+             '<p class="ei-lead">Every city below is in Ontario, so Ontario '
+             'corporate income tax is reported through the federal T2 and the '
+             'return we file settles both levels. The Ontario annual return is '
+             'filed separately through the Ontario Business Registry and is not '
+             'covered by the fee. A registered office in a former municipality '
+             'of Toronto, such as Scarborough, North York or Etobicoke, is a '
+             'registered office in Toronto.</p>\n'
+             + city_jump() + '\n'
+             + '\n'.join(city(*q) for q in CITIES)
              + '\n</div></div>\n')
 
     p.append('<div class="ei-section-alt"><div class="ei-wrap ei-art">\n'
