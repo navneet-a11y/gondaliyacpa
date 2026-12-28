@@ -18716,3 +18716,89 @@ written for each page — that decision is still Navneet's. The earlier open ite
 unchanged: Ontario's and BC's 24 F4 pages carry no `cnf_place` or `cnf_service` term,
 no jurisdiction hub links its twelve children, and `cnf_price`/`cnf_overflow_price`
 are not REST-registered for `nil_service_place`.
+
+## 2026-12-28 — Family 4 the Northwest Territories, the twelfth jurisdiction and the second territory
+
+Twelve `nil_service_place` pages, IDs 3673–3684, all live and all indexable. `cnf_family`
+f4 (term 17), `cnf_place` northwest-territories (term 56), `cnf_service` terms 58–69, one
+per page in plan line 304 order. `nil_service_place` 132 → 144 of 312. Manifest 625 → 638.
+
+Selected by the family's own rule, largest remaining first: 1,590 corporations on the T2
+rolls for 2023, after Yukon's 2,430, with only Nunavut below it. Price wording is the
+GST/PST form — **$300.00 plus applicable sales tax per tax year** — per the 2026-09-30
+decision; the Northwest Territories is not in `JD.HST`.
+
+The territory work Yukon forced into the shared code all held here unchanged: the
+ptype-derived "territorial" adjective on the data table, `AdministrativeArea` in place of
+`State` in the Service and Offer schema, and the territory wording in the caption and the
+excluded-filings list. This jurisdiction needed no shared-code fix of its own, which is
+the first time a new jurisdiction has not.
+
+### Three defects, none found by reading the pages over
+
+**An overclaim, caught by an assertion.** A first draft said that falling in every year of
+the CRA's six-year series was "true of no other jurisdiction in the country". It is not.
+Newfoundland and Labrador also falls in every year, 19,560 → 17,800. The copy now claims
+only the steepest *proportional* fall, −10.2% against Newfoundland's −9.0%, which is true,
+and `_recheck_place_claims()` now pins the monotone set at both members rather than one.
+
+**Seven sections lifted from Yukon, caught programmatically.** Whole `extra` blocks had
+been reused, which pushed the same-service-across-place maximum from 0.81 to 0.83. The
+worst pair was `final-t2-before-dissolution-northwest-territories` ↔ its Yukon sibling at
+0.83, whose entire extra block was Yukon's, with `catch-up` the same at 0.81. Both pages'
+extra sections were rewritten and the maximum returned to 0.81 with no NWT pair in the top
+five. **This is the same copy-paste defect as Family 1 batch 21's duplicated FAQ answers,
+four days earlier, found the same way: by comparing strings rather than by reading.** Two
+verbatim sections remain by design — "What Makes a Return Nil" on all ten jurisdictions
+that carry it, and "Nothing Registers Dormancy in Advance" on PEI and Yukon.
+
+**A dangling reference, caught by reading the rendered page.** The lead's second paragraph
+on `nil-t2-filing-northwest-territories` opened "It is worth knowing what that falling
+figure counts" before any figure had been mentioned — the count appears only in the
+section below it. Reworded to stand on its own. Worth noting that no gate would ever have
+caught this one: every fact in the sentence was correct and every string was unique.
+
+### Checks
+
+`gate.py` clear on all 12. All ten earlier jurisdiction builders rebuilt byte-identical
+after the `jur_data` edit. `similarity.py` over 138 pages and 12 places: same-service max
+**0.81**, same-place max **0.83** (British Columbia's pre-existing pair; NWT's own worst is
+0.82, matching Yukon, Newfoundland and Labrador, PEI and Manitoba), unrelated max **0.70**
+(pre-existing Yukon ↔ PEI) — all three matching the family's established figures.
+`head_check.py` exit 0 both before and after Rank Math was set. A live hard-rule sweep over
+all twelve rendered pages found nothing: EFILE wording present, price line present, no
+banned phrase, no unqualified "no penalty", no noindex. `check_links.py` resolves every
+internal link at 297 root targets.
+
+### The CRA data behind the angle
+
+Series `[1770, 1730, 1710, 1690, 1670, 1590]` for 2018–2023, from the T2 Corporate
+Statistical Tables, Table 1, retrieved 2026-11-12. Strictly decreasing every year, steps
+`[-40, -20, -20, -20, -80]`, so 80 of the whole 180 came off in 2023 alone. Both ends are
+rounded to the nearest ten, which puts the true decline between 171 and 189 — the pages say
+so rather than asserting a flat 180. The two source notes the pages lean on, that the counts
+are of returns "assessed or reassessed" and that they include "tax-exempt and inactive
+corporations", are both asserted in `_recheck_place_claims()`.
+
+Territorial registry facts — registry name, annual return route, due date, statute, fee and
+dissolution-after — were not sourceable and are recorded as `null` in
+`cnf_unique_data_block_json` rather than estimated, exactly as for Yukon.
+
+### Noticed while syncing, not this session's work
+
+`sync_live_slugs.py` added thirteen slugs, not twelve. The thirteenth is
+`/blog/share-capital-on-a-nil-t2-return/`, post 3665, published 2026-12-28 at 09:02 under
+Sharad Gondaliya's account — not by this session, and it was still a 404 when checked
+earlier the same day. Its live title is "Share Capital on a Nil T2 Return: Understanding
+GIFI, Stated Capital and Contributed Surplus", which is **not** the Section 7.8 title for
+this subject; the plan's list at line 2206 has "When Share Capital Makes GIFI Schedules
+Required". The slug at line 1151 and the keyword seed at line 1254 both match. Recorded
+here as an observation, not a decision: whether the live title or the plan's title governs
+is Navneet's call. Blog now 26 live.
+
+### Still open
+
+Nunavut is the last F4 jurisdiction, 630 corporations and 12 pages. The earlier open items
+are unchanged: Ontario's and BC's 24 F4 pages carry no `cnf_place` or `cnf_service` term,
+**no jurisdiction hub links its twelve children** — now twelve hubs deep — and
+`cnf_price`/`cnf_overflow_price` are still not REST-registered for `nil_service_place`.

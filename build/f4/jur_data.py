@@ -193,7 +193,9 @@ PLACE_PARA = {
    'over the six years, and the count fell in every year of it. The '
    'territory has a small enough corporate population that the Canada Revenue '
    'Agency rounds it to the nearest ten and the whole six-year decline is 180 '
-   'corporations.',
+   'corporations. The fall is not spread evenly across the six years: 80 of '
+   'those 180 came off in 2023 alone, and because both ends of the comparison '
+   'are rounded the true decline is somewhere between 171 and 189.',
 
  'nunavut':
    'The Canada Revenue Agency assessed returns from 630 Nunavut corporations '
