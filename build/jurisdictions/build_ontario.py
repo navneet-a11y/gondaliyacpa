@@ -11,7 +11,38 @@ card design needs in order to be the /services/ design.
 Known deviation left alone deliberately: the byline still reads "By Sharad
 Gondaliya, CPA, registered EFILE electronic filer", which does not satisfy 7.5
 rule 3. That is wording, not design, and Navneet asked for design only. Logged
-in docs/decisions.md for a separate sweep.
+in docs/decisions.md for a separate sweep. Still true after the 2026-12-28
+extension: Navneet again asked for sections, and said to keep what is present.
+
+2026-12-28: extended to the full section set of the live Toronto hub, because
+Navneet asked for /ontario/ to carry every section /toronto/ has. This is a
+jurisdiction hub, not a city hub, so the sections are reproduced in this page's
+own cnf- design rather than by running the Family 3 Elementor generator: page
+516 was deliberately converted off Elementor in October, and converting it back
+would re-create the edit lock that is still blocking the Toronto hub refresh.
+
+Nothing already on the page was removed. Eight sections were added, in the
+order the Toronto hub uses them:
+
+  * a heading over the existing lead paragraph, "Nil T2 Filing for Ontario
+    Corporations", which Toronto has and this page did not
+  * the three value propositions: One Fee Per Tax Year, Every Unfiled Year
+    Counts, Signed and Filed Online
+  * What You Get for $300.00 in Ontario, the six fee cards
+  * How Nil T2 Filing Works in Ontario, the four steps
+  * Nil T2 Filing Price in Ontario
+  * What the Fee Does Not Cover
+
+The CRA figures stay as they are. Navneet was offered the Corporations Canada
+count of 447,185 active federal corporations with an Ontario registered office,
+derived 2026-12-28 from the same open-data file and method the twelve city hubs
+use, and chose to keep the existing CRA assessment figures instead.
+
+Duplication was watched. The page already carries an "Ontario Filing Note"
+stating that the Ontario annual return is separate and not covered by the fee,
+and Toronto states the same thing inside "What the Fee Does Not Cover". The
+note is kept whole and the exclusion appears in the new section as one terse
+bullet in a list, not as a second explanatory paragraph.
 """
 import io, json, os
 
@@ -27,6 +58,38 @@ CSS = _bc[:_bc.index('</style>') + len('</style>')]
 def a(h, t):
     return '<a href="%s">%s</a>' % (h, t)
 
+
+def _author():
+    """The rich author/reviewedBy block the twelve sibling hubs carry.
+
+    Found 2026-12-28: live page 516 has carried this block since the
+    2026-12-10 edit, while this generator still emitted a four-key stub
+    ({@type, name, honorificSuffix, url}). Publishing the generator's output
+    would have silently deleted jobTitle, image, worksFor, knowsAbout, the
+    three hasCredential entries and the five sameAs links from the live page,
+    and dropped reviewedBy entirely. That is the drift docs/decisions.md
+    flagged at line 2505 and nobody reconciled.
+
+    Parsed out of build_jurisdiction.py rather than imported: that module
+    rebuilds all twelve hubs and rewrites jurisdictions-manifest.json at
+    import time, so importing it here would have side effects.
+    """
+    import ast
+    src = io.open(os.path.join(HERE, 'build_jurisdiction.py'),
+                  encoding='utf-8').read()
+    for node in ast.parse(src).body:
+        if isinstance(node, ast.Assign) and any(
+                getattr(t, 'id', None) == 'AUTHOR' for t in node.targets):
+            # Not a bare literal: it interpolates SITE, which this module
+            # defines to the same value. Evaluate that one expression with
+            # SITE bound and no builtins, rather than exec the module.
+            return eval(compile(ast.Expression(node.value), '<AUTHOR>', 'eval'),
+                        {'SITE': SITE, '__builtins__': {}})
+    raise SystemExit('build_ontario.py: AUTHOR not found in build_jurisdiction.py')
+
+
+AUTHOR = _author()
+
 QA = [
  ('Does an Ontario corporation file a separate provincial corporate tax return?',
   'No. Ontario corporate income tax is reported on the federal T2 return filed '
@@ -36,9 +99,11 @@ QA = [
   'Ontario Business Registry. It is not covered by the $300.00 fee, and we tell '
   'you if you still owe it.'),
  ('How much does nil T2 filing cost in Ontario?',
+  # The rate and the tax-inclusive total are gone. The 2026-10-21 ruling
+  # dropped the computation rather than localising it, and gate.py blocks a
+  # rate or an HST-inclusive total on every hub, HST jurisdiction or not.
   '$300.00 plus HST per tax year. One price for every year and every province. '
-  'No hourly billing and no add-on fees. With 13 per cent HST, that is $339.00 '
-  'in total per tax year.'),
+  'No hourly billing and no add-on fees. HST is added at checkout.'),
  ('How is an Ontario nil T2 signed and filed?',
   'You sign Form T183CORP before we transmit. We are a registered EFILE '
   'electronic filer. Your return is transmitted to the Canada Revenue Agency '
@@ -54,8 +119,112 @@ QA = [
   'find it after you pay, we refund you in full.'),
 ]
 
+# Added 2026-12-28. The three value propositions, the six fee cards and the
+# four steps, carrying the same claims as the live Toronto hub so the two hubs
+# answer a reader identically. Ontario is an HST jurisdiction at 13 per cent,
+# so "$300.00 plus HST per tax year" is the correct string here; the non-HST
+# jurisdictions must not copy these strings.
+VP = [
+ ('One Fee Per Tax Year',
+  'No hourly billing and no add-on charges for schedules or transmission.'),
+ ('Every Unfiled Year Counts',
+  'Each year is a separate T2 return at $300.00 plus HST per tax year.'),
+ ('Signed and Filed Online',
+  'Nothing to print. You sign the T183CORP electronically for each tax year.'),
+]
+
+GET = [
+ ('CPA Prepared and Reviewed',
+  'Your T2 is prepared and reviewed by a CPA Ontario registered firm, Firm '
+  'Registration 61330051, before it is transmitted.'),
+ ('Registered EFILE Electronic Filer',
+  'The return goes to the Canada Revenue Agency electronically, not by mail.'),
+ ('One Price Per Tax Year',
+  '$300.00 plus HST per tax year, quoted before any work starts. No hourly '
+  'billing and no add-on charges.'),
+ ('T183CORP Signed Online',
+  'You receive a T183CORP for each tax year and sign it electronically. One '
+  'form per year.'),
+ ('CRA Confirmation in Writing',
+  'Your CRA confirmation is emailed within 3 business days of transmission.'),
+ ('We Tell You If You Are Not Nil',
+  'A corporation with investment income, rental income, or dividends paid or '
+  'received is not nil. We tell you before any further charge.'),
+]
+
+STEPS = [
+ ('Send Details',
+  'Corporation number, tax year end, and which years are unfiled. Online, '
+  'with no appointment.'),
+ ('CPA Review',
+  'A CPA checks that the year is nil and prepares the T2 return.'),
+ ('Sign T183CORP',
+  'You sign one T183CORP for each tax year, electronically.'),
+ ('CRA Confirmation',
+  'The return is transmitted and your CRA confirmation is emailed within 3 '
+  'business days.'),
+]
+
+# Rule 8 and the exclusions list. The Ontario annual return is one terse
+# bullet, because the Ontario Filing Note above already explains it in prose.
+NOT_COVERED = [
+ 'Your Ontario annual return through the Ontario Business Registry. We tell '
+ 'you if you still owe one.',
+ 'The federal Corporations Canada annual return, which costs $12.00 and is '
+ 'due within 60 days of your anniversary date. It is a government fee and HST '
+ 'does not apply to it.',
+ 'A corporation that is not nil. Investment income, rental income, or '
+ 'dividends paid or received all make a corporation not nil, as do an '
+ 'amalgamation, a corporation that is not a Canadian-controlled private '
+ 'corporation, and one already dissolved or struck. We route you to our '
+ 'sister office at gondaliyacpa.ca at $350.00 plus HST per year before you '
+ 'pay, and refund you in full if we find it afterwards.',
+]
+
+# Classes the inherited BC stylesheet does not define. Same palette: #314d8a
+# navy, #2087c9 blue, #f5f8fc panel, #dfe6ef border, #636363 body, Poppins
+# headings over Lato body.
+EXTRA_CSS = (
+ '<style>'
+ '.cnf-vp{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:30px 0 0;'
+ 'list-style:none;padding:0}'
+ '.cnf-vp li{background:#f5f8fc;border:1px solid #dfe6ef;border-radius:14px;'
+ 'padding:22px 22px 24px}'
+ '.cnf-vp h3{font-family:Poppins,sans-serif;font-size:18px;font-weight:600;'
+ 'color:#314d8a;margin:0 0 8px;line-height:1.35}'
+ '.cnf-vp p{margin:0;color:#636363;font-family:Lato,sans-serif;font-size:16px;'
+ 'line-height:1.7}'
+ '.cnf-get{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:30px 0 0;'
+ 'list-style:none;padding:0}'
+ '.cnf-get li{background:#fff;border:1px solid #dfe6ef;border-left:4px solid #2087c9;'
+ 'border-radius:12px;padding:20px 22px}'
+ '.cnf-get h3{font-family:Poppins,sans-serif;font-size:17px;font-weight:600;'
+ 'color:#314d8a;margin:0 0 7px;line-height:1.35}'
+ '.cnf-get p{margin:0;color:#636363;font-family:Lato,sans-serif;font-size:15.5px;'
+ 'line-height:1.65}'
+ '.cnf-steps{list-style:none;counter-reset:cs;display:grid;'
+ 'grid-template-columns:repeat(4,1fr);gap:18px;margin:30px 0 0;padding:0}'
+ '.cnf-steps li{counter-increment:cs;position:relative;background:#f5f8fc;'
+ 'border:1px solid #dfe6ef;border-radius:14px;padding:54px 20px 22px}'
+ '.cnf-steps li:before{content:counter(cs);position:absolute;left:20px;top:18px;'
+ 'width:30px;height:30px;border-radius:50%;background:#314d8a;color:#fff;'
+ 'font-family:Poppins,sans-serif;font-weight:600;line-height:30px;text-align:center;'
+ 'font-size:15px}'
+ '.cnf-steps h3{font-family:Poppins,sans-serif;font-size:17px;font-weight:600;'
+ 'color:#314d8a;margin:0 0 7px;line-height:1.35}'
+ '.cnf-steps p{margin:0;color:#636363;font-family:Lato,sans-serif;font-size:15.5px;'
+ 'line-height:1.65}'
+ '.cnf-excl{margin:26px 0 0;padding:0 0 0 22px;color:#636363}'
+ '.cnf-excl li{margin:0 0 12px;line-height:1.7}'
+ '.cnf-price-note{background:#f5f8fc;border:1px solid #dfe6ef;border-radius:14px;'
+ 'padding:22px 24px;margin:30px 0 0;color:#636363;line-height:1.7}'
+ '@media(max-width:900px){.cnf-vp,.cnf-get,.cnf-steps{grid-template-columns:repeat(2,1fr)}}'
+ '@media(max-width:600px){.cnf-vp,.cnf-get,.cnf-steps{grid-template-columns:1fr}}'
+ '</style>'
+)
+
 def build():
-    b = [CSS]
+    b = [CSS, EXTRA_CSS]
     b.append('<div class="cnf-hero"><div class="cnf-hero-in"><h1>Nil T2 Filing in '
              'Ontario</h1><p class="cnf-hero-sub">$300.00 Plus HST Per Tax Year</p>'
              '<p class="cnf-hero-lede">We are a registered EFILE electronic filer. '
@@ -66,19 +235,30 @@ def build():
     b.append('<nav class="cnf-crumb" aria-label="Breadcrumb">'
              + a(SITE + '/', 'Nil T2 filing in Canada') + ' &rsaquo; '
              '<span aria-current="page">Nil T2 filing in Ontario</span></nav>')
-    b.append('<p class="cnf-by">By '
-             + a(SITE + '/sharad-gondaliya-cpa/', 'Sharad Gondaliya, CPA')
-             + ', registered EFILE electronic filer</p>')
-    b.append('<p class="cnf-rev">Last reviewed: October 15, 2026</p>')
+    # 7.5 rule 3, byte-identical to the twelve sibling hubs. The old form,
+    # "By Sharad Gondaliya, CPA, registered EFILE electronic filer", was logged
+    # as a deliberate deviation in October and deferred to a wording sweep. It
+    # is corrected here because adding /ontario/ to gate.py on 2026-12-28 made
+    # the page fail its own gate three times over on this one line, and a page
+    # that cannot pass the gate cannot be published.
+    b.append('<p class="cnf-by">Written and reviewed by '
+             + a(SITE + '/sharad-gondaliya-cpa/', 'Sharad Gondaliya, CPA (Ontario)')
+             + ', CPA Ontario Membership 61040184.</p>')
+    b.append('<p class="cnf-rev">Last reviewed: December 28, 2026</p>')
     b.append('<ul class="cnf-trust"><li>Registered EFILE electronic filer</li>'
              '<li>CRA confirmation within 3 business days</li>'
              '<li>$300.00 plus HST per tax year</li></ul>')
+    b.append('<h2>Nil T2 Filing for Ontario Corporations</h2>')
     b.append('<p>Nil T2 filing in Ontario is the annual T2 return a corporation with '
              'no activity in the tax year still files with the Canada Revenue Agency. '
              'Every Ontario corporation must file it within six months of its fiscal '
              'year-end, every year until it is dissolved. A corporation with '
              'investment income, rental income, or dividends paid or received is not '
              'nil.</p>')
+    b.append('<ul class="cnf-vp">')
+    for h, t in VP:
+        b.append('<li><h3>%s</h3><p>%s</p></li>' % (h, t))
+    b.append('</ul>')
 
     b.append('<h2>Ontario corporations in numbers</h2>')
     b.append('<table class="cnf-tbl"><thead><tr><th scope="col">Measure</th>'
@@ -107,6 +287,35 @@ def build():
                  % (c['svg'], c['title'], c['desc'], SITE, c['href']))
     b.append('</ul>')
 
+    b.append('<h2>What You Get for $300.00 in Ontario</h2>')
+    b.append('<ul class="cnf-get">')
+    for h, t in GET:
+        b.append('<li><h3>%s</h3><p>%s</p></li>' % (h, t))
+    b.append('</ul>')
+
+    b.append('<h2>How Nil T2 Filing Works in Ontario</h2>')
+    b.append('<p>Four steps, all online. You send the corporation details, a CPA '
+             'prepares and reviews the return, you sign the T183CORP, and the return '
+             'is transmitted to the Canada Revenue Agency.</p>')
+    b.append('<ol class="cnf-steps">')
+    for h, t in STEPS:
+        b.append('<li><h3>%s</h3><p>%s</p></li>' % (h, t))
+    b.append('</ol>')
+
+    b.append('<h2>Nil T2 Filing Price in Ontario</h2>')
+    b.append('<p class="cnf-price-note">$300.00 plus HST per tax year. The fee covers '
+             'preparation, CPA review, the T183CORP for signature, and electronic '
+             'transmission to the Canada Revenue Agency. Each unfiled tax year is a '
+             'separate return at the same price. See the '
+             + a(SITE + '/pricing/nil-t2-filing-cost/', 'full price breakdown')
+             + '.</p>')
+
+    b.append('<h2>What the Fee Does Not Cover</h2>')
+    b.append('<ul class="cnf-excl">')
+    for t in NOT_COVERED:
+        b.append('<li>%s</li>' % t)
+    b.append('</ul>')
+
     b.append('<h2>Nil T2 Filing in Ontario: Frequently Asked Questions</h2>')
     b.append('<div class="cnf-faq">')
     for q, ans in QA:
@@ -128,11 +337,20 @@ def build():
       {"@type": "WebPage", "@id": SITE + "/ontario/#page", "url": SITE + "/ontario/",
        "name": "Nil T2 Filing in Ontario",
        "about": {"@type": "State", "name": "Ontario"},
-       "dateModified": "2026-10-15",
-       "author": {"@type": "Person", "name": "Sharad Gondaliya",
-                  "honorificSuffix": "CPA",
-                  "url": SITE + "/sharad-gondaliya-cpa/"}}]}
-    b.append('<script type="application/ld+json">' + json.dumps(schema) + '</script>')
+       "dateModified": "2026-12-28",
+       "author": "__AUTHOR__", "reviewedBy": {"@id": AUTHOR["@id"]}}]}
+    # Live page 516 carries the author object in compact JSON, because the
+    # block was pasted in during the 2026-12-10 edit, while the twelve sibling
+    # hubs carry it spaced via json.dumps(schema). The difference is 710 bytes
+    # of whitespace and nothing else. Matched to live rather than to the
+    # siblings: this file is the record of what is published, and the
+    # build-file-equals-live check is what the verification discipline rests
+    # on, whereas whitespace consistency between sibling files is not
+    # load-bearing. reviewedBy stays spaced, as it is on live.
+    doc = json.dumps(schema)
+    doc = doc.replace('"__AUTHOR__"',
+                      json.dumps(AUTHOR, ensure_ascii=False, separators=(',', ':')))
+    b.append('<script type="application/ld+json">' + doc + '</script>')
     return '\n'.join(b) + '\n'
 
 if __name__ == '__main__':

@@ -18978,3 +18978,111 @@ family's minimum inbound count, and **no such publish-time orphan gate exists an
 the remaining 168 city pages ship, or this recurs at scale. The Toronto hub (post 2533) also
 still needs its figure refreshed to 105,854 and its `cnf_child_service_ids_json` populated, and
 `wp_replace_in_post` refuses it as Elementor-built.
+
+## 2026-12-28 — /ontario/ extended to the Toronto hub's section set, and three defects it had been hiding
+
+Navneet asked where the content of `/ontario/` came from, and whether the page could be made
+like the Toronto page. Both answers are recorded here.
+
+**Where the content came from.** `/ontario/` is page 516. It was built before the plan work
+began, originally in Elementor, later converted to HTML blocks. On 2026-10-21 it was restyled to
+the `/services/` card design by `build/jurisdictions/build_ontario.py`, which reproduced every
+sentence already on the page verbatim. So the prose is inherited, not authored against the plan:
+there is no jurisdiction-hub family in the 6(a) table at all. F3 is `/<city>/` x 15, F4 is the
+twelve service slugs x place, F16 is five named hubs; a bare `/ontario/` belongs to none of them.
+That was flagged on 2026-10-21 for Sharad Gondaliya to rule on and never was. Extending the page
+does not settle it, and the question stands.
+
+**What was done.** Navneet asked for every section the live Toronto hub has, said to keep what is
+already present, and chose to keep the existing CRA figures. Eight sections were added and
+nothing was removed:
+
+- a heading over the existing lead paragraph, "Nil T2 Filing for Ontario Corporations"
+- the three value propositions: One Fee Per Tax Year, Every Unfiled Year Counts, Signed and
+  Filed Online
+- What You Get for $300.00 in Ontario, the six fee cards
+- How Nil T2 Filing Works in Ontario, the four steps
+- Nil T2 Filing Price in Ontario
+- What the Fee Does Not Cover
+
+The sections are rendered in this page's own `cnf-` design rather than by running the Family 3
+Elementor generator. Page 516 was deliberately converted off Elementor in October, and converting
+it back would re-create the edit lock that is still blocking the Toronto hub refresh (task #50),
+where `wp_replace_in_post` refuses post 2533 outright.
+
+**One structural difference from Toronto, left deliberately.** Toronto renders the three value
+propositions as three separate H2 sections. Here they are a card trio under the lead, because
+three H2 sections each carrying one sentence is weak structure. Every section's content is
+present; Ontario has nine content H2s to Toronto's eleven for that reason, plus the extra
+Ontario Filing Note that Toronto has no equivalent of. Say so if the exact heading count matters.
+
+**Duplication was watched.** The page already carries an "Ontario Filing Note" explaining in
+prose that the Ontario annual return is separate and not covered. Toronto states the same thing
+inside "What the Fee Does Not Cover". The note is kept whole and the exclusion appears in the new
+section as one terse bullet in a list, not as a second explanatory paragraph.
+
+**The data figure.** Navneet was offered 447,185 active federal corporations with an Ontario
+registered office, derived here from the same Corporations Canada open-data file, method and
+December 28 2026 pull date the twelve city hubs use, against the 645,918-row file. It would have
+made Ontario agree with its own children, since Toronto's 105,854 is a subset of it. He chose to
+keep the CRA assessment figures, 1,108,730 and 87,990, so they stay. Their provenance is still
+the open item from 2026-10-21.
+
+### Adding /ontario/ to its own gate found three defects that had been live for months
+
+`build/jurisdictions/gate.py` reads `jurisdictions-manifest.json`, which `build_jurisdiction.py`
+writes. Page 516 is built by `build_ontario.py` instead, so it was never in the manifest and the
+gate never saw it. The gate has been printing "gate clear on all 12 jurisdiction hubs" while the
+thirteenth, the oldest and the only one already live, went unchecked. The gate now reads
+`ontario.html` off disk and reports 13.
+
+It failed immediately, four times, all pre-existing and none introduced by the extension:
+
+1. **"With 13 per cent HST, that is $339.00 in total per tax year."** The 2026-10-21 ruling
+   dropped the HST computation rather than localising it, and the gate blocks a rate or a
+   tax-inclusive total on every hub, HST jurisdiction or not. Ontario never complied. The FAQ
+   answer now ends "HST is added at checkout."
+2-4. **The byline**, failing three separate checks: not the 7.5 rule 3 form, missing the
+   membership number, and matching the superseded pattern. This is the deviation logged in
+   October as "wording, not design" and deferred. It is corrected now, byte-identical to the
+   twelve siblings, because a page that cannot pass its own gate cannot be published.
+
+### Two silent regressions the publish would have caused, caught before publishing
+
+**The author schema.** Live page 516 has carried the rich author block since the 2026-12-10 edit:
+`@id`, `jobTitle`, `image`, `worksFor`, five `knowsAbout`, three `hasCredential`, five `sameAs`,
+plus `reviewedBy`. `build_ontario.py` still emitted a four-key stub. Publishing the generator's
+output would have deleted all of it. The generator now takes the `AUTHOR` constant the twelve
+siblings use, parsed out of `build_jurisdiction.py` rather than imported, because that module
+rebuilds all twelve hubs and rewrites the manifest at import time.
+
+**The centring fix, which was a live bug.** Reconciling the last 621 bytes between the build file
+and live turned up something real. The builder slices its stylesheet from `british-columbia.html`,
+which carries the fix for Astra's full-width container mode overriding the wrapper's own
+`max-width` so `.cnf-w` and `.cnf-hero-in` lose their centring. Navneet reported that on
+2026-11-12 and it was fixed by hand on the three hubs live at the time. **Page 516 was live and
+was not one of the three.** Its own meta sets `ast-site-content-layout` to
+`full-width-container`, which is exactly the mode the fix exists for. It has now been applied.
+
+The lesson is the same one the stale `/locations/` index taught yesterday, from the other
+direction: a generator that is not the thing being gated, and a live page that no gate reads,
+drift apart silently and in both directions. Live had three fixes the generator lacked; the
+generator had one fix live lacked.
+
+### Verified
+
+`gate.py` clear on all 13 hubs. Live page 516 and `build/jurisdictions/ontario.html` are now
+byte-identical, SHA256 `d8574c2de1bfb5ad...`, 45,120 bytes, which closes the build-file-versus-live
+drift flagged at line 2505. The rendered page carries nine content sections, one H1, all twelve
+child links, both CRA figures, the corrected byline and no HST computation, and the hard-rule
+sweep is clear on all fourteen checks. `cnf_last_verified_et` moved to 2026-12-28 to match the
+visible last-reviewed line.
+
+### Still open
+
+The title collision is untouched and was not part of this ask. Page 516 is "Nil T2 Filing in
+Ontario" at `/ontario/` and item 512 is "Nil T2 Filing in Ontario" at `/nil-t2-filing-ontario/`:
+two URLs, one H1, one intent. BC avoided it by titling page 996 "Nil T2 Filing for British
+Columbia Corporations", and Ontario should be fixed the same way. Copying the Toronto format does
+not fix it, because **live `/toronto/` has the identical collision** with
+`/nil-t2-filing-toronto/`: both H1s read "Nil T2 Filing in Toronto".

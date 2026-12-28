@@ -2,6 +2,21 @@
 import json, re, sys
 
 recs = json.load(open('jurisdictions-manifest.json'))
+
+# /ontario/ (page 516) is built by build_ontario.py, not build_jurisdiction.py,
+# so it was never written into jurisdictions-manifest.json and this gate never
+# saw it. Found 2026-12-28 while extending the page: the gate reported "clear
+# on all 12 jurisdiction hubs" while the thirteenth, the oldest and the only one
+# already live, went unchecked. Read it off disk so it is gated with the rest.
+# Only slug and content are read below, so no other manifest field is needed.
+import io as _io, os as _os
+_ont = _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'ontario.html')
+if _os.path.exists(_ont):
+    recs.append({'slug': 'ontario',
+                 'content': _io.open(_ont, encoding='utf-8').read()})
+else:
+    raise SystemExit('gate.py: ontario.html is missing; run build_ontario.py first')
+
 fail = []
 
 BANNED = ['cheapest', 'lowest price', 'best price', 'unbeatable', 'guarantee',
