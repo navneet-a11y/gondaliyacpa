@@ -18802,3 +18802,105 @@ Nunavut is the last F4 jurisdiction, 630 corporations and 12 pages. The earlier 
 are unchanged: Ontario's and BC's 24 F4 pages carry no `cnf_place` or `cnf_service` term,
 **no jurisdiction hub links its twelve children** — now twelve hubs deep — and
 `cnf_price`/`cnf_overflow_price` are still not REST-registered for `nil_service_place`.
+
+## 2026-12-28 — Family 4 begins on cities: Toronto's twelve service pages
+
+Family 4 was built for jurisdictions first; Toronto is the first *city* in it. The plan at
+line 1142 sets the shape — "12 fixed service slugs x <place>", "12 x 15 cities = 180" — so
+the batch is **twelve** pages, not ten, and the twelve service slugs are taken in the
+line 304 order (`cnf_service` terms 58-69, unchanged).
+
+Posts 3685-3696, all `nil_service_place`, all published 2026-12-28, each carrying
+`cnf_family` 17, `cnf_place` 30 (toronto) and its own `cnf_service`.
+
+### The city figure, and which script owns it
+
+`build/f3/pull_corp_counts.py` is the named repeatable source (plan line 1211). Its
+2026-12-28 pull gives literal Toronto 80,425 plus Scarborough 9,210, North York 9,005,
+Etobicoke 5,642, East York 865 and York 707 — **105,854** active federal corporations,
+of which **25,429 (24.0 per cent)** are filed under a municipality that ceased to exist
+on January 1, 1998.
+
+A second matcher written for the new `build/f4/city_data.py` folded accents and collapsed
+whitespace and returned 105,857. The three-corporation difference is not interesting; which
+script is authoritative is. **The puller is the source of record** and `city_data.py` quotes
+it, because the city hubs publish the puller's number and a hub that disagrees with its own
+children is a defect. Recorded in that module's docstring too.
+
+Toronto's editorial angle is the amalgamation, which is also *why* Scarborough, Etobicoke and
+North York are not hubs of their own under 6(k). It is deliberately written away from the live
+Ontario pages, whose angle is first-time filers.
+
+The figures count **active federal (CBCA) corporations only** — a provincially incorporated
+corporation is not in that file. Every page says "federal" in the label and the build asserts
+`'active federal corporations only'` appears in each.
+
+### Two gates were wrong and are now fixed
+
+`gate.py` assumed every place has a CRA count and that the price rule could be read off the
+place slug. Both fail for a city: Toronto has no CRA count of its own, and "toronto" is not in
+`HST_PROVINCES`. It now accepts `Corporations Canada` as a count source and reads a new
+`TAX_SLUG` export (falling back to the place slug), so a city inherits its province's tax
+wording. A throwaway module re-exporting Toronto's pages *without* `TAX_SLUG` was confirmed to
+FAIL the gate, so the branch is load-bearing. All eleven jurisdiction builders were re-gated
+after the change and stayed clear.
+
+`similarity.py` was worse: `PLACES` was a hardcoded jurisdiction tuple, so the twelve Toronto
+files matched no place, were dropped from every comparison, and **the run still printed a clean
+result**. Split into `JURISDICTIONS` + `CITIES` and it now aborts loudly if any file in
+`build/f4` maps to no place. Re-run over 150 pages / 13 places: same-service 864 pairs max 0.81,
+same-place 807 pairs max 0.83, unrelated 9504 pairs max 0.70 — all three maxima identical to the
+pre-Toronto family figures. Toronto's own worst pair is 0.82 (deadline vs non-resident-owned,
+both carrying the mandatory rule 3 qualification block), level with Yukon, NWT, NL, PEI and
+Manitoba.
+
+### Meta keys WordPress silently drops
+
+The first Toronto publish returned `meta_ignored` for `cnf_in_province`,
+`cnf_in_province_slug`, `cnf_local_data_source`, `cnf_price` and `cnf_overflow_price`: none is
+registered with `show_in_rest` for `nil_service_place`. The three city-only keys were removed
+from `meta()` — the same facts already live inside `cnf_unique_data_block_json`, which **is**
+registered — and `cnf_price`/`cnf_overflow_price` are kept only for consistency with the
+jurisdiction builders, pending that still-open registration.
+
+### One page was published from the wrong copy, and caught
+
+`no-activity-corporation-tax-return-toronto` (3692) was first published from a reconstruction
+of its copy rather than from the built file, and went live with a different lead and two
+different mid-page sections. The post-publish diff of all twelve live pages against their local
+files caught it; the gated copy was restored in place and the sweep re-run clean. The lesson is
+the check, not the slip: **publish from the built file, and diff live against it afterwards.**
+
+### Verified
+
+All twelve return HTTP 200. `head_check.py` reports no head or JSON-LD inconsistency across the
+twelve. A sweep of the rendered HTML against the hard rules — price string, no "including HST",
+EFILE wording, no bare T183, no banned CRA wording, no superlatives, no bare no-penalty claim, no
+FAQPage/HowTo/aggregateRating, no booking widget, no EFILE number or GroupID, City schema,
+canonical, title — passes on all twelve, and every page's content now matches its local file
+block for block.
+
+### The Toronto hub still needs Navneet
+
+Two things on `/toronto/` (post 2533), both blocked on an Elementor layout edit to a live,
+signed-off hub:
+
+1. The hub publishes **106,120 pulled November 18, 2026** while its new children publish
+   **105,854 pulled December 28, 2026**. Same method, six weeks apart. `build_cityhub.py` has
+   been refreshed to the December figure; the **live hub has not been touched.**
+2. The hub links none of its twelve children. Its "Nil T2 Filing Services in Toronto" icon
+   boxes point at jurisdiction pages instead.
+
+`wp_replace_in_post` refuses post 2533 because Elementor renders its own layout, so both need
+`wp_update_page_layout`. Item 2 is the same gap that stands on all twelve jurisdiction hubs, so
+Toronto should not be fixed alone and ad hoc. Navneet's call.
+
+### Still open
+
+Nunavut is the last F4 jurisdiction, 630 corporations and 12 pages. Of the city half of
+Family 4, Toronto is 12 of 180: fourteen cities and 168 pages remain, and at MCP-with-inline-
+content rates that is worth a credentialed write path — `build/f14/publish.py` exists but wants
+`CNF_USER`/`CNF_APP_PASSWORD`, which are not set here. The earlier open items are unchanged:
+Ontario's and BC's 24 F4 pages carry no `cnf_place` or `cnf_service` term, no jurisdiction hub
+links its twelve children, and `cnf_price`/`cnf_overflow_price` are still not REST-registered
+for `nil_service_place`.

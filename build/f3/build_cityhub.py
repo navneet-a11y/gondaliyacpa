@@ -41,7 +41,7 @@ NEEDS_DATE = '[[PULL DATE]]'
 # Toronto's figure includes the five former municipalities amalgamated into
 # the City of Toronto in 1998: a registered office in Scarborough or North
 # York is a registered office in Toronto. The literal "Toronto" city value
-# alone is 81,327; the six-municipality total is 106,120. The wider figure is
+# alone is 80,425; the six-municipality total is 105,854. The wider figure is
 # used because the sentence claims a registered office *in Toronto*, and the
 # source line names the method so the pull stays reproducible.
 CITY_DATA = {
@@ -133,10 +133,10 @@ CITY_DATA = {
    'pulled':   'December 15, 2026',
  },
  'toronto': {
-   'count':    '106,120',
+   'count':    '105,854',
    'includes': 'including the former municipalities of Scarborough, '
                'North York, Etobicoke, York and East York',
-   'pulled':   'November 18, 2026',
+   'pulled':   'December 28, 2026',
  },
 }
 

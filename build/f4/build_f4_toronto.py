@@ -694,10 +694,16 @@ def meta(s):
      'ast-featured-img': 'disabled',
      'cnf_service_slug': s['service'], 'cnf_place_slug': PLACE_SLUG,
      'cnf_place_name': PLACE, 'cnf_place_type': 'city',
-     # A city page carries its province as well, which no jurisdiction page
-     # needs. The city hub template reads cnf_place_name; these two are what
-     # let a city page be rolled up to Ontario.
-     'cnf_in_province': PROV, 'cnf_in_province_slug': TAX_SLUG,
+     # NO cnf_in_province / cnf_in_province_slug / cnf_local_data_source here.
+     # The first Toronto publish sent all three and WordPress returned them as
+     # meta_ignored: they are not registered with show_in_rest for
+     # nil_service_place, so they are silently dropped. The same facts are
+     # already inside cnf_unique_data_block_json, which IS registered, as
+     # in_province, in_province_slug and registered_offices_source, so nothing
+     # is lost by not sending them. cnf_price and cnf_overflow_price below are
+     # also unregistered and also dropped, but they are kept because every
+     # jurisdiction builder sends them: that pair is a known open item with
+     # Sharad Gondaliya and the pages should carry them the day it is closed.
      'cnf_jurisdiction_return': 'T2',
      'cnf_provincial_return_name':
         'None. ' + PROV + ' corporate income tax is reported through the '
@@ -712,7 +718,6 @@ def meta(s):
         "The T2 is due within six months of the corporation's fiscal year-end, "
         "every year until the corporation is formally dissolved.",
      'cnf_unique_data_block_json': json.dumps(CD.unique_block(PLACE_SLUG)),
-     'cnf_local_data_source': CD.CC_SOURCE,
      'cnf_last_verified_et': s.get('reviewed_iso', ISO),
      'cnf_primary_keyword': s['keyword'],
     }
