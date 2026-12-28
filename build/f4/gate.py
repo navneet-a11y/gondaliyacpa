@@ -18,6 +18,12 @@ HUB_PATH = HUB.replace('https://corpnilfilingfor300.ca', '')
 
 HST_PROVINCES = ('ontario', 'new brunswick', 'nova scotia',
                  'newfoundland and labrador', 'prince edward island')
+
+# A count in the data table is allowed only where its own row names a source.
+# The jurisdictions take theirs from the CRA table; a city has no CRA count
+# and takes its local figure from the Corporations Canada bulk file, which is
+# the source plan line 1211 names for the city hubs.
+COUNT_SOURCES = ('Canada Revenue Agency', 'Corporations Canada')
 fail = []
 for s in SERVICES:
     slug = s['slug']
@@ -54,8 +60,15 @@ for s in SERVICES:
     # Alberta pages name a tax neither province charges and why nothing caught
     # it. PLACE_SLUG comes from the builder module.
     PLACE_SLUG = getattr(_mod, 'PLACE_SLUG', PLACE.lower())
+    # A CITY takes the tax wording of the province it sits in. Without this,
+    # 'toronto' is in neither list, so the first city batch would have been
+    # gated as a non-HST place and required to say "applicable sales tax" in
+    # Ontario -- and, worse, would have been told HST must not appear at all.
+    # A city builder exposes TAX_SLUG, the province whose tax applies; the
+    # twelve jurisdiction builders expose none and are unaffected.
+    TAX_SLUG = getattr(_mod, 'TAX_SLUG', PLACE_SLUG)
     if 'including HST' in c: bad('rule 9 "including HST"')
-    if PLACE_SLUG.replace('-', ' ') in HST_PROVINCES:
+    if TAX_SLUG.replace('-', ' ') in HST_PROVINCES:
         if '$300.00 plus HST' not in c: bad('rule 9 price string missing (HST)')
     else:
         if '$300.00 plus applicable sales tax' not in c:
@@ -107,7 +120,7 @@ for s in SERVICES:
     # figure 6(k) requires these pages to carry.
     for row in re.findall(r'<tr>.*?</tr>', c, re.S):
         for m in re.finditer(r'<td>(\d{1,3}(?:,\d{3})+)</td>', row):
-            if 'Canada Revenue Agency' not in row:
+            if not any(src in row for src in COUNT_SOURCES):
                 bad('count "%s" in a row that names no source' % m.group(1))
     # text hygiene
     nb = sorted({ch for ch in c if ord(ch) > 127})

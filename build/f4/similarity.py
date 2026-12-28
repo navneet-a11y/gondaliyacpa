@@ -42,10 +42,26 @@ def ratio(a, b):
 HERE = os.path.dirname(os.path.abspath(__file__))
 THRESHOLD = 0.60
 
-PLACES = ('ontario', 'british-columbia', 'alberta', 'quebec', 'manitoba',
-          'saskatchewan', 'nova-scotia', 'new-brunswick',
-          'newfoundland-and-labrador', 'prince-edward-island', 'yukon',
-          'northwest-territories', 'nunavut')
+JURISDICTIONS = ('ontario', 'british-columbia', 'alberta', 'quebec',
+                 'manitoba', 'saskatchewan', 'nova-scotia', 'new-brunswick',
+                 'newfoundland-and-labrador', 'prince-edward-island', 'yukon',
+                 'northwest-territories', 'nunavut')
+
+# The twelve Family 3 city slugs, plan line 1141. Family 3 is 15 URLs, but the
+# other three are the jurisdiction hubs substituted under 6(k) at line 1743 and
+# are already in JURISDICTIONS above. Added 2026-12-28 with the first
+# city batch: until then PLACES held the thirteen jurisdictions only, so the
+# twelve Toronto files were read, matched no place, and were dropped from every
+# comparison. The run still reported success -- "138 Family 4 pages on disk, 12
+# places" when 150 were there -- which is the same shape of hole gate.py's
+# docstring records, a check that quietly stops covering a growing set. All
+# twelve are listed now so the remaining eleven cities cannot repeat it, and
+# _unmatched below makes a file that maps to no place fail loudly instead.
+CITIES = ('toronto', 'mississauga', 'brampton', 'markham', 'vaughan',
+          'richmond-hill', 'oakville', 'ottawa', 'oshawa', 'guelph',
+          'hamilton', 'windsor')
+
+PLACES = JURISDICTIONS + CITIES
 
 
 def text(path):
@@ -67,11 +83,22 @@ def split(slug):
 
 
 pages = {}
+_unmatched = []
 for f in sorted(glob.glob(os.path.join(HERE, '*.html'))):
     slug = os.path.basename(f)[:-5]
     svc, place = split(slug)
     if place:
         pages[slug] = (svc, place, text(f))
+    else:
+        _unmatched.append(slug)
+
+# A Family 4 page that matches no place is NOT compared against anything, so a
+# silent skip reads exactly like a clean run. Fail instead of under-reporting.
+if _unmatched:
+    raise SystemExit(
+        'similarity.py: %d page(s) in build/f4 map to no place in PLACES, so '
+        'they would be excluded from every comparison. Add the place to '
+        'PLACES.\n  %s' % (len(_unmatched), '\n  '.join(_unmatched)))
 
 def report():
     print('%d Family 4 pages on disk, %d places\n'
