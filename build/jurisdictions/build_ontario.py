@@ -216,9 +216,14 @@ EXTRA_CSS = (
  'line-height:1.65}'
  '.cnf-excl{margin:26px 0 0;padding:0 0 0 22px;color:#636363}'
  '.cnf-excl li{margin:0 0 12px;line-height:1.7}'
+ '.cnf-lead{display:grid;grid-template-columns:1fr 1fr;gap:34px;'
+ 'align-items:center;margin:28px 0 0}'
+ '.cnf-lead>div p{margin:0}'
+ '.cnf-lead img{width:100%;height:auto;display:block;border-radius:14px}'
  '.cnf-price-note{background:#f5f8fc;border:1px solid #dfe6ef;border-radius:14px;'
  'padding:22px 24px;margin:30px 0 0;color:#636363;line-height:1.7}'
- '@media(max-width:900px){.cnf-vp,.cnf-get,.cnf-steps{grid-template-columns:repeat(2,1fr)}}'
+ '@media(max-width:900px){.cnf-vp,.cnf-get,.cnf-steps{grid-template-columns:repeat(2,1fr)}'
+ '.cnf-lead{grid-template-columns:1fr;gap:24px}}'
  '@media(max-width:600px){.cnf-vp,.cnf-get,.cnf-steps{grid-template-columns:1fr}}'
  '</style>'
 )
@@ -249,12 +254,22 @@ def build():
              '<li>CRA confirmation within 3 business days</li>'
              '<li>$300.00 plus HST per tax year</li></ul>')
     b.append('<h2>Nil T2 Filing for Ontario Corporations</h2>')
-    b.append('<p>Nil T2 filing in Ontario is the annual T2 return a corporation with '
-             'no activity in the tax year still files with the Canada Revenue Agency. '
-             'Every Ontario corporation must file it within six months of its fiscal '
-             'year-end, every year until it is dissolved. A corporation with '
-             'investment income, rental income, or dividends paid or received is not '
-             'nil.</p>')
+    # Two columns, text beside the firm's own photo, which is how the live
+    # Toronto hub opens. Navneet asked for that on 2026-12-28: the jurisdiction
+    # hubs had no content photo at all. The image is the firm's real office
+    # shot that Toronto already uses, not the stock picture behind the banner.
+    b.append('<div class="cnf-lead">')
+    b.append('<div><p>Nil T2 filing in Ontario is the annual T2 return a '
+             'corporation with no activity in the tax year still files with the '
+             'Canada Revenue Agency. Every Ontario corporation must file it '
+             'within six months of its fiscal year-end, every year until it is '
+             'dissolved. A corporation with investment income, rental income, '
+             'or dividends paid or received is not nil.</p></div>')
+    b.append('<img src="' + SITE + '/wp-content/uploads/2026/11/'
+             '169A7423-1-scaled-2-1024x768.jpg" width="1024" height="768" '
+             'loading="lazy" decoding="async" alt="CPA Ontario registered firm '
+             'that files nil T2 corporate returns for Ontario corporations">')
+    b.append('</div>')
     b.append('<ul class="cnf-vp">')
     for h, t in VP:
         b.append('<li><h3>%s</h3><p>%s</p></li>' % (h, t))

@@ -19086,3 +19086,33 @@ two URLs, one H1, one intent. BC avoided it by titling page 996 "Nil T2 Filing f
 Columbia Corporations", and Ontario should be fixed the same way. Copying the Toronto format does
 not fix it, because **live `/toronto/` has the identical collision** with
 `/nil-t2-filing-toronto/`: both H1s read "Nil T2 Filing in Toronto".
+
+## 2026-12-28 — /ontario/ had no content photo, and its banner is not Toronto's
+
+Navneet looked at the extended `/ontario/` and said it still does not look like Toronto: the banner
+is different and the photo at the start is missing. Both are correct, and they are two separate
+things.
+
+**The missing photo, fixed.** The live Toronto hub opens its lead section as a 50/50 two-column
+block, text beside the firm's own office photo (`2026/11/169A7423-1-scaled-2-1024x768.jpg`, alt
+"CPA Ontario registered firm that files nil T2 corporate returns"). None of the thirteen
+jurisdiction hubs carries any content photo at all. Ontario now opens the same way, with that same
+real photo and an Ontario-specific alt. Added to `build_ontario.py` with a `.cnf-lead` grid that
+collapses to one column under 900px. Live and the build file match at 45,654 bytes; gate clear on
+all 13; the image returns HTTP 200.
+
+**The banner, not changed, because it is a thirteen-page decision.** Ontario's banner is not
+Ontario's. `.cnf-hero` is declared once in the stylesheet every jurisdiction hub inherits, and all
+thirteen render the same dark navy 82 per cent overlay over the same stock photo
+(`business-executives-having-meeting_1098-18316.jpg`). The Toronto hub, like the other city hubs,
+has no banner photo at all: a clean light boxed hero with the byline, the H1 and a lede.
+
+So "make the banner like Toronto" is a fork, not a tweak:
+
+- change Ontario alone, and it becomes the only jurisdiction hub of thirteen with a different
+  banner, which is the inconsistency the shared stylesheet exists to prevent
+- change all thirteen, which touches twelve other live pages Navneet did not ask about
+
+Left for him to pick. The stock banner photo is also worth raising on its own account: the firm
+has its own photography, and the city hubs use it, while every jurisdiction hub uses a stock
+picture of unrelated people.
