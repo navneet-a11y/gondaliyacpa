@@ -216,8 +216,11 @@ EXTRA_CSS = (
  'line-height:1.65}'
  '.cnf-excl{margin:26px 0 0;padding:0 0 0 22px;color:#636363}'
  '.cnf-excl li{margin:0 0 12px;line-height:1.7}'
- '.cnf-lead{display:grid;grid-template-columns:1fr 1fr;gap:34px;'
- 'align-items:center;margin:28px 0 0}'
+ # Navneet, 2026-12-29: align-items was center, which centred the short
+    # text block against the much taller photo and left ~130px of blank
+    # above the paragraph. Top-aligned, the two columns start together.
+    '.cnf-lead{display:grid;grid-template-columns:1fr 1fr;gap:34px;'
+ 'align-items:start;margin:28px 0 0}'
  '.cnf-lead>div p{margin:0}'
  '.cnf-lead img{width:100%;height:auto;display:block;border-radius:14px}'
  '.cnf-price-note{background:#f5f8fc;border:1px solid #dfe6ef;border-radius:14px;'

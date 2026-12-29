@@ -19291,3 +19291,23 @@ present, no 1000px rule left anywhere. Ontario and British Columbia rendered and
 +77, +77 and +89 bytes — the same amounts as before this change, so none of the four edits
 introduced drift. That gap is still the pre-existing card-wording and schema-whitespace one
 from the 2026-12-28 entry, still open.
+
+## 2026-12-29 — Ontario lead block top-aligned
+
+Navneet, with a screenshot of the heading followed by a tall blank: "looking wierd gap".
+
+Measured rather than guessed. `.cnf-lead` is a two-column grid carrying the firm photo beside
+the opening paragraph, and it had `align-items:center`. The text column renders 140px tall, the
+photo 400px, so centring left a measured 130px of blank above the paragraph. The screenshot was
+cropped to the left column, so the photo that fills the space was not visible in it, but the
+gap it showed was real.
+
+Widening the body wrapper to 1140px earlier today made it worse, not by changing the rule but
+by giving the photo a 533px column instead of roughly 460px, so it rendered taller and the
+centring pushed the text further down.
+
+`align-items:center` to `align-items:start`. Measured gap above the paragraph is now 0: the two
+columns start on the same line. Only `/ontario/` is affected — `.cnf-lead` exists nowhere else;
+the twelve sibling hubs have no lead photo.
+
+Live and build/jurisdictions/ontario.html are byte-identical at 46,325. Gate clear on all 13.
