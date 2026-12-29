@@ -162,7 +162,7 @@ HERO_IMG = (SITE + '/wp-content/uploads/2026/09/'
             'business-executives-having-meeting_1098-18316.jpg')
 
 CSS = """<style>.cnf-hero{background-image:linear-gradient(rgba(11,26,51,.82),rgba(11,26,51,.82)),url('""" + HERO_IMG + """');background-size:cover;background-position:center center;background-repeat:no-repeat;padding:40px 20px}
-.cnf-hero-in{max-width:1140px;margin:0 auto;text-align:left}
+.cnf-hero-in{max-width:1140px;margin:0 auto;text-align:left;padding:0 20px;box-sizing:border-box}
 .cnf-hero h1{color:#fff;font-family:Poppins,sans-serif;font-weight:700;font-size:40px;line-height:1.25;margin:0}
 .cnf-hero .cnf-hero-sub{color:#fff;font-family:Poppins,sans-serif;font-weight:600;font-size:25px;margin:10px 0 0}
 .cnf-hero .cnf-hero-lede{color:#fff;font-family:Lato,sans-serif;font-size:17px;line-height:1.6;margin:10px 0 0;max-width:860px}
@@ -170,17 +170,19 @@ CSS = """<style>.cnf-hero{background-image:linear-gradient(rgba(11,26,51,.82),rg
 .cnf-hero-badge{text-align:center;color:#fff;font-family:Lato,sans-serif;font-size:17px;line-height:1.6}
 .cnf-hero-badge p{margin:0 0 6px}
 .cnf-hero-badge .cnf-hero-badge-t{font-family:Poppins,sans-serif;font-weight:600;font-size:28px;margin:0 0 10px}
-.cnf-hero-btns{display:flex;gap:18px;flex-wrap:wrap;margin:24px 0 0}
+.cnf-hero-btns{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin:24px 0 0}
+.cnf-hero-btns a{justify-self:start}
+@media(max-width:900px){.cnf-hero-btns{grid-template-columns:1fr;gap:14px}}
 .cnf-hero .cnf-hero-btn{display:inline-block;background:#2087c9;color:#fff!important;padding:20px 50px;border-radius:35px;font-family:Poppins,sans-serif;font-weight:600;font-size:18px;text-decoration:none!important;margin:0}
 .cnf-hero .cnf-hero-btn:hover,.cnf-hero .cnf-hero-btn:focus{background:#314d8a;color:#fff!important;text-decoration:none!important}
 @media(max-width:900px){.cnf-hero-cols{grid-template-columns:1fr;gap:26px}.cnf-hero-badge{text-align:left}}
 @media(max-width:767px){.cnf-hero{padding:32px 16px}.cnf-hero h1{font-size:28px}.cnf-hero .cnf-hero-sub{font-size:20px}.cnf-hero .cnf-hero-btn{padding:16px 34px;font-size:16px}}
 .entry-header{display:none!important}
 .ast-article-single,.ast-article-single .entry-content{margin-top:0;padding-top:0}
-.cnf-w{max-width:1000px;margin:0 auto;padding:40px 20px 60px;font-family:Lato,sans-serif;color:#333;font-size:17px;line-height:1.65}
-.cnf-w h2{font-family:Poppins,sans-serif;color:#314d8a;font-size:24px;font-weight:600;text-align:center;margin:60px 0 30px}
+.cnf-w{max-width:1140px;margin:0 auto;padding:40px 20px 60px;font-family:Lato,sans-serif;color:#333;font-size:17px;line-height:1.65}
+.cnf-w h2{font-family:Poppins,sans-serif;color:#314d8a;font-size:24px;font-weight:600;text-align:left;margin:60px 0 30px}
 .cnf-w a{color:#314d8a;font-weight:600}.cnf-w a:hover{color:#2087c9}
-.cnf-crumb{font-size:14px;color:#636363}.cnf-crumb a{font-weight:400;text-decoration:none}
+.cnf-crumb{font-size:14px;color:#636363;margin:0 0 30px}.cnf-crumb a{font-weight:400;text-decoration:none}
 .cnf-by{font-size:15px;margin:6px 0 0}.cnf-rev{font-size:15px;color:#636363;margin:2px 0 18px}
 .cnf-tbl{width:100%;border-collapse:collapse;font-size:16px}.cnf-tbl th,.cnf-tbl td{border:1px solid #dfe6ef;padding:12px 14px;text-align:left;vertical-align:top}
 .cnf-tbl th{background:#314d8a;color:#fff;font-family:Poppins,sans-serif;font-weight:600}.cnf-tbl td:last-child{font-weight:700;color:#314d8a}
@@ -218,8 +220,8 @@ CSS = """<style>.cnf-hero{background-image:linear-gradient(rgba(11,26,51,.82),rg
    hard against the left edge. Navneet reported it on 2026-11-12; it
    was fixed by hand on the three hubs live at the time and is carried
    here so no later hub ships with the bug. */
-.cnf-w{max-width:1000px!important;margin-left:auto!important;margin-right:auto!important;float:none!important}
-.entry-content>.cnf-w,.ast-container>.cnf-w{max-width:1000px!important}
+.cnf-w{max-width:1140px!important;margin-left:auto!important;margin-right:auto!important;float:none!important}
+.entry-content>.cnf-w,.ast-container>.cnf-w{max-width:1140px!important}
 .cnf-hero-in{max-width:1140px!important;margin-left:auto!important;margin-right:auto!important;float:none!important}</style>
 """
 
@@ -679,11 +681,11 @@ def build(j):
     # object, its three credentials and reviewedBy, and dateModified still
     # records when the page was last revised.
 
-    # Three-up trust strip, reproducing verbatim the wording already approved
-    # and live on /services/. Not a trust-strip wording change.
-    b.append('<ul class="cnf-trust"><li>Registered EFILE electronic filer</li>'
-             '<li>CRA confirmation within 3 business days</li>'
-             '<li>' + price(j) + '</li></ul>')
+    # Navneet, 2026-12-29: the three-up trust strip comes off every hub. Its
+    # three claims all survive elsewhere on the page, so nothing is lost: the
+    # EFILE line and the 3-business-day confirmation are both in the banner's
+    # right-hand block, and the price is in the banner, in the price section
+    # and in the FAQ.
 
     b.append('<p>Nil T2 filing in ' + name + ' is the annual T2 return a corporation '
              'with no activity in the tax year still files with the Canada Revenue '

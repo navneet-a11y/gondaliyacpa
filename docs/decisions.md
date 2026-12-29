@@ -19245,3 +19245,49 @@ build files are byte-identical to their live page; British Columbia, Alberta and
 +77, +77 and +89 bytes, exactly as they did before this change, so this edit introduced no new
 drift. That drift is the pre-existing card-wording and schema-whitespace gap recorded in the
 2026-12-28 entry above, still open.
+
+## 2026-12-29 — trust strip removed and hub layout matched to Toronto (all 13)
+
+Navneet, with a screenshot of the three-up strip: "remove this too  also move next heading
+more left like toronto. also fix button placement banner liket oronto". Applied to all 13
+jurisdiction hubs, as with the banner and the byline before it.
+
+Toronto was measured in a real browser before anything was changed, not read out of its
+markup. That is the standing lesson from the 2026-12-28 banner error, and it decided every
+number below.
+
+**1. Three-up trust strip removed.** Nothing is lost: all three claims survive elsewhere on
+the page. "Registered EFILE electronic filer" and the 3-business-day confirmation are both in
+the banner's right-hand block, and the price appears in the banner, in the price section and
+in the FAQ. gate.py never required the strip, so no gate change was needed.
+
+**2. Headings left-aligned, body width 1000px to 1140px.** Measured: Toronto's first H2 sits
+at x=90, left-aligned; Ontario's was centred at x=160. Left-aligning alone would have reached
+160, not 90 — the remaining 70px was the body wrapper being 1000px wide while the banner above
+it was already 1140px. Widening the body to 1140px puts the heading at exactly 90, Toronto's
+number, and removes a banner-to-body misalignment that had been on all 13 pages. The centring
+fix repeats the width with !important, so it moved too.
+
+**3. Banner buttons, one under each column.** Measured: Toronto's sit at x=100 and x=650 —
+one under each hero column, not side by side. Ours were adjacent at 70 and 388. `.cnf-hero-btns`
+became a two-column grid with `justify-self:start` on the buttons and its own 900px media query
+collapsing it to one column. Result: 90 and 660 against Toronto's 100 and 650.
+
+**4. Breadcrumb bottom margin, 0 to 30px.** Not asked for: a side effect caught by measuring.
+Removing the strip left the first paragraph butting against the breadcrumb at a measured 0px on
+the twelve sibling hubs. Ontario was unaffected (an H2 follows there, with its own 60px top
+margin). `.cnf-crumb` now carries `margin:0 0 30px`; margin collapsing leaves Ontario at 60 and
+gives the siblings 30.
+
+`.cnf-trust` and its media query are left in the stylesheet, unused, for the same reason
+`.cnf-by` and `.cnf-rev` were in the entry above: removing dead rules would mean another edit
+to every live page, against keeping build files and live byte-identical.
+
+### Verified
+
+Gate clear on all 13. On every live hub: no trust strip, headings left-aligned, button grid
+present, no 1000px rule left anywhere. Ontario and British Columbia rendered and screenshotted.
+10 of 13 build files byte-identical to live; British Columbia, Alberta and Quebec differ by
++77, +77 and +89 bytes — the same amounts as before this change, so none of the four edits
+introduced drift. That gap is still the pre-existing card-wording and schema-whitespace one
+from the 2026-12-28 entry, still open.

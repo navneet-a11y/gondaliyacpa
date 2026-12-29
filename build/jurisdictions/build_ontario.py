@@ -257,9 +257,11 @@ def build():
     # Navneet, 2026-12-29: visible byline and last-reviewed line removed from
     # every hub. See the note in build_jurisdiction.py and docs/decisions.md.
     # The author object and reviewedBy stay in the JSON-LD.
-    b.append('<ul class="cnf-trust"><li>Registered EFILE electronic filer</li>'
-             '<li>CRA confirmation within 3 business days</li>'
-             '<li>$300.00 plus HST per tax year</li></ul>')
+    # Navneet, 2026-12-29: the three-up trust strip comes off every hub. Its
+    # three claims all survive elsewhere on the page, so nothing is lost: the
+    # EFILE line and the 3-business-day confirmation are both in the banner's
+    # right-hand block, and the price is in the banner, in the price section
+    # and in the FAQ.
     b.append('<h2>Nil T2 Filing for Ontario Corporations</h2>')
     # Two columns, text beside the firm's own photo, which is how the live
     # Toronto hub opens. Navneet asked for that on 2026-12-28: the jurisdiction
