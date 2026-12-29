@@ -80,21 +80,25 @@ for r in recs:
     # structure
     if c.count('<h1>') != 1:
         fail.append('%s: %d H1' % (s, c.count('<h1>')))
-    if 'Last reviewed:' not in c:
-        fail.append('%s: no last-reviewed line' % s)
-    # 7.5 byline rule 3: exact wording, including the membership number, on any
-    # page stating a filing rule, a penalty figure, a schedule requirement or a
-    # T183CORP rule. A jurisdiction hub states filing rules.
-    if 'Written and reviewed by' not in c:
-        fail.append('%s: byline is not the 7.5 rule 3 form' % s)
-    if 'CPA Ontario Membership 61040184' not in c:
-        fail.append('%s: byline missing the membership number' % s)
+    # Navneet, 2026-12-29: the visible byline (plan 7.5 rule 3) and the visible
+    # last-reviewed line (7.5 rule 1) were removed from the jurisdiction hubs,
+    # so neither is required here any longer. Logged in docs/decisions.md. The
+    # checks are inverted instead: if either comes back, it is unintended, and
+    # the superseded byline form is still rejected outright.
+    if 'Written and reviewed by' in c or 'class="cnf-by"' in c:
+        fail.append('%s: visible byline is back; it was removed on 2026-12-29' % s)
+    if 'Last reviewed:' in c or 'class="cnf-rev"' in c:
+        fail.append('%s: visible last-reviewed line is back' % s)
     if re.search(r'By <a[^>]*>Sharad Gondaliya, CPA</a>, registered EFILE', c):
         fail.append('%s: superseded byline form' % s)
-    # 7.5 last-reviewed rule 1: the visible line renders under the H1, above the
-    # first paragraph, on every URL.
-    if not re.search(r'cnf-rev">Last reviewed: [A-Z][a-z]+ \d{1,2}, \d{4}', c):
-        fail.append('%s: no Last reviewed line in the position 7.5 rule 1 gives' % s)
+    # Authorship still has to be in the structured data, where it now lives
+    # alone: the schema is the only remaining record of who wrote the page.
+    if '"author"' not in c or 'CPA Ontario Membership' not in c:
+        fail.append('%s: schema author or its membership credential is missing' % s)
+    if '"reviewedBy"' not in c:
+        fail.append('%s: schema reviewedBy is missing' % s)
+    if not re.search(r'"dateModified": "\d{4}-\d{2}-\d{2}"', c):
+        fail.append('%s: schema dateModified is missing' % s)
     if any(ord(ch) > 0x2100 for ch in c):
         fail.append('%s: non-ASCII symbol that may be an emoji' % s)
     # No invented statistics. This used to reject every thousands-separated

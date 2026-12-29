@@ -254,16 +254,9 @@ def build():
     b.append('<nav class="cnf-crumb" aria-label="Breadcrumb">'
              + a(SITE + '/', 'Nil T2 filing in Canada') + ' &rsaquo; '
              '<span aria-current="page">Nil T2 filing in Ontario</span></nav>')
-    # 7.5 rule 3, byte-identical to the twelve sibling hubs. The old form,
-    # "By Sharad Gondaliya, CPA, registered EFILE electronic filer", was logged
-    # as a deliberate deviation in October and deferred to a wording sweep. It
-    # is corrected here because adding /ontario/ to gate.py on 2026-12-28 made
-    # the page fail its own gate three times over on this one line, and a page
-    # that cannot pass the gate cannot be published.
-    b.append('<p class="cnf-by">Written and reviewed by '
-             + a(SITE + '/sharad-gondaliya-cpa/', 'Sharad Gondaliya, CPA (Ontario)')
-             + ', CPA Ontario Membership 61040184.</p>')
-    b.append('<p class="cnf-rev">Last reviewed: December 28, 2026</p>')
+    # Navneet, 2026-12-29: visible byline and last-reviewed line removed from
+    # every hub. See the note in build_jurisdiction.py and docs/decisions.md.
+    # The author object and reviewedBy stay in the JSON-LD.
     b.append('<ul class="cnf-trust"><li>Registered EFILE electronic filer</li>'
              '<li>CRA confirmation within 3 business days</li>'
              '<li>$300.00 plus HST per tax year</li></ul>')

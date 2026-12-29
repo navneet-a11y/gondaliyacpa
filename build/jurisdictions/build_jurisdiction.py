@@ -670,17 +670,14 @@ def build(j):
     b.append('<nav class="cnf-crumb" aria-label="Breadcrumb">'
              + a(SITE + '/', 'Nil T2 filing in Canada') + ' &rsaquo; '
              '<span aria-current="page">Nil T2 filing in ' + name + '</span></nav>')
-    # 7.5 byline rule 3: a page stating a filing rule, a penalty figure, a
-    # schedule requirement or a T183CORP rule carries this exact byline, with
-    # the membership number. A jurisdiction hub states filing rules, so it does.
-    # Page 516 and the twelve Ontario service pages still carry the older
-    # "By Sharad Gondaliya, CPA, registered EFILE electronic filer" form, which
-    # does not satisfy rule 3. Logged for a sweep.
-    b.append('<p class="cnf-by">Written and reviewed by '
-             + a(SITE + '/sharad-gondaliya-cpa/', 'Sharad Gondaliya, CPA (Ontario)')
-             + ', CPA Ontario Membership 61040184.</p>')
-    b.append('<p class="cnf-rev">Last reviewed: ' + reviewed(j)[0]
-             + '</p>')
+    # Navneet, 2026-12-29: the visible byline and the last-reviewed date come
+    # off every jurisdiction hub. That is a deliberate deviation from plan 7.5
+    # rule 3 (the byline with the membership number) and 7.5 rule 1 (the
+    # visible last-reviewed line), recorded in docs/decisions.md; gate.py no
+    # longer requires either on these pages. The breadcrumb above stays.
+    # Authorship is NOT lost: the JSON-LD below still carries the full author
+    # object, its three credentials and reviewedBy, and dateModified still
+    # records when the page was last revised.
 
     # Three-up trust strip, reproducing verbatim the wording already approved
     # and live on /services/. Not a trust-strip wording change.

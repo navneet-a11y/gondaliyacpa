@@ -19196,3 +19196,52 @@ in the builder, which parses identically.
 drift apart in both directions. Ontario yesterday had three fixes live that the generator lacked
 and one the generator had and live lacked. These three have the same in miniature. A gate that
 never reads production cannot see production.
+
+## 2026-12-29 — visible byline and last-reviewed line removed from all 13 jurisdiction hubs
+
+Navneet, with a screenshot of the block under the banner: "remove". Asked which of the three
+lines, he chose the byline and the last-reviewed date, keeping the breadcrumb, on all 13 hubs.
+
+**This overrides two rules of the signed-off plan, and is why it is written down here.** Section
+7.5 rule 3 requires the exact byline, with the CPA Ontario membership number, on any page stating
+a filing rule, a penalty figure, a schedule requirement or a T183CORP rule, and a jurisdiction hub
+states filing rules. Section 7.5 rule 1 requires the visible last-reviewed line on every URL. Both
+now come off these thirteen pages. Per the standing arrangement, decisions.md overrides the plan,
+and the plan document itself is untouched.
+
+Removed from each hub:
+
+    <p class="cnf-by">Written and reviewed by <a ...>Sharad Gondaliya, CPA (Ontario)</a>,
+       CPA Ontario Membership 61040184.</p>
+    <p class="cnf-rev">Last reviewed: ...</p>
+
+The breadcrumb above them stays, so the hub keeps its internal link up to the national hub.
+
+**Authorship is not lost, and that was the condition for doing this cleanly.** The JSON-LD on
+every hub still carries the full author object, its `@id`, `jobTitle`, `worksFor`, five
+`knowsAbout` entries, three `hasCredential` entries including the CPA Ontario membership number,
+five `sameAs` links, plus `reviewedBy` and `dateModified`. What changed is that the structured
+data is now the *only* record of who wrote and reviewed the page: nothing on the rendered page
+says it any more. If the pages are ever put in front of a reviewer who judges author transparency
+by what a reader can see, this is the decision to revisit.
+
+**gate.py was inverted rather than loosened.** Simply deleting the two checks would have let the
+byline silently reappear on a future rebuild and would have left authorship unguarded. Instead the
+gate now fails a hub if the visible byline or last-reviewed line comes *back*, still rejects the
+superseded "By Sharad Gondaliya, CPA, registered EFILE electronic filer" form outright, and newly
+requires what the removal made load-bearing: a schema `author`, its membership credential,
+`reviewedBy`, and a well-formed `dateModified`. The gate is stricter after this change than
+before it.
+
+`.cnf-by` and `.cnf-rev` are left in the stylesheet, now unused. Stripping them would have meant
+a fourteenth edit to every live page for two dead rules, against keeping build files and live
+byte-identical, which matters more.
+
+### Verified
+
+Gate clear on all 13. On every live hub: no visible byline, no last-reviewed line, breadcrumb
+present, schema author and membership credential present, `dateModified` intact. 10 of the 13
+build files are byte-identical to their live page; British Columbia, Alberta and Quebec differ by
++77, +77 and +89 bytes, exactly as they did before this change, so this edit introduced no new
+drift. That drift is the pre-existing card-wording and schema-whitespace gap recorded in the
+2026-12-28 entry above, still open.
