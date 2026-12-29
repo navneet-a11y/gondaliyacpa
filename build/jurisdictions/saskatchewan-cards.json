@@ -26,7 +26,7 @@
  {
   "href": "/t2-short-filing-saskatchewan/",
   "title": "T2 Short Filing in Saskatchewan",
-  "desc": "The T2 Short is used where the corporation qualifies. It is included in the $300.00 fee.",
+  "desc": "The T2 Short is used where the corporation qualifies. It is included in the $300.00 plus applicable sales tax fee.",
   "svg": "<svg viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M19.2 2.4H8.8c-1.33 0-2.4 1.07-2.4 2.4v22.4c0 1.33 1.07 2.4 2.4 2.4h14.4c1.33 0 2.4-1.07 2.4-2.4V8.8L19.2 2.4zM23.2 27.2c0 0.44-0.36 0.8-0.8 0.8H9.6c-0.44 0-0.8-0.36-0.8-0.8V5.6c0-0.44 0.36-0.8 0.8-0.8h8.8v4.8c0 0.88 0.72 1.6 1.6 1.6h4.8v16zM19.2 9.6V5.12L23.68 9.6H19.2zM12 16h8c0.44 0 0.8-0.36 0.8-0.8s-0.36-0.8-0.8-0.8h-8c-0.44 0-0.8 0.36-0.8 0.8s0.36 0.8 0.8 0.8zM12 20.8h8c0.44 0 0.8-0.36 0.8-0.8s-0.36-0.8-0.8-0.8h-8c-0.44 0-0.8 0.36-0.8 0.8s0.36 0.8 0.8 0.8z\"></path></svg>"
  },
  {
@@ -38,7 +38,7 @@
  {
   "href": "/nil-t2-filing-cost-in-saskatchewan/",
   "title": "Nil T2 Filing Cost in Saskatchewan",
-  "desc": "What the $300.00 fee covers for a Saskatchewan corporation, and what falls outside a nil return.",
+  "desc": "What the $300.00 plus applicable sales tax fee covers for a Saskatchewan corporation, and what falls outside a nil return.",
   "svg": "<svg viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 1.6C8.05 1.6 1.6 8.05 1.6 16S8.05 30.4 16 30.4 30.4 23.95 30.4 16 23.95 1.6 16 1.6zm0 27.2C8.94 28.8 3.2 23.06 3.2 16S8.94 3.2 16 3.2 28.8 8.94 28.8 16 23.06 28.8 16 28.8z\"></path><path d=\"M16.8 15.2h-1.6c-.88 0-1.6-.72-1.6-1.6s.72-1.6 1.6-1.6h3.2c.44 0 .8-.36.8-.8s-.36-.8-.8-.8h-1.6V8.8c0-.44-.36-.8-.8-.8s-.8.36-.8.8v1.6h-.8c-1.77 0-3.2 1.43-3.2 3.2s1.43 3.2 3.2 3.2h1.6c.88 0 1.6.72 1.6 1.6s-.72 1.6-1.6 1.6H12.8c-.44 0-.8.36-.8.8s.36.8.8.8h2.4v1.6c0 .44.36.8.8.8s.8-.36.8-.8v-1.6h.8c1.77 0 3.2-1.43 3.2-3.2s-1.43-3.2-3.2-3.2z\"></path></svg>"
  },
  {

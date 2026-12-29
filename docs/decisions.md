@@ -19311,3 +19311,48 @@ columns start on the same line. Only `/ontario/` is affected — `.cnf-lead` exi
 the twelve sibling hubs have no lead photo.
 
 Live and build/jurisdictions/ontario.html are byte-identical at 46,325. Gate clear on all 13.
+
+## 2026-12-29 — the two wording drifts closed; all 13 hubs now byte-identical to their build
+
+Navneet: "Fix the wording drift". Both items I had flagged open turned out to be partly
+misdiagnosed, so what follows corrects my earlier notes as well as the pages.
+
+**1. The service-card tax qualifier — a real builder bug, wider than reported.**
+I had recorded this as "live BC was hand-corrected, the builder is stale, and regenerating
+would strip the qualifier". The regenerating risk was real, but the cause was not BC-specific.
+The card text lives in per-jurisdiction files, and in `british-columbia-cards.json`,
+`alberta-cards.json`, `quebec-cards.json` and `saskatchewan-cards.json` cards 0 and 1 carried
+the tax qualifier while cards 4 and 6 said a bare "$300.00 fee" — internally inconsistent in
+the same file. `ontario-cards.json` was the only one that was consistent. The other eight hubs
+take their cards from the shared generator and were always right.
+
+Fixed in the four card files, so all 13 now read "$300.00 plus HST fee" or "$300.00 plus
+applicable sales tax fee" according to the 2026-09-30 price decision. Live Quebec and
+Saskatchewan needed the text pushed; live BC and Alberta already had it by hand.
+
+Bare "the $300.00 fee" deliberately remains in the exclusion sentences ("the annual return ...
+is not covered by the $300.00 fee"). Those say what the fee does not cover, not what it costs,
+and Ontario, the one internally consistent file, words them the same way. Qualifying them would
+be both clumsy and wrong.
+
+**2. The FAQ tax sentence — not an inconsistency at all.**
+I had flagged six hubs carrying one sentence and six another as drift to settle. It is
+deliberate: `tax_line()` returns "Tax is added at the rate for your province." for the HST
+jurisdictions and "The sales tax that applies where your corporation is resident is added at
+checkout." for the rest. Eleven hubs matched their own rule. The only genuine fault was that
+live British Columbia and Alberta — neither of them HST jurisdictions — still carried the HST
+sentence from an older publish. The builder was already right; the two live pages were stale,
+and have been corrected.
+
+**3. The JSON-LD author block.** Live BC, Alberta and Quebec carried the author object in
+compact JSON from an older publish; the builder and the other ten hubs use spaced JSON. Purely
+cosmetic (it parses identically), but it was the last thing keeping those three from matching
+their build files, which is what makes a real drift visible. Expanded on the three pages via
+chunked replacements. Validated: every hub still serves exactly one JSON-LD block and it parses.
+
+### Verified
+
+Gate clear on all 13. **13 of 13 build files now byte-identical to live** — the first time that
+has held across the whole family; the +77/+77/+89 gap on British Columbia, Alberta and Quebec
+that has been carried in this log since 2026-12-28 is closed. Confirmed by SHA-256 on the
+stored content for British Columbia (45,176 bytes) and Quebec (43,599), not by length alone.
